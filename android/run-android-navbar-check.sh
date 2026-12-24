@@ -14,7 +14,7 @@
 #   android/run-android-navbar-check.sh path/to/app.apk  # a local build
 set -uo pipefail
 
-PKG=com.superproductivity.superproductivity
+PKG=com.twotk.workmanager
 ARG="${1:-}"
 OUT=".tmp/navbar-check/$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$OUT"

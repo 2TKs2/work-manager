@@ -1,6 +1,6 @@
 /**
- * Normalized intermediate shape between the TickTick CSV backup and the Super
- * Productivity import plan. Everything lossy is flagged per task so the
+ * Normalized intermediate shape between the TickTick CSV backup and the Work
+ * Manager import plan. Everything lossy is flagged per task so the
  * preview/summary UI can honestly report what will be / was dropped.
  */
 
@@ -19,7 +19,7 @@ export interface TickTickProject {
 export interface TickTickTask {
   extId: string;
   projectExtId: string;
-  /** null = root task; set = direct sub-task after depth-flattening (SP nests 2 levels) */
+  /** null = root task; set = direct sub-task after depth-flattening (WM nests 2 levels) */
   parentExtId: string | null;
   title: string;
   notes: string;

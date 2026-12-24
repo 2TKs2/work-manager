@@ -46,7 +46,7 @@ adb logcat -c || true
 # >= 140 the gate flips to the SystemBars branch and the test would stay green
 # while the #9316 band silently lost its only coverage. With the pin it fails.
 timeout 480 ./gradlew :app:connectedPlayDebugAndroidTest \
-  -Pandroid.testInstrumentationRunnerArguments.class=com.superproductivity.superproductivity.ImeInsetShimInstrumentedTest \
+  -Pandroid.testInstrumentationRunnerArguments.class=com.twotk.workmanager.ImeInsetShimInstrumentedTest \
   -Pandroid.testInstrumentationRunnerArguments.expectShim=true
 status=$?
 if [ "$status" -eq 124 ]; then

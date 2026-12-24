@@ -318,7 +318,7 @@ const captureViaSpectacle = async (
     throw new Error(
       `${scenario}: captured ${size.width}x${size.height}, but the app window is ` +
         `${bounds.width}x${bounds.height}. Was another window active? Keep the ` +
-        'Super Productivity window in front while the capture runs.',
+        'Work Manager window in front while the capture runs.',
     );
   }
 };
@@ -347,7 +347,7 @@ const captureViaGnome = async (
   gnomeShotIndex += 1;
   console.log(
     `\n📸 [${gnomeShotIndex}/${FLATHUB_SCENARIOS.length}] ${scenario}\n` +
-      '   Click the Super Productivity title bar, then press Alt+Print.\n' +
+      '   Click the Work Manager title bar, then press Alt+Print.\n' +
       `   Waiting for a new PNG in ${dir} (or a folder directly inside it) …`,
   );
 

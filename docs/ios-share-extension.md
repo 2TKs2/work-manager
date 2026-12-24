@@ -2,7 +2,7 @@
 
 The ShareExtension target receives URLs and text using Apple's system compose
 sheet. It writes one immutable JSON file per capture into the App Group
-`group.com.super-productivity.app`. The app imports these files into Inbox on
+`group.com.twotk.workmanager`. The app imports these files into Inbox on
 startup/resume using the existing task-create action. No shared database,
 new synced model fields, or operation semantics are introduced.
 
@@ -68,7 +68,7 @@ Why it is built this way:
 
 ## Signing setup
 
-Before release, register `com.super-productivity.app.ShareExtension` in Apple
+Before release, register `com.twotk.workmanager.ShareExtension` in Apple
 Developer and enable the App Group above for both app identifiers. Regenerate
 the app's distribution profile with the App Group entitlement and update
 `IOS_PROVISION_PROFILE`. Create a distribution profile for the extension and

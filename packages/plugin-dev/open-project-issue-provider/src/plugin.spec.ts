@@ -4,7 +4,7 @@ import type {
   PluginHttp,
   PluginIssueTransitions,
   PluginTimeTracking,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 let definition: IssueProviderPluginDefinition;
 let mod: typeof import('./plugin');

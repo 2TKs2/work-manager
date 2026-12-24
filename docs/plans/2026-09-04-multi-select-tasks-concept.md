@@ -8,7 +8,7 @@
 
 ## 1. Problem
 
-Every task edit in Super Productivity is one task at a time. Users asking for this feature describe the same three moments:
+Every task edit in Work Manager is one task at a time. Users asking for this feature describe the same three moments:
 
 1. **Replanning:** "I have 15 leftover tasks from yesterday and want to push them all to Friday / unschedule them / drop them into the backlog." (#4645, #7058 comments)
 2. **Reorganising:** "I'm restructuring projects and tags and need to move 30 tasks to another project or retag them." (#7058, #4645 comments — two users explicitly say this stops them from adopting the app)

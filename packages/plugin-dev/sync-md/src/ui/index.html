@@ -11,7 +11,7 @@
   <body>
     <div class="page">
       <h1>sync.md</h1>
-      <p class="text-muted">Sync tasks between Super Productivity and Markdown files</p>
+      <p class="text-muted">Sync tasks between Work Manager and Markdown files</p>
 
       <form
         id="configForm"
@@ -183,7 +183,7 @@
         // Check if we're in desktop mode first
         if (!window.PluginAPI?.executeNodeScript) {
           showStatus(
-            'File operations are only available in the desktop version of Super Productivity',
+            'File operations are only available in the desktop version of Work Manager',
             'error',
           );
           return;
@@ -253,7 +253,7 @@
         // Check if we're in desktop mode
         if (!window.PluginAPI?.executeNodeScript) {
           showStatus(
-            'sync.md plugin requires the desktop version of Super Productivity',
+            'sync.md plugin requires the desktop version of Work Manager',
             'error',
           );
           return;
@@ -387,7 +387,7 @@
         // Check if we're in desktop mode
         if (!window.PluginAPI?.executeNodeScript) {
           showStatus(
-            'sync.md plugin requires the desktop version of Super Productivity. File sync features are not available in the web version.',
+            'sync.md plugin requires the desktop version of Work Manager. File sync features are not available in the web version.',
             'error',
           );
           document.getElementById('configForm').style.opacity = '0.5';

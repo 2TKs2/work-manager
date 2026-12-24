@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "添加任务时也导入子任务",
     "POLL_INTERVAL_MINUTES": "轮询间隔（分钟）",
     "DELETE_ON_SERVER": "关联任务被删除时删除 CalDAV 任务",
-    "DELETE_ON_SERVER_DESC": "仅限在 Super Productivity 中删除的任务。单个任务会在撤销期结束后从服务器删除；批量选中的任务则在确认后立即删除。"
+    "DELETE_ON_SERVER_DESC": "仅限在 Work Manager 中删除的任务。单个任务会在撤销期结束后从服务器删除；批量选中的任务则在确认后立即删除。"
   },
   "DISPLAY": {
     "SUMMARY": "摘要",

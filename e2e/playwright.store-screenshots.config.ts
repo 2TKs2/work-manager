@@ -75,7 +75,7 @@ export default defineConfig({
         },
       };
     }),
-    // Homepage hero for super-productivity.com — not a store size, so it stays out
+    // Homepage hero — not a store size, so it stays out
     // of VIEWPORTS and store builds never pick it up. A compact window keeps the
     // UI legible when the site scales it down. 1000×720 CSS @2x → 2000×1440.
     {

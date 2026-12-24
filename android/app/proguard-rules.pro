@@ -21,7 +21,7 @@
 # failure is silent — a stripped bridge method builds and installs fine, the JS
 # call just goes nowhere. Covered twice: tools/verify-r8-mapping.mjs checks the
 # mapping, and the smoke page calls SUPAndroid.getVersion() on the minified APK.
--keepclassmembers class com.superproductivity.superproductivity.webview.JavaScriptInterface {
+-keepclassmembers class com.twotk.workmanager.webview.JavaScriptInterface {
     @android.webkit.JavascriptInterface <methods>;
 }
 

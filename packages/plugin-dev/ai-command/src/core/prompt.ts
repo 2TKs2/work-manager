@@ -5,7 +5,7 @@
 
 import type { ModelContext } from './types';
 
-export const SYSTEM_PROMPT = `You help one person manage their own task list in the app Super Productivity. Each request comes with their day, the names of their projects and tags, and the tasks relevant to the request. Answer only by calling the tools; you may call several tools in one answer.
+export const SYSTEM_PROMPT = `You help one person manage their own task list in the app Work Manager. Each request comes with their day, the names of their projects and tags, and the tasks relevant to the request. Answer only by calling the tools; you may call several tools in one answer.
 
 How to answer:
 - Do only what was asked. Don't tidy up, reschedule or rename anything else.

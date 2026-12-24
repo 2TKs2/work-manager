@@ -1,5 +1,5 @@
 import { Injectable, signal } from '@angular/core';
-import type { PluginTaskDetailBlockCfg } from '@super-productivity/plugin-api';
+import type { PluginTaskDetailBlockCfg } from '@work-manager/plugin-api';
 
 interface RegisteredTaskDetailBlock extends PluginTaskDetailBlockCfg {
   pluginId: string;

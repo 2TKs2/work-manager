@@ -1,7 +1,7 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
 import { convertTasksToMarkdown } from '../../sync/sp-to-md';
-import { Task, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskUpdate } from '@work-manager/plugin-api';
 
 describe('Subtask Cleanup Issue', () => {
   // Helper to create mock task
@@ -35,7 +35,7 @@ describe('Subtask Cleanup Issue', () => {
     // All tasks should be at root level (no parents)
     expect(parsedTasks.every((task) => task.parentId === null)).toBe(true);
 
-    // Simulate SP state where tasks were previously subtasks of "whaaaat"
+    // Simulate WM state where tasks were previously subtasks of "whaaaat"
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'xXKqQdbDd5dwtvHafeNCP',

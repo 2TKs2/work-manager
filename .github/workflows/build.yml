@@ -239,7 +239,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           node tools/mcpb/pack.js
-          gh release upload "$GITHUB_REF_NAME" dist/super-productivity.mcpb \
+          gh release upload "$GITHUB_REF_NAME" dist/work-manager.mcpb \
             --repo "$GITHUB_REPOSITORY" --clobber
 
       - name: Build Electron app
@@ -324,7 +324,7 @@ jobs:
       # Pulled in its own step so the image download (~10s, occasionally much
       # worse) is not charged against the upload step's store-review budget.
       - name: Pull snapcraft image
-        if: false == startsWith(github.ref, 'refs/tags/v') && steps.release-tag.outputs.has_final_release_tag != 'true'
+        if: false == startsWith(github.ref, 'refs/tags/v') && steps.release-tag.outputs.has_final_release_tag != 'true' && env.SNAPCRAFT_STORE_CREDENTIALS != ''
         timeout-minutes: 10
         run: docker pull ghcr.io/canonical/snapcraft:8_core24
 
@@ -373,7 +373,7 @@ jobs:
       # is only sound in the failed case, where no revision was created.
       - name: Upload branch snap to edge
         id: snap-upload
-        if: false == startsWith(github.ref, 'refs/tags/v') && steps.release-tag.outputs.has_final_release_tag != 'true'
+        if: false == startsWith(github.ref, 'refs/tags/v') && steps.release-tag.outputs.has_final_release_tag != 'true' && env.SNAPCRAFT_STORE_CREDENTIALS != ''
         # Backstop only; the inner `timeout` is what normally bounds the wait.
         timeout-minutes: 15
         env:
@@ -454,7 +454,7 @@ jobs:
           # (timeout, DNS, connection refused), which -f does not see at all.
           curl -fsS --retry 3 --retry-delay 5 --max-time 60 \
             -H 'Snap-Device-Series: 16' \
-            'https://api.snapcraft.io/v2/snaps/info/superproductivity' \
+            'https://api.snapcraft.io/v2/snaps/info/workmanager' \
             -o "$RUNNER_TEMP/snap-info.json" \
             || { echo "::error::could not reach api.snapcraft.io to check edge"; exit 1; }
           python3 - "$RUNNER_TEMP/snap-info.json" <<'PY'
@@ -579,7 +579,7 @@ jobs:
 
       #      - run: snapcraft push .tmp/app-builds/sp.snap --release candidate
       #        if: startsWith(github.ref, 'refs/tags/v')
-  #      - run: snapcraft promote superproductivity --from-channel latest/edge --to-channel latest/candidate --yes
+  #      - run: snapcraft promote workmanager --from-channel latest/edge --to-channel latest/candidate --yes
   #        if: startsWith(github.ref, 'refs/tags/v')
 
   mac-bin:
@@ -750,7 +750,7 @@ jobs:
         run: |
           $exes = Get-ChildItem -Path .tmp/app-builds -Filter *.exe
           $actual = @($exes | ForEach-Object { $_.Name } | Sort-Object)
-          $expected = @('Super-Productivity-Setup.exe', 'superProductivity.exe') | Sort-Object
+          $expected = @('Work-Manager-Setup.exe', 'workManager.exe') | Sort-Object
           Write-Host "Built: $($actual -join ', ')"
           if (Compare-Object $actual $expected) {
             Write-Error "Unexpected Windows artifact set. Expected exactly: $($expected -join ', ')"
@@ -804,7 +804,7 @@ jobs:
           connector-url: 'https://githubactions.connectors.signpath.io'
           api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
           organization-id: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
-          project-slug: super-productivity
+          project-slug: work-manager
           signing-policy-slug: 'release-signing'
           artifact-configuration-slug: 'github-zip-pe'
           github-artifact-id: ${{ steps.upload-unsigned.outputs.artifact-id }}
@@ -857,10 +857,10 @@ jobs:
         shell: pwsh
         run: |
           $buildDir = '.tmp/app-builds'
-          Copy-Item -Force -ErrorAction Stop "$buildDir/Super-Productivity-Setup.exe" "$buildDir/Super-Productivity-Setup-x64.exe"
-          Copy-Item -Force -ErrorAction Stop "$buildDir/Super-Productivity-Setup.exe" "$buildDir/Super-Productivity-Setup-arm64.exe"
-          Copy-Item -Force -ErrorAction Stop "$buildDir/superProductivity.exe" "$buildDir/superProductivity-x64.exe"
-          Copy-Item -Force -ErrorAction Stop "$buildDir/superProductivity.exe" "$buildDir/superProductivity-arm64.exe"
+          Copy-Item -Force -ErrorAction Stop "$buildDir/Work-Manager-Setup.exe" "$buildDir/Work-Manager-Setup-x64.exe"
+          Copy-Item -Force -ErrorAction Stop "$buildDir/Work-Manager-Setup.exe" "$buildDir/Work-Manager-Setup-arm64.exe"
+          Copy-Item -Force -ErrorAction Stop "$buildDir/workManager.exe" "$buildDir/workManager-x64.exe"
+          Copy-Item -Force -ErrorAction Stop "$buildDir/workManager.exe" "$buildDir/workManager-arm64.exe"
 
       - name: Verify code signatures
         shell: pwsh
@@ -881,7 +881,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           files: |
             .tmp/app-builds/*.exe
-            .tmp/app-builds/Super-Productivity-Setup*.blockmap
+            .tmp/app-builds/Work-Manager-Setup*.blockmap
             .tmp/app-builds/latest*.yml
           # An unmatched glob is a silent success by default. Missing blockmaps
           # or latest.yml means a published Windows release whose updater feed

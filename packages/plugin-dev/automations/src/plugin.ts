@@ -4,7 +4,7 @@ import {
   TaskCompletePayload,
   TaskUpdatePayload,
   TaskCreatedPayload,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 declare const plugin: PluginAPI;
 

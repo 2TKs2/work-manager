@@ -6,7 +6,7 @@ Line numbers: `rg -n '^#{1,3} ' <this file>`, then read one section with `sed -n
 
 ## 1. Overview
 
-Vector clocks track **causality** — "did this client know about that operation?" — rather than wall-clock time, which can drift between devices. They are the foundation of conflict detection and SYNC_IMPORT filtering in Super Productivity's sync system.
+Vector clocks track **causality** — "did this client know about that operation?" — rather than wall-clock time, which can drift between devices. They are the foundation of conflict detection and SYNC_IMPORT filtering in Work Manager's sync system.
 
 ### Core Type
 

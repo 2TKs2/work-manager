@@ -177,7 +177,7 @@ export const test = base.extend<VideoFixtures>({
     //  - Material/CDK tooltips (cursor lingering would otherwise pop one)
     //  - Reminder dialogs (clock.runFor in beat 3 advances time and would
     //    otherwise trigger the seed's task reminders mid-recording)
-    //  - app-root zoom (1.4) — visually "zooms in" on the SP UI without
+    //  - app-root zoom (1.4) — visually "zooms in" on the WM UI without
     //    shrinking the recording canvas. The add-task-bar uses its real
     //    default styles (max-width 720, width 90%); at zoom 1.4 inside a
     //    1024 viewport that lands well inside the frame. Earlier 1.5 was
@@ -234,7 +234,7 @@ export const test = base.extend<VideoFixtures>({
         body[data-sp-video-variant="shorts"] app-root {
           zoom: 1.6;
         }
-        /* Mobile and hero use small CSS viewports that activate SP's
+        /* Mobile and hero use small CSS viewports that activate WM's
            responsive layouts; DPR, not zoom, gives them their pixels.
            ms-todo does too: Playwright cannot click inside an iframe
            under an ancestor's CSS zoom. */

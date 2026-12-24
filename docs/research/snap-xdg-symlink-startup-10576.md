@@ -117,13 +117,13 @@ To file on electron-userland/electron-builder:
    ```sh
    mkdir -p ~/elsewhere/Public-empty && rmdir ~/Public 2>/dev/null; ln -s ~/elsewhere/Public-empty ~/Public
    # ensure ~/.config/user-dirs.dirs has XDG_PUBLICSHARE_DIR="$HOME/Public"
-   snap remove --purge superproductivity
-   snap install superproductivity --channel=stable    # baseline
-   superproductivity & sleep 10; pkill -f superproductivity-bin
-   superproductivity; echo "exit=$?"                  # expect exit=1 immediately (bug)
-   snap install --dangerous ./superProductivity-*.snap  # patched build
-   superproductivity & sleep 10; pkill -f superproductivity-bin
-   superproductivity & sleep 10; pgrep -f superproductivity-bin && echo running  # expect running on launch 2 and 3
+   snap remove --purge workmanager
+   snap install --dangerous ./workManager-<old version>.snap    # baseline (built before the fix)
+   workmanager & sleep 10; pkill -f workmanager-bin
+   workmanager; echo "exit=$?"                  # expect exit=1 immediately (bug)
+   snap install --dangerous ./workManager-*.snap  # patched build
+   workmanager & sleep 10; pkill -f workmanager-bin
+   workmanager & sleep 10; pgrep -f workmanager-bin && echo running  # expect running on launch 2 and 3
    ```
    Also run once with `~/Public` as a regular dir and once as a symlink to a non-empty dir, to confirm no regression.
 4. **Edge.** After merge, the master build uploads to `edge`; ask the reporter to confirm on rev ≥ that revision.

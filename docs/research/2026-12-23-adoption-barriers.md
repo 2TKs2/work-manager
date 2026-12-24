@@ -1,5 +1,8 @@
 # What keeps people from using Super Productivity, and what would help
 
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
+
 > **Snapshot:** 2026-12-23, `master` at `769d2a2`, latest release v20.4.0. Research, not a decision.
 >
 > **Tracking:** no issue yet. The [retention plan](../plans/2026-11-13-retention.md) covers why people leave. This note adds what comes before that: finding the app, installing it, the first day, moving over from another app and connecting a second device.

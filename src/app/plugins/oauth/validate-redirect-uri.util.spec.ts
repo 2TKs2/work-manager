@@ -96,7 +96,7 @@ describe('validateOAuthRedirectUri', () => {
 
     it('should reject custom scheme override', () => {
       expect(() =>
-        validateOAuthRedirectUri('com.super-productivity.app:/cb', nativePlatform),
+        validateOAuthRedirectUri('com.twotk.workmanager:/cb', nativePlatform),
       ).toThrowError(/override is not supported on native/);
     });
 

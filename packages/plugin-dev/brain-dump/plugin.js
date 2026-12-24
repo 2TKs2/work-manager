@@ -140,7 +140,7 @@ function parseTasksWithSubTasks(text) {
     PluginAPI.showSnack({
       msg:
         deeplyNestedWarnings.length +
-        ' deeply-nested item(s) flattened to sub-task level. Sub-tasks in Super Productivity do not support nesting.',
+        ' deeply-nested item(s) flattened to sub-task level. Sub-tasks in Work Manager do not support nesting.',
       type: 'INFO',
     });
   }
@@ -438,7 +438,7 @@ async function submitTasks() {
             subTaskData.projectId = projectId;
           }
           // dueDay is intentionally NOT forwarded: sub-tasks inherit the
-          // parent's date in Super Productivity.
+          // parent's date in Work Manager.
           await PluginAPI.addTask(subTaskData);
         }
       }

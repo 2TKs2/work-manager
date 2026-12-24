@@ -14,7 +14,7 @@ const feed = async (...events: string[]): Promise<void> => {
   icalBody = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//SP E2E//EN',
+    'PRODID:-//WM E2E//EN',
     ...events,
     'END:VCALENDAR',
   ].join('\r\n');

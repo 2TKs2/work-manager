@@ -2,7 +2,7 @@
 // `state`. Settings persist via plugin.js; the view is only kept there in
 // memory, so closing and reopening the panel shows it again.
 
-import { PluginHooks } from '@super-productivity/plugin-api';
+import { PluginHooks } from '@work-manager/plugin-api';
 import { applyRows } from '../core/apply';
 import { canAddToToday } from '../core/day';
 import { ask, type AskResult } from '../core/ask';

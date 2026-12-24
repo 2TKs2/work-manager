@@ -33,7 +33,7 @@ jobs:
       - name: Checkout Flathub manifest repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: flathub/com.super_productivity.SuperProductivity
+          repository: flathub/com.twotk.WorkManager
           token: ${{ secrets.FLATHUB_TOKEN }}
 
       - name: Run external-data-checker
@@ -46,4 +46,4 @@ jobs:
           EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           GITHUB_TOKEN: ${{ secrets.FLATHUB_TOKEN }}
         with:
-          args: --update --never-fork com.super_productivity.SuperProductivity.yml
+          args: --update --never-fork com.twotk.WorkManager.yml

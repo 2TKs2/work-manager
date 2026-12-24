@@ -1,4 +1,4 @@
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 import { mdToSp } from './md-to-sp';
 import { convertTasksToMarkdown } from './sp-to-md';
 

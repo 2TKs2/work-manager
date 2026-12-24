@@ -1,4 +1,4 @@
-import { BatchOperation } from '@super-productivity/plugin-api';
+import { BatchOperation } from '@work-manager/plugin-api';
 import { MsTodoImportModel, MsTodoTask } from '../parse/normalized-model';
 
 /**
@@ -13,7 +13,7 @@ export const BATCH_CHUNK_SIZE = 50;
  * references with this prefix; anything else orphans (= deletes) sub-tasks. */
 const tempId = (extId: string): string => `temp-${extId}`;
 
-/** Title of SP's built-in Eisenhower tag. `ensureTags` reuses that tag by its
+/** Title of WM's built-in Eisenhower tag. `ensureTags` reuses that tag by its
  * id (it may have been renamed), so starred tasks land in the existing quadrant. */
 export const IMPORTANT_TAG_TITLE = 'important';
 
@@ -51,7 +51,7 @@ export interface ImportPlan {
 }
 
 export interface PlanImportOptions {
-  /** tag starred (importance `high`) tasks with SP's `important` tag */
+  /** tag starred (importance `high`) tasks with WM's `important` tag */
   isTagImportant: boolean;
   /** leave completed tasks undated: saves one task update each */
   isSkipDoneOn?: boolean;
@@ -76,7 +76,7 @@ export const groupTasksByProject = (
 };
 
 const taskTagTitles = (task: MsTodoTask, isTagImportant: boolean): string[] => {
-  // SP sub-tasks cannot hold tags (host model) — the plugin must enforce this
+  // WM sub-tasks cannot hold tags (host model) — the plugin must enforce this
   if (task.parentExtId) {
     return [];
   }

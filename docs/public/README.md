@@ -1,7 +1,7 @@
 ---
 title: Public documentation
 type: index
-domain: super-productivity
+domain: work-manager
 ---
 
 # Public documentation
@@ -14,7 +14,7 @@ Each page serves one Diátaxis quadrant:
 - [Reference](reference/) — information-oriented facts
 - [Explanation](explanation/) — understanding-oriented background
 
-New users start with [Your first week with Super Productivity](explanation/your-first-week.md).
+New users start with [Your first week with Work Manager](explanation/your-first-week.md).
 
 The migration from [`docs/wiki`](../wiki/) is in progress.
 New and converted pages belong here.

@@ -23,7 +23,7 @@ export interface IssueSyncAdapter<TCfg> {
   /** Extract the provider-specific last-updated marker (e.g. timestamp or etag hash) */
   getIssueLastUpdated?(issue: Record<string, unknown>): number;
   /**
-   * `ctx.taskId` is the SP task the issue is created for; a provider can derive
+   * `ctx.taskId` is the WM task the issue is created for; a provider can derive
    * a deterministic remote id from it so a repeated create can't duplicate.
    */
   createIssue?(

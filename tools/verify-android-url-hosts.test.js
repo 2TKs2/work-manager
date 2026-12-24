@@ -20,7 +20,7 @@ const { join } = require('node:path');
 const ROOT = join(__dirname, '..');
 const readRoot = (...p) => readFileSync(join(ROOT, ...p), 'utf8').replace(/\r\n/g, '\n');
 
-const SCHEME = 'com.super-productivity.app';
+const SCHEME = 'com.twotk.workmanager';
 
 const MANIFEST = readRoot('android', 'app', 'src', 'main', 'AndroidManifest.xml');
 const TASK_PARSER = readRoot(
@@ -93,7 +93,7 @@ const kotlinSources = (dir) =>
           : [],
     );
 const NATIVE_HOSTS = kotlinSources(KOTLIN_DIR).flatMap((source) =>
-  [...source.matchAll(/"com\.super-productivity\.app:\/\/([a-z-]+)"/g)].map((m) => m[1]),
+  [...source.matchAll(/"com\.twotk\.workmanager:\/\/([a-z-]+)"/g)].map((m) => m[1]),
 );
 
 test('every app URL opened from native code is declared and parsed', () => {

@@ -1,7 +1,7 @@
 {
-  "name": "Super Productivity",
-  "short_name": "sup",
-  "theme_color": "#6495ED",
+  "name": "Work Manager",
+  "short_name": "Work Manager",
+  "theme_color": "#0F766E",
   "background_color": "#fff",
   "start_url": "./index.html",
   "display": "standalone",

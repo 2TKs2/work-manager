@@ -3,7 +3,7 @@
 Oct 11, 2026 · status: M1+M2 shipped in #10759 (scheduling: #10829, #10899; project targeting: #11280; deadlines & estimates: #11593); M3 shipped in [#10759](https://github.com/super-productivity/super-productivity/pull/10759), extended in [#10785](https://github.com/super-productivity/super-productivity/pull/10785) (ChatGPT OAuth and token setup for more clients); M4 open (directory prep & privacy-policy text landed in `1df35f78b3`, see `2026-10-26-assistant-connector-directories.md`, verified 2026-12-15 against `63f778da81`; legal review of the privacy section and a redeploy remain) · rev. 3; rev. 2 after an adversarial
 review and a Codex review
 
-Let any AI agent add a task to Super Productivity: Claude (web, desktop,
+Let any AI agent add a task to Work Manager: Claude (web, desktop,
 mobile, Claude Code local and cloud), ChatGPT, other MCP clients and plain
 HTTP scripts. One hosted, write-only MCP endpoint on SuperSync with one tool,
 `create_task(title, notes?)`. The server seals each capture to a key only the
@@ -61,7 +61,7 @@ bump.
 `#tag`, `+project` and dates stay literal (`isIgnoreShortSyntax: true`).
 Annotations `readOnlyHint: false`, `destructiveHint: false`.
 
-Result: "Saved. It will appear in your Super Productivity Inbox the next time
+Result: "Saved. It will appear in your Work Manager Inbox the next time
 the app syncs." It never claims the task exists.
 
 Public once shipped: adding optional fields is compatible, removing or
@@ -121,7 +121,7 @@ window keys on all three.
 2. Connect an assistant:
    - **Token:** "Create token" shows `sp_cap_…` once (expires after 1 year),
      with a ready-to-copy Claude Code command (`claude mcp add --transport
-http super-productivity <url> --header "Authorization: Bearer <token>"`,
+http work-manager <url> --header "Authorization: Bearer <token>"`,
      token filled in; the wiki covers repo `.mcp.json` with
      `${SP_CAPTURE_TOKEN}` for cloud sessions, and curl).
    - **OAuth:** add `https://sync.super-productivity.com/mcp` as a custom
@@ -174,7 +174,7 @@ large existing services. All tables `userId` + `onDelete: Cascade`.
 - No or bad token: 401 with
   `WWW-Authenticate: Bearer resource_metadata="…", scope="tasks:capture"`.
 - No key, or a disabled key: tool error "AI capture is switched off in
-  Super Productivity."
+  Work Manager."
 - The handler is about 200 lines, written in the server and based on #10251's
   `mcp-protocol.ts` (which has no imports). No shared package until a second
   user exists.

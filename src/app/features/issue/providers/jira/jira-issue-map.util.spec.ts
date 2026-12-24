@@ -4,7 +4,7 @@ import { mapIssue } from './jira-issue-map.util';
 
 const makeIssue = (fields: Partial<JiraIssueOriginal['fields']>): JiraIssueOriginal =>
   ({
-    key: 'SP-42',
+    key: 'WM-42',
     id: '10042',
     expand: '',
     self: 'https://jira.example.com/rest/api/2/issue/10042',

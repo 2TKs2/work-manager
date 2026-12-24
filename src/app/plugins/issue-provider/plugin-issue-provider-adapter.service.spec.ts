@@ -2328,7 +2328,7 @@ describe('PluginIssueProviderAdapterService', () => {
         { id: 'ISS-1', title: 'New parent' },
         { id: 'ISS-2', title: 'Child of new parent', parentId: 'ISS-1' },
         { id: 'ISS-3', title: 'Child of existing parent', parentId: 'ISS-9' },
-        { id: 'ISS-4', title: 'Child of parent not in SP', parentId: 'ISS-8' },
+        { id: 'ISS-4', title: 'Child of parent not in WM', parentId: 'ISS-8' },
       ];
       const provider = createMockProvider({
         getNewIssuesForBacklog: jasmine

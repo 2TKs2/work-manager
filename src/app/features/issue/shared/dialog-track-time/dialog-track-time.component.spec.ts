@@ -36,7 +36,7 @@ describe('DialogTrackTimeComponent', () => {
       created: new Date(2026, 0, 10, 9, 0).getTime(),
     }),
     issueIcon: 'jira',
-    issueLabel: 'SP-1',
+    issueLabel: 'WM-1',
     timeLogged: 0,
     configTimeKey: 'worklogDialogDefaultTime',
     onSubmit: () => of(undefined),

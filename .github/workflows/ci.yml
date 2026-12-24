@@ -186,7 +186,7 @@ jobs:
     # Owner PRs run E2E on sponsored Blacksmith runners for faster feedback; everything else
     # stays on GitHub. Repo variable USE_BLACKSMITH is the kill switch (unset = GitHub only);
     # unset it if these jobs sit queued (app uninstalled or sponsorship ended).
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     timeout-minutes: 20
     steps:
       - name: Check out Git repository
@@ -214,7 +214,7 @@ jobs:
     # Explicit: the implicit success() also checks `changes`, whose dependency
     # checks may fail without blocking the E2E run.
     if: ${{ !cancelled() && needs.e2e-build.result == 'success' }}
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     timeout-minutes: 40
     strategy:
       fail-fast: false
@@ -251,7 +251,7 @@ jobs:
     # Explicit: the implicit success() also checks `changes`, whose dependency
     # checks may fail without blocking the E2E run.
     if: ${{ !cancelled() && needs.e2e-build.result == 'success' }}
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     timeout-minutes: 20
     steps:
       - name: Check out Git repository
@@ -286,7 +286,7 @@ jobs:
     name: PWA & Lighthouse
     needs: changes
     if: ${{ !cancelled() && needs.changes.outputs.code == 'true' }}
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     timeout-minutes: 30
     env:
       UNSPLASH_KEY: ${{ secrets.UNSPLASH_KEY }}

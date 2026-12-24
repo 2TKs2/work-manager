@@ -18,7 +18,7 @@ import { T } from '../../t.const';
 })
 export class HelpSectionComponent {
   readonly isShowHelp = input(false);
-  /** Page on super-productivity.com/docs that covers this section in depth. */
+  /** Page in docs/wiki that covers this section in depth. */
   readonly docsUrl = input<string>();
   readonly T = T;
 }

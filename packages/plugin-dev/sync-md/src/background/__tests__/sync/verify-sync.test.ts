@@ -1,7 +1,7 @@
 import { verifySyncState, logSyncVerification } from '../../sync/verify-sync';
 import { LocalUserCfg } from '../../local-config';
 import * as fileUtils from '../../helper/file-utils';
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 
 // Mock dependencies
 jest.mock('../../helper/file-utils');
@@ -33,7 +33,7 @@ describe('verifySyncState', () => {
     console.error = originalConsoleError;
   });
 
-  it('should return isInSync true when SP and MD are identical', async () => {
+  it('should return isInSync true when WM and MD are identical', async () => {
     const mockTasks: Task[] = [
       {
         id: 'task1',
@@ -95,11 +95,11 @@ describe('verifySyncState', () => {
     expect(result.differences[0]).toEqual({
       type: 'missing-in-md',
       taskId: 'task2',
-      message: 'Task "Task 2" exists in SP but not in markdown',
+      message: 'Task "Task 2" exists in WM but not in markdown',
     });
   });
 
-  it('should detect missing tasks in SP', async () => {
+  it('should detect missing tasks in WM', async () => {
     const mockTasks: Task[] = [
       {
         id: 'task1',
@@ -124,7 +124,7 @@ describe('verifySyncState', () => {
     expect(result.differences[0]).toEqual({
       type: 'missing-in-sp',
       taskId: 'task2',
-      message: 'Task "Task 2" exists in markdown but not in SP',
+      message: 'Task "Task 2" exists in markdown but not in WM',
     });
   });
 
@@ -132,7 +132,7 @@ describe('verifySyncState', () => {
     const mockTasks: Task[] = [
       {
         id: 'task1',
-        title: 'Task 1 SP',
+        title: 'Task 1 WM',
         isDone: false,
         projectId: 'test-project',
         parentId: null,
@@ -153,7 +153,7 @@ describe('verifySyncState', () => {
       type: 'property-mismatch',
       taskId: 'task1',
       message: 'Title mismatch for task task1',
-      details: { sp: 'Task 1 SP', md: 'Task 1 MD' },
+      details: { sp: 'Task 1 WM', md: 'Task 1 MD' },
     });
   });
 
@@ -278,7 +278,7 @@ describe('verifySyncState', () => {
     });
   });
 
-  it('should handle empty markdown file when SP has tasks', async () => {
+  it('should handle empty markdown file when WM has tasks', async () => {
     const mockTasks: Task[] = [
       {
         id: 'task1',
@@ -299,7 +299,7 @@ describe('verifySyncState', () => {
     expect(result.differences).toHaveLength(1);
     expect(result.differences[0]).toEqual({
       type: 'missing-in-md',
-      message: 'Markdown file is empty but SP has 1 tasks',
+      message: 'Markdown file is empty but WM has 1 tasks',
     });
   });
 
@@ -342,7 +342,7 @@ describe('verifySyncState', () => {
         isDone: false,
         projectId: 'test-project',
         parentId: null,
-        notes: 'SP notes',
+        notes: 'WM notes',
       } as Task,
     ];
 
@@ -361,7 +361,7 @@ describe('verifySyncState', () => {
       type: 'property-mismatch',
       taskId: 'task1',
       message: 'Notes mismatch for task "Task 1"',
-      details: { sp: 'SP notes', md: 'MD notes' },
+      details: { sp: 'WM notes', md: 'MD notes' },
     });
   });
 });
@@ -384,10 +384,10 @@ describe('logSyncVerification', () => {
       differences: [],
     };
 
-    logSyncVerification(result, 'after SP to MD sync');
+    logSyncVerification(result, 'after WM to MD sync');
 
     expect(console.log).toHaveBeenCalledWith(
-      '✅ Sync verification passed: after SP to MD sync',
+      '✅ Sync verification passed: after WM to MD sync',
     );
     expect(console.error).not.toHaveBeenCalled();
   });
@@ -399,31 +399,31 @@ describe('logSyncVerification', () => {
         {
           type: 'missing-in-md' as const,
           taskId: 'task1',
-          message: 'Task "Task 1" exists in SP but not in markdown',
+          message: 'Task "Task 1" exists in WM but not in markdown',
         },
         {
           type: 'property-mismatch' as const,
           taskId: 'task2',
           message: 'Title mismatch for task task2',
-          details: { sp: 'Title SP', md: 'Title MD' },
+          details: { sp: 'Title WM', md: 'Title MD' },
         },
       ],
     };
 
-    logSyncVerification(result, 'after MD to SP sync');
+    logSyncVerification(result, 'after MD to WM sync');
 
     expect(console.log).toHaveBeenCalledWith(
-      '❌ Sync verification failed: after MD to SP sync',
+      '❌ Sync verification failed: after MD to WM sync',
     );
     expect(console.log).toHaveBeenCalledWith('Found 2 differences:');
     expect(console.log).toHaveBeenCalledWith(
-      '  - missing-in-md: Task "Task 1" exists in SP but not in markdown',
+      '  - missing-in-md: Task "Task 1" exists in WM but not in markdown',
     );
     expect(console.log).toHaveBeenCalledWith(
       '  - property-mismatch: Title mismatch for task task2',
     );
     expect(console.log).toHaveBeenCalledWith('    Details:', {
-      sp: 'Title SP',
+      sp: 'Title WM',
       md: 'Title MD',
     });
   });

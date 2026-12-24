@@ -35,20 +35,20 @@ describe('routeCapacitorAppUrl', () => {
     routeCapacitorAppUrl(url, taskSink, oAuthSink, quickSink);
 
   const OAUTH_URLS = [
-    'com.super-productivity.app://oauth-callback?code=ABC123',
-    'superproductivity://oauth-callback?code=ABC123',
-    'com.super-productivity.app://plugin-oauth-callback?code=ABC123',
+    'com.twotk.workmanager://oauth-callback?code=ABC123',
+    'workmanager://oauth-callback?code=ABC123',
+    'com.twotk.workmanager://plugin-oauth-callback?code=ABC123',
   ];
 
   const QUICK_ACTION_URLS = [
-    'com.super-productivity.app://add-task',
-    'com.super-productivity.app://today',
-    'com.super-productivity.app://inbox',
+    'com.twotk.workmanager://add-task',
+    'com.twotk.workmanager://today',
+    'com.twotk.workmanager://inbox',
   ];
 
   describe('task route family', () => {
     it('should still deliver a task action emitted before anyone subscribed', () => {
-      expect(route('com.super-productivity.app://create-task?title=hello')).toBe('task');
+      expect(route('com.twotk.workmanager://create-task?title=hello')).toBe('task');
 
       // Subscribing only now is the cold-launch case: Angular, and therefore
       // AppUriTaskActionsService, did not exist when the URL arrived.
@@ -64,7 +64,7 @@ describe('routeCapacitorAppUrl', () => {
       let oAuthReceived = false;
       oAuthSink.subscribe(() => (oAuthReceived = true));
 
-      route('com.super-productivity.app://create-task?title=hello');
+      route('com.twotk.workmanager://create-task?title=hello');
 
       let quickReceived = false;
       quickSink.subscribe(() => (quickReceived = true));
@@ -92,7 +92,7 @@ describe('routeCapacitorAppUrl', () => {
       let oAuthReceived = false;
       oAuthSink.subscribe(() => (oAuthReceived = true));
 
-      route('com.super-productivity.app://today');
+      route('com.twotk.workmanager://today');
 
       let taskReceived = false;
       taskSink.subscribe(() => (taskReceived = true));
@@ -104,8 +104,8 @@ describe('routeCapacitorAppUrl', () => {
     it('should keep claiming create-task for the task family', () => {
       // `add-task` and `create-task` are deliberately different actions; the
       // task parser runs first, and this pins that order.
-      expect(route('com.super-productivity.app://create-task?title=hello')).toBe('task');
-      expect(route('com.super-productivity.app://add-task')).toBe('quick-action');
+      expect(route('com.twotk.workmanager://create-task?title=hello')).toBe('task');
+      expect(route('com.twotk.workmanager://add-task')).toBe('quick-action');
     });
   });
 
@@ -136,8 +136,8 @@ describe('routeCapacitorAppUrl', () => {
     let oAuthReceived: string | undefined;
     oAuthSink.subscribe((u) => (oAuthReceived = u));
 
-    route('com.super-productivity.app://create-task?title=hello');
-    route('com.super-productivity.app://inbox');
+    route('com.twotk.workmanager://create-task?title=hello');
+    route('com.twotk.workmanager://inbox');
     route(OAUTH_URLS[0]);
 
     let taskReceived: AppUriTaskAction | undefined;
@@ -156,7 +156,7 @@ describe('routeCapacitorAppUrl', () => {
     const received: string[] = [];
     oAuthSink.subscribe((u) => received.push(u));
 
-    expect(route('superproductivity://toggle-visibility')).toBe('other');
-    expect(received).toEqual(['superproductivity://toggle-visibility']);
+    expect(route('workmanager://toggle-visibility')).toBe('other');
+    expect(received).toEqual(['workmanager://toggle-visibility']);
   });
 });

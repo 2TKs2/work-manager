@@ -24,7 +24,7 @@ describe('PLAINSPACE_ISSUE_CONTENT_CONFIG', () => {
     (f) => f.label === T.PLAINSPACE.OPEN_IN_PLAINSPACE,
   );
 
-  // title/done/schedule are mirrored onto the SP task, so the panel must not echo
+  // title/done/schedule are mirrored onto the WM task, so the panel must not echo
   // the title back as a redundant "Summary" row.
   it('does not re-show the title as a redundant Summary field', () => {
     expect(

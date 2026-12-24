@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "korisnik/projekt",
-    "PROJECT_HINT": "npr. super-productivity/super-productivity",
+    "PROJECT_HINT": "npr. my-group/my-project",
     "TOKEN": "Access token",
     "HOW_TO_GET_TOKEN": "Kako dobiti token?",
     "SCOPE": "Opseg",
@@ -23,5 +23,5 @@
     "LABELS": "Oznake",
     "DESCRIPTION": "Opis"
   },
-  "FORM_HELP": "<p>Ovdje možeš postaviti Super Productivity da prikazuje otvorene GitLab zadatke (online ili self-hosted) za određeni projekt u ploči za stvaranje zadataka u dnevnom planiranju. Prikazat će se kao prijedlozi s poveznicom i dodatnim informacijama.</p><p>Također možeš automatski uvesti sve otvorene zadatke.</p>"
+  "FORM_HELP": "<p>Ovdje možeš postaviti Work Manager da prikazuje otvorene GitLab zadatke (online ili self-hosted) za određeni projekt u ploči za stvaranje zadataka u dnevnom planiranju. Prikazat će se kao prijedlozi s poveznicom i dodatnim informacijama.</p><p>Također možeš automatski uvesti sve otvorene zadatke.</p>"
 }

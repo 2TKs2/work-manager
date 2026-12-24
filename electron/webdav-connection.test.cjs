@@ -57,7 +57,7 @@ const beforeSendHeaders = vm.runInNewContext(
     applyJiraImageAuth() {},
     isGitLabApiUrl,
     isJiraApiUrl,
-    apiUserAgent: 'SuperProductivity/test',
+    apiUserAgent: 'WorkManager/test',
   },
 );
 const headersFor = (method, host, requestHeaders = {}) => {
@@ -93,7 +93,7 @@ test('preserves connection reuse for unmarked requests, including other integrat
 test('replaces an existing Connection header regardless of casing', () => {
   const headers = headersFor('PUT', 'dav.example.com', {
     connection: 'keep-alive',
-    'x-superproductivity-webdav-upload': '1',
+    'x-workmanager-webdav-upload': '1',
   });
   assert.equal(headers.Connection, 'close');
   assert.equal(Object.keys(headers).length, 1);
@@ -101,7 +101,7 @@ test('replaces an existing Connection header regardless of casing', () => {
 
 test('consumes the WebDAV marker without forwarding it on non-PUT requests', () => {
   const headers = headersFor('GET', 'dav.example.com', {
-    'X-SuperProductivity-WebDAV-Upload': '1',
+    'X-WorkManager-WebDAV-Upload': '1',
   });
   assert.equal(Object.keys(headers).length, 0);
 });
@@ -117,7 +117,7 @@ test('GitLab API requests get a non-browser User-Agent (#10650)', () => {
     },
     (response) => (result = response.requestHeaders),
   );
-  assert.deepEqual(result, { 'User-Agent': 'SuperProductivity/test' });
+  assert.deepEqual(result, { 'User-Agent': 'WorkManager/test' });
   assert.deepEqual(headersFor('GET', 'example.com', { ...browserUa }), browserUa);
 });
 
@@ -135,5 +135,5 @@ test('Jira REST requests get a non-browser User-Agent and no Origin (#10323)', (
     },
     (response) => (result = response.requestHeaders),
   );
-  assert.deepEqual(result, { 'User-Agent': 'SuperProductivity/test' });
+  assert.deepEqual(result, { 'User-Agent': 'WorkManager/test' });
 });

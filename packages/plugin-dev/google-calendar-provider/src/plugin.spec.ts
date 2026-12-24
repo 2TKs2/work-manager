@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll, beforeEach, afterEach, vi } from 'vitest';
-import type { IssueProviderPluginDefinition } from '@super-productivity/plugin-api';
+import type { IssueProviderPluginDefinition } from '@work-manager/plugin-api';
 
 let _resetCalendarColorsCache: () => void;
 
@@ -398,7 +398,7 @@ describe('Google Calendar Plugin', () => {
     // Google Calendar. When the read calendar overlaps the time-block calendar,
     // that mirror is fetched back and must NOT surface as a separate agenda event
     // (it would duplicate the local task that created it).
-    it('excludes SP auto-time-block mirror events tagged with spTaskId', async () => {
+    it('excludes WM auto-time-block mirror events tagged with spTaskId', async () => {
       const mockHttp = {
         get: vi.fn().mockResolvedValue({
           items: [

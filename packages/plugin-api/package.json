@@ -1,7 +1,7 @@
 {
-  "name": "@super-productivity/plugin-api",
+  "name": "@work-manager/plugin-api",
   "version": "1.0.1",
-  "description": "TypeScript definitions for Super Productivity plugin development",
+  "description": "TypeScript definitions for Work Manager plugin development",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "typesVersions": {
@@ -14,30 +14,36 @@
   "scripts": {
     "build": "tsc",
     "build:watch": "tsc --emitDeclarationOnly --watch",
-    "clean": "rm -rf dist",
+    "clean": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\"",
     "typecheck": "tsc --noEmit",
     "prepack": "npm run clean && npm run build",
     "version": "npm run build"
   },
   "keywords": [
-    "super-productivity",
+    "work-manager",
     "plugin",
     "typescript",
     "types",
     "productivity",
     "task-management"
   ],
-  "author": "Johannes Millan",
+  "author": "2TK",
+  "contributors": [
+    {
+      "name": "Johannes Millan",
+      "url": "https://github.com/johannesjo"
+    }
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/super-productivity/super-productivity.git",
+    "url": "git+https://github.com/2TKs2/work-manager.git",
     "directory": "packages/plugin-api"
   },
   "bugs": {
-    "url": "https://github.com/super-productivity/super-productivity/issues"
+    "url": "https://github.com/2TKs2/work-manager/issues"
   },
-  "homepage": "https://github.com/super-productivity/super-productivity#readme",
+  "homepage": "https://github.com/2TKs2/work-manager#readme",
   "files": [
     "dist/**/*.js",
     "dist/**/*.d.ts",

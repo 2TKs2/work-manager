@@ -1,4 +1,4 @@
-import { PluginAPI as PluginApiType, Project } from '@super-productivity/plugin-api';
+import { PluginAPI as PluginApiType, Project } from '@work-manager/plugin-api';
 import { parseSyncResponse, ParseStrings } from '../parse/from-api';
 import { loadTodoistData } from '../parse/load-todoist-data';
 import { TodoistImportModel } from '../parse/normalized-model';
@@ -139,7 +139,7 @@ const renderPreviewStep = (
   const checkboxByExtId = new Map<string, HTMLInputElement>();
   const lossyList = el('ul');
   // Priority → tags is a single mutually-exclusive choice (radios): off, the
-  // p1–p3 tags, or SP's built-in Eisenhower urgent/important tags.
+  // p1–p3 tags, or WM's built-in Eisenhower urgent/important tags.
   const priorityRadio = (value: PriorityMapping, checked = false): HTMLInputElement =>
     el('input', { type: 'radio', name: 'todoist-priority-mapping', value, checked });
   const priorityNoneRadio = priorityRadio('none', true);

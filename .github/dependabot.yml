@@ -18,7 +18,7 @@ updates:
     open-pull-requests-limit: 10
 
     reviewers:
-      - 'johannesjo'
+      - '2TKs2'
 
     labels:
       - 'dependencies'
@@ -83,9 +83,9 @@ updates:
     # Limit concurrent PRs to avoid overwhelming maintainers
     open-pull-requests-limit: 5
 
-    # Require @johannesjo approval (matches CODEOWNERS)
+    # Require @2TKs2 approval (matches CODEOWNERS)
     reviewers:
-      - 'johannesjo'
+      - '2TKs2'
 
     # Label PRs for easy filtering and security awareness
     labels:

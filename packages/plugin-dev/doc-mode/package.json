@@ -16,7 +16,7 @@
     "typescript": "^5.8.3"
   },
   "dependencies": {
-    "@super-productivity/plugin-api": "file:../../plugin-api",
+    "@work-manager/plugin-api": "file:../../plugin-api",
     "@tiptap/core": "^3.31.4",
     "@tiptap/extension-bubble-menu": "^3.31.4",
     "@tiptap/extensions": "^3.31.4",

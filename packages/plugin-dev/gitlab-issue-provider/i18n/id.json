@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "(default) ID proyek atau nama pengguna/proyek",
-    "PROJECT_HINT": "contoh: johannesjo/produktivitas super",
+    "PROJECT_HINT": "contoh: my-group/my-project",
     "TOKEN": "Akses Token",
     "HOW_TO_GET_TOKEN": "Bagaimana cara mendapatkan token?",
     "SCOPE": "Cakupan",
@@ -23,5 +23,5 @@
     "LABELS": "Label",
     "DESCRIPTION": "Deskripsi"
   },
-  "FORM_HELP": "<p>Di sini Anda dapat mengonfigurasi SuperProductivity untuk membuat daftar open GitLab issues (baik versi online atau instance yang dihosting sendiri) untuk proyek tertentu di panel pembuatan tugas dalam tampilan perencanaan harian. Mereka akan dicantumkan sebagai saran dan akan memberikan tautan ke masalah tersebut serta informasi lebih lanjut tentangnya.</p> <p>Selain itu, Anda dapat secara otomatis menambahkan dan menyinkronkan semua masalah yang terbuka ke backlog tugas Anda.</p>"
+  "FORM_HELP": "<p>Di sini Anda dapat mengonfigurasi Work Manager untuk membuat daftar open GitLab issues (baik versi online atau instance yang dihosting sendiri) untuk proyek tertentu di panel pembuatan tugas dalam tampilan perencanaan harian. Mereka akan dicantumkan sebagai saran dan akan memberikan tautan ke masalah tersebut serta informasi lebih lanjut tentangnya.</p> <p>Selain itu, Anda dapat secara otomatis menambahkan dan menyinkronkan semua masalah yang terbuka ke backlog tugas Anda.</p>"
 }

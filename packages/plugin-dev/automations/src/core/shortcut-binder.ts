@@ -1,4 +1,4 @@
-import { PluginAPI } from '@super-productivity/plugin-api';
+import { PluginAPI } from '@work-manager/plugin-api';
 import { AutomationRule } from '../types';
 
 const FALLBACK_SHORTCUT_LABEL = 'Unnamed automation rule';

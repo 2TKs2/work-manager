@@ -28,7 +28,7 @@ without a dialog. Newcomers do not know which view is for what.
 | #75 | mac/iOS, SuperSync       | Planner and Schedule are too separate: wants to schedule while on Planner, drag from Planner to the Schedule side panel, and see deadlines and overdue tasks in Schedule. No single place to see the week's tasks and place them precisely.                                                                        |
 | #40 | mac/Linux/Android        | Planner vs. Schedule was hard to understand.                                                                                                                                                                                                                                                                       |
 | #47 | macOS, no sync           | Planner vs. Schedule vs. Today, and deadline vs. scheduled date, were confusing.                                                                                                                                                                                                                                   |
-| #31 | Win/Linux/Android        | Uses SP as a time-blocking calendar; it works, through repeatable tasks, but is cumbersome.                                                                                                                                                                                                                        |
+| #31 | Win/Linux/Android        | Uses WM as a time-blocking calendar; it works, through repeatable tasks, but is cumbersome.                                                                                                                                                                                                                        |
 
 Related: #30 found scheduling from a task list hard in the first week; #93
 wants a daily timeline widget on Android; #89 finds the mobile Planner
@@ -83,7 +83,7 @@ not hands-on):
 - **Take:** a tray of the day's untimed tasks next to the timeline, and drag
   into a slot with the estimate as the duration (TickTick, Todoist).
 - **Take:** an "over capacity" signal instead of silent placement (Sunsama);
-  SP already counts beyond-budget tasks per day.
+  WM already counts beyond-budget tasks per day.
 - **Deliberately don't take:** continuous auto-scheduling (Motion); it is the
   opposite of "calm default" and users dislike the reshuffling.
 - **Deliberately don't take:** a third planning page; every app above uses
@@ -168,7 +168,7 @@ All three are view changes that dispatch actions that already ship:
   decided adds one setting, justified by diverging workflows (§ 11). C adds churn for everyone to fix confusion that better naming and
   docs might fix more cheaply.
 - **Market:** daily planning is must-be-best; the scorecard gap is rituals and
-  two-way Outlook, not drag-to-slot. Drag-to-slot is table stakes that SP
+  two-way Outlook, not drag-to-slot. Drag-to-slot is table stakes that WM
   half-has (task lists to the panel).
 - **Already shipped:** deadlines in Schedule (v19.3.0) answer part of #75. The
   survey ran 4–5 days after that release, so #75 may not have had it yet (iOS

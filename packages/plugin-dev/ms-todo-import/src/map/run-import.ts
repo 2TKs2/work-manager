@@ -1,4 +1,4 @@
-import { BatchOperation, PluginAPI, Task } from '@super-productivity/plugin-api';
+import { BatchOperation, PluginAPI, Task } from '@work-manager/plugin-api';
 import {
   IMPORTANT_TAG_TITLE,
   ImportPlan,
@@ -6,10 +6,10 @@ import {
   TaskFollowUp,
 } from './plan-import';
 
-/** SP's virtual Today tag — must never land in task.tagIds (sync rule #5). */
+/** WM's virtual Today tag — must never land in task.tagIds (sync rule #5). */
 const TODAY_TAG_ID = 'TODAY';
 
-/** SP's built-in Eisenhower "important" tag (host `IMPORTANT_TAG.id`). */
+/** WM's built-in Eisenhower "important" tag (host `IMPORTANT_TAG.id`). */
 const IMPORTANT_TAG_ID = 'EM_IMPORTANT';
 
 /** Report follow-up progress in steps of this many tasks. */

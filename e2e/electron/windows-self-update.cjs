@@ -21,9 +21,9 @@ const PORT = 9333;
 const OLD_VERSION = '1.0.0';
 const HOSTS = 'C:\\Windows\\System32\\drivers\\etc\\hosts';
 const HOSTS_ENTRIES = '\r\n127.0.0.1 api.github.com\r\n127.0.0.1 github.com\r\n';
-const INSTALL_DIR = path.join(process.env.LOCALAPPDATA, 'Programs', 'superproductivity');
-const LOG_FILE = path.join(process.env.APPDATA, 'superProductivity/logs/main.log');
-const UPDATE_DIR = path.join(process.env.TEMP, 'super-productivity-update');
+const INSTALL_DIR = path.join(process.env.LOCALAPPDATA, 'Programs', 'workmanager');
+const LOG_FILE = path.join(process.env.APPDATA, 'workManager/logs/main.log');
+const UPDATE_DIR = path.join(process.env.TEMP, 'work-manager-update');
 
 let lastPage;
 
@@ -36,9 +36,9 @@ const powershell = (script) =>
 
 const findExe = () => {
   const location = powershell(
-    `(Get-ItemProperty 'HKCU:\\Software\\50dcac04-ae56-5b20-97aa-2c97dcd03d4b').InstallLocation`,
+    `(Get-ItemProperty 'HKCU:\\Software\\5db5e51d-412a-5da0-9a0f-520630a40ce1').InstallLocation`,
   );
-  return path.join(location || INSTALL_DIR, 'Super Productivity.exe');
+  return path.join(location || INSTALL_DIR, 'Work Manager.exe');
 };
 const installedVersion = (exe) =>
   fs.existsSync(exe)
@@ -49,13 +49,9 @@ const installedVersion = (exe) =>
         .join('.')
     : 'none';
 const isRunning = () =>
-  powershell(
-    `@(Get-Process 'Super Productivity' -ErrorAction SilentlyContinue).Count`,
-  ) !== '0';
+  powershell(`@(Get-Process 'Work Manager' -ErrorAction SilentlyContinue).Count`) !== '0';
 const killApp = () =>
-  powershell(
-    `Stop-Process -Name 'Super Productivity' -Force -ErrorAction SilentlyContinue`,
-  );
+  powershell(`Stop-Process -Name 'Work Manager' -Force -ErrorAction SilentlyContinue`);
 
 const waitUntil = async (what, check, timeoutMs) => {
   const end = Date.now() + timeoutMs;
@@ -128,7 +124,7 @@ const startFakeGithub = (fixture) =>
               tag_name: `v${fixture.version}`,
               assets: [
                 {
-                  name: 'Super-Productivity-Setup.exe',
+                  name: 'Work-Manager-Setup.exe',
                   size: fixture.body.length,
                   digest: `sha256:${createHash('sha256').update(fixture.body).digest('hex')}`,
                 },

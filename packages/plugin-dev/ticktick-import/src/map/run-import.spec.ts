@@ -1,9 +1,4 @@
-import {
-  BatchTaskCreate,
-  BatchUpdateRequest,
-  Tag,
-  Task,
-} from '@super-productivity/plugin-api';
+import { BatchTaskCreate, BatchUpdateRequest, Tag, Task } from '@work-manager/plugin-api';
 import { TickTickImportModel, TickTickTask } from '../parse/normalized-model';
 import { planImport } from './plan-import';
 import { runImport } from './run-import';

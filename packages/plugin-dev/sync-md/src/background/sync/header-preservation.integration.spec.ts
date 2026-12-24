@@ -1,7 +1,7 @@
 import { mdToSp } from './md-to-sp';
 import { spToMd } from './sp-to-md';
 import { LocalUserCfg } from '../local-config';
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 // Import mocked modules
 import {
   ensureDirectoryExists,
@@ -78,7 +78,7 @@ This is my project description.
 - [ ] <!--task-2--> Task 2
   - [ ] <!--subtask-1--> Subtask 2.1`;
 
-    // Step 1: Parse markdown and sync to SP
+    // Step 1: Parse markdown and sync to WM
     await mdToSp(markdownWithHeader, mockConfig.projectId);
 
     // Step 2: Mock the file read to return the original content with header

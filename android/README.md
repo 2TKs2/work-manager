@@ -1,8 +1,6 @@
-# super-productivity-android
+# Work Manager for Android
 
-Android App for Super Productivity (https://super-productivity.com/).
-
-I am not an Android developer, so help would be very welcome!!
+Android App for Work Manager (https://github.com/2TKs2/work-manager).
 
 ## New Connectivity-Free Mode is Here!
 

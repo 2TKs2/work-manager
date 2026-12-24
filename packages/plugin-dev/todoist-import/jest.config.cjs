@@ -19,6 +19,6 @@ module.exports = {
   testPathIgnorePatterns: ['/node_modules/', '/dist/'],
   roots: ['<rootDir>/src'],
   moduleNameMapper: {
-    '^@super-productivity/plugin-api$': '<rootDir>/../../plugin-api/src/index.ts',
+    '^@work-manager/plugin-api$': '<rootDir>/../../plugin-api/src/index.ts',
   },
 };

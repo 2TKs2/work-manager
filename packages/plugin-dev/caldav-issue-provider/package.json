@@ -16,7 +16,7 @@
     "vitest": "^4.1.12"
   },
   "dependencies": {
-    "@super-productivity/plugin-api": "file:../../plugin-api",
+    "@work-manager/plugin-api": "file:../../plugin-api",
     "ical.js": "^2.2.1"
   }
 }

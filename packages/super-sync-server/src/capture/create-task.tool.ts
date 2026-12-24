@@ -34,8 +34,8 @@ export const CREATE_TASK_TOOL: McpToolDefinition = {
   name: 'create_task',
   title: 'Add task to Inbox',
   description:
-    'Add a task to the Inbox, or to an existing project, in Super ' +
-    'Productivity. Text is kept literally: ' +
+    'Add a task to the Inbox, or to an existing project, in Work ' +
+    'Manager. Text is kept literally: ' +
     '#tags, +projects and dates in the title or notes are not parsed; pass ' +
     'dueDate (and optionally dueTime) to schedule the task, repeat to make it ' +
     'recurring, and project to name the project. Use deadlineDate (and optionally ' +

@@ -12,7 +12,7 @@ export const isGitLabApiUrl = (url: string): boolean =>
  * page instead of JSON.
  */
 export const getApiUserAgent = (appVersion: string): string =>
-  `SuperProductivity/${appVersion}`;
+  `WorkManager/${appVersion}`;
 
 /**
  * Whether a request targets a Jira REST API (cloud or self-hosted, any sub-path).

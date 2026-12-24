@@ -3,8 +3,8 @@
 <plist version="1.0">
 <dict>
   <key>com.apple.developer.team-identifier</key>
-  <string>363FAFK383</string>
+  <string>YOUR_TEAM_ID</string>
   <key>com.apple.application-identifier</key>
-  <string>363FAFK383.com.super-productivity.app</string>
+  <string>YOUR_TEAM_ID.com.twotk.workmanager</string>
 </dict>
 </plist>

@@ -63,21 +63,12 @@ export const ALLOWED_EXTERNAL_URL_SCHEMES = [
   // Our own scheme (#12606). Restricted below in `isExternalUrlSchemeAllowed` to
   // `open-task?id=<id>`: the other actions create or complete tasks, control
   // tracking or feed the OAuth flow, and a synced note must not trigger them.
-  'superproductivity:',
+  'workmanager:',
   // SnapNote note links (#12606). Its URL handler is undocumented, so this is
   // restricted below in `isExternalUrlSchemeAllowed` to the one form known to
   // carry only an opaque id.
   'snapnote:',
-  // Microsoft Store app. Restricted below in `isExternalUrlSchemeAllowed` to
-  // MS_STORE_REVIEW_URL, so a link in a note cannot open other Store pages.
-  'ms-windows-store:',
 ];
-
-/**
- * Opens the rating form of our own listing in the Microsoft Store app.
- * https://learn.microsoft.com/windows/uwp/monetize/request-ratings-and-reviews
- */
-export const MS_STORE_REVIEW_URL = 'ms-windows-store://review/?ProductId=9NHFVG8361TW';
 
 const SNAPNOTE_NOTE_URL_RE =
   /^snapnote:\/\/note\?uuid=[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
@@ -149,14 +140,11 @@ export const isExternalUrlSchemeAllowed = (url: unknown): boolean => {
     const path = parsed.pathname;
     return path.startsWith('/chat/') || path.startsWith('/project/');
   }
-  if (parsed.protocol === 'superproductivity:') {
+  if (parsed.protocol === 'workmanager:') {
     return isOpenTaskUrl(trimmed);
   }
   if (parsed.protocol === 'snapnote:') {
     return SNAPNOTE_NOTE_URL_RE.test(trimmed);
-  }
-  if (parsed.protocol === 'ms-windows-store:') {
-    return trimmed === MS_STORE_REVIEW_URL;
   }
   if (parsed.protocol === 'file:') {
     // Allow ONLY the canonical local form `file:///<path>`. Anything with an

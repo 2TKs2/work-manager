@@ -29,5 +29,5 @@
     "TIME_SPENT": "Utrošeno vrijeme",
     "DESCRIPTION": "Opis"
   },
-  "FORM_HELP": "<p>Ovdje možeš podesiti Super Productivity da prikazuje otvorene Redmine probleme (online ili vlastiti hosting) za određeni projekt u ploči za stvaranje zadataka u dnevnom planiranju. Prikazat će se kao prijedlozi s poveznicom i dodatnim informacijama.</p><p>Također možeš automatski uvesti sve otvorene probleme.</p>"
+  "FORM_HELP": "<p>Ovdje možeš podesiti Work Manager da prikazuje otvorene Redmine probleme (online ili vlastiti hosting) za određeni projekt u ploči za stvaranje zadataka u dnevnom planiranju. Prikazat će se kao prijedlozi s poveznicom i dodatnim informacijama.</p><p>Također možeš automatski uvesti sve otvorene probleme.</p>"
 }

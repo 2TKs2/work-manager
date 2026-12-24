@@ -69,10 +69,10 @@ const consentPage = (
   const local = url.protocol === 'http:';
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Connect to Super Productivity</title><link rel="stylesheet" href="/style.css">
+<title>Connect to Work Manager</title><link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/capture-oauth.css">
 <script src="/capture-oauth.js" defer></script></head><body><main class="container capture-consent">
-<p class="consent-brand">Super Productivity</p>
+<p class="consent-brand">Work Manager</p>
 <section class="card" aria-labelledby="consent-title">
 <h1 id="consent-title">Connect ${htmlEscape(client.name)}</h1>
 <p class="consent-subtitle">Send tasks straight to your Inbox.</p>
@@ -86,7 +86,7 @@ ${local ? '<p class="consent-note">This assistant runs on your computer. Continu
 <div class="form-group">
 <label for="connect-code">Connection code</label>
 <input id="connect-code" name="code" required maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX" aria-describedby="code-help code-safety" autofocus>
-<p id="code-help" class="consent-note">In Super Productivity, go to <strong>Settings → Sync → SuperSync → AI assistants</strong>. Enable task capture if it is off, then select <strong>Create connection code</strong>.</p>
+<p id="code-help" class="consent-note">In Work Manager, go to <strong>Settings → Sync → SuperSync → AI assistants</strong>. Enable task capture if it is off, then select <strong>Create connection code</strong>.</p>
 </div>
 <p id="code-safety" class="consent-note">Only use a code from your own account.</p>
 <p id="status" role="alert"></p>
@@ -98,7 +98,7 @@ ${local ? '<p class="consent-note">This assistant runs on your computer. Continu
 <details class="consent-privacy">
 <summary>Privacy and access</summary>
 <p>Waiting tasks are stored encrypted to a key only your devices hold.</p>
-<p>You can remove this connection at any time in Super Productivity’s AI assistants settings.</p>
+<p>You can remove this connection at any time in Work Manager’s AI assistants settings.</p>
 </details>
 </section>
 <p class="consent-return">After connecting, you’ll return to <strong>${htmlEscape(url.hostname)}</strong>.</p>
@@ -139,7 +139,7 @@ export const captureOAuthRoutes = async (
     authorization_servers: [publicUrl],
     scopes_supported: ['tasks:capture'],
     bearer_methods_supported: ['header'],
-    resource_name: 'Super Productivity task capture',
+    resource_name: 'Work Manager task capture',
   };
   app.get('/.well-known/oauth-protected-resource/mcp', { config }, async () => metadata);
   app.get('/.well-known/oauth-protected-resource', { config }, async () => metadata);

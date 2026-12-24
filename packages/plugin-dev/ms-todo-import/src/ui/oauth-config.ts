@@ -1,10 +1,11 @@
-import { OAuthFlowConfig } from '@super-productivity/plugin-api';
+import { OAuthFlowConfig } from '@work-manager/plugin-api';
 
 /**
- * Public client ID of the Super Productivity Microsoft Entra app registration
- * (multi-tenant + personal accounts, public client, PKCE, no secret). Client
- * IDs are not secrets. Redirect URIs it must list: `http://127.0.0.1` (Electron
- * loopback, any port) and `com.super-productivity.app://plugin-oauth-callback`
+ * Public client ID of the original Super Productivity project's Microsoft Entra
+ * app registration (multi-tenant + personal accounts, public client, PKCE, no
+ * secret). Client IDs are not secrets. Android, iOS and the web need a registration
+ * of Work Manager's own. Redirect URIs it must list: `http://127.0.0.1` (Electron
+ * loopback, any port) and `com.twotk.workmanager://plugin-oauth-callback`
  * (Android and iOS) under "Mobile and desktop", and
  * `<web origin>/assets/oauth-callback.html` under "Single-page application".
  */

@@ -1,7 +1,7 @@
 ---
 title: Nest subtasks
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Nest subtasks
@@ -83,7 +83,7 @@ If the filter hides that subtask, its nested subtasks are hidden too, even those
 
 ## Related
 
-- [Manage subtasks](https://super-productivity.com/docs/how-to/manage-subtasks/) — add, reorder, move and convert subtasks
-- [Subtasks](https://super-productivity.com/docs/explanation/subtasks/) — how subtasks relate to their main task
-- [Keyboard shortcuts](https://super-productivity.com/docs/reference/keyboard-shortcuts/) — every default key
+- [Manage subtasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.04-Manage-Subtasks.md) — add, reorder, move and convert subtasks
+- [Subtasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.11-Subtasks.md) — how subtasks relate to their main task
+- [Keyboard shortcuts](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.03-Keyboard-Shortcuts.md) — every default key
 - [Set up personal to-do lists](set-up-personal-to-do-lists.md) — lists that use subtasks

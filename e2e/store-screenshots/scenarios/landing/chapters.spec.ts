@@ -1,5 +1,5 @@
 /**
- * Homepage chapters for super-productivity.com (Boards, Focus, History), in
+ * Homepage chapters (Boards, Focus, History), in
  * light and dark, continuing the hero's story (see `stageDay`).
  *
  * Desktop shots use the `landingChapters` project: a tighter window than the

@@ -71,7 +71,7 @@ describe('JiraIssueEffects', () => {
   });
 
   const createIssue = (status: JiraOriginalStatus): JiraIssueReduced => ({
-    key: 'SP-1',
+    key: 'WM-1',
     id: 'issue-1',
     summary: 'Jira issue',
     components: [],
@@ -342,7 +342,7 @@ describe('JiraIssueEffects', () => {
       type: 'SUCCESS',
       msg: T.F.JIRA.S.TRANSITION_SUCCESS,
       translateParams: {
-        issueKey: 'SP-1',
+        issueKey: 'WM-1',
         chosenTransition: 'Start progress',
       },
     });

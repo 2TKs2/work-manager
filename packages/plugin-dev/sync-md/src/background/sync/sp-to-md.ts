@@ -1,4 +1,4 @@
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 import {
   writeTasksFile,
   ensureDirectoryExists,
@@ -8,7 +8,7 @@ import { LocalUserCfg } from '../local-config';
 import { parseMarkdownWithHeader } from './markdown-parser';
 
 /**
- * Replicate Super Productivity tasks to markdown file
+ * Replicate Work Manager tasks to markdown file
  * Gets tasks for the specific project and writes them to the configured file
  */
 export const spToMd = async (config: LocalUserCfg): Promise<void> => {
@@ -73,7 +73,7 @@ export const spToMd = async (config: LocalUserCfg): Promise<void> => {
 };
 
 /**
- * Convert SP tasks to markdown format with proper hierarchy
+ * Convert WM tasks to markdown format with proper hierarchy
  * Implements the user requirements:
  * - Tasks and subtasks as markdown checklists
  * - Task notes shown below subtasks

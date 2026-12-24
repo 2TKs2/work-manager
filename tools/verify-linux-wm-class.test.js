@@ -14,9 +14,9 @@
 // pins the value explicitly instead of trusting that slug.
 //
 // Measured against a real Electron 43.4.0 binary on X11 (2026-08): with this
-// repo's `name: superProductivity` and no `productName`, WM_CLASS comes out as
-// "superproductivity", "superproductivity" whether or not `app.setName()` runs.
-// Adding a `productName` without the pin moves it to "super-productivity".
+// repo's `name: workManager` and no `productName`, WM_CLASS comes out as
+// "workmanager", "workmanager" whether or not `app.setName()` runs.
+// Adding a `productName` without the pin moves it to "work-manager".
 //
 // Blind spot: this asserts the inputs, not a packaged binary's actual WM_CLASS.
 // Electron 42 changed this derivation (through 41 it came from `app.getName()`),

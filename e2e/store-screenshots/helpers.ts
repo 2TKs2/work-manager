@@ -130,7 +130,7 @@ export const dispatchInPage = async (page: Page, action: unknown): Promise<void>
       .__e2eTestHelpers;
     if (!helpers?.store) {
       throw new Error(
-        '__e2eTestHelpers.store missing — run against a dev/stage build of SP',
+        '__e2eTestHelpers.store missing — run against a dev/stage build of WM',
       );
     }
     helpers.store.dispatch(act);

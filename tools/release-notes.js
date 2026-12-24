@@ -7,7 +7,7 @@ const ROOT_DIR = path.join(__dirname, '..');
 const PLAY_STORE_MAX_CHARS = 500;
 const DEFAULT_CHANGELOG = 'Bug fixes and improvements';
 const DOWNLOADS_NOTE =
-  'For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).';
+  'For downloads and platform-specific notes: [see the docs](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.01-Downloads%20and%20Install.md).';
 
 const GENERATED_RELEASE_NOTES_DIR = path.join(
   ROOT_DIR,
@@ -524,7 +524,7 @@ const buildAiPrompt = ({
   commits,
   deterministicGithubMarkdown,
   playStoreText,
-}) => `You are writing release notes for Super Productivity, an open-source todo and time-tracking app.
+}) => `You are writing release notes for Work Manager, an open-source todo and time-tracking app.
 
 Rewrite the raw commit subjects into user-facing release notes.
 

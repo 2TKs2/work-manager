@@ -3,7 +3,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { T } from '../../../t.const';
 import { MAT_DIALOG_DATA, MatDialog, MatDialogRef } from '@angular/material/dialog';
 import { Store } from '@ngrx/store';
-import { OAuthFlowConfig } from '@super-productivity/plugin-api';
+import { OAuthFlowConfig } from '@work-manager/plugin-api';
 import { firstValueFrom, of, Subject } from 'rxjs';
 import { DialogEditIssueProviderComponent } from './dialog-edit-issue-provider.component';
 import { ICAL_TYPE } from '../issue.const';

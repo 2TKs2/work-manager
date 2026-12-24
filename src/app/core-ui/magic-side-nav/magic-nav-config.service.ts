@@ -291,7 +291,7 @@ export class MagicNavConfigService {
             id: 'help-online',
             label: T.MH.HM.GET_HELP_ONLINE,
             icon: 'help_center',
-            href: DOCS_URL,
+            href: `${DOCS_URL}Home.md`,
           },
           {
             type: 'action',
@@ -305,10 +305,9 @@ export class MagicNavConfigService {
             id: 'help-feedback',
             label: T.MH.HM.SEND_FEEDBACK,
             icon: 'feedback',
-            href: 'https://github.com/super-productivity/super-productivity/discussions',
+            href: 'https://github.com/2TKs2/work-manager/issues',
           },
-          // CONTRIBUTING.md links to GitHub Sponsors, so this link follows the
-          // same store rules as the donate page above.
+          // This link follows the same store rules as the donate page above.
           ...(!IS_DONATION_UI_RESTRICTED
             ? [
                 {
@@ -316,17 +315,10 @@ export class MagicNavConfigService {
                   id: 'help-contribute',
                   label: T.MH.HM.CONTRIBUTE,
                   icon: 'volunteer_activism',
-                  href: 'https://github.com/super-productivity/super-productivity/blob/master/CONTRIBUTING.md',
+                  href: 'https://github.com/2TKs2/work-manager/blob/master/CONTRIBUTING.md',
                 },
               ]
             : []),
-          {
-            type: 'href',
-            id: 'help-reddit',
-            label: T.MH.HM.REDDIT_COMMUNITY,
-            icon: 'forum',
-            href: 'https://www.reddit.com/r/superProductivity/',
-          },
           {
             type: 'action',
             id: 'help-build-plugin',

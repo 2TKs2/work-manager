@@ -1,4 +1,4 @@
-import { OAuthFlowConfig } from '@super-productivity/plugin-api';
+import { OAuthFlowConfig } from '@work-manager/plugin-api';
 import { IssueLog } from '../../../core/log';
 
 /**

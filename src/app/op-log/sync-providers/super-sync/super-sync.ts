@@ -113,10 +113,10 @@ export const createSuperSyncProvider = (): PackageSuperSyncProvider => {
     nativeHttpExecutor: APP_NATIVE_HTTP_EXECUTOR,
     storage: localStoragePort,
     responseValidators,
-    // Host owns the SP-specific fallback. The package itself is
-    // framework-agnostic and never implicitly assumes the SP-hosted
-    // server URL. The web app bundled into a SuperSync server falls back to
-    // that server instead (#9400).
+    // Host owns the fallback. The package itself is framework-agnostic and
+    // never implicitly assumes the server of the original Super Productivity
+    // project. The web app bundled into a SuperSync server falls back to that
+    // server instead (#9400).
     defaultBaseUrl: BUNDLED_SYNC_SERVER_BASE_URL ?? SUPER_SYNC_DEFAULT_BASE_URL,
     appVersion: getAppSemver(),
   };

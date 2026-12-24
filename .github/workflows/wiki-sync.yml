@@ -71,7 +71,9 @@ jobs:
 
   sync:
     name: (r)Sync
-    if: github.event_name == 'push'
+    # Fills the GitHub Wiki with links to the documentation website of the original
+    # project, so it must not run anywhere else.
+    if: github.event_name == 'push' && github.repository == 'super-productivity/super-productivity'
     needs: lint
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -128,7 +130,7 @@ jobs:
           echo "::endgroup::"
           # --------------------------------------------------------------------
 
-      # The docs are published at super-productivity.com/docs/ (built from docs/wiki by the
+      # The original project publishes its docs on a website (built from docs/wiki by the
       # landing page repo). The GitHub Wiki can't redirect, so it gets one stub per page linking
       # to the page's new URL; docs/wiki stays the source of the website.
       - name: Build GitHub Wiki stubs
@@ -169,7 +171,7 @@ jobs:
         run: |
           git add -A # preferred over `git add .` in order to include deletions
           if ! git diff-index --quiet HEAD; then
-            git commit -m "docs(wiki): publish stubs linking to super-productivity.com/docs"
+            git commit -m "docs(wiki): publish stubs linking to the docs website"
             git push --force-with-lease # ensures edits in wiki don't block
           else
             # Expected if modifying only the YML and not the wiki content.

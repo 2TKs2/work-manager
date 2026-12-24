@@ -19,7 +19,7 @@ ROOT="$(cd "$HERE/../.." && pwd)"
 # RUNNER_TEMP is set by GitHub Actions; the workflow uploads $WORK/out from there.
 WORK="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ios-sim-reminders"
 OUT="$WORK/out"
-BUNDLE_ID=com.super-productivity.app
+BUNDLE_ID=com.twotk.workmanager
 UDID=""
 HDIR=""
 mkdir -p "$OUT"

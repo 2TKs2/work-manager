@@ -4,8 +4,8 @@
 **Last Updated:** May 13, 2026
 
 This note documents the package split used by the operation-log sync stack. The
-goal is to keep reusable sync logic framework-agnostic while leaving Super
-Productivity domain wiring in the app.
+goal is to keep reusable sync logic framework-agnostic while leaving Work
+Manager domain wiring in the app.
 
 ## Dependency Direction
 
@@ -33,7 +33,7 @@ Rules:
   `@sp/shared-schema`.
 - The app may import both packages and is responsible for Angular dependency
   injection, NgRx, Electron/Capacitor bridges, config UI, OAuth routing, and
-  Super Productivity-specific model wiring.
+  Work Manager-specific model wiring.
 - `packages/shared-schema` owns schema contracts and validators shared between
   app and server. It has no dependency on `@sp/sync-core`.
 - `packages/super-sync-server` depends on both `@sp/shared-schema` (HTTP contract
@@ -85,9 +85,9 @@ app-side against the provider contracts instead of widening the package surface.
   hydration windows, archive side effects, provider factories, OAuth callbacks,
   config dialogs, and platform bridge implementations.
 
-`packages/shared-schema` owns Super Productivity schema contracts and validators
+`packages/shared-schema` owns Work Manager schema contracts and validators
 that are shared between app and server. In this boundary it should stay
-SP-coupled and should not become a dependency of `@sp/sync-core` or
+WM-coupled and should not become a dependency of `@sp/sync-core` or
 `@sp/sync-providers`.
 
 ## Public Exports

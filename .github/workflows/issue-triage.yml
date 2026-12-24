@@ -11,7 +11,7 @@ permissions:
 jobs:
   triage:
     # The maintainer's own issues are already triaged.
-    if: github.event.issue.user.login != 'johannesjo'
+    if: github.event.issue.user.login != '2TKs2'
     runs-on: ubuntu-latest
     timeout-minutes: 10
 

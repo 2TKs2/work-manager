@@ -7,6 +7,6 @@ export const IMEX_FORM: ConfigFormSection<{ [key: string]: any }> = {
   // @ts-ignore
   key: 'IMEX_YEAH',
   help: T.GCF.IMEX.HELP,
-  docsUrl: `${DOCS_URL}explanation/managing-your-data/`,
+  docsUrl: `${DOCS_URL}4.23-Managing-Your-Data.md`,
   customSection: 'FILE_IMPORT_EXPORT',
 };

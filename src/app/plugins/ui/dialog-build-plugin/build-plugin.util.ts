@@ -28,12 +28,12 @@ export type BuildPluginParseResult =
   | { errorKey: BuildPluginParseErrorKey };
 
 export const PLUGIN_GUIDE_URL =
-  'https://github.com/super-productivity/super-productivity/blob/master/docs/plugin-development.md';
+  'https://github.com/2TKs2/work-manager/blob/master/docs/plugin-development.md';
 
-/** Raw link to the plugin API types of this exact release, so the AI builds
- * against the API the user has, not master. */
-export const getPluginApiTypesUrl = (appVersion: string): string =>
-  `https://raw.githubusercontent.com/super-productivity/super-productivity/v${appVersion}/packages/plugin-api/src/types.ts`;
+/** Raw link to the plugin API types. Points at master, because builds of this app
+ * do not always have a release tag. */
+export const PLUGIN_API_TYPES_URL =
+  'https://raw.githubusercontent.com/2TKs2/work-manager/master/packages/plugin-api/src/types.ts';
 
 /** Where the build copies packages/plugin-api/src/types.ts (angular.json assets). */
 export const PLUGIN_API_TYPES_ASSET = 'assets/plugin-api/types.ts';
@@ -43,14 +43,14 @@ export const PLUGIN_API_TYPES_ASSET = 'assets/plugin-api/types.ts';
  * plugin, so the file goes into the prompt; the link only stands in when the
  * bundled copy failed to load.
  */
-const apiSection = (appVersion: string, apiTypes: string | null): string =>
+const apiSection = (apiTypes: string | null): string =>
   apiTypes
     ? `Its API (the global PluginAPI object) is this types.ts:
 
 \`\`\`ts
 ${apiTypes.trimEnd()}
 \`\`\``
-    : `Its API (the global PluginAPI object): ${getPluginApiTypesUrl(appVersion)}
+    : `Its API (the global PluginAPI object): ${PLUGIN_API_TYPES_URL}
 If you can't open that link, ask me to paste the file instead of guessing.`;
 
 /**
@@ -62,9 +62,9 @@ export const buildPluginPrompt = (
   appVersion: string,
   apiTypes: string | null,
 ): string =>
-  `Write me a plugin for Super Productivity (app version ${appVersion}).
+  `Write me a plugin for Work Manager, a fork of Super Productivity with the same plugin API (app version ${appVersion}).
 
-${apiSection(appVersion, apiTypes)}
+${apiSection(apiTypes)}
 
 Guide: ${PLUGIN_GUIDE_URL}
 
@@ -98,18 +98,17 @@ const UNKNOWN_METHOD_REGEX = /\b(?:PluginAPI|plugin)\.(\w+) is not a function/;
  */
 export const buildPluginErrorReport = (
   error: string,
-  appVersion: string,
   // the installed plugin's id; null when nothing was installed, so there is nothing to replace
   pluginId: string | null,
 ): string => {
   const unknownMethod = error.match(UNKNOWN_METHOD_REGEX)?.[1];
   const hint = unknownMethod
-    ? `\n${unknownPluginApiMemberMessage(unknownMethod, PLUGIN_API_MEMBER_NAMES, getPluginApiTypesUrl(appVersion))}`
+    ? `\n${unknownPluginApiMemberMessage(unknownMethod, PLUGIN_API_MEMBER_NAMES, PLUGIN_API_TYPES_URL)}`
     : '';
   const keepId = pluginId
     ? `\nKeep "id": "${pluginId}" in manifest.json, so the fix replaces the installed plugin.`
     : '';
-  return `The plugin failed to load in Super Productivity with this error:
+  return `The plugin failed to load in Work Manager with this error:
 
 ${error}${hint}
 

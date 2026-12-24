@@ -1,5 +1,5 @@
 /**
- * Packs the Claude Desktop extension (tools/mcpb) into dist/super-productivity.mcpb.
+ * Packs the Claude Desktop extension (tools/mcpb) into dist/work-manager.mcpb.
  * A .mcpb file is a zip with manifest.json at its root. Uses fflate, which the
  * app already depends on, so the bridge adds no package.
  *
@@ -17,7 +17,7 @@ const { strToU8, zipSync } = require('fflate');
 const root = __dirname;
 const repoRoot = path.join(root, '..', '..');
 const outDir = path.join(repoRoot, 'dist');
-const outFile = path.join(outDir, 'super-productivity.mcpb');
+const outFile = path.join(outDir, 'work-manager.mcpb');
 
 const read = (file) => new Uint8Array(fs.readFileSync(file));
 

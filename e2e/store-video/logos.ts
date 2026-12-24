@@ -1,4 +1,4 @@
-/** Brand marks for Super Productivity videos; generic layers live in `e2e/video-kit`. */
+/** Brand marks for Work Manager videos; generic layers live in `e2e/video-kit`. */
 
 /**
  * Pre-built brand SVGs (Simple Icons) plus a Material "more" glyph. Inlined

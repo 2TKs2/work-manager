@@ -6,7 +6,7 @@ export const FOCUS_MODE_FORM_CFG: ConfigFormSection<FocusModeConfig> = {
   title: T.GCF.FOCUS_MODE.TITLE,
   key: 'focusMode',
   help: T.GCF.FOCUS_MODE.HELP,
-  docsUrl: `${DOCS_URL}explanation/timers-and-focus-mode/`,
+  docsUrl: `${DOCS_URL}4.15-Timers-and-Focus-Mode.md`,
   items: [
     {
       key: 'autoStartFocusOnPlay',

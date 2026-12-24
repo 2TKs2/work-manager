@@ -103,5 +103,5 @@ const saveStringAsFile = async (
 
 // interestingly this can't live in the logs.ts or it leads to weird "window" not found errors
 export const downloadLogs = async (): Promise<void> => {
-  await download('SP-logs.json', Log.exportLogHistory());
+  await download('work-manager-logs.json', Log.exportLogHistory());
 };

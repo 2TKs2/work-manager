@@ -40,7 +40,7 @@ jobs:
 
           In case you want to work on this issue, please comment down below! We will try to get back to you as soon as we can. 👀
 
-          For more open ended discussions and/or specific questions, please visit the [discussions page](https://github.com/${GH_REPO}/discussions). 💖"
+          For questions and more open ended discussions, please open an [issue](https://github.com/${GH_REPO}/issues). 💖"
             fi
 
           elif [ "$EVENT_NAME" = "pull_request_target" ]; then

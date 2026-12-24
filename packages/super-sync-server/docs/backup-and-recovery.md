@@ -2,7 +2,7 @@
 
 ## Architecture Context
 
-Super Productivity uses an append-only operation log for sync. Every client (desktop, mobile, web) keeps a full copy of its data in local IndexedDB. The server is a relay — **clients are the source of truth**, not the server.
+Work Manager uses an append-only operation log for sync. Every client (desktop, mobile, web) keeps a full copy of its data in local IndexedDB. The server is a relay — **clients are the source of truth**, not the server.
 
 This means disaster recovery is simpler than in a traditional server-authoritative system: as long as one client device survives, all data can be recovered.
 
@@ -105,7 +105,7 @@ docker compose start supersync
 # 7. That's it — clients will re-sync automatically when they connect
 ```
 
-On a new host, run `./scripts/deploy.sh` first so the database schema exists,
+On a new host, run `./scripts/deploy.sh --build` first so the database schema exists,
 then follow the same steps.
 
 **Why this is preferred:**

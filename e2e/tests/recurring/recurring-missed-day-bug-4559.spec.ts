@@ -4,7 +4,7 @@ import { openRecurDialog, saveRecurDialog } from '../../utils/recurring-task-hel
 /**
  * Bug: https://github.com/super-productivity/super-productivity/issues/4559
  *
- * Reported in v13.0.10: when the user did NOT open Super Productivity on the
+ * Reported in v13.0.10: when the user did NOT open Work Manager on the
  * scheduled day of a recurring task (e.g. the 1st of the month falls on a
  * weekend, or Monday is a public holiday), no instance for the missed day
  * was created when the app was reopened later that week. The recurring task
@@ -74,7 +74,7 @@ test.describe('Recurring task - missed scheduled day (#4559)', () => {
     ).toBeVisible({ timeout: 5000 });
 
     // 5. Skip Jul 1 entirely — jump to Jul 3 and cold-start the app. This
-    //    simulates "didn't open SP on the 1st of the month".
+    //    simulates "didn't open WM on the 1st of the month".
     await page.clock.setSystemTime(new Date('2026-07-03T10:00:00'));
     await page.reload();
     await workViewPage.waitForTaskList();

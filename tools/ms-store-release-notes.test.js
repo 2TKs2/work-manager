@@ -8,7 +8,7 @@ test('converts a release body to plain text without footer and contributors', ()
   const markdown = [
     'For all current downloads: [see the docs](https://example.com/downloads).',
     '',
-    '## Super Productivity 1.2.0',
+    '## Work Manager 1.2.0',
     '',
     '### Tasks',
     '',
@@ -90,7 +90,7 @@ test('keeps a long release body within 1500 characters', () => {
 test('drops Snap package lines but keeps "snap" used as a verb', () => {
   const markdown = [
     '- Prevent two Snap revisions from opening the same local database.',
-    '- Run `sudo snap install superproductivity`.',
+    '- Run `sudo snap install workmanager`.',
     '- Fixed Snap packaging.',
     '- Tasks no longer snap back after dragging.',
   ].join('\n');

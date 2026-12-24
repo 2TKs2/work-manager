@@ -1,4 +1,4 @@
-import { PluginTaskContextMenuEntryCfg } from '@super-productivity/plugin-api';
+import { PluginTaskContextMenuEntryCfg } from '@work-manager/plugin-api';
 import { TranslateService } from '@ngx-translate/core';
 import { TestBed } from '@angular/core/testing';
 import { PluginLog } from '../core/log';

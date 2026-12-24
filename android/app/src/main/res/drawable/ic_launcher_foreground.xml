@@ -3,12 +3,12 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-  <group android:scaleX="0.91125"
-      android:scaleY="0.91125"
-      android:translateX="24.84"
-      android:translateY="24.84">
+  <group android:scaleX="0.7812"
+      android:scaleY="0.7812"
+      android:translateX="29.1562"
+      android:translateY="29.7812">
     <path
-        android:pathData="M0.6554,34.5828 L32.4523,63.8553 63.7915,0.9436 30.2226,47.722Z"
+        android:pathData="M9.29 18.37L17.41 38.69L24.85 23.56A4.4 4.4 0 0 1 32.81 23.69L39.85 39.32L54.68 10.2A4.4 4.4 0 0 1 62.52 14.2L43.52 51.5A4.4 4.4 0 0 1 35.59 51.31L28.62 35.83L20.95 51.44A4.4 4.4 0 0 1 12.91 51.13L1.11 21.63A4.4 4.4 0 0 1 9.29 18.37Z"
         android:strokeLineJoin="bevel"
         android:strokeWidth="1.46761858"
         android:fillColor="#fff"

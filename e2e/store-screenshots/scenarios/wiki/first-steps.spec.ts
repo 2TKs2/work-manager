@@ -105,7 +105,10 @@ test('first steps on a new install', async ({ page }) => {
   await typeTask(page, `${MAIN_TASK} #admin 2h`);
   await shoot(page, '1.01-First-Steps-finish-task-creation', { height: 300 });
   await page.keyboard.press('Enter');
-  await page.getByRole('button', { name: 'Ok', exact: true }).click();
+  await page
+    .locator('dialog-confirm')
+    .getByRole('button', { name: 'Create tag' })
+    .click();
   await expect(tasks).toHaveCount(3);
   await page.keyboard.press('Escape');
   await expect(addBar).toBeHidden();

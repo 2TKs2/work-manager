@@ -73,7 +73,7 @@ test('add-task shows the window and opens the add-task bar', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://add-task', win);
+  processProtocolUrl('workmanager://add-task', win);
 
   assert.equal(showOrFocusCalls.length, 1);
   assert.deepEqual(win.sent, [{ channel: 'SHOW_ADD_TASK_BAR', payload: undefined }]);
@@ -83,7 +83,7 @@ test('add-note shows the window and triggers add-note', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://add-note', win);
+  processProtocolUrl('workmanager://add-note', win);
 
   assert.equal(showOrFocusCalls.length, 1);
   assert.deepEqual(win.sent, [{ channel: 'ADD_NOTE', payload: undefined }]);
@@ -93,13 +93,13 @@ test('today and inbox show the window and forward the URL to the renderer', () =
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://today', win);
-  processProtocolUrl('superproductivity://Inbox', win);
+  processProtocolUrl('workmanager://today', win);
+  processProtocolUrl('workmanager://Inbox', win);
 
   assert.equal(showOrFocusCalls.length, 2);
   assert.deepEqual(win.sent, [
-    { channel: 'APP_URI_QUICK_ACTION', payload: 'superproductivity://today' },
-    { channel: 'APP_URI_QUICK_ACTION', payload: 'superproductivity://Inbox' },
+    { channel: 'APP_URI_QUICK_ACTION', payload: 'workmanager://today' },
+    { channel: 'APP_URI_QUICK_ACTION', payload: 'workmanager://Inbox' },
   ]);
 });
 
@@ -107,8 +107,8 @@ test('open-task shows the window and forwards the trimmed, decoded id', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://open-task?id=AbC_123-x', win);
-  processProtocolUrl('superproductivity://Open-Task?id=%20a%2Fb%20', win);
+  processProtocolUrl('workmanager://open-task?id=AbC_123-x', win);
+  processProtocolUrl('workmanager://Open-Task?id=%20a%2Fb%20', win);
 
   assert.equal(showOrFocusCalls.length, 2);
   assert.deepEqual(win.sent, [
@@ -121,10 +121,10 @@ test('open-task without a usable id is a no-op', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://open-task', win);
-  processProtocolUrl('superproductivity://open-task?id=', win);
-  processProtocolUrl('superproductivity://open-task?id=%20%20', win);
-  processProtocolUrl(`superproductivity://open-task?id=${'x'.repeat(201)}`, win);
+  processProtocolUrl('workmanager://open-task', win);
+  processProtocolUrl('workmanager://open-task?id=', win);
+  processProtocolUrl('workmanager://open-task?id=%20%20', win);
+  processProtocolUrl(`workmanager://open-task?id=${'x'.repeat(201)}`, win);
 
   assert.equal(showOrFocusCalls.length, 0);
   assert.deepEqual(win.sent, []);
@@ -134,7 +134,7 @@ test('open-task never logs the task id', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://open-task?id=secretId42', win);
+  processProtocolUrl('workmanager://open-task?id=secretId42', win);
 
   assert.ok(logCalls.length > 0);
   assert.ok(!JSON.stringify(logCalls).includes('secretId42'));
@@ -144,7 +144,7 @@ test('toggle-visibility delegates to the shared toggle helper without sending IP
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://toggle-visibility', win);
+  processProtocolUrl('workmanager://toggle-visibility', win);
 
   assert.equal(toggleVisibilityCalls.length, 1);
   assert.equal(toggleVisibilityCalls[0], win);
@@ -155,7 +155,7 @@ test('create-task forwards the decoded title from the path segment and shows the
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://create-task/Buy%20milk', win);
+  processProtocolUrl('workmanager://create-task/Buy%20milk', win);
 
   assert.deepEqual(win.sent, [
     {
@@ -175,7 +175,7 @@ test('create-task forwards title, notes, and projectId from query params', () =>
   const win = makeWin();
 
   processProtocolUrl(
-    'superproductivity://create-task?title=Buy%20milk&notes=2%25%20fat&projectId=proj-1',
+    'workmanager://create-task?title=Buy%20milk&notes=2%25%20fat&projectId=proj-1',
     win,
   );
 
@@ -191,7 +191,7 @@ test('create-task action name is case-insensitive', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://Create-Task?title=Buy%20milk', win);
+  processProtocolUrl('workmanager://Create-Task?title=Buy%20milk', win);
 
   assert.deepEqual(win.sent, [
     {
@@ -205,7 +205,7 @@ test('create-task with neither a path segment nor a title query param sends noth
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://create-task', win);
+  processProtocolUrl('workmanager://create-task', win);
 
   assert.deepEqual(win.sent, []);
 });
@@ -216,7 +216,7 @@ test('create-task with a present-but-empty title forwards it (renderer shows the
 
   // `?title=` is present but empty. It must reach the renderer (which surfaces
   // the empty-title error snack), not be silently dropped like a missing param.
-  processProtocolUrl('superproductivity://create-task?title=', win);
+  processProtocolUrl('workmanager://create-task?title=', win);
 
   assert.deepEqual(win.sent, [
     {
@@ -230,7 +230,7 @@ test('complete-task forwards the title query param and shows the window', () => 
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://complete-task?title=Buy%20milk', win);
+  processProtocolUrl('workmanager://complete-task?title=Buy%20milk', win);
 
   assert.deepEqual(win.sent, [
     { channel: 'COMPLETE_TASK_FROM_APP_URI', payload: { title: 'Buy milk' } },
@@ -246,7 +246,7 @@ test('complete-task without a title query param sends nothing', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://complete-task', win);
+  processProtocolUrl('workmanager://complete-task', win);
 
   assert.deepEqual(win.sent, []);
 });
@@ -259,7 +259,7 @@ test('defers until the app is ready, then delivers the queued URL on drain', () 
   const win = makeWin();
   isAppReady = false;
 
-  processProtocolUrl('superproductivity://create-task?title=Buy%20milk', win);
+  processProtocolUrl('workmanager://create-task?title=Buy%20milk', win);
 
   assert.deepEqual(win.sent, [], 'nothing is sent to a not-yet-listening renderer');
   assert.equal(showOrFocusCalls.length, 0);
@@ -288,7 +288,7 @@ test('does not log user content (the task title) to the exportable log', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  processProtocolUrl('superproductivity://create-task/My%20Secret%20Title', win);
+  processProtocolUrl('workmanager://create-task/My%20Secret%20Title', win);
 
   // The task itself is still dispatched with the real title...
   assert.deepEqual(win.sent, [
@@ -311,7 +311,7 @@ test('a malformed URL is caught and its content never reaches the log', () => {
   // A space in the authority makes `new URL()` throw ERR_INVALID_URL, whose
   // enumerable `input` property holds the full raw URL. The catch must log only
   // a non-identifying code, never the error object.
-  processProtocolUrl('superproductivity://ho st/x?title=SECRET&notes=PRIVATE', win);
+  processProtocolUrl('workmanager://ho st/x?title=SECRET&notes=PRIVATE', win);
 
   assert.deepEqual(win.sent, [], 'a malformed URL sends nothing');
   const logged = JSON.stringify(logCalls);
@@ -325,9 +325,7 @@ test('unknown actions are ignored and do not send IPC or throw', () => {
   const { processProtocolUrl } = loadModule();
   const win = makeWin();
 
-  assert.doesNotThrow(() =>
-    processProtocolUrl('superproductivity://does-not-exist', win),
-  );
+  assert.doesNotThrow(() => processProtocolUrl('workmanager://does-not-exist', win));
   assert.deepEqual(win.sent, []);
   assert.equal(showOrFocusCalls.length, 0);
   assert.equal(toggleVisibilityCalls.length, 0);
@@ -336,20 +334,11 @@ test('unknown actions are ignored and do not send IPC or throw', () => {
 test('getProtocolAction extracts the action host, null for missing/invalid', () => {
   const { getProtocolAction } = loadModule();
 
-  assert.equal(
-    getProtocolAction('superproductivity://toggle-visibility'),
-    'toggle-visibility',
-  );
-  assert.equal(
-    getProtocolAction('superproductivity://create-task/Buy%20milk'),
-    'create-task',
-  );
+  assert.equal(getProtocolAction('workmanager://toggle-visibility'), 'toggle-visibility');
+  assert.equal(getProtocolAction('workmanager://create-task/Buy%20milk'), 'create-task');
   // Non-special-scheme hosts aren't auto-lowercased by URL, so a mixed-case
   // action must be normalized here to match the switch and the #7114 guards.
-  assert.equal(
-    getProtocolAction('superproductivity://Toggle-Visibility'),
-    'toggle-visibility',
-  );
+  assert.equal(getProtocolAction('workmanager://Toggle-Visibility'), 'toggle-visibility');
   assert.equal(getProtocolAction(undefined), null);
   assert.equal(getProtocolAction('::: not a url :::'), null);
 });
@@ -376,7 +365,7 @@ test('second-instance does NOT pre-focus for toggle-visibility (reads pre-press 
   initializeProtocolHandling(false, app, () => win);
   app.handlers['second-instance']({}, [
     '/path/to/app',
-    'superproductivity://toggle-visibility',
+    'workmanager://toggle-visibility',
   ]);
 
   // The generic pre-focus would show the window and make the toggle read "visible" and
@@ -397,7 +386,7 @@ test('second-instance pre-focuses for a plain launch and for non-toggle actions'
   assert.equal(showOrFocusCalls.length, 1);
 
   // b) add-task still focuses the window and opens the add-task bar.
-  app.handlers['second-instance']({}, ['/path/to/app', 'superproductivity://add-task']);
+  app.handlers['second-instance']({}, ['/path/to/app', 'workmanager://add-task']);
   assert.ok(showOrFocusCalls.length >= 2, 'non-toggle action still focuses the window');
   assert.deepEqual(win.sent, [{ channel: 'SHOW_ADD_TASK_BAR', payload: undefined }]);
 });
@@ -407,7 +396,7 @@ test('cold-start toggle-visibility shows the launched window instead of toggling
   const app = makeFakeApp();
   const originalArgv = process.argv;
   // Simulate the app being COLD-LAUNCHED by the URL: it appears in argv at startup.
-  process.argv = ['/path/to/app', 'superproductivity://toggle-visibility'];
+  process.argv = ['/path/to/app', 'workmanager://toggle-visibility'];
   let mod;
   try {
     mod = loadModule();

@@ -2,7 +2,7 @@ import { BaseIssueProviderCfg, IssueProviderPollingMode } from '../../issue.mode
 
 /**
  * Per-instance config for the Plainspace (plainspace.org / `Johannesjo/spaces`)
- * issue provider. One instance is bound to one SP project (via the provider's
+ * issue provider. One instance is bound to one WM project (via the provider's
  * `defaultProjectId`) and one remote Plainspace space (`spaceId`).
  *
  * `token` is a Plainspace personal API token (PAT, `pat_…`) created in the

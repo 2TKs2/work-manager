@@ -5,7 +5,7 @@ import type {
   PluginIssue,
   PluginSearchResult,
   PluginWorkSession,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import ICAL from 'ical.js';
 
 declare const PluginAPI: {
@@ -361,7 +361,7 @@ const buildICalEvent = (event: {
   const lines: string[] = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Super Productivity//CalDAV Plugin//EN',
+    'PRODID:-//Work Manager//CalDAV Plugin//EN',
     'BEGIN:VEVENT',
     foldIcalLine(`UID:${event.uid}`),
     `DTSTAMP:${now}`,
@@ -1204,7 +1204,9 @@ const buildNewEventUrl = (
 };
 
 /** Derive a deterministic CalDAV UID from a task ID.
- * CalDAV UIDs are opaque strings with no charset restriction (unlike Google Calendar). */
+ * CalDAV UIDs are opaque strings with no charset restriction (unlike Google Calendar).
+ * `@super-productivity` is not a product name here: calendars already hold events with
+ * this id, and the app finds them again only by it. */
 const taskIdToCaldavUid = (taskId: string): string => `sp-${taskId}@super-productivity`;
 
 /** One UID per session, so a task tracked several times gets several events.
@@ -1213,7 +1215,7 @@ const workSessionToCaldavUid = (taskId: string, start: number): string =>
   `sp-session-${taskId}-${start}@super-productivity`;
 
 /**
- * True for events SuperProductivity itself wrote as auto-time-block mirrors of a
+ * True for events Work Manager itself wrote as auto-time-block mirrors of a
  * local task (see `taskIdToCaldavUid`). When a read calendar overlaps the
  * time-block calendar, the mirror is fetched back and would render next to the
  * very task that created it — a duplicate (#9830, the CalDAV twin of the Google

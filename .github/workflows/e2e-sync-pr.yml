@@ -190,7 +190,7 @@ jobs:
     # Owner PRs run E2E on sponsored Blacksmith runners for faster feedback; everything else
     # stays on GitHub. Repo variable USE_BLACKSMITH is the kill switch (unset = GitHub only);
     # unset it if these jobs sit queued (app uninstalled or sponsorship ended).
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     timeout-minutes: 15
     env:
       UNSPLASH_KEY: ${{ secrets.UNSPLASH_KEY }}
@@ -227,7 +227,7 @@ jobs:
     name: SuperSync E2E ${{ matrix.shard }}/${{ strategy.job-total }}
     needs: [detect, build]
     if: needs.detect.outputs.supersync == 'true'
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     # tools/e2e-shard.js splits the spec files by measured duration
     # (e2e/test-durations.json): ~19 min of tests per shard at 8 shards, against
     # 20–29 min when Playwright's --shard cut equal test counts across 6
@@ -373,7 +373,7 @@ jobs:
     name: WebDAV E2E ${{ matrix.shard }}/${{ strategy.job-total }}
     needs: [detect, build]
     if: needs.detect.outputs.webdav == 'true'
-    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == 'johannesjo' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
+    runs-on: ${{ vars.USE_BLACKSMITH == 'true' && github.event.pull_request.user.login == '2TKs2' && 'blacksmith-4vcpu-ubuntu-2404' || 'ubuntu-latest' }}
     timeout-minutes: 40
     strategy:
       fail-fast: false

@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll, beforeEach, afterEach, vi } from 'vitest';
-import type { IssueProviderPluginDefinition } from '@super-productivity/plugin-api';
+import type { IssueProviderPluginDefinition } from '@work-manager/plugin-api';
 
 let definition: IssueProviderPluginDefinition;
 
@@ -648,7 +648,7 @@ END:VCALENDAR</cal:calendar-data>
       }
     });
 
-    it('skips time-block events Super Productivity wrote itself (#9830)', async () => {
+    it('skips time-block events Work Manager wrote itself (#9830)', async () => {
       // When the time-block calendar is also a read calendar, the REPORT returns
       // the mirror of each scheduled task; it must not show up as a second entry.
       const withOwnTimeBlock = NEXTCLOUD_REPORT_RESPONSE.replace(

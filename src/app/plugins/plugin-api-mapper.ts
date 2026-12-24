@@ -5,7 +5,7 @@
 
 import { Task as TaskCopy } from '../features/tasks/task.model';
 import { SnackParams } from '../core/snack/snack.model';
-import { Task, SnackCfg } from '@super-productivity/plugin-api';
+import { Task, SnackCfg } from '@work-manager/plugin-api';
 
 /**
  * Convert plugin API Task updates to internal format

@@ -1,4 +1,4 @@
-import type { PluginAPI as PluginAPIInterface } from '@super-productivity/plugin-api';
+import type { PluginAPI as PluginAPIInterface } from '@work-manager/plugin-api';
 
 // Record over keyof makes the compiler fail when a PluginAPI member is added
 // or removed without updating this list, so suggestions cannot drift.
@@ -84,7 +84,7 @@ const PLUGIN_API_MEMBERS: Record<keyof PluginAPIInterface, true> = {
 export const PLUGIN_API_MEMBER_NAMES: readonly string[] = Object.keys(PLUGIN_API_MEMBERS);
 
 export const PLUGIN_API_TYPES_URL =
-  'https://raw.githubusercontent.com/super-productivity/super-productivity/master/packages/plugin-api/src/types.ts';
+  'https://raw.githubusercontent.com/2TKs2/work-manager/master/packages/plugin-api/src/types.ts';
 
 // Probed by the runtime itself (await, JSON.stringify), not by plugin authors.
 export const IGNORED_PROBES = new Set(['then', 'toJSON']);

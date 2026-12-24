@@ -1,4 +1,4 @@
-import type { Task } from '@super-productivity/plugin-api';
+import type { Task } from '@work-manager/plugin-api';
 
 /** The foreground window as reported by the OS probe. */
 export interface WindowSample {
@@ -96,7 +96,7 @@ const findByIssueKey = (sample: WindowSample, tasks: Task[]): Task | null => {
 
 /**
  * Starting a parent starts its first open subtask, so a parent resolves to that
- * subtask; without one it is not trackable (SP would reopen a done subtask).
+ * subtask; without one it is not trackable (WM would reopen a done subtask).
  */
 const toTrackable = (task: Task | null, tasks: Task[]): Task | null => {
   if (!task || !task.subTaskIds?.length) return task;

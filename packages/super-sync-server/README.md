@@ -1,8 +1,8 @@
 # SuperSync Server
 
-A custom, high-performance synchronization server for Super Productivity.
+A custom, high-performance synchronization server for Work Manager.
 
-> **Note:** This server implements a custom operation-based synchronization protocol (Event Sourcing), **not** WebDAV. It is designed specifically for the Super Productivity client's efficient sync requirements.
+> **Note:** This server implements a custom operation-based synchronization protocol (Event Sourcing), **not** WebDAV. It is designed specifically for the Work Manager client's efficient sync requirements.
 
 > **Related Documentation:**
 >
@@ -34,7 +34,7 @@ The server uses an **append-on-write retained operation log** backed by **Postgr
 
 SuperSync is in **beta**. Before choosing it, compare it with the other sync
 providers in the
-[sync provider comparison](https://super-productivity.com/docs/reference/sync-integration-comparison/);
+[sync provider comparison](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.08-Sync-Integration-Comparison.md);
 Nextcloud remains a valid choice for new installs; generic WebDAV also works
 but is experimental (the app lists it as "not recommended / no support").
 
@@ -69,8 +69,8 @@ desktop (Electron), Android and iOS apps. The `deploy.sh` stack needs:
 
 ```bash
 # 1. Clone the repo (deploy.sh runs from this checkout) and enter this directory
-git clone https://github.com/super-productivity/super-productivity.git
-cd super-productivity/packages/super-sync-server
+git clone https://github.com/2TKs2/work-manager.git
+cd work-manager/packages/super-sync-server
 
 # 2. Copy environment example
 cp env.example .env
@@ -78,30 +78,36 @@ cp env.example .env
 # 3. Configure .env — see "Required settings" below
 nano .env
 
-# 4. Deploy the stack and run database migrations
-./scripts/deploy.sh
+# 4. Build the server image from this checkout, deploy the stack and run
+#    database migrations
+./scripts/deploy.sh --build
 ```
 
-> **The default deploy tracks `master`.** `latest` and `master-<sha>` are built
-> from `master`. Releases from `v19.2.0` on also publish `vX.Y.Z`; older
-> releases have one only if it was backfilled, so check the tag exists before
-> pinning. `stable` follows the newest release (from the first release after
-> `v20.3.2` on) and is meant for installs that pull the image without this
-> checkout; `deploy.sh` needs the checkout to match, so pin `vX.Y.Z`. `deploy.sh` runs
+> **`--build` is needed here.** Work Manager publishes no server image. The default
+> image, `ghcr.io/super-productivity/supersync:latest`, is built by the original
+> Super Productivity project from its own `master`. `deploy.sh` runs
 > `git pull --ff-only` on your checkout first and requires the image's revision
-> label to match the latest commit that touched the server's image inputs there.
-> To run a release, deploy from its tag:
+> label to match the latest commit that touched the server's image inputs there. With
+> this checkout the pulled image never matches, so without `--build` `deploy.sh`
+> stops with "image revision does not match" before touching the running stack.
+>
+> To run the original project's image without building it, use the
+> [single-file stack](#single-file-compose-stack). That project also publishes
+> `vX.Y.Z` (from `v19.2.0` on; check that the tag exists) and `stable`, its newest
+> release (from the first release after `v20.3.2` on). To run one of its releases
+> with `deploy.sh`, deploy from that tag of its own repository:
 >
 > ```bash
-> git fetch --tags && git checkout vX.Y.Z
+> git clone https://github.com/super-productivity/super-productivity.git
+> cd super-productivity && git checkout vX.Y.Z && cd packages/super-sync-server
 > # in .env: SUPERSYNC_IMAGE=ghcr.io/super-productivity/supersync:vX.Y.Z
 > ./scripts/deploy.sh
 > ```
 >
-> Each release from the first one after `v20.3.2` on also publishes
-> `supersync:vX.Y.Z-bundle` (older tags have none): the same server with the
-> web app of that release at `https://<your-domain>/app/`, linked from the landing
-> page. That app syncs with the server it is served from, so no server URL or CORS
+> Each release of the original project from the first one after `v20.3.2` on also
+> publishes `supersync:vX.Y.Z-bundle` (older tags have none): the same server with
+> the Super Productivity web app of that release (not Work Manager) at
+> `https://<your-domain>/app/`, linked from the landing page. That app syncs with the server it is served from, so no server URL or CORS
 > setting is needed for it. Open it via the server's public URL: the address it
 > was opened from becomes the sync URL and is shared with your other devices. The
 > server must be at the root of its domain, not behind a path prefix. Pin it the
@@ -115,13 +121,6 @@ nano .env
 > leaves the checkout untouched. A `master-<sha>` pin works the same way with
 > `git checkout <sha>`. The deploy scripts and compose file come from the
 > checkout; migrations run from the image.
->
-> Right after a push to `master` the image lags behind it: `latest` is published
-> only after the server tests and the SuperSync E2E suite pass for that commit (about
-> an hour), and not while they fail. `deploy.sh` then stops with "image
-> revision does not match" before touching the running stack: wait for the
-> [image build](https://github.com/super-productivity/super-productivity/actions/workflows/supersync-docker.yml)
-> to finish and run it again.
 
 #### Required settings
 
@@ -217,7 +216,7 @@ name accounts, stay without SMTP.
 
 #### Deploying and upgrading
 
-`./scripts/deploy.sh` is both the install and the upgrade command. Run it again
+`./scripts/deploy.sh --build` is both the install and the upgrade command. Run it again
 to update, or to apply a changed `.env` (a plain `docker compose up -d` does not
 run migrations, see the upgrade note below). Your data volumes are kept. Besides
 the stack above, it also starts the optional monitoring containers from
@@ -238,12 +237,11 @@ advisory: they report on the optional alerting described in
 [scripts/MONITORING-README.md](./scripts/MONITORING-README.md) and do not mean
 the deploy failed.
 
-`./scripts/deploy.sh --build` builds the image locally instead of pulling it.
-That compiles the whole monorepo **on the deploy host**, beside the running
+`--build` builds the image locally instead of pulling it. That compiles the whole monorepo **on the deploy host**, beside the running
 stack: expect several minutes and a peak above 1.5 GB of RAM on top of the
 ~2.5 GB the containers already reserve, plus a BuildKit cache that grows by
-~1.4 GB per build and is never pruned for you. On a small VPS, prefer the pull,
-or build elsewhere and set `SUPERSYNC_IMAGE` (passing the same `VCS_REF`, see
+~1.4 GB per build and is never pruned for you. On a small VPS, build
+elsewhere, push the image and set `SUPERSYNC_IMAGE` (passing the same `VCS_REF`, see
 below). `--build` also refuses to run if the image inputs have uncommitted or
 untracked changes; the error names the offending files.
 
@@ -259,8 +257,9 @@ connection uses `postgres:5432`; existing installs that already set
 
 > **Upgrade note:** because `RUN_MIGRATIONS_ON_STARTUP` defaults to `false`,
 > `docker compose pull && docker compose up -d` can leave the app running
-> against unapplied migrations. Use `./scripts/deploy.sh` for production
-> updates, or `./scripts/deploy.sh --build` for local image builds. The server
+> against unapplied migrations. Use `./scripts/deploy.sh --build` for updates, or
+> `./scripts/deploy.sh` if `SUPERSYNC_IMAGE` names an image you built from this checkout.
+> The server
 > logs an error naming any missing migrations at startup, and logs the image
 > revision in its `Server started on …` line.
 
@@ -420,7 +419,7 @@ and Caddy from one file, without a checkout, `.env` or `deploy.sh`:
 
 ```bash
 mkdir supersync && cd supersync
-curl -fsSLO https://raw.githubusercontent.com/super-productivity/super-productivity/master/packages/super-sync-server/self-host/compose.yaml
+curl -fsSLO https://raw.githubusercontent.com/2TKs2/work-manager/master/packages/super-sync-server/self-host/compose.yaml
 SUPERSYNC_DOMAIN=sync.example.com docker compose up -d
 ```
 
@@ -773,8 +772,9 @@ All configuration is done via environment variables.
 ### Legal pages
 
 **The image ships no Terms of Service, and serves no privacy policy until you identify
-yourself as the data controller.** This is deliberate: our own documents name German law,
-a Leipzig venue and our contact address, and publishing them under your domain would be a
+yourself as the data controller.** This is deliberate: the documents in `legal/` belong
+to the original Super Productivity project's hosted server. They name German law, a Leipzig
+venue and that project's contact address, and publishing them under your domain would be a
 false legal statement made in your name.
 
 Set **all five** of these to publish `/privacy.html` and show the registration consent
@@ -928,7 +928,7 @@ These steps use the desktop or mobile app.
    **Sync provider**.
 2. Open **Advanced Config** and set **Server URL** to your `PUBLIC_URL`
    (e.g. `https://sync.example.com`). Do this first, or the next button opens
-   the official hosted server instead of yours.
+   the server of the original Super Productivity project instead of yours.
 3. Click **Open Server & Get Token**. In the browser, sign up with your email,
    then open the verification link from the email to activate the account. The
    page does not sign you in: choose **Return to Login** and sign in with your

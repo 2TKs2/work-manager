@@ -1,6 +1,6 @@
-# Super Productivity Plugin Development
+# Work Manager Plugin Development
 
-This directory contains tools and examples for developing plugins for Super Productivity.
+This directory contains tools and examples for developing plugins for Work Manager.
 
 ## Quick Commands
 
@@ -66,7 +66,7 @@ The shared build script and tsconfig live next to the plugins
 [tsconfig.base.json](tsconfig.base.json)) and are referenced by relative path, so
 develop plugins inside this folder. SolidJS/Vite plugins such as
 [boilerplate-solid-js](boilerplate-solid-js) use
-[`@super-productivity/vite-plugin`](../vite-plugin) instead.
+[`@work-manager/vite-plugin`](../vite-plugin) instead.
 
 ## Development Workflow
 
@@ -206,15 +206,15 @@ release asset; users install it via Settings → Plugins → Upload Plugin.
 
 Building in a separate repository needs its own build setup: the examples here
 use relative paths to the shared build script, tsconfig, `issue-provider-kit` and
-`../../plugin-api`, and the published `@super-productivity/plugin-api` npm
-package lags behind the source (it lacks the issue-provider types).
+`../../plugin-api`, and `@work-manager/plugin-api` is not published on npm
+([build it](../plugin-api/README.md#installation) from the source).
 
 ## Testing Your Plugin
 
 ### 1. Upload
 
 1. Build and zip your plugin (see above)
-2. Open Super Productivity
+2. Open Work Manager
 3. Go to Settings → Plugins
 4. Click "Upload Plugin"
 5. Select your `plugin.zip` file
@@ -247,7 +247,7 @@ match); then run `npm run startFrontend` or `npm start`.
 ### Example with Types
 
 ```typescript
-import type { TaskData, ProjectData } from '@super-productivity/plugin-api';
+import type { TaskData, ProjectData } from '@work-manager/plugin-api';
 
 // Type-safe task handling
 async function processTask(task: TaskData): Promise<void> {
@@ -290,7 +290,7 @@ PluginAPI.registerHook('taskUpdate', (data: unknown) => {
 ### TypeScript errors
 
 - Run `npm run typecheck` to see all errors
-- Ensure `@super-productivity/plugin-api` is installed
+- Ensure `@work-manager/plugin-api` is installed
 - Check tsconfig.json settings
 
 ### Build issues
@@ -330,5 +330,5 @@ PluginAPI.registerHook('taskUpdate', (data: unknown) => {
 
 ## Support
 
-- GitHub Issues: [Super Productivity Issues](https://github.com/super-productivity/super-productivity/issues)
+- GitHub Issues: [Work Manager Issues](https://github.com/2TKs2/work-manager/issues)
 - Plugin API Docs: See `packages/plugin-api/README.md`

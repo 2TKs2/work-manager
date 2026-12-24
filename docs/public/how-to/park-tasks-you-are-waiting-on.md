@@ -1,7 +1,7 @@
 ---
 title: Park tasks you are waiting on
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Park tasks you are waiting on
@@ -52,7 +52,7 @@ The `waiting` tag's view lists it, and the Planner shows it on the day you picke
 
 ## Related
 
-- [Manage scheduled tasks](https://super-productivity.com/docs/how-to/manage-scheduled-tasks/) — every way to plan a task for a day
-- [Short syntax](https://super-productivity.com/docs/reference/short-syntax/) — `#tag` and `@date` in the title
+- [Manage scheduled tasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.05-Manage-Scheduled-Tasks.md) — every way to plan a task for a day
+- [Short syntax](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.04-Short-Syntax.md) — `#tag` and `@date` in the title
 - [Separate work and private tasks](separate-work-and-private-tasks.md) — more uses for tags
-- [Your first week with Super Productivity](../explanation/your-first-week.md) — Today, Planner, and tags explained
+- [Your first week with Work Manager](../explanation/your-first-week.md) — Today, Planner, and tags explained

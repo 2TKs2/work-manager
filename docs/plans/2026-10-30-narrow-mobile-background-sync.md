@@ -93,7 +93,7 @@ covers what step 0 changed.
 | iOS notification actions      | `LocalNotifications.registerActionTypes` without `foreground` (`src/app/core/platform/capacitor-notification.service.ts:97`). Listeners at `:122` and `:335`; handled in `reminder.module.ts:265-359`. The plugin holds the event until a listener registers (`retainUntilConsumed`).                                                         | No native queue. The retained event is held only in the plugin's memory (§ 10, risk R2). `ios/App/App/AppDelegate.swift` has no notification code.                                                                                                                                                                                                                                  |
 
 Path prefix for Kotlin files:
-`android/app/src/main/java/com/superproductivity/superproductivity/`.
+`android/app/src/main/java/com/twotk/workmanager/`.
 
 ## 3. What runs where
 

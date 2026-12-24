@@ -4,7 +4,7 @@ Status: implemented (2026-10-29), without opening an issue first.
 
 ## Problem
 
-SP has a daily ritual ("Finish day": review tasks → evaluate day → plan
+WM has a daily ritual ("Finish day": review tasks → evaluate day → plan
 tomorrow) but no weekly layer. The [market scorecard](../market/scorecard.md)
 lists it as the open gap on a must-be-best dimension: "Daily planning: Sunsama
 and Akiflow add weekly rituals" and "'Finish day' review. No weekly review."
@@ -74,7 +74,7 @@ inside a ritual the user started, so it's not a nudge.
 no UI entry for it.
 
 ```ts
-// shortcut: Friday hardcoded, since SP has no workdays setting and firstDayOfWeek
+// shortcut: Friday hardcoded, since WM has no workdays setting and firstDayOfWeek
 // is not the workweek (US weeks start on Sunday) — derive it from a workdays
 // setting if Sun–Thu workweeks are reported
 ```

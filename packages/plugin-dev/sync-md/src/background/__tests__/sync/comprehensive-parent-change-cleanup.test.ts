@@ -1,6 +1,6 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
-import { Task, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskUpdate } from '@work-manager/plugin-api';
 
 describe('Comprehensive Parent Change Cleanup', () => {
   // Helper to create mock task
@@ -33,7 +33,7 @@ describe('Comprehensive Parent Change Cleanup', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // Current SP state with old parent relationships
+    // Current WM state with old parent relationships
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'root1',
@@ -117,7 +117,7 @@ describe('Comprehensive Parent Change Cleanup', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // Current SP state - different from target
+    // Current WM state - different from target
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'A',

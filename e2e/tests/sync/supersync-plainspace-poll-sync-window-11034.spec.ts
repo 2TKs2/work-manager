@@ -20,7 +20,7 @@ import {
 
 /**
  * #11034 — the issue-provider update poll has no skipDuringSyncWindow(), and
- * Plainspace also polls on focus. Two SP devices on SuperSync share one
+ * Plainspace also polls on focus. Two WM devices on SuperSync share one
  * Plainspace space (one stateful fake, real `SPTask` shapes) and one linked
  * task.
  *

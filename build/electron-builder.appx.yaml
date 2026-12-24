@@ -14,11 +14,12 @@ win:
       - x64
 
 appx:
-  applicationId: SuperProductivity
-  displayName: Super Productivity
-  publisherDisplayName: johannesjo
-  publisher: CN=AC30A249-AFE7-4B23-AE54-A95B4FDF8928
-  identityName: 53707johannesjo.SuperProductivity
+  # Placeholders: use the values Partner Center gives for your own app before a Store upload
+  applicationId: WorkManager
+  displayName: Work Manager
+  publisherDisplayName: 2TKs2
+  publisher: CN=2TKs2
+  identityName: 2TKs2.WorkManager
   showNameOnTiles: true
   languages:
     - en-US
@@ -35,8 +36,8 @@ appx:
 
 # `setAsDefaultProtocolClient` cannot register a scheme from inside an appx;
 # without this manifest entry the OneDrive OAuth callback
-# (superproductivity://oauth-callback/onedrive) never reaches the app.
+# (workmanager://oauth-callback/onedrive) never reaches the app.
 protocols:
-  - name: Super Productivity
+  - name: Work Manager
     schemes:
-      - superproductivity
+      - workmanager

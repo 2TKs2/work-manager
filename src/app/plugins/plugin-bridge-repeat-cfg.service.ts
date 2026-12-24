@@ -1,5 +1,5 @@
 import { inject, Injectable } from '@angular/core';
-import { PluginTaskRepeatCfgSchedule } from '@super-productivity/plugin-api';
+import { PluginTaskRepeatCfgSchedule } from '@work-manager/plugin-api';
 import {
   TaskRepeatCfgWriteResult,
   TaskRepeatCfgWriteService,

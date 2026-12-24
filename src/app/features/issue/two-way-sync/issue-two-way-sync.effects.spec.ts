@@ -840,12 +840,12 @@ describe('IssueTwoWaySyncEffects', () => {
       adapterRegistry.unregister('TEST_PROVIDER');
     }));
 
-    it('keeps issueLastUpdated stale when an unrelated mapped field changed remotely (completed in Plainspace while renaming in SP)', fakeAsync(() => {
-      // The user renamed the task in SP (pushable) but had already completed it in
+    it('keeps issueLastUpdated stale when an unrelated mapped field changed remotely (completed in Plainspace while renaming in WM)', fakeAsync(() => {
+      // The user renamed the task in WM (pushable) but had already completed it in
       // Plainspace. `fetchIssue` (called before our write) reflects that completion
       // (status COMPLETED) in a field we are NOT pushing this cycle. Advancing
       // issueLastUpdated past it would make the poll skip it forever — the
-      // completion would never reach SP. So the marker must stay stale.
+      // completion would never reach WM. So the marker must stay stale.
       const adapter = createMockAdapter({
         getFieldMappings: jasmine
           .createSpy('getFieldMappings')

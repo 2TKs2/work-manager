@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "忽略",
       "INSTALL": "安裝",
-      "MSG": "您想將 Super Productivity 安裝為 PWA 嗎？"
+      "MSG": "您想將 Work Manager 安裝為 PWA 嗎？"
     },
     "B_OFFLINE": "您已斷開與網際網路的連接。同步和資料請求將失效。",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "暫不",
-      "MSG": "您已經使用 Super Productivity 一段時間了。設定同步以備份您的資料，並在所有裝置上保持安全。",
+      "MSG": "您已經使用 Work Manager 一段時間了。設定同步以備份您的資料，並在所有裝置上保持安全。",
       "SETUP": "設定同步"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "正在下載版本 {{version}}…",
       "FAILED": "更新沒有成功。您可以改從下載頁面安裝。",
       "LATER": "稍後",
-      "MSG": "Super Productivity 有新版本可用（{{version}}）。",
-      "READY": "版本 {{version}} 已準備就緒。Super Productivity 會關閉、安裝新版本，並在一兩分鐘內重新開啟。",
+      "MSG": "Work Manager 有新版本可用（{{version}}）。",
+      "READY": "版本 {{version}} 已準備就緒。Work Manager 會關閉、安裝新版本，並在一兩分鐘內重新開啟。",
       "RESTART": "立即重新啟動",
       "UPDATE": "更新"
     },
@@ -63,7 +63,7 @@
   },
   "CONFIRM": {
     "DELETE_SECTION": "確定要刪除此區段嗎？其中的任務會移到任務清單。",
-    "RELOAD_AFTER_IDB_ERROR": "資料庫錯誤 - 應用程式即將重新啟動\n\nSuper Productivity 無法儲存資料！這通常是由以下原因造成的：\n• 硬碟空間不足（最常見）\n• 應用程式在背景更新\n• Linux Snap 使用者：請執行 'snap set core experimental.refresh-app-awareness=true'\n\n您最近的變更可能尚未儲存。如果硬碟空間不足，請釋放空間。關閉此對話方塊後應用程式將重新啟動。",
+    "RELOAD_AFTER_IDB_ERROR": "資料庫錯誤 - 應用程式即將重新啟動\n\nWork Manager 無法儲存資料！這通常是由以下原因造成的：\n• 硬碟空間不足（最常見）\n• 應用程式在背景更新\n• Linux Snap 使用者：請執行 'snap set core experimental.refresh-app-awareness=true'\n\n您最近的變更可能尚未儲存。如果硬碟空間不足，請釋放空間。關閉此對話方塊後應用程式將重新啟動。",
     "RESTORE_FILE_BACKUP": "似乎沒有資料，但是\"{{dir}}\"處有可用的備份。您是否要從 {{from}} 恢復最新備份？",
     "RESTORE_FILE_BACKUP_ANDROID": "似乎沒有資料，但是有可用備份。是否要從備份載入？",
     "RESTORE_FILE_BACKUP_MOBILE": "此裝置上找不到資料，但有可還原的備份（任務：{{tasks}}，專案：{{projects}}）。要還原嗎？",
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "透過 GitHub Sponsors 贊助",
-    "INTRO_1": "Super Productivity 完全由社群資助。沒有追蹤、沒有廣告、不收集資料 —— 您的任務保留在您的裝置上。",
-    "INTRO_2": "如果您認同這種做法並希望讓專案保持健康發展，非常感謝您的自願贊助。"
+    "INTRO_1": "Work Manager 以開放原始碼應用程式 Super Productivity 為基礎。沒有追蹤、沒有廣告、不收集資料 —— 您的任務保留在您的裝置上。",
+    "INTRO_2": "如果您認同這款應用程式，可以透過自願贊助支持 Super Productivity 的原作者。"
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "儲存",
       "DESTINATION": "收件匣",
-      "NEXT_OPEN": "將在下次開啟 Super Productivity 時新增",
+      "NEXT_OPEN": "將在下次開啟 Work Manager 時新增",
       "SAVE_ERROR": "無法儲存，請再試一次。",
       "IMPORT_ERROR": "無法匯入分享的內容。內容已保留在此裝置上；重新開啟應用程式即可重試。",
       "INVALID": "請分享連結或文字（最多 100,000 個字元）。"
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "程式碼、設計、翻譯等",
       "FEEDBACK_PRIVATE": "寄信給維護者",
       "FEEDBACK_PRIVATE_DESC": "寄送私人訊息",
-      "FEEDBACK_PUBLIC": "在 GitHub Discussions 發文",
+      "FEEDBACK_PUBLIC": "在 GitHub Issues 發文",
       "FEEDBACK_PUBLIC_DESC": "他人可看到並回覆",
       "FEEDBACK_TITLE": "您想如何協助？",
-      "TITLE": "喜歡 Super Productivity 嗎？",
+      "TITLE": "喜歡 Work Manager 嗎？",
       "TXT": "這是一個由愛好者打造的免費開源專案——沒有追蹤、沒有廣告。一個評分或簡短訊息能幫助更多人發現它。"
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "存取權杖"
       },
       "FORM_SECTION": {
-        "HELP": "<p>在此您可以設定 Super Productivity 在每日規劃檢視的任務建立面板中列出特定程式碼庫的開放 Gitea 議題。它們將作為建議列出，並提供議題的連結以及更多相關資訊。</p> <p>此外，您可以自動新增和匯入所有開放議題。</p><p>為了繞過使用限制並存取，您可以提供存取權杖。"
+        "HELP": "<p>在此您可以設定 Work Manager 在每日規劃檢視的任務建立面板中列出特定程式碼庫的開放 Gitea 議題。它們將作為建議列出，並提供議題的連結以及更多相關資訊。</p> <p>此外，您可以自動新增和匯入所有開放議題。</p><p>為了繞過使用限制並存取，您可以提供存取權杖。"
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "指派人",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "此整合可能無法在您的瀏覽器中運作。請下載 Super Productivity 的桌面版或 Android 版！",
+      "CROSS_ORIGIN_BROWSER_WARNING": "此整合可能無法在您的瀏覽器中運作。請下載 Work Manager 的桌面版或 Android 版！",
       "DEFAULT": {
         "ISSUE_STR": "議題",
         "ISSUES_STR": "議題"
       },
       "DEFAULT_NOTE_LABEL": "匯入任務的預設筆記",
       "DEFAULT_PROJECT_DESCRIPTION": "從議題建立的任務所指派的專案。",
-      "DEFAULT_PROJECT_LABEL": "預設 Super Productivity 專案",
+      "DEFAULT_PROJECT_LABEL": "預設 Work Manager 專案",
       "DEFAULT_TAGS_LABEL": "匯入任務的預設標籤",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "自動匯入到預設專案（需要預設專案）",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira：為防止被 API 封鎖，Super Productivity 已阻止存取。您可能需要檢查您的 Jira 設定！",
+        "BLOCK_ACCESS_MSG": "Jira：為防止被 API 封鎖，Work Manager 已阻止存取。您可能需要檢查您的 Jira 設定！",
         "BLOCK_ACCESS_UNBLOCK": "解除封鎖"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira：提交工作記錄"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "用於自動匯入議題到 Super Productivity 的 JQL",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "用於自動匯入議題到 Work Manager 的 JQL",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "子任務完成時開啟對話方塊以提交工作記錄到 Jira",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "檢查目前工作的議題是否指派給目前使用者",
         "IS_SYNC_DEADLINE_TO_JIRA": "依任務的截止日期設定 Jira 到期日",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "正在載入圖表...",
         "CHART_SAVED_TO_DEVICE": "圖表圖片已儲存到裝置",
         "CHART_SAVED_TO_PATH": "圖表圖片已儲存到 {{path}}",
-        "CHART_SHARE_TAGLINE": "來自 Super Productivity 應用程式",
+        "CHART_SHARE_TAGLINE": "來自 Work Manager 應用程式",
         "ENABLE_DAILY_SUMMARY": "開啟每日總結",
         "EVALUATION_OVER_TIME": "影響力與精力隨時間變化",
         "FOCUS_SESSION_TRENDS": "專注時段隨時間變化",
         "HEATMAP_SHARE_FAILED": "無法分享熱圖",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – 使用 Super Productivity 應用程式",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – 使用 Work Manager 應用程式",
         "HEATMAP_SHARED_TO_DEVICE": "熱圖已儲存到裝置儲存空間",
         "HEATMAP_SHARED_TO_PATH": "熱圖已儲存至 {{path}}",
         "NO_ADDITIONAL_DATA_YET": "尚未收集其他資料。請在每日總結的「評估」面板中使用表單來收集。",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "解鎖",
-        "P1": "此裝置無法解密您同步的任務。密碼可能輸入錯誤，或已在其他裝置上變更，因此請先重新輸入您在其他裝置上使用的密碼。如果正確的密碼仍然無效，同步資料可能已損毀：請在重新開始前寫信至 contact@super-productivity.com。",
+        "P1": "此裝置無法解密您同步的任務。密碼可能輸入錯誤，或已在其他裝置上變更，因此請先重新輸入您在其他裝置上使用的密碼。如果正確的密碼仍然無效，同步資料可能已損毀：請在重新開始前到 https://github.com/2TKs2/work-manager/issues 回報。",
         "P2_FORGOT_PW": "<strong>忘記了？</strong>在仍能同步的裝置上開啟同步設定並選擇「變更密碼」，然後在此輸入新密碼。",
         "P3_START_OVER": "如果無法找回密碼，請保持同步伺服器原狀——上面的資料會完好保留。若要清除並從此裝置重新開始，請關閉此視窗，然後在「設定 → 同步與備份 → 同步」中使用<strong>強制覆寫</strong>。",
         "PASSWORD": "密碼",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "請在瀏覽器中完成登入"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "若要新增其他裝置，請在該裝置上開啟 Super Productivity，選擇「同步」，再選擇「登入」，然後輸入您的加密密碼。",
+        "ADD_DEVICE": "若要新增其他裝置，請在該裝置上開啟 Work Manager，選擇「同步」，再選擇「登入」，然後輸入您的加密密碼。",
         "BACK": "返回我的任務",
         "TASK_COUNT": "此裝置上的任務：{{count}}",
         "TEXT": "此裝置已同步。新的變更會自動同步。",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "已連接的助理",
           "CAPTURE_A_COPY_CODE": "複製連線代碼",
           "CAPTURE_INFO": "讓 AI 助理將任務新增到您的收件匣。它們無法讀取您的任務或同步資料。",
-          "CAPTURE_SHARE_INFO": "在 Android 上，分享到 Super Productivity 的內容也會以這種方式傳送，並在手機上加密，因此即使不在手機上開啟應用程式，您的其他裝置也能收到。",
+          "CAPTURE_SHARE_INFO": "在 Android 上，分享到 Work Manager 的內容也會以這種方式傳送，並在手機上加密，因此即使不在手機上開啟應用程式，您的其他裝置也能收到。",
           "CAPTURE_L_CLIENT_NAME": "助理名稱",
           "CAPTURE_L_MCP_URL": "供助理使用的伺服器 URL（MCP）",
           "CAPTURE_L_SETUP": "Claude Code：在終端機中執行此指令",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "密碼至少需要 8 個字元",
           "PASSWORDS_DONT_MATCH": "密碼不符",
           "REMOVE_ENCRYPTION_WARNING": "移除加密將刪除所有伺服器資料並以未加密方式重新上傳您的資料。所有裝置都需要重新設定。",
-          "SERVER_URL_DESCRIPTION": "維持不變以使用官方伺服器，或輸入自訂伺服器 URL",
+          "SERVER_URL_DESCRIPTION": "維持不變以使用原專案 Super Productivity 的伺服器，或輸入自訂伺服器 URL",
           "SETUP_DISABLE_SUPERSYNC_BTN": "停用 SuperSync",
           "SETUP_ENCRYPTION_BTN": "設定密碼",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "在所有裝置上使用相同的密碼。忘記的密碼可以透過覆寫遠端資料來重設。",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Microsoft Entra 應用程式註冊中的應用程式（用戶端）ID",
-          "INFO_TEXT": "Microsoft 365 驗證使用 OAuth。請先填入用戶端與租用戶資訊，再進行驗證。<strong>使用自己的 Entra 應用程式註冊？</strong>在桌面版中，請在 \"Mobile and desktop applications\" 下註冊重新導向 URI <code>superproductivity://oauth-callback/onedrive</code>，啟用 \"Allow public client flows\"，並授予 <code>Files.ReadWrite.AppFolder</code> 委派權限。請參閱 <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 設定指南</a>。",
+          "INFO_TEXT": "Microsoft 365 驗證使用 OAuth。請先填入用戶端與租用戶資訊，再進行驗證。<strong>使用自己的 Entra 應用程式註冊？</strong>在桌面版中，請在 \"Mobile and desktop applications\" 下註冊重新導向 URI <code>workmanager://oauth-callback/onedrive</code>，啟用 \"Allow public client flows\"，並授予 <code>Files.ReadWrite.AppFolder</code> 委派權限。請參閱 <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 設定指南</a>。",
           "L_CLIENT_ID": "應用程式（用戶端）ID",
           "L_SYNC_FOLDER_PATH": "同步資料夾路徑",
           "L_TENANT_ID": "租用戶 ID",
           "L_USE_CUSTOM_APP": "使用我自己的 Microsoft Entra 應用程式註冊",
           "OFFICIAL_MODE_INFO": "目前使用此應用程式內建的 Microsoft 365 登入。只有需要自己的 Entra 應用程式註冊時，才切換到自訂模式。",
           "PLATFORM_INFO": "OneDrive 同步僅適用於桌面版與行動版應用程式，不適用於瀏覽器版。",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "儲存在您的 OneDrive 應用程式資料夾下（例如 super-productivity）",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "儲存在您的 OneDrive 應用程式資料夾下（例如 work-manager）",
           "TENANT_ID_DESCRIPTION": "多租用戶登入請使用 'common'",
           "USE_CUSTOM_APP_DESCRIPTION": "若要提供自己的應用程式（用戶端）ID，請啟用此選項"
         },
         "TITLE": "同步",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>若要在網頁瀏覽器中使用：</strong>您必須允許 Super Productivity 向您的伺服器發出 CORS 請求。以 Nextcloud 為例，可以透過 <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> 應用程式允許「https://app.super-productivity.com」。詳情請參閱<a href='https://github.com/nextcloud/server/issues/3131'>這個 GitHub 討論串</a>。",
-          "D_SYNC_FOLDER_PATH": "相對於 WebDAV 伺服器根目錄的路徑，用於儲存同步檔案（例如 '/super-productivity' 或 '/'）。這不是伺服器的內部目錄路徑。",
-          "INFO": "<strong>警告：</strong>通用 WebDAV 同步是<strong>實驗性功能，按現狀提供，不含支援</strong>。不同伺服器的 WebDAV 實作差異極大，絕大多數同步問題都源自服務商的設定或特性（CORS、驗證、非標準行為、檔案鎖定等），<strong>而不是 Super Productivity</strong>。我們無法為個別 WebDAV 伺服器除錯，請與您的服務商一起排查，不要當作錯誤回報給我們。如果您使用 Nextcloud，請改用專用的 Nextcloud 選項。如需可靠且完整支援的同步，請考慮 Dropbox 或 SuperSync。",
+          "CORS_INFO": "<strong>若要在網頁瀏覽器中使用：</strong>您必須允許 Work Manager 向您的伺服器發出 CORS 請求。以 Nextcloud 為例，可以透過 <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> 應用程式允許您開啟 Work Manager 的網址（例如「https://work-manager.example.com」）。詳情請參閱<a href='https://github.com/nextcloud/server/issues/3131'>這個 GitHub 討論串</a>。",
+          "D_SYNC_FOLDER_PATH": "相對於 WebDAV 伺服器根目錄的路徑，用於儲存同步檔案（例如 '/work-manager' 或 '/'）。這不是伺服器的內部目錄路徑。",
+          "INFO": "<strong>警告：</strong>通用 WebDAV 同步是<strong>實驗性功能，按現狀提供，不含支援</strong>。不同伺服器的 WebDAV 實作差異極大，絕大多數同步問題都源自服務商的設定或特性（CORS、驗證、非標準行為、檔案鎖定等），<strong>而不是 Work Manager</strong>。我們無法為個別 WebDAV 伺服器除錯，請與您的服務商一起排查，不要當作錯誤回報給我們。如果您使用 Nextcloud，請改用專用的 Nextcloud 選項。如需可靠的同步，請考慮 Dropbox 或 SuperSync。",
           "L_BASE_URL": "基本網址",
           "L_PASSWORD": "密碼",
           "L_SYNC_FOLDER_PATH": "同步資料夾路徑",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "收到加密資料但未設定加密密碼。請在同步設定中設定您的加密密碼。",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "SuperSync 需要加密。請設定加密密碼以繼續同步。",
         "ERROR_CORS": "WebDAV 同步錯誤：網路請求失敗。\n\n這可能是 CORS 問題。請確保：\n• 您的 WebDAV 伺服器允許跨來源請求\n• 伺服器網址正確且可以存取\n• 您有可用的網際網路連線",
-        "ERROR_PAYLOAD_TOO_LARGE": "同步錯誤：您的資料太大，無法上傳。\n\n同步伺服器因上傳內容過大或過於複雜而拒絕接收。資料尚未同步，但仍保存在此裝置上。\n\n請寫信至 contact@super-productivity.com，以便我們提供協助。",
+        "ERROR_PAYLOAD_TOO_LARGE": "同步錯誤：您的資料太大，無法上傳。\n\n同步伺服器因上傳內容過大或過於複雜而拒絕接收。資料尚未同步，但仍保存在此裝置上。\n\n請到 https://github.com/2TKs2/work-manager/issues 回報，以便我們提供協助。",
         "ERROR_PERMISSION": "檔案存取被拒。請檢查您的檔案系統權限。",
         "ERROR_PERMISSION_FLATPAK": "檔案存取被拒。請透過 Flatseal 授予檔案系統權限，或使用 ~/.var/app/ 內的路徑",
-        "ERROR_PERMISSION_SNAP": "檔案存取被拒。請執行 'snap connect superproductivity:home' 或使用 ~/snap/superproductivity/common/ 內的路徑",
+        "ERROR_PERMISSION_SNAP": "檔案存取被拒。請執行 'snap connect workmanager:home' 或使用 ~/snap/workmanager/common/ 內的路徑",
         "ERROR_REMOTE_FILE_CORRUPTED": "遠端同步資料無法讀取（可能被截斷或損毀）。你的本機資料是安全的。你可以用本機資料覆寫遠端資料。",
         "ERROR_REMOTE_FILE_EMPTY": "遠端同步檔案是空的。這可能發生在同步中斷之後。要用本機資料覆寫遠端資料嗎？",
         "ERROR_REMOTE_FILE_LOCKED": "遠端同步檔案被伺服器鎖定。下次嘗試同步時可能會解決。",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "同步伺服器回傳的是網頁而不是你的同步資料（例如登入頁、代理伺服器頁或錯誤頁）。你的遠端資料很可能完好——請檢查伺服器網址、憑證與網路，然後再試一次。若問題持續，可透過 同步設定 → 強制覆寫 覆寫遠端資料。",
-        "ERROR_SYNC_VERSION_MISMATCH": "遠端同步資料使用不相容的格式版本。請確保所有裝置都執行相同版本的 Super Productivity。",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "同步失敗：伺服器的憑證在此裝置上不受信任、已過期，或與伺服器位址不符。\n\n若使用自簽憑證或私人 CA，請在 Android 設定中搜尋「CA 憑證」並在該處安裝（不要安裝為「VPN 和應用程式使用者憑證」）。憑證必須將伺服器位址列為主體別名（Subject Alternative Name）。<a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">逐步指南</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "遠端同步資料使用不相容的格式版本。請確保所有裝置都執行相同版本的 Work Manager。",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "同步失敗：伺服器的憑證在此裝置上不受信任、已過期，或與伺服器位址不符。\n\n若使用自簽憑證或私人 CA，請在 Android 設定中搜尋「CA 憑證」並在該處安裝（不要安裝為「VPN 和應用程式使用者憑證」）。憑證必須將伺服器位址列為主體別名（Subject Alternative Name）。<a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">逐步指南</a>",
         "WARN_CLIENT_ID_REGENERATED": "同步裝置 ID 無效，已重新產生。下次同步時可能會發生同步衝突。",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "同步時發生錯誤。無法讀取遠端資料。也許您啟用了加密，但您的本地密碼與用於加密遠端資料的密碼不符？",
         "FINISH_DAY_SYNC_ERROR": "結束一天時發生同步錯誤。請重試。",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "下載的變更無法完成套用。同步已暫停以保護您的資料。請重新啟動應用程式後再試；若持續發生，請還原備份。",
         "INITIAL_SYNC_ERROR": "初始同步失敗",
         "INTEGRITY_CHECK_FAILED": "偵測到資料完整性問題。已嘗試自動修復。如果您遇到問題，請重新載入應用程式。",
-        "INTEGRITY_TAMPER_DETECTED": "同步已停止：伺服器傳回的資料未通過安全完整性檢查。您的本機資料是安全的。請在您已確認擁有完整最新資料的已更新裝置上匯出備份，然後在進階同步設定中使用「強制覆寫」。完成之前請讓其他裝置保持離線。若無法確認，請停止並聯絡支援。",
+        "INTEGRITY_TAMPER_DETECTED": "同步已停止：伺服器傳回的資料未通過安全完整性檢查。您的本機資料是安全的。請在您已確認擁有完整最新資料的已更新裝置上匯出備份，然後在進階同步設定中使用「強制覆寫」。完成之前請讓其他裝置保持離線。若無法確認，請停止並到 https://github.com/2TKs2/work-manager/issues 回報。",
         "INVALID_AUTH_CODE": "授權碼被拒絕。請重新嘗試驗證並確保準確複製驗證碼。",
         "INVALID_OPERATION_PAYLOAD": "偵測到無效操作。變更可能未被儲存——請重新載入。",
         "LEGACY_FORMAT_DETECTED": "同步格式不相符：遠端儲存上次是由較舊的應用程式版本（v16.x 或更早）寫入，該版本使用不同的同步格式。請將所有裝置更新到相同的應用程式版本。「強制覆寫」會在舊版檔案旁寫入新格式以解除此裝置的阻塞；只有在沒有舊裝置會再同步到此遠端位置時才使用，否則它們會與此裝置悄悄分歧。",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "暫時性的網路問題導致同步要求失敗。您的變更仍保留在本地，系統會重試同步。",
         "NEWER_VERSION_AVAILABLE": "部分變更來自較新的應用程式版本。建議更新以獲得完整相容性。",
         "OAUTH_STATE_INVALID": "OAuth state 不相符——回呼 URL 與此裝置發出的要求不一致。請重新驗證。",
-        "ONEDRIVE_AUTH_FAILED": "OneDrive 登入在權杖步驟失敗（{{error}}）。這通常表示您的 Microsoft Entra 應用程式註冊未設定為公用用戶端。請參閱 <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 設定指南</a>。",
+        "ONEDRIVE_AUTH_FAILED": "OneDrive 登入在權杖步驟失敗（{{error}}）。這通常表示您的 Microsoft Entra 應用程式註冊未設定為公用用戶端。請參閱 <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 設定指南</a>。",
         "OPERATION_PERMANENTLY_FAILED": "某些同步操作失敗且無法套用。資料可能不完整。",
         "OVERWRITE_SERVER_FAILED": "覆寫伺服器資料失敗：{{message}}",
         "PARTIAL_APPLY_FAILURE": "部分已下載的變更無法套用。為保護您的資料，同步已暫停。請重新啟動應用程式再試一次。",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "同步已停止，因為有些變更無法安全合併。選擇「解決…」或手動同步，決定要保留哪個版本。這會取代其中一方的全部資料。請回報此代碼：{{details}}",
         "UPLOAD_ERROR": "未知上傳錯誤（設定正確嗎？）：{{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "您的變更已連續多次同步都無法上傳。它們仍保留在此裝置上，同步會持續重試。若問題持續，請檢查您的同步伺服器或 Proxy 設定。",
-        "UPLOAD_OPS_REJECTED": "同步伺服器拒絕了 {{count}} 項變更，因此它們不會同步到您的其他裝置。如果持續發生，請寫信至 contact@super-productivity.com。",
+        "UPLOAD_OPS_REJECTED": "同步伺服器拒絕了 {{count}} 項變更，因此它們不會同步到您的其他裝置。如果持續發生，請到 https://github.com/2TKs2/work-manager/issues 回報。",
         "VECTOR_CLOCK_LIMIT_REACHED": "同步已追蹤 {{originalSize}} 個裝置/瀏覽器，超過 {{maxSize}} 的限制。非活躍裝置的紀錄已被清除。如果您遇到問題，請考慮重設同步。",
         "VERSION_TOO_OLD": "您的應用程式版本對於同步資料而言太舊。請更新！",
         "VERSION_UNSUPPORTED": "無法同步：部分同步資料來自不再支援的應用程式版本。同步在此之前停下；更新其他裝置上的應用程式可能會有幫助。",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "輸入任務標題，然後按 <kbd>Enter</kbd> 鍵。<strong>重複幾次，直到至少有 4 項標題不同的任務</strong>。",
       "KB_FOCUSED_TITLE": "取得焦點的任務",
       "KB_FOCUSED_TXT": "看到第一項任務周圍的<span class=\"shepherd-colored-border\">彩色邊框</span>了嗎？這表示該任務已取得焦點。若要取消焦點，請點選其他位置。",
-      "KB_INTRO": "<p>使用 Super Productivity 最有效率的方式是鍵盤快速鍵。別擔心，重要的只有幾個 :)</p><p>大多數快速鍵可以在{{path}}中設定，不過我們先從更實用的內容開始。</p>",
+      "KB_INTRO": "<p>使用 Work Manager 最有效率的方式是鍵盤快速鍵。別擔心，重要的只有幾個 :)</p><p>大多數快速鍵可以在{{path}}中設定，不過我們先從更實用的內容開始。</p>",
       "KB_LOST_TITLE": "讓任務取得焦點",
       "KB_LOST_TXT": "如果失去焦點，隨時可以按 {{key}} 鍵前往主清單，並讓第一項任務取得焦點。",
       "KB_MORE_TITLE": "更多任務快速鍵",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "從 Microsoft To Do 匯入",
     "IMPORT_FROM_TODOIST": "從 Todoist 匯入",
     "IMPORT_FROM_URL": "從網址匯入",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "請輸入要匯入的 Super Productivity 備份 JSON 檔案的完整網址。",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "請輸入要匯入的 Work Manager 備份 JSON 檔案的完整網址。",
     "IMPORT_FROM_URL_DIALOG_TITLE": "從網址匯入",
     "OPEN_IMPORT_FROM_URL_DIALOG": "從網址匯入",
     "PRIVACY_EXPORT": "匯出資料（匿名）",
-    "PRIVACY_EXPORT_DESCRIPTION": "匯出匿名資料（傳送至 contact@super-productivity.com 以進行除錯）",
+    "PRIVACY_EXPORT_DESCRIPTION": "匯出匿名資料（用於除錯）",
     "S_BACKUP_DOWNLOADED": "備份已匯出",
     "S_BACKUP_SAVED_TO": "備份已儲存到 {{path}}",
     "S_ERR_IMPORT_FAILED": "匯入資料失敗",
@@ -2754,7 +2754,7 @@
       "BOARDS": "檢視",
       "BOARDS_HINT": "側邊選單中的已儲存檢視。每個檢視會依標籤、專案、到期日或完成狀態，以一欄或多欄顯示所有專案中的任務，就像看板或艾森豪矩陣一樣。",
       "DONATE_PAGE": "贊助頁面",
-      "DONATE_PAGE_HINT": "在選單中顯示一個項目，提供支持應用程式開發的方式。",
+      "DONATE_PAGE_HINT": "在選單中顯示一個項目，用於支持 Super Productivity 的原作者。",
       "EXTEND_WITH_PLUGINS": "在外掛中探索更多功能",
       "FINISH_DAY": "結束一天",
       "FINISH_DAY_HINT": "今天任務下方的按鈕，可開啟當日總結，並將已完成的任務移至封存。",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "自動將當天事件匯入為任務",
-      "BROWSER_WARNING": "由於跨來源和 WebView 限制，<b>此功能很可能無法在 Super Productivity 的瀏覽器版本或 Android 應用程式中使用。<br /> 請<a href=\"https://super-productivity.com/download/\">下載桌面版本</a>以使用此功能！</b>",
+      "BROWSER_WARNING": "由於跨來源和 WebView 限制，<b>此功能很可能無法在 Work Manager 的瀏覽器版本或 Android 應用程式中使用。<br /> 請<a href=\"https://github.com/2TKs2/work-manager/releases\">下載桌面版本</a>以使用此功能！</b>",
       "CAL_COLOR": "行事曆顏色",
       "CAL_PATH": "iCal 來源的網址",
       "CAL_NAME": "顯示名稱（選填）",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "包含符合正規表示式的事件（選填）",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "只顯示標題符合此正規表示式的事件。留空則包含所有事件。範例：meeting|standup",
       "INVALID_REGEX": "正規表示式無效",
-      "HELP": "您可以整合行事曆以在 Super Productivity 中收到提醒並將其新增為任務。此整合使用 iCal 格式運作。為此，您的行事曆必須可透過網際網路或檔案系統存取。",
+      "HELP": "您可以整合行事曆以在 Work Manager 中收到提醒並將其新增為任務。此整合使用 iCal 格式運作。為此，您的行事曆必須可透過網際網路或檔案系統存取。",
       "REFERENCE_CALENDAR": "參考行事曆（僅顯示，不建立任務）",
       "SHOW_BANNER_THRESHOLD": "在事件前 X 顯示通知（留空則停用）"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "展開子任務",
       "GLOBAL_ADD_NOTE": "新增筆記",
       "GLOBAL_ADD_TASK": "新增任務",
-      "GLOBAL_SHOW_HIDE": "顯示/隱藏 Super Productivity",
+      "GLOBAL_SHOW_HIDE": "顯示/隱藏 Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "切換最後使用任務的時間追蹤",
       "GLOBAL_TOGGLE_TASK_WIDGET": "顯示/隱藏任務小工具",
       "GO_TO_DAILY_AGENDA": "前往議程",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "允許本機指令碼透過 http://127.0.0.1:3876 控制執行中的應用程式。請求需要下方顯示的存取權杖；請勿公開，若可能已外洩請重新產生。在這部電腦上以您的使用者身分執行的任何程式都能讀取權杖並修改您的任務。此設定只適用於這部電腦，不會同步。",
       "LOCAL_REST_API_TOKEN": "存取權杖",
       "LOCAL_REST_API_TOKEN_REGENERATE": "重新產生存取權杖",
-      "LOCAL_REST_API_TOKEN_ERROR": "無法儲存存取權杖，因此 API 未執行。請確認 Super Productivity 能寫入其資料資料夾，然後使用「重新產生」再試一次。",
+      "LOCAL_REST_API_TOKEN_ERROR": "無法儲存存取權杖，因此 API 未執行。請確認 Work Manager 能寫入其資料資料夾，然後使用「重新產生」再試一次。",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "無法儲存新的存取權杖。先前的權杖仍然有效。",
       "LOCAL_REST_API_TOGGLE_ERROR": "無法儲存本機 REST API 設定。",
       "LOCAL_REST_API_STATUS_LISTENING": "正在 {{url}} 執行",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "建立任務時選擇的預設提醒選項",
       "DISABLE_REMINDERS": "停用所有提醒",
       "DUE_DATE_NOTIFICATION_HOUR": "顯示計劃任務通知的小時（0-23）",
-      "HELP": "<p><strong>重要：</strong>提醒使用<strong>本地通知</strong>，而非推播通知。這意味著應用程式需要在您的裝置上至少開啟過一次才能排定提醒。在另一台裝置上設定的提醒只有在應用程式在目標裝置上同步後才會顯示。</p><p>在 <strong>iOS</strong> 上，請確保在裝置設定的「設定」>「通知」中為 Super Productivity 啟用通知。</p>",
+      "HELP": "<p><strong>重要：</strong>提醒使用<strong>本地通知</strong>，而非推播通知。這意味著應用程式需要在您的裝置上至少開啟過一次才能排定提醒。在另一台裝置上設定的提醒只有在應用程式在目標裝置上同步後才會顯示。</p><p>在 <strong>iOS</strong> 上，請確保在裝置設定的「設定」>「通知」中為 Work Manager 啟用通知。</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "在提醒到期前顯示倒數計時橫幅",
       "IS_FOCUS_WINDOW": "提醒觸發時聚焦應用程式視窗",
       "NOTIFY_ON_DUE_DATE": "為計劃在今天的任務顯示通知",
@@ -3286,7 +3286,7 @@
     "DELETE_PROJECT": "刪除專案",
     "DELETE_TAG": "刪除標籤",
     "DISABLE_FEATURE": "停用功能",
-    "DONATE": "支援我們",
+    "DONATE": "贊助",
     "DUPLICATE_PROJECT": "複製",
     "EML_EMPTY": "拖放的電子郵件沒有寄件者或主旨",
     "EML_PARSE_ERROR": "抱歉，無法讀取該電子郵件檔案。檔案可能已損毀或格式不受支援。",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "新增未指派的任務",
     "CLAIM": "認領",
     "CLAIM_ALREADY_TAKEN": "其他人已經認領此任務。",
-    "CLAIM_IMPORT_FAILED": "已在 Plainspace 中認領任務。Super Productivity 無法將其新增到您的清單。",
+    "CLAIM_IMPORT_FAILED": "已在 Plainspace 中認領任務。Work Manager 無法將其新增到您的清單。",
     "CLAIM_POOL_TITLE": "可認領的任務",
     "CLAIM_REQUEST_FAILED": "無法認領此任務。請檢查網路連線後再試一次。",
     "CLAIM_SUCCESS": "任務已認領並加入您的清單。",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "該帳戶不是此專案所屬空間的成員。請使用您分享此專案時所用的帳戶連線。",
       "RATE_LIMITED": "嘗試次數過多。請等待 {{minutes}} 分鐘後再試一次。",
       "REPLACE": "更換金鑰",
-      "REPLACE_WARNING": "更換後舊金鑰將失效。您其他裝置上的 Super Productivity 會在同步時取得新金鑰（若未同步，會要求您重新連線）；任何使用舊金鑰的其他應用程式都需要改用新金鑰。",
+      "REPLACE_WARNING": "更換後舊金鑰將失效。您其他裝置上的 Work Manager 會在同步時取得新金鑰（若未同步，會要求您重新連線）；任何使用舊金鑰的其他應用程式都需要改用新金鑰。",
       "RESEND": "重新傳送驗證碼",
       "RESEND_IN": "{{seconds}} 秒後可重新傳送",
       "RETRY": "重試",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "專案已在 Plainspace 上分享。指派給您的任務會自動匯入。",
     "SPACE_PICKER": {
       "CREATE_NEW": "建立新空間",
-      "DATA_NOTICE": "共享任務的標題、完成狀態和排程時間會儲存在 {{host}} 上。筆記、子任務和追蹤的時間則保留在 Super Productivity 中。",
+      "DATA_NOTICE": "共享任務的標題、完成狀態和排程時間會儲存在 {{host}} 上。筆記、子任務和追蹤的時間則保留在 Work Manager 中。",
       "DISCONNECT": "中斷帳戶連接",
       "DISCONNECT_HINT": "中斷連接會從本裝置移除已儲存的帳戶。現有的專案整合仍會繼續同步。若要停止，請在問題提供者面板中開啟每個相關的 Plainspace 整合，並選擇其齒輪圖示 → 刪除。",
       "ERROR": "無法連線 Plainspace。請檢查網路連線並確認權杖仍然有效，然後再試一次。",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "複製要給 AI 的提示詞",
       "COPY_FAILED": "複製到剪貼簿失敗。",
       "COPY_PROMPT_HINT": "將複製的提示詞貼到 ChatGPT、Claude 或 Gemini 等 AI 聊天中，然後將它的回答貼到這裡。",
-      "SAFETY_HINT": "外掛可以讀取和變更您的資料。請先用測試資料試用新外掛，例如在 test-app.super-productivity.com。",
+      "SAFETY_HINT": "外掛可以讀取和變更您的資料。請先用測試資料試用新外掛。",
       "NEXT": "下一步：貼上回答",
       "STEP_PASTE": "2. 貼上 AI 的回答",
       "ANSWER_LABEL": "AI 的完整回答",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "無法連線至 Node.js 執行橋接器。請嘗試停用此外掛後再重新啟用。",
     "PLUGIN_LOAD_FAILED": "外掛「{{pluginName}}」載入失敗：{{error}}",
     "COMMUNITY_PLUGINS": "社群外掛",
-    "COMMUNITY_WARNING": "社群外掛未經 Super Productivity 團隊審查。安裝風險請自行承擔。",
+    "COMMUNITY_WARNING": "社群外掛未經審查。安裝風險請自行承擔。",
     "COMMUNITY_GET_LISTED": "讓您的外掛出現在這裡",
     "COMMUNITY_INSTALL": "安裝 v{{version}}",
     "COMMUNITY_UPDATE": "更新至 v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "此外掛會傳送到裝置以外的資料（此版本有變更）",
       "NONE": "不會將任何資料傳送到裝置以外。",
       "NOT_DECLARED": "此外掛未說明會傳送哪些資料。",
-      "DECLARED_BY_AUTHOR": "由外掛作者宣告；Super Productivity 無法驗證。",
+      "DECLARED_BY_AUTHOR": "由外掛作者宣告；Work Manager 無法驗證。",
       "USER_SERVER": "{{recipient}}（您輸入的伺服器，受其營運者的條款規範）",
       "ONLY_IF_TURNED_ON": "僅在您開啟時：{{data}}",
       "PRIVACY_POLICY": "隱私權政策",

@@ -31,13 +31,13 @@ const originalMessageOf = (error: IndexedDBOpenError): string =>
  */
 const UNIVERSAL_RECOVERY_STEPS =
   '1. Close this window.\n' +
-  '2. Start the newest version of Super Productivity you have installed. If this ' +
+  '2. Start the newest version of Work Manager you have installed. If this ' +
   'keeps happening, you likely have a second, older copy: an outdated shortcut, ' +
   'a portable executable, or an old install folder.\n' +
-  '3. If you cannot find it, update the way you installed it — your app store, ' +
-  'package manager, or https://super-productivity.com\n' +
+  '3. If you cannot find it, install the newest version from ' +
+  'https://github.com/2TKs2/work-manager/releases\n' +
   '4. If you run it in a browser: reload with Ctrl+Shift+R (Cmd+Shift+R on Mac) ' +
-  'and close any other tabs running Super Productivity.\n\n';
+  'and close any other tabs running Work Manager.\n\n';
 
 /**
  * The downgrade barrier rejected an intact database: `DB_VERSION` 8-10 exist
@@ -49,7 +49,7 @@ const UNIVERSAL_RECOVERY_STEPS =
  *
  * Only Snap and Flatpak get their own text, and the reason is data location,
  * not politeness: both keep the database inside the package sandbox, so
- * "download it from the website" is actively WRONG there — a second install
+ * "install the newest version" is actively WRONG there — a second install
  * would not even see this data. Everywhere else the universal block is true,
  * so it wins: `DistChannel`'s remaining detectors are UA sniffs and
  * `process.mas`/`process.windowsStore` (the repo already records the former as
@@ -58,29 +58,25 @@ const UNIVERSAL_RECOVERY_STEPS =
  * unknown or future channel must inherit safe text at RUNTIME, which matters
  * more here than a compile error would.
  *
- * Package identifiers per the store links in README.md — snapcraft.io/superproductivity
- * and flathub.org/apps/com.super_productivity.SuperProductivity. They differ from
- * both the top-level `appId` and the mac/Capacitor `com.super-productivity.app`;
- * a wrong id here makes the one command we give the user fail outright.
+ * The app is not on Flathub or in the Snap Store, so there is no update command to
+ * give: the text points at the package on the releases page instead.
  *
  * @see https://github.com/super-productivity/super-productivity/issues/9187
  */
 const versionErrorRecoverySteps = (channel: DistChannel): string => {
   switch (channel) {
     case 'linux-flatpak':
-      // No sudo: polkit's org.freedesktop.Flatpak.app-update is
-      // `allow_active=yes`, and adding sudo would break --user installs.
       return (
         '1. Close this window.\n' +
-        '2. Update to the newest version:\n' +
-        '   flatpak update com.super_productivity.SuperProductivity\n\n'
+        '2. Install the newest Flatpak over this one, so it can see this data. If the\n' +
+        '   releases page has none, build it yourself from the source code:\n' +
+        '   https://github.com/2TKs2/work-manager/releases\n\n'
       );
     case 'linux-snap':
-      // sudo IS required: snapd's io.snapcraft.snapd.manage is
-      // `auth_admin_keep`, so the bare command dies with "access denied".
       return (
         '1. Close this window.\n' +
-        '2. Update to the newest version: sudo snap refresh superproductivity\n' +
+        '2. Install the newest snap over this one, so it can see this data:\n' +
+        '   https://github.com/2TKs2/work-manager/releases\n' +
         '3. If you ran `snap revert` recently, that is what caused this.\n\n'
       );
     default:
@@ -93,7 +89,7 @@ const buildVersionErrorMessage = (
   ctx: IdbOpenErrorContext,
 ): string =>
   'Cannot Open Data - This Version Is Too Old\n\n' +
-  `You are running Super Productivity ${ctx.appVersion}, but your data was ` +
+  `You are running Work Manager ${ctx.appVersion}, but your data was ` +
   'last used by a newer version. Older versions cannot read it.\n\n' +
   // Deliberately factual rather than "your data is safe": all we know is that
   // this failure touched nothing. The app never opened the database, so it has
@@ -109,7 +105,7 @@ const buildVersionErrorMessage = (
   // anti-data-loss advice, so a mis-detected channel must not be able to flip
   // it. The desktop half self-qualifies instead.
   'If you cannot run a newer version, do NOT clear this app data — that is what ' +
-  'makes the loss permanent. On desktop, copy your Super Productivity data ' +
+  'makes the loss permanent. On desktop, copy your Work Manager data ' +
   'folder somewhere safe before changing anything.\n\n' +
   // No "check the console" pointer here: `Technical details` above already
   // carries the whole error, and 5 of the 13 channels have no console a user
@@ -128,7 +124,7 @@ const buildGenericErrorMessage = (
 ): string => {
   let message =
     'Database Error - Cannot Load Data\n\n' +
-    'Super Productivity cannot open its database. ' +
+    'Work Manager cannot open its database. ' +
     'This may be caused by:\n\n' +
     '- Low disk space\n' +
     '- Temporary file lock (try closing other tabs)\n' +
@@ -164,12 +160,12 @@ const buildGenericErrorMessage = (
  */
 const buildUnavailableErrorMessage = (error: IndexedDBOpenError): string =>
   'Storage Turned Off - Cannot Save Data\n\n' +
-  'Super Productivity cannot load or save anything because your device has ' +
-  'turned off the storage it needs (IndexedDB). Super Productivity did not ' +
+  'Work Manager cannot load or save anything because your device has ' +
+  'turned off the storage it needs (IndexedDB). Work Manager did not ' +
   'change or delete anything, and clearing storage would not help.\n\n' +
   'On iPhone or iPad this is usually caused by Lockdown Mode. To keep Lockdown Mode on ' +
   'and still use the app, go to Settings > Privacy & Security > Lockdown Mode > ' +
-  'Configure Web Browsing and exclude Super Productivity, then restart the app.\n\n' +
+  'Configure Web Browsing and exclude Work Manager, then restart the app.\n\n' +
   'If you run it in a browser, allow this site to store data and do not use a ' +
   'mode that blocks site storage.\n\n' +
   `Technical details: ${originalMessageOf(error)}`;

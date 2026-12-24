@@ -1,6 +1,6 @@
 # AI Command
 
-An optional Super Productivity plugin: type or dictate a request ("call the
+An optional Work Manager plugin: type or dictate a request ("call the
 plumber tomorrow", "move these to Friday", "plan my day", "what's overdue?")
 and Claude proposes changes to your tasks. You review and apply them, or turn
 on "Apply without review" for small, clearly named changes.

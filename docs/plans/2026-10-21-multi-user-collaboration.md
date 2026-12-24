@@ -8,11 +8,11 @@ a time clears it, one delete path · rev. 2 after a review by Astra (schedule
 contract, write protocol, deletion contract, token scoping, smaller first
 release)
 
-Super Productivity stays a single-user deep-work tool; Plainspace stays the
+Work Manager stays a single-user deep-work tool; Plainspace stays the
 place where tasks go when they need other people. What fails users today is
 the seam between the two, not the absence of a native multi-user mode. This
 plan makes a Plainspace-linked project behave the way users already assume it
-does: what I change in SP reaches the Space, what others change reaches me, and
+does: what I change in WM reaches the Space, what others change reaches me, and
 how I work on a task (time, notes, subtasks) is not sent to Plainspace.
 
 Builds on: [#8648](https://github.com/super-productivity/super-productivity/issues/8648)
@@ -29,16 +29,16 @@ until shared by the maintainer).
 ## Decision
 
 1. **Fix the seam, don't build native multi-user.** No shared scopes in the
-   SuperSync op-log, no accounts or roles in SP (§ Options considered).
+   SuperSync op-log, no accounts or roles in WM (§ Options considered).
 2. **Shared task, private work.** Title, done, the scheduled time and (later)
    the assignee are shared with the Space. Time tracked, estimates, notes,
-   subtasks, tags and Today order are never sent to Plainspace. SP's own sync
+   subtasks, tags and Today order are never sent to Plainspace. WM's own sync
    still carries them between my devices.
 3. **Only tasks assigned to me sync.** While a task is assigned to me, its
    title, done state and timed schedule sync both ways. A task that is not (or
    no longer) assigned to me is not synced, whatever the reason (§ Scheduled
    time, § Deletion and lost access).
-4. **Reuse the engine that exists.** Plainspace already runs on SP's generic
+4. **Reuse the engine that exists.** Plainspace already runs on WM's generic
    two-way-sync engine, which keeps per-field baselines, fetches before it
    writes and lets the remote win (§ Sync protocol). The plan fills its gaps
    instead of adding a protocol on top.
@@ -55,7 +55,7 @@ until shared by the maintainer).
 Small but real, and concentrated on the integration's behaviour rather than on
 whether collaboration should exist.
 
-- 8 user-filed SP issues over ~4 years ask for multi-user, ~17 👍 total:
+- 8 user-filed WM issues over ~4 years ask for multi-user, ~17 👍 total:
   [#3969](https://github.com/super-productivity/super-productivity/issues/3969)
   (8, assign to family and co-workers, TickTick switcher),
   [#5189](https://github.com/super-productivity/super-productivity/issues/5189)
@@ -70,8 +70,8 @@ whether collaboration should exist.
 
 | Pain                                           | Where                                                                              |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Renaming in SP doesn't reach the Space         | #3969 comment, #9833                                                               |
-| A due time set in SP never reaches others      | #9833                                                                              |
+| Renaming in WM doesn't reach the Space         | #3969 comment, #9833                                                               |
+| A due time set in WM never reaches others      | #9833                                                                              |
 | A task moved into a shared project stays local | #8790 (maintainer: "next release", 2026-07-06; community PR #9511 closed unmerged) |
 | Second Space or reconnect breaks the token     | #8616 ("you can only have one active token")                                       |
 | Android can't connect                          | #9988 (logs supplied, unanswered since Sep 28)                                     |
@@ -79,7 +79,7 @@ whether collaboration should exist.
 | Closing #3969 read as a dodge                  | #3969: "You can't be serious."                                                     |
 
 Declined before, and still declined here: real-time Trello-style team boards
-(#10830), SP-hosted public links (#10351, "doesn't fit offline-first,
+(#10830), WM-hosted public links (#10351, "doesn't fit offline-first,
 privacy-first"), same-device multi-login (#5189 part 1; OS accounts cover it).
 
 ### What the code does today
@@ -96,7 +96,7 @@ privacy-first"), same-device multi-login (#5189 part 1; OS accounts cover it).
 | Missing items   | A task that leaves my `/tasks` list is left untouched; the server answers 404 for deleted, unassigned and no-longer-member alike                                       | `plainspace-common-interfaces.service.ts:94-130`, server `integration.ts`    |
 | Move in / out   | Moving in creates nothing; moving out keeps the link and keeps syncing                                                                                                 | `poll-issue-updates.effects.ts:139-146`                                      |
 | Share a project | Binds a provider; existing tasks stay local; no invite link shown                                                                                                      | `plainspace-share.service.ts:51-110`                                         |
-| Space link      | SP already builds `{host}/{slug}`; Plainspace sends a visitor without identity to `/{slug}/join`                                                                       | `plainspace-api.service.ts:109-127`, plainspace `routes/Project.tsx:318-325` |
+| Space link      | WM already builds `{host}/{slug}`; Plainspace sends a visitor without identity to `/{slug}/join`                                                                       | `plainspace-api.service.ts:109-127`, plainspace `routes/Project.tsx:318-325` |
 | Connect         | Guided page on plainspace.org, then copy-paste the token; one PAT per email, minting revokes the old one; provider configs may point at different hosts                | `plainspace-connect-dialog.component.ts:66-80`, server `schema.ts:367-369`   |
 | Latency         | 5-minute poll of the full assigned list (at most 500 items per Space)                                                                                                  | `plainspace.const.ts:7`, plainspace `shared/src/constants.ts:29`             |
 
@@ -135,27 +135,27 @@ opened hands-on; treat single cells as approximate). Sources at the end.
 - A personal layer on shared tasks: Microsoft's My Day and per-user reminders,
   Sunsama's and Motion's personal planner over a shared source.
 - Today shows only my tasks; shared tasks enter my plan only when assigned to me.
-- No-account link invites (Plainspace already has them; SP just doesn't show the link).
+- No-account link invites (Plainspace already has them; WM just doesn't show the link).
 - Visible sync failures instead of silent ones.
 
 **Deliberately don't**
 
-- Multiple assignees, roles UI, permissions in SP.
+- Multiple assignees, roles UI, permissions in WM.
 - TickTick's per-list visibility setting: one calm default instead.
-- Comments or activity feeds in SP: they stay in Plainspace.
+- Comments or activity feeds in WM: they stay in Plainspace.
 - Sharing time tracked in v1.
 - End-to-end-encrypted group sharing: group key management is still
   research-grade (Keyhive) and even Jazz moved permissions to a trusted server.
 
 ## Options considered
 
-| Option                                           | Verdict                                                                                                                                                                                                                                                                                                                                             |
-| ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **A. Native shared projects in SuperSync**       | Rejected. Every load-bearing sync decision assumes one owner: `MAX_VECTOR_CLOCK_SIZE = 20` (members × devices overflow it), E2EE keyed to one user's password, `SYNC_IMPORT`/`BACKUP_IMPORT` drop concurrent ops (one member's restore would wipe the others), project delete-wins. Also contradicts the #10351 position on SP hosting shared data. |
-| **B. Same-device profiles**                      | Out of scope. A different problem (#5189 part 1); OS accounts cover it.                                                                                                                                                                                                                                                                             |
-| **C. Grow Plainspace into an SP-shaped tracker** | Rejected. Notes, subtasks and estimates on items are explicit Plainspace non-goals; its users are households and clubs who never install SP.                                                                                                                                                                                                        |
-| **D. Move Plainspace to the plugin sync path**   | Not now. It is not less code (Plainspace is already on the generic engine) and changes synced provider keys (#8476).                                                                                                                                                                                                                                |
-| **E. Close the seam (chosen)**                   | Fixes every reported pain, needs no SP persisted-model change and no server migration.                                                                                                                                                                                                                                                              |
+| Option                                          | Verdict                                                                                                                                                                                                                                                                                                                                             |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **A. Native shared projects in SuperSync**      | Rejected. Every load-bearing sync decision assumes one owner: `MAX_VECTOR_CLOCK_SIZE = 20` (members × devices overflow it), E2EE keyed to one user's password, `SYNC_IMPORT`/`BACKUP_IMPORT` drop concurrent ops (one member's restore would wipe the others), project delete-wins. Also contradicts the #10351 position on WM hosting shared data. |
+| **B. Same-device profiles**                     | Out of scope. A different problem (#5189 part 1); OS accounts cover it.                                                                                                                                                                                                                                                                             |
+| **C. Grow Plainspace into a WM-shaped tracker** | Rejected. Notes, subtasks and estimates on items are explicit Plainspace non-goals; its users are households and clubs who never install WM.                                                                                                                                                                                                        |
+| **D. Move Plainspace to the plugin sync path**  | Not now. It is not less code (Plainspace is already on the generic engine) and changes synced provider keys (#8476).                                                                                                                                                                                                                                |
+| **E. Close the seam (chosen)**                  | Fixes every reported pain, needs no WM persisted-model change and no server migration.                                                                                                                                                                                                                                                              |
 
 ## The contract: shared task, private work
 
@@ -163,18 +163,18 @@ A task in a shared project is **linked** (`issueType === 'PLAINSPACE'`). A
 linked task stays shared wherever I file it; the shared project only decides
 where new links come from. "Private" means _not sent to Plainspace_.
 
-| SP field                        | Plainspace   | Direction                                           | Notes                                                           |
+| WM field                        | Plainspace   | Direction                                           | Notes                                                           |
 | ------------------------------- | ------------ | --------------------------------------------------- | --------------------------------------------------------------- |
 | `title`                         | `text`       | both while assigned to me                           | Over 500 characters: not pushed, task shows a sync error        |
 | `isDone`                        | `checked`    | both while assigned to me                           | Exists                                                          |
 | `dueWithTime` (scheduled time)  | `remindAt`   | both while assigned to me; pull only when recurring | § Scheduled time. The mapping exists today, pull only           |
-| assignee                        | `assignedTo` | Phase 2, explicit action only                       | Not a task field in SP                                          |
+| assignee                        | `assignedTo` | Phase 2, explicit action only                       | Not a task field in WM                                          |
 | time, estimate, notes, subtasks | —            | private                                             | Notes and subtasks become my private breakdown of a shared task |
 | tags, deadlines, Today order    | —            | private                                             |                                                                 |
 
 ### Scheduled time
 
-The reported need: a due time set in SP should reach the people in the Space
+The reported need: a due time set in WM should reach the people in the Space
 (#9833). One field carries it, the task's existing schedule. Three rules:
 
 1. **Plainspace shows my timed schedule.** The value sent is `dueWithTime`, or
@@ -186,7 +186,7 @@ The reported need: a due time set in SP should reach the people in the Space
 2. **The assignee owns it.** It syncs only while the task is assigned to me
    (Decision 3). Today every linked task is assigned to me, so a pushed time
    reminds only me; others see it.
-3. **Repeating tasks: Plainspace sets the time.** SP never pushes the time of a
+3. **Repeating tasks: Plainspace sets the time.** WM never pushes the time of a
    recurring item; local edits stay until the next occurrence overwrites them.
    No server guard: Plainspace's own web app allows editing it.
 
@@ -206,7 +206,7 @@ unscheduling it sends "no time". Rejected: leaving Plainspace's time in place.
 - **No stale reminders.** Plainspace's time is the assignee's reminder, i.e.
   mine. A kept "Fri 18:00" would remind me about a task I planned for Thursday
   or already did.
-- **Both apps always agree.** No "SP says Thursday, the Space says Friday".
+- **Both apps always agree.** No "WM says Thursday, the Space says Friday".
 - **Only the owner loses it.** It happens only on tasks assigned to me;
   repeating tasks are pull only and unaffected.
 
@@ -225,7 +225,7 @@ The generic engine already does most of it; this release fills three gaps.
 the engine fetches the item and pushes only fields whose remote value still
 equals the baseline; otherwise the remote wins (`compute-push-decisions.ts`).
 That is the same last-writer-wins behaviour Plainspace's own web app has
-(`items.ts:273-362`), so SP is not stricter than Plainspace itself.
+(`items.ts:273-362`), so WM is not stricter than Plainspace itself.
 
 **Gap 1: the pull ignores the baselines.** Replace Plainspace's whole-row
 overwrite with a per-field pull: a field is pulled only when its remote value
@@ -255,11 +255,11 @@ answers a PATCH with the updated task; a pushed field counts as synced only
 when the echo equals what was sent, character for character.
 
 **Older servers.** Old-server detection is a 422 on a request carrying a new
-field (`title`, `scheduledAt`); SP checks the title is 1–500 characters and not
+field (`title`, `scheduledAt`); WM checks the title is 1–500 characters and not
 blank before sending, so a 422 there means "too old", not "invalid". A server
 from before the widened PATCH answers `{title}` alone with a 422 and
 `{done, title}` with a 200 that ignores the title; the missing echo counts the
-same. It is remembered per provider, in memory, for the session: SP stops
+same. It is remembered per provider, in memory, for the session: WM stops
 pushing that field and shows "Plainspace server too old for title/time sync"
 once in the provider panel. Done keeps syncing as today. No capability
 negotiation.
@@ -301,7 +301,7 @@ me. A task that is no longer mine is deleted locally like any other task.
 
 Sizes are relative (S, M) and not commitments; each release has its own PRs.
 
-### Release 0: fix what's broken, say what syncs (S, SP only)
+### Release 0: fix what's broken, say what syncs (S, WM only)
 
 1. **Reproduce #9988** (Android connect) from the supplied logs; fix or ask for
    what's missing. Answer the thread either way.
@@ -311,7 +311,7 @@ Sizes are relative (S, M) and not commitments; each release has its own PRs.
    op per provider. Closes #8616.
 3. **Stop hiding errors** (Gap 3): a 401 shows _reconnect_ on the provider.
 4. **Copy invite link** after sharing and in the project menu: the Space URL
-   SP already builds (`getSpaceUrl$`). Plainspace sends visitors without an
+   WM already builds (`getSpaceUrl$`). Plainspace sends visitors without an
    identity to the join page. A private Space shows its private notice
    instead; no server change.
 5. **Say where data goes.** The share dialog states that titles, done state
@@ -326,7 +326,7 @@ from the web app's item `PATCH` (`items.ts:299-307`), including clearing
 `notifiedAt` when the time changes. No migration. Ships `scheduledAt` now so
 Release 2 is client-only.
 
-SP:
+WM:
 
 1. **Per-field pull** (Gap 1), shared helper with CalDAV.
 2. **Poll-time push** of offline edits (Gap 2).
@@ -339,7 +339,7 @@ SP:
 6. **Refresh when I look**: a throttled full poll on window focus and app
    resume. No delta polling.
 
-### Release 2: scheduled time both ways (S, SP only)
+### Release 2: scheduled time both ways (S, WM only)
 
 `dueWithTime: 'both'`, plus the `dueDay` mapping with
 `mutuallyExclusive: ['dueWithTime']`; recurring items pull only. Closes #9833.
@@ -363,7 +363,7 @@ SP:
   `repeat_requires_remind_at` shows "A repeating task needs its time in
   Plainspace", any other "Plainspace refused this change".
 
-### Release 3: share existing tasks (S, SP only)
+### Release 3: share existing tasks (S, WM only)
 
 "Share N unshared tasks": a sequential loop over the same create-and-link path
 for the unlinked root tasks of a shared project. Offered on the share success
@@ -378,7 +378,7 @@ Server: `PATCH` accepts `assigneeId` (a member, or `null` to release) for tasks
 assigned to the caller, matching the vision doc's "you acting on your own
 task"; `GET /integration/spaces/:id/members`.
 
-SP:
+WM:
 
 1. **Task context menu → "Assign to… / Release to Space"** on linked tasks.
    Menu only, never in the task row template.
@@ -399,7 +399,7 @@ SP:
 - **Not shared yet** (item 3) is not built: the entries appear only on linked
   tasks still assigned to me. No assignee display, no further endpoints.
 - **Members list leaves out the caller** and takes the Space id or slug, since
-  SP knows neither its member id nor always the Space's UUID.
+  WM knows neither its member id nor always the Space's UUID.
 - **Older servers:** a 404 on the members list or a 422 on an
   `assigneeId`-only PATCH shows "Plainspace server too old to assign" once
   per attempt. No capability negotiation.
@@ -424,7 +424,7 @@ gets a fix only when it is reported.
 - **Two of my devices edit one field offline.** If device B edits a field
   while offline from both SuperSync and Plainspace before device A's push of
   the same field completes, A's post-push write (field plus baseline, #11034)
-  is newer and wins: SP converges on Plainspace's value, as above.
+  is newer and wins: WM converges on Plainspace's value, as above.
 - **An unpushed edit meets my other device's stale pull first.** I edit a
   field Plainspace just changed (e.g. reopen a task a collaborator completed)
   while my device can't reach Plainspace, and my other device, not yet synced,
@@ -433,7 +433,7 @@ gets a fix only when it is reported.
   on Plainspace's value, as above. If my push runs first, the edit is kept
   (#11034).
 - **Lost create response, or a crash between create and link.** One visible
-  duplicate SP task (auto-imported), no data loss. Fix: `clientRef`.
+  duplicate WM task (auto-imported), no data loss. Fix: `clientRef`.
 - **Old self-hosted servers** keep done-only sync until they upgrade.
 - **Titles and times that were local-only before this release** (a local
   rename, a title short syntax stripped at import, a local reschedule, or a
@@ -448,7 +448,7 @@ gets a fix only when it is reported.
   "Add to today". Revisit if users report lost times.
 - **No cross-repo real-server E2E.** Contract drift is caught by Plainspace's
   integration tests and the shared `SPTask` type.
-- **Delegated tasks** don't show their live title, done state or assignee in SP.
+- **Delegated tasks** don't show their live title, done state or assignee in WM.
 - **Moving many tasks in at once** (bulk move, multi-drag, all instances of a
   repeating task) shares each one: one create per task, and offline or rate
   limited one error message per task. Release 3's bulk share stops on the
@@ -481,14 +481,14 @@ gets a fix only when it is reported.
 
 ## Sync and long-term cost
 
-- **No SP persisted-model change, no server migration.** Membership derives
+- **No WM persisted-model change, no server migration.** Membership derives
   from `issueType`/`issueProviderId`; baselines use `issueLastSyncedValues`;
   the scheduled time uses the existing `dueWithTime` mapping; sync state is an
   in-memory view-model (AGENTS.md sync rule 13).
 - **Ops.** Pulls and pushes are single-task `updateTask` ops; create and link
   stay two ops; bulk share is a per-task loop (sync rule 6). New effects inject
   `LOCAL_ACTIONS`, so remote ops never re-trigger a push.
-- **Integration API is a contract** with released SP clients and self-hosted
+- **Integration API is a contract** with released WM clients and self-hosted
   Plainspace versions. Additive only: old clients keep sending `{done}`; new
   clients fall back per field on older servers.
 - **Privacy.** Plainspace content is not end-to-end encrypted. Sharing is
@@ -502,7 +502,7 @@ gets a fix only when it is reported.
 
 ## Testing
 
-- **E2E with a stubbed server.** Plainspace has no E2E harness in SP, so per
+- **E2E with a stubbed server.** Plainspace has no E2E harness in WM, so per
   AGENTS.md's exemption the tests stub the integration API with a small
   stateful `page.route` fake using real `SPTask` shapes, like the GitHub
   provider's E2E (`github-sync-direction-9900.spec.ts`). The PR says why.
@@ -516,7 +516,7 @@ gets a fix only when it is reported.
   server (422) keeps done sync and shows "too old" once; offline never marks
   tasks "no longer in your list".
 - **Release 2**: reschedule, planner drag, day-only plan and unschedule each
-  reach Plainspace; a remote change lands in SP; a recurring task's local edit
+  reach Plainspace; a remote change lands in WM; a recurring task's local edit
   is not pushed and the next occurrence pulls; a task not assigned to me
   neither pushes nor pulls its time.
 - **Release 3**: N unshared tasks become N items, subtasks stay local; a run
@@ -528,9 +528,9 @@ gets a fix only when it is reported.
 
 ## Not doing
 
-Native multi-user in SuperSync, accounts or roles in SP, same-device
+Native multi-user in SuperSync, accounts or roles in WM, same-device
 profiles, notes/subtasks/comments on Plainspace items, multiple assignees,
-team or workload views, sharing time tracked, SP-hosted public links,
+team or workload views, sharing time tracked, WM-hosted public links,
 per-list visibility settings. Dropped in rev. 4 as unneeded: conditional
 writes (`ifUpdatedAt`), `clientRef`, `capabilities`, `joinUrl`, delta polling,
 `GET /tasks?ids=`, a server guard on recurring times, a pending-changes
@@ -557,4 +557,4 @@ Vendor help pages, checked Oct 2026 via web search summaries:
 [Jazz: lessons from classic](https://jazz.tools/blog/what-we-learned-from-classic-jazz).
 
 Plainspace server facts are from `super-productivity/plainspace` at `774071b`
-(2026-10-12); SP code references are from `master` at `43269ba`.
+(2026-10-12); WM code references are from `master` at `43269ba`.

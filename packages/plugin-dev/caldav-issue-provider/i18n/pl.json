@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Importuj także podzadania po dodaniu zadania",
     "POLL_INTERVAL_MINUTES": "Interwał odpytywania (minuty)",
     "DELETE_ON_SERVER": "Usuwaj zadanie CalDAV po usunięciu powiązanego zadania",
-    "DELETE_ON_SERVER_DESC": "Dotyczy tylko zadań usuniętych w Super Productivity. Pojedyncze zadanie jest usuwane z serwera po upływie czasu na cofnięcie; kilka zaznaczonych zadań – zaraz po potwierdzeniu."
+    "DELETE_ON_SERVER_DESC": "Dotyczy tylko zadań usuniętych w Work Managerze. Pojedyncze zadanie jest usuwane z serwera po upływie czasu na cofnięcie; kilka zaznaczonych zadań – zaraz po potwierdzeniu."
   },
   "DISPLAY": {
     "SUMMARY": "Podsumowanie",

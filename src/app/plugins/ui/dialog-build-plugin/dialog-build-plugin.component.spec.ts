@@ -190,7 +190,7 @@ describe('DialogBuildPluginComponent', () => {
 
   it('stays on the paste step and shows the reason when installing fails', async () => {
     pluginService.loadPluginFromZip.and.rejectWith(
-      new Error('Plugin requires Super Productivity 99.0.0 or newer'),
+      new Error('Plugin requires Work Manager 99.0.0 or newer'),
     );
     component.step.set(2);
 
@@ -198,13 +198,11 @@ describe('DialogBuildPluginComponent', () => {
     await component.install();
 
     expect(component.step()).toBe(2);
-    expect(component.installError()).toBe(
-      'Plugin requires Super Productivity 99.0.0 or newer',
-    );
+    expect(component.installError()).toBe('Plugin requires Work Manager 99.0.0 or newer');
 
     await component.copyError();
     const copied = shareService.copyToClipboard.calls.mostRecent().args[0];
-    expect(copied).toContain('Plugin requires Super Productivity 99.0.0 or newer');
+    expect(copied).toContain('Plugin requires Work Manager 99.0.0 or newer');
     expect(copied).not.toContain('Keep "id"');
 
     component.onAnswerInput('edited');

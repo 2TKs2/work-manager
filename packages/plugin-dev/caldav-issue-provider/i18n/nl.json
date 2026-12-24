@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Ook subtaken importeren wanneer een taak wordt toegevoegd",
     "POLL_INTERVAL_MINUTES": "Poll-interval (minuten)",
     "DELETE_ON_SERVER": "De CalDAV-taak verwijderen wanneer de gekoppelde taak wordt verwijderd",
-    "DELETE_ON_SERVER_DESC": "Alleen taken die in Super Productivity zijn verwijderd. Een enkele taak wordt op de server verwijderd zodra de ongedaan-maakperiode voorbij is; meerdere geselecteerde taken direct nadat je bevestigt."
+    "DELETE_ON_SERVER_DESC": "Alleen taken die in Work Manager zijn verwijderd. Een enkele taak wordt op de server verwijderd zodra de ongedaan-maakperiode voorbij is; meerdere geselecteerde taken direct nadat je bevestigt."
   },
   "DISPLAY": {
     "SUMMARY": "Samenvatting",

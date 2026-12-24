@@ -1,12 +1,12 @@
 ---
 title: Set up personal to-do lists
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Set up personal to-do lists
 
-> **How-to guide**: Shows how to keep a shopping list, household chores, and a study plan in Super Productivity.
+> **How-to guide**: Shows how to keep a shopping list, household chores, and a study plan in Work Manager.
 > Use it when you want everyday lists and none of the work features.
 
 Each list below takes a few minutes and needs only the features that a new install starts with.
@@ -23,7 +23,7 @@ The items have no date, so they stay in `Shopping` and never crowd Today.
 
 To keep the whole list in one task instead, add a task `Groceries` and write the items into its notes as a checklist,
 one `- [ ] Milk` line per item.
-[Task notes](https://super-productivity.com/docs/explanation/task-notes/) describes how the checklist behaves.
+[Task notes](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.10-Task-Notes.md) describes how the checklist behaves.
 
 ## Repeat household chores
 
@@ -37,7 +37,7 @@ On each day the chore is due, a new copy of it appears in Today.
 Some chores fall due a set time after you last did them, such as cleaning a filter.
 For those, add the task without a repeat, open its details, click **Schedule Task**, and then click **Repeat**.
 In **Make task recurring**, choose **After I complete it…** under **Repeats**.
-[Manage repeating tasks](https://super-productivity.com/docs/how-to/manage-repeating-tasks/) covers every repeat option.
+[Manage repeating tasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.06-Manage-Repeating-Tasks.md) covers every repeat option.
 
 ## Plan a study course
 
@@ -58,7 +58,7 @@ It lists the chores due today and the chapters planned for today, and nothing fr
 
 ## Related
 
-- [Your first week with Super Productivity](../explanation/your-first-week.md) — projects, Today, and dates explained
+- [Your first week with Work Manager](../explanation/your-first-week.md) — projects, Today, and dates explained
 - [Separate work and private tasks](separate-work-and-private-tasks.md) — when the lists grow
-- [Add tasks](https://super-productivity.com/docs/how-to/add-tasks/) — buttons and short syntax for new tasks
-- [Manage subtasks](https://super-productivity.com/docs/how-to/manage-subtasks/) — break a task into steps
+- [Add tasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.03-Add-Tasks.md) — buttons and short syntax for new tasks
+- [Manage subtasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.04-Manage-Subtasks.md) — break a task into steps

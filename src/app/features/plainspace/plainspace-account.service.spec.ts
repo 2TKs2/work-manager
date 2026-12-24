@@ -345,7 +345,7 @@ describe('PlainspaceAccountService', () => {
     });
   });
 
-  // A key replaced from the connect dialog: the old key is unknown to SP, so
+  // A key replaced from the connect dialog: the old key is unknown to WM, so
   // it is found among the tokens this device holds before it is revoked.
   describe('findAccountTokens', () => {
     const HOST = 'https://plainspace.org';

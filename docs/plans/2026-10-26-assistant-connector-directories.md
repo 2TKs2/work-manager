@@ -3,7 +3,7 @@
 Oct 26, 2026 · rev. 2 · status: M1, M2 and M2b merged to `master` (`1df35f78b3`), plus local tracking tools (`get/set/stop`) in #11860 (verified 2026-12-15 against `63f778da81`); M3–M5 remain deferred or gated. Rev. 2 follows
 a fresh-context adversarial review; § Review lists what it changed.
 
-Make Super Productivity (SP) a strong answer to "connect a task manager to my AI
+Make Work Manager (WM) a strong answer to "connect a task manager to my AI
 assistant", for people who care about privacy and time tracking. We control
 quality, not placement: the platforms decide what gets featured in their
 directories. So this is a product investment first. Directory submissions come
@@ -36,7 +36,7 @@ reverses it.
 
 ## 1. Goal and what "done" means
 
-- **Reach.** SP is listed in Claude's connector directory (Community label), in
+- **Reach.** WM is listed in Claude's connector directory (Community label), in
   the official MCP Registry, and is submitted to ChatGPT's plugin directory.
 - **Quality.** The scenarios in §6.7 that the shipped tools cover work end to
   end: the local endpoint against Claude Code, Codex and Claude Desktop, the
@@ -79,11 +79,11 @@ Gaps in what shipped, and their status on this branch:
 Parallel Code (johannesjo/parallel-code, MIT, ~1.1k★) already closes the
 execute-and-track loop locally through the REST API:
 
-- It creates a matching SP task when a task is first focused.
-- It sets SP's current task, so SP tracks the time.
+- It creates a matching WM task when a task is first focused.
+- It sets WM's current task, so WM tracks the time.
 - It keeps titles in sync and marks the task done on merge.
 
-The plan step, where an assistant plans the day in SP, needs read access plus
+The plan step, where an assistant plans the day in WM, needs read access plus
 edits. Locally that means M3; for cloud assistants it means M5.
 
 ## 3. Facts checked on Oct 26, 2026
@@ -265,7 +265,7 @@ hints as explicit booleans:
   - Edit tools would be different, because two-way issue sync pushes edits to
     linked issues (§6.3).
 
-`serverInfo` gains `title: "Super Productivity"` and `websiteUrl` (2025-11-25
+`serverInfo` gains `title: "Work Manager"` and `websiteUrl` (2025-11-25
 `Implementation`). No icons: the directories take their icon from the
 submission form.
 
@@ -280,7 +280,7 @@ submission form.
     `gh release upload --clobber`.
 - **In-app link.** Under "Connect an assistant": "Claude Desktop: install the
   extension".
-  - It points to `releases/latest/download/super-productivity.mcpb`, which
+  - It points to `releases/latest/download/work-manager.mcpb`, which
     resolves to the newest published release; drafts and pre-releases are
     skipped.
   - It shows only for the Windows channels and `mac-dmg`
@@ -415,7 +415,7 @@ When it returns:
   it over IPC to main's existing `runTool`. The scopes applied are the
   intersection of the grant's scopes and this device's Assistant access scopes.
 - **Offline.** `create_task` keeps the sealed queue. Other tools answer
-  "Super Productivity is not running on a computer with assistant access on."
+  "Work Manager is not running on a computer with assistant access on."
 - **Privacy text.** "Your tasks stay on your devices. When your assistant asks,
   your own computer answers; the sync server passes the answer through without
   storing it. The assistant's provider sees what it reads."
@@ -459,7 +459,7 @@ When it returns:
   redeploy and the privacy section's legal review.
   - Docs: wiki 3.01 § Agent Task Capture. Support: GitHub issues. Plus an icon.
   - Test credentials: the reviewer code, plus the demo account's connect steps.
-  - Three example prompts: "Add 'renew passport' to my Super Productivity
+  - Three example prompts: "Add 'renew passport' to my Work Manager
     Inbox for next Monday", "Remind me every weekday at 9:00 to review my
     plan", and "Save these three action items from this email as tasks".
 - **ChatGPT:** the same connector, after identity verification and the domain
@@ -507,7 +507,7 @@ summary) return with those milestones.
   - Tool titles and annotations become part of the tool listing.
   - The registry name `io.github.super-productivity/supersync` and its
     published versions are permanent.
-  - The `.mcpb` asset name `super-productivity.mcpb` is linked from the app and
+  - The `.mcpb` asset name `work-manager.mcpb` is linked from the app and
     must stay.
 - **Hosted auth surface.** The reviewer code adds a second way to approve an
   authorization. It is limited to one operator-named account, off unless both

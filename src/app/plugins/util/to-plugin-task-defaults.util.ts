@@ -1,4 +1,4 @@
-import { PluginCreateTaskData } from '@super-productivity/plugin-api';
+import { PluginCreateTaskData } from '@work-manager/plugin-api';
 import { TaskCopy } from '../../features/tasks/task.model';
 import { INBOX_PROJECT } from '../../features/project/project.const';
 

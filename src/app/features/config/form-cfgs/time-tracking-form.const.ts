@@ -5,7 +5,7 @@ import { T } from '../../../t.const';
 export const TIME_TRACKING_FORM_CFG: ConfigFormSection<TimeTrackingConfig> = {
   title: T.GCF.TIME_TRACKING.TITLE,
   help: T.GCF.TIME_TRACKING.HELP,
-  docsUrl: `${DOCS_URL}explanation/timers-and-focus-mode/`,
+  docsUrl: `${DOCS_URL}4.15-Timers-and-Focus-Mode.md`,
   key: 'timeTracking',
   items: [
     {

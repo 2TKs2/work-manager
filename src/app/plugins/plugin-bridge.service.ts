@@ -41,7 +41,7 @@ import {
   PluginRequestOptions,
   PluginSimpleCounterFull,
   SnackCfg,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { snackCfgToSnackParams } from './plugin-api-mapper';
 import { PluginHooksService } from './plugin-hooks';
 import { TaskService } from '../features/tasks/task.service';

@@ -103,8 +103,8 @@ describe('PlainspaceCommonInterfacesService', () => {
       expect(JSON.parse(JSON.stringify(res!.taskChanges)).dueWithTime).toBeNull();
     });
 
-    // Plainspace → SP completion sync: when a task is completed in Plainspace, the
-    // poll must carry isDone:true into the task changes so SP marks it done.
+    // Plainspace → WM completion sync: when a task is completed in Plainspace, the
+    // poll must carry isDone:true into the task changes so WM marks it done.
     it('pulls isDone:true when the remote task was completed', async () => {
       setRemote(issue(null, true));
       stubCfg();
@@ -172,7 +172,7 @@ describe('PlainspaceCommonInterfacesService', () => {
       expect(updates.map((u) => u.task.issueId)).toEqual(['t1']);
     });
 
-    // Plainspace → SP completion sync via the bulk poll path (the one the
+    // Plainspace → WM completion sync via the bulk poll path (the one the
     // auto-poll actually uses): a remotely-completed task must carry isDone:true.
     it('carries isDone:true for a task completed remotely', async () => {
       spyOn(

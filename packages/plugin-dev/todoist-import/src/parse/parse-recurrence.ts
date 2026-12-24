@@ -1,4 +1,4 @@
-import { PluginTaskRepeatCfgSchedule } from '@super-productivity/plugin-api';
+import { PluginTaskRepeatCfgSchedule } from '@work-manager/plugin-api';
 
 /** By `Date#getUTCDay()` index. */
 const WEEKDAY_KEYS = [

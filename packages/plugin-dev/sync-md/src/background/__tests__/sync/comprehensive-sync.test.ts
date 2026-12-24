@@ -99,7 +99,7 @@ describe('Comprehensive Sync Tests', () => {
       });
     });
 
-    it('should sync complex markdown structure to SP', async () => {
+    it('should sync complex markdown structure to WM', async () => {
       const markdown = new MarkdownBuilder()
         .addTask('Project Overview', { id: 'overview' })
         .addNote('This project contains multiple features')
@@ -271,10 +271,10 @@ describe('Comprehensive Sync Tests', () => {
         childrenPerParent: 3,
       });
 
-      // First cycle: SP to MD
+      // First cycle: WM to MD
       const markdown1 = convertTasksToMarkdown(initialTasks);
 
-      // Second cycle: MD to SP - parse the actual markdown
+      // Second cycle: MD to WM - parse the actual markdown
       const result = parseMarkdownWithHeader(markdown1);
       const parsed = result.tasks;
 

@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Importă de asemenea sub-sarcinile cînd este adăugată o sarcină",
     "POLL_INTERVAL_MINUTES": "Interval de sondare (minute)",
     "DELETE_ON_SERVER": "Șterge sarcina CalDAV cînd sarcina asociată este ștearsă",
-    "DELETE_ON_SERVER_DESC": "Doar sarcinile șterse în Super Productivity. O singură sarcină este ștearsă de pe server după ce trece perioada de anulare; mai multe sarcini selectate imediat după ce confirmi."
+    "DELETE_ON_SERVER_DESC": "Doar sarcinile șterse în Work Manager. O singură sarcină este ștearsă de pe server după ce trece perioada de anulare; mai multe sarcini selectate imediat după ce confirmi."
   },
   "DISPLAY": {
     "SUMMARY": "Sumar",

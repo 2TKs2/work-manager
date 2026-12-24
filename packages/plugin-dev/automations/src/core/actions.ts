@@ -1,4 +1,4 @@
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 import { AutomationContext, IAutomationAction } from './definitions';
 
 const resolveTagId = async (ctx: AutomationContext, value: string): Promise<string | null> => {

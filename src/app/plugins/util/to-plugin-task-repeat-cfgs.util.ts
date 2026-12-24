@@ -1,4 +1,4 @@
-import { PluginTaskRepeatCfg } from '@super-productivity/plugin-api';
+import { PluginTaskRepeatCfg } from '@work-manager/plugin-api';
 import { TaskRepeatCfg } from '../../features/task-repeat-cfg/task-repeat-cfg.model';
 import { withPauseAsOf } from '../../features/task-repeat-cfg/is-repeat-cfg-paused.util';
 

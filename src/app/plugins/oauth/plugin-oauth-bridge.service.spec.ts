@@ -5,7 +5,7 @@ import {
   provideHttpClientTesting,
 } from '@angular/common/http/testing';
 import { Subject } from 'rxjs';
-import type { OAuthFlowConfig } from '@super-productivity/plugin-api';
+import type { OAuthFlowConfig } from '@work-manager/plugin-api';
 import { PluginOAuthBridgeService } from './plugin-oauth-bridge.service';
 import {
   deleteOAuthTokens,
@@ -113,7 +113,7 @@ describe('PluginOAuthBridgeService', () => {
 
   it('strips a desktop loopback redirectUri on the web flow and falls through to the host callback default', async () => {
     spyOn(window, 'open').and.returnValue({} as Window);
-    const webCallback = 'https://app.super-productivity.com/assets/oauth-callback.html';
+    const webCallback = 'https://app.example.com/assets/oauth-callback.html';
     oauthService.prepareRedirectUri.and.resolveTo(webCallback);
     oauthService.buildAuthUrl.and.resolveTo({
       url: 'https://accounts.google.com/o/oauth2/v2/auth',
@@ -190,7 +190,7 @@ describe('PluginOAuthBridgeService', () => {
   it('persists oauth tokens in the local token store after a successful flow', async () => {
     spyOn(window, 'open').and.returnValue({} as Window);
     oauthService.prepareRedirectUri.and.resolveTo(
-      'https://app.super-productivity.com/assets/oauth-callback.html',
+      'https://app.example.com/assets/oauth-callback.html',
     );
     oauthService.buildAuthUrl.and.resolveTo({
       url: 'https://accounts.google.com/o/oauth2/v2/auth',
@@ -217,7 +217,7 @@ describe('PluginOAuthBridgeService', () => {
   it('persists oauth tokens under a provider-specific key', async () => {
     spyOn(window, 'open').and.returnValue({} as Window);
     oauthService.prepareRedirectUri.and.resolveTo(
-      'https://app.super-productivity.com/assets/oauth-callback.html',
+      'https://app.example.com/assets/oauth-callback.html',
     );
     oauthService.buildAuthUrl.and.resolveTo({
       url: 'https://accounts.google.com/o/oauth2/v2/auth',
@@ -388,7 +388,7 @@ describe('PluginOAuthBridgeService', () => {
   it('uses a public web client id without carrying the desktop client secret', async () => {
     spyOn(window, 'open').and.returnValue({} as Window);
     oauthService.prepareRedirectUri.and.resolveTo(
-      'https://app.super-productivity.com/assets/oauth-callback.html',
+      'https://app.example.com/assets/oauth-callback.html',
     );
     oauthService.buildAuthUrl.and.resolveTo({
       url: 'https://accounts.google.com/o/oauth2/v2/auth',
@@ -424,7 +424,7 @@ describe('PluginOAuthBridgeService', () => {
     spyOn(window, 'open').and.returnValue({} as Window);
     const warnSpy = spyOn(PluginLog, 'warn');
     oauthService.prepareRedirectUri.and.resolveTo(
-      'https://app.super-productivity.com/assets/oauth-callback.html',
+      'https://app.example.com/assets/oauth-callback.html',
     );
     oauthService.buildAuthUrl.and.resolveTo({
       url: 'https://accounts.google.com/o/oauth2/v2/auth',

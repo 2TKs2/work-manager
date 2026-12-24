@@ -11,7 +11,7 @@ test('sets en-us release notes in PascalCase submission JSON', () => {
   const submission = {
     Id: '1',
     Listings: {
-      'en-us': { BaseListing: { Title: 'Super Productivity', ReleaseNotes: 'old' } },
+      'en-us': { BaseListing: { Title: 'Work Manager', ReleaseNotes: 'old' } },
       de: { BaseListing: { ReleaseNotes: 'alt' } },
     },
   };
@@ -22,7 +22,7 @@ test('sets en-us release notes in PascalCase submission JSON', () => {
     Id: '1',
     Listings: {
       'en-us': {
-        BaseListing: { Title: 'Super Productivity', ReleaseNotes: 'new notes' },
+        BaseListing: { Title: 'Work Manager', ReleaseNotes: 'new notes' },
       },
       de: { BaseListing: { ReleaseNotes: 'alt' } },
     },
@@ -32,10 +32,10 @@ test('sets en-us release notes in PascalCase submission JSON', () => {
 });
 
 test('adds ReleaseNotes when the en-US listing has none', () => {
-  const submission = { Listings: { 'en-US': { BaseListing: { Title: 'SP' } } } };
+  const submission = { Listings: { 'en-US': { BaseListing: { Title: 'WM' } } } };
 
   assert.deepEqual(setReleaseNotes(submission, 'notes'), {
-    Listings: { 'en-US': { BaseListing: { Title: 'SP', ReleaseNotes: 'notes' } } },
+    Listings: { 'en-US': { BaseListing: { Title: 'WM', ReleaseNotes: 'notes' } } },
   });
 });
 

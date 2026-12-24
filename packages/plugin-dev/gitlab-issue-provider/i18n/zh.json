@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "用户名/项目",
-    "PROJECT_HINT": "例如 super-productivity/super-productivity",
+    "PROJECT_HINT": "例如 my-group/my-project",
     "TOKEN": "访问令牌",
     "HOW_TO_GET_TOKEN": "如何获取令牌？",
     "SCOPE": "范围",
@@ -23,5 +23,5 @@
     "LABELS": "标签",
     "DESCRIPTION": "描述"
   },
-  "FORM_HELP": "<p>在这里，您可以将 SuperProductivity 配置为在每日规划视图的任务创建看板中列出特定项目的未结 GitLab（无论是在线版本还是自托管实例）问题。它们将列为建议，并提供指向问题的链接以及有关它的更多信息。</p> <p>此外，您还可以自动导入所有未结问题。</p>"
+  "FORM_HELP": "<p>在这里，您可以将 Work Manager 配置为在每日规划视图的任务创建看板中列出特定项目的未结 GitLab（无论是在线版本还是自托管实例）问题。它们将列为建议，并提供指向问题的链接以及有关它的更多信息。</p> <p>此外，您还可以自动导入所有未结问题。</p>"
 }

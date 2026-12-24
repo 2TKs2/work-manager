@@ -3,7 +3,7 @@
 // the panel asks over the plugin message channel. The side-panel button comes
 // from the manifest's `sidePanel`.
 
-import { PluginHooks, type PluginAPI } from '@super-productivity/plugin-api';
+import { PluginHooks, type PluginAPI } from '@work-manager/plugin-api';
 import { parseSettings, type Settings } from './core/settings';
 
 declare const PluginAPI: PluginAPI;

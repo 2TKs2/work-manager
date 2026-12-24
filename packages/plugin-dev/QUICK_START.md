@@ -44,7 +44,7 @@ For an iframe UI without a framework, see [todoist-import](todoist-import)
 ## Option 3: SolidJS UI (complex iframe UI)
 
 Start from [boilerplate-solid-js](boilerplate-solid-js): Vite, SolidJS and i18n,
-built with [`@super-productivity/vite-plugin`](../vite-plugin).
+built with [`@work-manager/vite-plugin`](../vite-plugin).
 
 ## Testing your plugin
 

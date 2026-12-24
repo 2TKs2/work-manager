@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "Volledig pad of gebruikersnaam / project",
-    "PROJECT_HINT": "bijv. johannesjo/superproductiviteit",
+    "PROJECT_HINT": "bijv. my-group/my-project",
     "TOKEN": "Toegangstoken",
     "HOW_TO_GET_TOKEN": "Hoe krijg ik een token?",
     "SCOPE": "strekking",
@@ -23,5 +23,5 @@
     "LABELS": "Etiketten",
     "DESCRIPTION": "Omschrijving"
   },
-  "FORM_HELP": "<p> Hier kunt u SuperProductivity configureren om open GitLab (ofwel de online versie of een zelf-gehoste instantie) problemen voor een specifiek project in het taakcreatiepaneel in de dagelijkse planningsweergave op te sommen. Ze worden vermeld als suggesties en bevatten een link naar het probleem en meer informatie erover. </p> <p> Daarnaast kunt u automatisch alle openstaande problemen toevoegen aan en synchroniseren met uw backlog. </p>"
+  "FORM_HELP": "<p> Hier kunt u Work Manager configureren om open GitLab (ofwel de online versie of een zelf-gehoste instantie) problemen voor een specifiek project in het taakcreatiepaneel in de dagelijkse planningsweergave op te sommen. Ze worden vermeld als suggesties en bevatten een link naar het probleem en meer informatie erover. </p> <p> Daarnaast kunt u automatisch alle openstaande problemen toevoegen aan en synchroniseren met uw backlog. </p>"
 }

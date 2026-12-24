@@ -39,7 +39,7 @@ export interface ShareFormatterOptions {
   utmSource?: string;
   /** UTM medium override (default: 'social') */
   utmMedium?: string;
-  /** Base URL for the app (default: https://super-productivity.com) */
+  /** Base URL for the app (default: https://github.com/2TKs2/work-manager) */
   baseUrl?: string;
   /** Maximum length for text (for Twitter, etc.) */
   maxLength?: number;
@@ -47,7 +47,7 @@ export interface ShareFormatterOptions {
   includeHashtags?: boolean;
 }
 
-const DEFAULT_BASE_URL = 'https://super-productivity.com';
+const DEFAULT_BASE_URL = 'https://github.com/2TKs2/work-manager';
 const DEFAULT_UTM_SOURCE = 'share';
 const DEFAULT_UTM_MEDIUM = 'social';
 const TWITTER_MAX_LENGTH = 280;
@@ -83,12 +83,12 @@ export class ShareFormatter {
     const url = this._buildUrl(options);
     const text =
       customText ||
-      'Check out Super Productivity: a to-do list, time tracker and daily planner for focused work. Private, offline-first and open source.';
+      'Check out Work Manager: a to-do list, time tracker and daily planner for focused work. Private, offline-first and open source.';
 
     return {
       text,
       url,
-      title: 'Super Productivity',
+      title: 'Work Manager',
     };
   }
 
@@ -198,7 +198,7 @@ export class ShareFormatter {
 
     // Hashtags
     if (options.includeHashtags) {
-      parts.push('\n#productivity #timetracking #SuperProductivity');
+      parts.push('\n#productivity #timetracking #WorkManager');
     }
 
     let text = parts.join('\n');

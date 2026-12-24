@@ -1,5 +1,5 @@
-// Procrastination Buster Plugin for Super Productivity
-import type { PluginAPI } from '@super-productivity/plugin-api';
+// Procrastination Buster Plugin for Work Manager
+import type { PluginAPI } from '@work-manager/plugin-api';
 
 declare const plugin: PluginAPI;
 

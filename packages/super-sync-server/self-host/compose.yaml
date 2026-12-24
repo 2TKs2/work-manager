@@ -1,7 +1,7 @@
 # SuperSync self-host stack: one file, no required settings.
 #
 #   mkdir supersync && cd supersync
-#   curl -fsSLO https://raw.githubusercontent.com/super-productivity/super-productivity/master/packages/super-sync-server/self-host/compose.yaml
+#   curl -fsSLO https://raw.githubusercontent.com/2TKs2/work-manager/master/packages/super-sync-server/self-host/compose.yaml
 #   SUPERSYNC_DOMAIN=sync.example.com docker compose up -d
 #
 # Without SUPERSYNC_DOMAIN the server answers on https://localhost only, which
@@ -20,7 +20,7 @@
 # everyone else. Set SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS and SMTP_FROM for
 # email sign-up instead, and ALLOWED_EMAILS, or anyone may register.
 #
-# Plainspace (shared task lists for collaborating in Super Productivity) runs
+# Plainspace (shared task lists for collaborating in Work Manager) runs
 # in the same stack when switched on. Put these in `.env` and run
 # `docker compose up -d` again:
 #
@@ -619,7 +619,7 @@ services:
         <h2>Windows</h2>
         <p>Open the file, choose Install Certificate, Current User, and place it in Trusted Root Certification Authorities.</p>
         <h2>Linux</h2>
-        <p>Chrome, Chromium and the Super Productivity desktop app read the NSS database:<br><code>certutil -d sql:\$$HOME/.pki/nssdb -A -t C,, -n SuperSync -i supersync-ca.crt</code></p>
+        <p>Chrome, Chromium and the Work Manager desktop app read the NSS database:<br><code>certutil -d sql:\$$HOME/.pki/nssdb -A -t C,, -n SuperSync -i supersync-ca.crt</code></p>
         <p>Firefox has its own list: Settings, Certificates, View Certificates, Authorities, Import. Most other programs read the system store, for example on Debian and Ubuntu: copy the file to /usr/local/share/ca-certificates/supersync-ca.crt and run <code>sudo update-ca-certificates</code>.</p>
         </body>
         </html>

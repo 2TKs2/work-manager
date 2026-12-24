@@ -15,7 +15,7 @@ import { T } from '../../t.const';
 import { environment } from '../../../environments/environment';
 
 const RELEASES_API_URL =
-  'https://api.github.com/repos/super-productivity/super-productivity/releases/latest';
+  'https://api.github.com/repos/2TKs2/work-manager/releases/latest';
 
 describe('UpdateCheckService', () => {
   let service: UpdateCheckService;
@@ -184,7 +184,7 @@ describe('UpdateCheckService', () => {
       banner.action?.fn();
       expect(localStorage.getItem(LS.UPDATE_CHECK_DISMISSED_VERSION)).toBe('v99.0.0');
       expect(openExternalUrl).toHaveBeenCalledWith(
-        'https://super-productivity.com/download/',
+        'https://github.com/2TKs2/work-manager/releases/latest',
       );
     });
 
@@ -253,7 +253,7 @@ describe('UpdateCheckService', () => {
       expect(lastBanner().msg).toBe(T.APP.B_UPDATE_AVAILABLE.FAILED);
       lastBanner().action?.fn();
       expect(ea.openExternalUrl).toHaveBeenCalledWith(
-        'https://super-productivity.com/download/',
+        'https://github.com/2TKs2/work-manager/releases/latest',
       );
     });
 

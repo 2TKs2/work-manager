@@ -1,5 +1,5 @@
 // App-narrowed apply types. The lib's @sp/sync-core ships generic versions; the
-// app uses its own Operation type so callers see the SP-narrowed entityType /
+// app uses its own Operation type so callers see the WM-narrowed entityType /
 // actionType unions and the syncImportReason field.
 
 import type { Operation } from '../operation.types';

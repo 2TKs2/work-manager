@@ -108,7 +108,7 @@ jobs:
       - name: Install plugin dependencies
         working-directory: packages/plugin-dev
         run: npm ci --no-audit --no-fund
-      # Plugins consume @super-productivity/plugin-api and vite-plugin via file:
+      # Plugins consume @work-manager/plugin-api and vite-plugin via file:
       # references that resolve to dist/. Build those before running plugin tests.
       - name: Build shared packages
         run: npm run build:packages
@@ -139,6 +139,6 @@ jobs:
       # --ignore-scripts skips the root install scripts, whose tools this
       # partial install does not include.
       - name: Install plugin-api dependencies
-        run: npm ci --workspace=@super-productivity/plugin-api --ignore-scripts --no-audit --no-fund
+        run: npm ci --workspace=@work-manager/plugin-api --ignore-scripts --no-audit --no-fund
       - name: Typecheck and pack the starter
         run: npm run plugin-starter:check

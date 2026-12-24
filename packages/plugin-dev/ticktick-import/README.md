@@ -1,7 +1,7 @@
 # TickTick import plugin
 
 This bundled, one-time importer adds open TickTick tasks from a TickTick CSV
-backup to Super Productivity. It is additive: it never replaces existing app
+backup to Work Manager. It is additive: it never replaces existing app
 data and is not a live TickTick integration.
 
 ## Data and privacy boundary
@@ -42,7 +42,7 @@ Current limitations are surfaced in preview and summary:
   columns are dropped;
 - deeper sub-tasks are re-parented to the top-level ancestor; checklists on
   sub-tasks stay as a markdown checklist in notes;
-- sub-task tags and priorities are omitted because SP sub-tasks cannot hold tags;
+- sub-task tags and priorities are omitted because WM sub-tasks cannot hold tags;
 - recurrence keeps the next due date and appends the RRULE to notes; no
   `TaskRepeatCfg` is created;
 - reminders and completed, archived or won't-do tasks are not imported.

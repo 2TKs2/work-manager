@@ -1,6 +1,6 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
-import { Task, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskUpdate } from '@work-manager/plugin-api';
 
 describe('All Subtasks Converted to Root Level', () => {
   // Helper to create mock task
@@ -34,7 +34,7 @@ describe('All Subtasks Converted to Root Level', () => {
       );
     });
 
-    // Current SP state where b, d, and c are all subtasks of a
+    // Current WM state where b, d, and c are all subtasks of a
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'xXKqQdbDd5dwtvHafeNCP',
@@ -66,7 +66,7 @@ describe('All Subtasks Converted to Root Level', () => {
       }),
     ];
 
-    console.log('=== EXISTING SP TASKS ===');
+    console.log('=== EXISTING WM TASKS ===');
     existingSpTasks.forEach((task) => {
       console.log(
         `${task.title} (${task.id}): parentId=${task.parentId}, subTaskIds=${JSON.stringify(task.subTaskIds)}`,
@@ -121,7 +121,7 @@ describe('All Subtasks Converted to Root Level', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // Current SP state where all are subtasks
+    // Current WM state where all are subtasks
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'parent',

@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "התעלם",
       "INSTALL": "התקן",
-      "MSG": "האם ברצונך להתקין את Super Productivity כ-PWA (אפליקציית רשת מתקדמת)?"
+      "MSG": "האם ברצונך להתקין את Work Manager כ-PWA (אפליקציית רשת מתקדמת)?"
     },
     "B_OFFLINE": "אינך מחובר לאינטרנט. סנכרון ובקשת נתונים מספקי משימות לא יעבדו.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "לא עכשיו",
-      "MSG": "אתה משתמש ב-Super Productivity כבר זמן מה. הגדר סנכרון כדי לגבות את הנתונים שלך ולשמור עליהם בין מכשירים.",
+      "MSG": "אתה משתמש ב-Work Manager כבר זמן מה. הגדר סנכרון כדי לגבות את הנתונים שלך ולשמור עליהם בין מכשירים.",
       "SETUP": "הגדר סנכרון"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "מוריד את גרסה {{version}}…",
       "FAILED": "העדכון לא הצליח. אפשר להתקין אותו מדף ההורדות במקום זאת.",
       "LATER": "מאוחר יותר",
-      "MSG": "גרסה חדשה של Super Productivity זמינה ({{version}}).",
-      "READY": "גרסה {{version}} מוכנה. Super Productivity ייסגר, יתקין אותה וייפתח שוב תוך דקה או שתיים.",
+      "MSG": "גרסה חדשה של Work Manager זמינה ({{version}}).",
+      "READY": "גרסה {{version}} מוכנה. Work Manager ייסגר, יתקין אותה וייפתח שוב תוך דקה או שתיים.",
       "RESTART": "הפעל מחדש",
       "UPDATE": "עדכן"
     },
@@ -63,7 +63,7 @@
   },
   "CONFIRM": {
     "DELETE_SECTION": "האם אתה בטוח שברצונך למחוק קטע זה? משימות בתוכו יועברו לרשימת המשימות.",
-    "RELOAD_AFTER_IDB_ERROR": "שגיאת מסד נתונים - האפליקציה תופעל מחדש\n\nSuper Productivity אינה יכולה לשמור נתונים! דבר זה נגרם בדרך כלל על ידי:\n• שטח דיסק נמוך (השכיח ביותר)\n• עדכון אפליקציה ברקע\n• משתמשי Linux Snap: הרץ 'snap set core experimental.refresh-app-awareness=true'\n\nייתכן שהשינויים האחרונים שלך לא נשמרו. אנא פנה שטח דיסק אם הוא נמוך. האפליקציה תופעל מחדש לאחר שתסגור דיאלוג זה.",
+    "RELOAD_AFTER_IDB_ERROR": "שגיאת מסד נתונים - האפליקציה תופעל מחדש\n\nWork Manager אינו יכול לשמור נתונים! דבר זה נגרם בדרך כלל על ידי:\n• שטח דיסק נמוך (השכיח ביותר)\n• עדכון אפליקציה ברקע\n• משתמשי Linux Snap: הרץ 'snap set core experimental.refresh-app-awareness=true'\n\nייתכן שהשינויים האחרונים שלך לא נשמרו. אנא פנה שטח דיסק אם הוא נמוך. האפליקציה תופעל מחדש לאחר שתסגור דיאלוג זה.",
     "RESTORE_FILE_BACKUP": "נראה שאין נתונים, אך יש גיבויים זמינים ב- \"{{dir}}\". האם ברצונך לשחזר את הגיבוי האחרון מ-{{from}}?",
     "RESTORE_FILE_BACKUP_ANDROID": "נראה שאין נתונים, אך יש גיבוי זמין. האם ברצונך לטעון אותו?",
     "RESTORE_FILE_BACKUP_MOBILE": "לא נמצאו נתונים במכשיר זה, אך גיבוי זמין לשחזור (משימות: {{tasks}}, פרויקטים: {{projects}}). לשחזר אותו?",
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "תרום דרך GitHub Sponsors",
-    "INTRO_1": "Super Productivity ממומנת לחלוטין על ידי הקהילה. אין מעקב, אין פרסומות ואין איסוף נתונים — המשימות שלך נשארות במכשיר שלך.",
-    "INTRO_2": "אם אתה מעריך גישה זו ורוצה לשמור על הפרויקט בריא ומתפתח, תרומה מרצון מוערכת מאוד."
+    "INTRO_1": "Work Manager מבוסס על אפליקציית הקוד הפתוח Super Productivity. אין מעקב, אין פרסומות ואין איסוף נתונים — המשימות שלך נשארות במכשיר שלך.",
+    "INTRO_2": "אם האפליקציה חשובה לך, תוכל לתמוך ביוצר המקורי של Super Productivity בתרומה מרצון."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "שמור",
       "DESTINATION": "דואר נכנס",
-      "NEXT_OPEN": "יתווסף בפעם הבאה שתפתח את Super Productivity",
+      "NEXT_OPEN": "יתווסף בפעם הבאה שתפתח את Work Manager",
       "SAVE_ERROR": "לא ניתן היה לשמור. אנא נסה שוב.",
       "IMPORT_ERROR": "לא ניתן היה לייבא את התוכן המשותף. הוא נשמר במכשיר זה; פתח מחדש את האפליקציה כדי לנסות שוב.",
       "INVALID": "שתף קישור או טקסט (עד 100,000 תווים)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "קוד, עיצוב, תרגומים ועוד",
       "FEEDBACK_PRIVATE": "שלח דוא\"ל למתחזק",
       "FEEDBACK_PRIVATE_DESC": "שלח הודעה פרטית",
-      "FEEDBACK_PUBLIC": "פרסם ב-GitHub Discussions",
+      "FEEDBACK_PUBLIC": "פרסם ב-GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "אחרים יכולים לראות ולהגיב",
       "FEEDBACK_TITLE": "איך תרצה לעזור?",
-      "TITLE": "נהנה מ-Super Productivity?",
+      "TITLE": "נהנה מ-Work Manager?",
       "TXT": "זהו פרויקט חינמי בקוד פתוח שנבנה על ידי חובבים – ללא מעקב, ללא פרסומות. דירוג או הודעה קצרה עוזרים ליותר אנשים למצוא אותו."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "אסימון גישה"
       },
       "FORM_SECTION": {
-        "HELP": "<p>כאן תוכל להגדיר את Super Productivity להציג משימות Gitea פתוחות עבור מאגר ספציפי בפאנל יצירת המשימות בתצוגת התכנון היומי. הן יופיעו כהצעות ויספקו קישור למשימה כמו גם מידע נוסף עליה.</p><p>בנוסף, תוכל לייבא אוטומטית את כל המשימות הפתוחות.</p><p>כדי לעקוף מגבלות שימוש ולקבל גישה, תוכל לספק אסימון גישה.</p>"
+        "HELP": "<p>כאן תוכל להגדיר את Work Manager להציג משימות Gitea פתוחות עבור מאגר ספציפי בפאנל יצירת המשימות בתצוגת התכנון היומי. הן יופיעו כהצעות ויספקו קישור למשימה כמו גם מידע נוסף עליה.</p><p>בנוסף, תוכל לייבא אוטומטית את כל המשימות הפתוחות.</p><p>כדי לעקוף מגבלות שימוש ולקבל גישה, תוכל לספק אסימון גישה.</p>"
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "מוקצה",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "אינטגרציה זו ככל הנראה לא תעבוד בדפדפן האינטרנט שלך. אנא הורד את גרסת שולחן העבודה או אנדרואיד של Super Productivity!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "אינטגרציה זו ככל הנראה לא תעבוד בדפדפן האינטרנט שלך. אנא הורד את גרסת שולחן העבודה או אנדרואיד של Work Manager!",
       "DEFAULT": {
         "ISSUE_STR": "משימה",
         "ISSUES_STR": "משימות"
       },
       "DEFAULT_NOTE_LABEL": "הערת ברירת מחדל עבור משימות מיובאות",
       "DEFAULT_PROJECT_DESCRIPTION": "פרויקט המוקצה למשימות שנוצרו ממקור חיצוני.",
-      "DEFAULT_PROJECT_LABEL": "פרויקט ברירת מחדל ב-Super Productivity",
+      "DEFAULT_PROJECT_LABEL": "פרויקט ברירת מחדל ב-Work Manager",
       "DEFAULT_TAGS_LABEL": "תגיות ברירת מחדל עבור משימות מיובאות",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "יבוא אוטומטי לפרויקט ברירת המחדל (דורש הגדרת פרויקט ברירת מחדל)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: כדי למנוע נעילת API, הגישה נחסמה על ידי Super Productivity. כדאי לבדוק את הגדרות Jira שלך!",
+        "BLOCK_ACCESS_MSG": "Jira: כדי למנוע נעילת API, הגישה נחסמה על ידי Work Manager. כדאי לבדוק את הגדרות Jira שלך!",
         "BLOCK_ACCESS_UNBLOCK": "בטל חסימה"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira: הגש יומן עבודה"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "שאילתת JQL המשמשת לייבוא אוטומטי של משימות ל-Super Productivity",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "שאילתת JQL המשמשת לייבוא אוטומטי של משימות ל-Work Manager",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "פתח דיאלוג להגשת יומן עבודה ל-Jira כאשר תת-משימה מושלמת",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "בדוק אם המשימה שבטיפול כעת מוקצה למשתמש הנוכחי",
         "IS_SYNC_DEADLINE_TO_JIRA": "קבע את תאריך היעד ב-Jira לפי תאריך היעד של המשימה",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "טוען תרשים...",
         "CHART_SAVED_TO_DEVICE": "תמונת התרשים נשמרה במכשיר",
         "CHART_SAVED_TO_PATH": "תמונת התרשים נשמרה ב-{{path}}",
-        "CHART_SHARE_TAGLINE": "עם האפליקציה Super Productivity",
+        "CHART_SHARE_TAGLINE": "עם האפליקציה Work Manager",
         "ENABLE_DAILY_SUMMARY": "הפעל סיכום יומי",
         "EVALUATION_OVER_TIME": "השפעה ואנרגיה לאורך זמן",
         "FOCUS_SESSION_TRENDS": "סשני מיקוד לאורך זמן",
         "HEATMAP_SHARE_FAILED": "שיתוף מפת החום נכשל",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – עם האפליקציה Super Productivity",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – עם האפליקציה Work Manager",
         "HEATMAP_SHARED_TO_DEVICE": "מפת החום נשמרה באחסון המכשיר",
         "HEATMAP_SHARED_TO_PATH": "מפת החום נשמרה ב-{{path}}",
         "NO_ADDITIONAL_DATA_YET": "עדיין לא נאספו נתונים נוספים. השתמש בטופס בפאנל \"הערכה\" בסיכום היומי כדי לעשות זאת.",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "בטל נעילה",
-        "P1": "מכשיר זה לא הצליח לפענח את המשימות המסונכרנות שלך. ייתכן שהסיסמה הוקלדה בטעות או ששונתה במכשיר אחר, לכן הזן תחילה מחדש את הסיסמה שבה אתה משתמש במכשירים האחרים. אם הסיסמה הנכונה עדיין נכשלת, ייתכן שהנתונים המסונכרנים פגומים: כתוב אל contact@super-productivity.com לפני שתתחיל מחדש.",
+        "P1": "מכשיר זה לא הצליח לפענח את המשימות המסונכרנות שלך. ייתכן שהסיסמה הוקלדה בטעות או ששונתה במכשיר אחר, לכן הזן תחילה מחדש את הסיסמה שבה אתה משתמש במכשירים האחרים. אם הסיסמה הנכונה עדיין נכשלת, ייתכן שהנתונים המסונכרנים פגומים: דווח על כך ב-https://github.com/2TKs2/work-manager/issues לפני שתתחיל מחדש.",
         "P2_FORGOT_PW": "<strong>שכחת אותה?</strong> במכשיר שעדיין מסתנכרן, פתח את הגדרות הסנכרון ובחר 'שנה סיסמה'. לאחר מכן הזן כאן את הסיסמה החדשה.",
         "P3_START_OVER": "אם אינך יכול לשחזר את הסיסמה, השאר את שרת הסנכרון כפי שהוא, והנתונים שלך שם יישארו שלמים. כדי למחוק אותו ולהתחיל מחדש ממכשיר זה, סגור חלון זה והשתמש ב<strong>דרוס בכוח</strong> תחת הגדרות ← סנכרון וגיבוי ← סנכרון.",
         "PASSWORD": "סיסמת הצפנה",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "סיים את ההתחברות בדפדפן"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "כדי להוסיף מכשיר נוסף, פתח בו את Super Productivity, בחר 'סנכרון', לאחר מכן 'התחבר', והזן את סיסמת ההצפנה שלך.",
+        "ADD_DEVICE": "כדי להוסיף מכשיר נוסף, פתח בו את Work Manager, בחר 'סנכרון', לאחר מכן 'התחבר', והזן את סיסמת ההצפנה שלך.",
         "BACK": "חזרה למשימות שלי",
         "TASK_COUNT": "משימות במכשיר זה: {{count}}",
         "TEXT": "מכשיר זה מסונכרן. שינויים חדשים מסתנכרנים אוטומטית.",
@@ -1537,7 +1537,7 @@
           "CAPTURE_CONNECTIONS": "עוזרים מחוברים",
           "CAPTURE_A_COPY_CODE": "העתק קוד חיבור",
           "CAPTURE_INFO": "מאפשר לעוזרי AI להוסיף משימות לדואר הנכנס שלך. הם אינם יכולים לקרוא את המשימות או את נתוני הסנכרון שלך.",
-          "CAPTURE_SHARE_INFO": "ב-Android, גם שיתופים אל Super Productivity נשלחים בדרך זו, מוצפנים בטלפון, כך שהמכשירים האחרים שלך מקבלים אותם בלי לפתוח את האפליקציה בטלפון.",
+          "CAPTURE_SHARE_INFO": "ב-Android, גם שיתופים אל Work Manager נשלחים בדרך זו, מוצפנים בטלפון, כך שהמכשירים האחרים שלך מקבלים אותם בלי לפתוח את האפליקציה בטלפון.",
           "CAPTURE_L_CLIENT_NAME": "שם העוזר",
           "CAPTURE_L_MCP_URL": "כתובת שרת לעוזרים (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: הרץ זאת במסוף",
@@ -1600,7 +1600,7 @@
           "PASSWORD_MIN_LENGTH": "הסיסמה חייבת להיות באורך של 8 תווים לפחות",
           "PASSWORDS_DONT_MATCH": "הסיסמאות אינן תואמות",
           "REMOVE_ENCRYPTION_WARNING": "הסרת ההצפנה תמחק את כל נתוני השרת ותעלה מחדש את הנתונים שלך ללא הצפנה.",
-          "SERVER_URL_DESCRIPTION": "השאר כפי שהוא עבור השרת הרשמי, או הזן כתובת URL מותאמת אישית",
+          "SERVER_URL_DESCRIPTION": "השאר כפי שהוא עבור השרת של הפרויקט המקורי Super Productivity, או הזן כתובת URL מותאמת אישית",
           "SETUP_DISABLE_SUPERSYNC_BTN": "בטל את SuperSync",
           "SETUP_ENCRYPTION_BTN": "הגדר סיסמה",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "את הסיסמה הזו מזינים פעם אחת בכל מכשיר חדש. שמור אותה במנהל הסיסמאות שלך: אם תאבד אותה ואת כל המכשירים שלך, לא ניתן יהיה לשחזר את המשימות המסונכרנות.",
@@ -1623,7 +1623,7 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "מזהה אפליקציה (לקוח) מרישום האפליקציה ב-Microsoft Entra",
-          "INFO_TEXT": "האימות של Microsoft 365 משתמש ב-OAuth. מלא תחילה את הלקוח ואת הדייר, ואז בצע אימות. <strong>משתמש ברישום אפליקציית Entra משלך?</strong> במחשב, רשום את כתובת ההפניה <code>superproductivity://oauth-callback/onedrive</code> תחת \"Mobile and desktop applications\", הפעל את \"Allow public client flows\" והענק את ההרשאה המואצלת <code>Files.ReadWrite.AppFolder</code>. ראה <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">מדריך הגדרת OneDrive</a>.",
+          "INFO_TEXT": "האימות של Microsoft 365 משתמש ב-OAuth. מלא תחילה את הלקוח ואת הדייר, ואז בצע אימות. <strong>משתמש ברישום אפליקציית Entra משלך?</strong> במחשב, רשום את כתובת ההפניה <code>workmanager://oauth-callback/onedrive</code> תחת \"Mobile and desktop applications\", הפעל את \"Allow public client flows\" והענק את ההרשאה המואצלת <code>Files.ReadWrite.AppFolder</code>. ראה <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">מדריך הגדרת OneDrive</a>.",
           "L_CLIENT_ID": "מזהה אפליקציה (Client ID)",
           "L_SYNC_FOLDER_PATH": "נתיב תיקיית סנכרון",
           "L_TENANT_ID": "מזהה דייר (Tenant ID)",
@@ -1636,8 +1636,8 @@
         },
         "TITLE": "סנכרון",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>כדי שזה יעבוד בדפדפן:</strong> עליך לאפשר ל-Super Productivity לשלוח בקשות CORS לשרת שלך. ב-Nextcloud, אפשרות אחת היא לאשר את \"https://app.super-productivity.com\" באמצעות האפליקציה <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. למידע נוסף ראה <a href='https://github.com/nextcloud/server/issues/3131'>שרשור זה ב-GitHub</a>.",
-          "INFO": "<strong>אזהרה:</strong> סנכרון WebDAV כללי הוא <strong>ניסיוני ומסופק כמות שהוא, ללא תמיכה</strong>. מימושי WebDAV שונים מאוד בין שרתים, ורוב בעיות הסנכרון נגרמות מההגדרות או מהמוזרויות של הספק שלך (CORS, אימות, התנהגות לא תקנית, נעילת קבצים וכו'), <strong>ולא על ידי Super Productivity</strong>. איננו יכולים לאתר תקלות בשרתי WebDAV בודדים, לכן אנא פתור בעיות כאלה מול הספק שלך ואל תדווח לנו עליהן כבאגים. אם אתה משתמש ב-Nextcloud, השתמש באפשרות הייעודית ל-Nextcloud. לסנכרון אמין עם תמיכה מלאה שקול את Dropbox או SuperSync.",
+          "CORS_INFO": "<strong>כדי שזה יעבוד בדפדפן:</strong> עליך לאפשר ל-Work Manager לשלוח בקשות CORS לשרת שלך. ב-Nextcloud, אפשרות אחת היא לאשר את הכתובת שבה אתה פותח את Work Manager (למשל \"https://work-manager.example.com\") באמצעות האפליקציה <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. למידע נוסף ראה <a href='https://github.com/nextcloud/server/issues/3131'>שרשור זה ב-GitHub</a>.",
+          "INFO": "<strong>אזהרה:</strong> סנכרון WebDAV כללי הוא <strong>ניסיוני ומסופק כמות שהוא, ללא תמיכה</strong>. מימושי WebDAV שונים מאוד בין שרתים, ורוב בעיות הסנכרון נגרמות מההגדרות או מהמוזרויות של הספק שלך (CORS, אימות, התנהגות לא תקנית, נעילת קבצים וכו'), <strong>ולא על ידי Work Manager</strong>. איננו יכולים לאתר תקלות בשרתי WebDAV בודדים, לכן אנא פתור בעיות כאלה מול הספק שלך ואל תדווח לנו עליהן כבאגים. אם אתה משתמש ב-Nextcloud, השתמש באפשרות הייעודית ל-Nextcloud. לסנכרון אמין שקול את Dropbox או SuperSync.",
           "L_BASE_URL": "כתובת URL בסיסית",
           "L_PASSWORD": "סיסמה",
           "L_SYNC_FOLDER_PATH": "נתיב תיקיית סנכרון",
@@ -1674,16 +1674,16 @@
         "ENABLE_ENCRYPTION_FAILED": "נכשל בהפעלת ההצפנה: {{message}}",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "SuperSync מחייב הצפנה. אנא הגדר סיסמת הצפנה כדי להמשיך לסנכרן.",
         "ERROR_CORS": "שגיאת סנכרון WebDAV: בקשת הרשת נכשלה.\n\nייתכן שזו בעיית CORS. אנא ודא:\n• ששרת ה-WebDAV שלך מאפשר בקשות Cross-Origin\n• שכתובת השרת נכונה ונגישה\n• שיש לך חיבור אינטרנט פעיל",
-        "ERROR_PAYLOAD_TOO_LARGE": "שגיאת סנכרון: הנתונים שלך גדולים מדי להעלאה.\n\nשרת הסנכרון דחה את ההעלאה כי היא גדולה או מורכבת מדי. הנתונים לא סונכרנו, אך הם עדיין במכשיר זה.\n\nאנא כתוב אל contact@super-productivity.com כדי שנוכל לעזור.",
+        "ERROR_PAYLOAD_TOO_LARGE": "שגיאת סנכרון: הנתונים שלך גדולים מדי להעלאה.\n\nשרת הסנכרון דחה את ההעלאה כי היא גדולה או מורכבת מדי. הנתונים לא סונכרנו, אך הם עדיין במכשיר זה.\n\nאנא דווח על כך ב-https://github.com/2TKs2/work-manager/issues כדי שנוכל לעזור.",
         "ERROR_PERMISSION": "הגישה לקובץ נדחתה. אנא בדוק את הרשאות מערכת הקבצים.",
         "ERROR_PERMISSION_FLATPAK": "הגישה לקובץ נדחתה. הענק הרשאה למערכת הקבצים דרך Flatseal או השתמש בנתיב בתוך ~/.var/app/",
-        "ERROR_PERMISSION_SNAP": "גישה לקובץ נדחתה. הרץ 'snap connect superproductivity:home'.",
+        "ERROR_PERMISSION_SNAP": "גישה לקובץ נדחתה. הרץ 'snap connect workmanager:home'.",
         "ERROR_REMOTE_FILE_CORRUPTED": "לא ניתן לקרוא את נתוני הסנכרון המרוחקים (ייתכן שנקטעו או נפגמו). הנתונים המקומיים שלך בטוחים. ניתן לדרוס את הנתונים המרוחקים בנתונים המקומיים.",
         "ERROR_REMOTE_FILE_EMPTY": "קובץ הסנכרון המרוחק ריק. זה יכול לקרות לאחר סנכרון שנקטע. לדרוס את הקובץ המרוחק בנתונים המקומיים שלך?",
         "ERROR_REMOTE_FILE_LOCKED": "קובץ הסנכרון המרוחק נעול על ידי השרת. ייתכן שזה ייפתר בניסיון הסנכרון הבא.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "שרת הסנכרון השיב בדף אינטרנט במקום בנתוני הסנכרון שלך (למשל דף התחברות, פרוקסי או שגיאה). הנתונים המרוחקים שלך כנראה שלמים. בדוק את כתובת השרת, פרטי ההתחברות והרשת ונסה שוב. אם הבעיה נמשכת, ניתן לדרוס את הנתונים המרוחקים דרך הגדרות סנכרון ← דרוס בכוח.",
-        "ERROR_SYNC_VERSION_MISMATCH": "נתוני הסנכרון המרוחקים משתמשים בגרסת פורמט שאינה תואמת. ודא שכל המכשירים מריצים את אותה גרסה של Super Productivity.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "הסנכרון נכשל: אישור השרת אינו מהימן במכשיר זה, פג תוקפו, או שאינו תואם לכתובת השרת.\n\nעבור אישור בחתימה עצמית או רשות אישורים פרטית, חפש בהגדרות Android את \"אישור CA\" והתקן אותו שם (לא כ\"אישור משתמש ל-VPN ולאפליקציות\"). האישור חייב לכלול את כתובת השרת כ-Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">מדריך צעד אחר צעד</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "נתוני הסנכרון המרוחקים משתמשים בגרסת פורמט שאינה תואמת. ודא שכל המכשירים מריצים את אותה גרסה של Work Manager.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "הסנכרון נכשל: אישור השרת אינו מהימן במכשיר זה, פג תוקפו, או שאינו תואם לכתובת השרת.\n\nעבור אישור בחתימה עצמית או רשות אישורים פרטית, חפש בהגדרות Android את \"אישור CA\" והתקן אותו שם (לא כ\"אישור משתמש ל-VPN ולאפליקציות\"). האישור חייב לכלול את כתובת השרת כ-Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">מדריך צעד אחר צעד</a>",
         "WARN_CLIENT_ID_REGENERATED": "מזהה מכשיר הסנכרון לא היה תקין ונוצר מחדש.",
         "FINISH_DAY_SYNC_ERROR": "שגיאת סנכרון בעת סיום היום.",
         "FORCE_UPLOAD_FAILED": "דריסת נתוני השרת נכשלה. השינויים המקומיים שלך עדיין זמינים.",
@@ -1695,7 +1695,7 @@
         "INCOMPLETE_OP_SYNC": "הסנכרון אינו שלם: {{count}} קבצי פעולה נכשלו בהורדה",
         "INCOMPLETE_REMOTE_OPERATIONS": "החלת השינויים שהורדו לא הושלמה. הסנכרון מושהה כדי להגן על הנתונים שלך. הפעל מחדש את האפליקציה כדי לנסות שוב. אם זה ממשיך לקרות, שחזר גיבוי.",
         "INITIAL_SYNC_ERROR": "סנכרון ראשוני נכשל",
-        "INTEGRITY_TAMPER_DETECTED": "הסנכרון נעצר: השרת החזיר נתונים שנכשלו בבדיקת שלמות אבטחתית. הנתונים המקומיים שלך בטוחים. במכשיר מעודכן שווידאת שהוא מכיל את הנתונים המלאים והעדכניים, ייצא גיבוי ולאחר מכן השתמש ב'דרוס בכוח' בהגדרות הסנכרון תחת 'מתקדם'. השאר מכשירים אחרים לא מקוונים עד לסיום. אחרת, עצור ופנה לתמיכה.",
+        "INTEGRITY_TAMPER_DETECTED": "הסנכרון נעצר: השרת החזיר נתונים שנכשלו בבדיקת שלמות אבטחתית. הנתונים המקומיים שלך בטוחים. במכשיר מעודכן שווידאת שהוא מכיל את הנתונים המלאים והעדכניים, ייצא גיבוי ולאחר מכן השתמש ב'דרוס בכוח' בהגדרות הסנכרון תחת 'מתקדם'. השאר מכשירים אחרים לא מקוונים עד לסיום. אחרת, עצור ודווח על כך ב-https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "קוד ההרשאה נדחה. אנא נסה לבצע אימות שוב והקפד להעתיק את הקוד במדויק.",
         "INVALID_OPERATION_PAYLOAD": "זוהתה פעולה לא חוקית. ייתכן ששינויים לא נשמרו, אנא טען מחדש.",
         "LEGACY_FORMAT_DETECTED": "אי התאמה בפורמט הסנכרון: האחסון המרוחק נכתב לאחרונה על ידי גרסה ישנה יותר של האפליקציה (v16.x או מוקדמת יותר) שמשתמשת בפורמט סנכרון אחר. אנא עדכן את כל המכשירים שלך לאותה גרסה. \"דרוס בכוח\" משחרר מכשיר זה על ידי כתיבת הפורמט החדש לצד הקבצים הישנים; השתמש בו רק אם אף מכשיר ישן יותר לא יסתנכרן עוד עם אחסון זה, אחרת הנתונים בהם יתרחקו ממכשיר זה ללא התראה.",
@@ -1709,7 +1709,7 @@
         "NETWORK_ERROR": "בקשת הסנכרון נכשלה עקב בעיית רשת זמנית. השינויים שלך נשארים מקומיים והסנכרון ינסה שוב.",
         "NEWER_VERSION_AVAILABLE": "חלק מהשינויים מגיעים מגרסת אפליקציה חדשה יותר.",
         "OAUTH_STATE_INVALID": "אי התאמה במצב OAuth: כתובת החזרה לא תאמה את הבקשה של מכשיר זה. אנא נסה לבצע אימות שוב.",
-        "ONEDRIVE_AUTH_FAILED": "ההתחברות ל-OneDrive נכשלה בשלב האסימון ({{error}}). בדרך כלל המשמעות היא שרישום אפליקציית Microsoft Entra שלך אינו מוגדר כלקוח ציבורי. ראה <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">מדריך הגדרת OneDrive</a>.",
+        "ONEDRIVE_AUTH_FAILED": "ההתחברות ל-OneDrive נכשלה בשלב האסימון ({{error}}). בדרך כלל המשמעות היא שרישום אפליקציית Microsoft Entra שלך אינו מוגדר כלקוח ציבורי. ראה <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">מדריך הגדרת OneDrive</a>.",
         "OVERWRITE_SERVER_FAILED": "נכשל בדריסת נתוני השרת: {{message}}",
         "PARTIAL_APPLY_FAILURE": "לא ניתן היה להחיל חלק מהשינויים שהורדו. הסנכרון מושהה כדי להגן על הנתונים שלך. הפעל מחדש את האפליקציה כדי לנסות שוב.",
         "PERSIST_FAILED": "שמירת השינויים נכשלה. ייתכן שהנתונים אינם עקביים, אנא טען מחדש.",
@@ -1733,7 +1733,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "הסנכרון נעצר כי לא ניתן למזג בבטחה חלק מהשינויים. בחר 'פתור…' או סנכרן ידנית כדי לבחור איזו גרסה לשמור. פעולה זו מחליפה את כל הנתונים בצד אחד. אנא דווח על קוד זה: {{details}}",
         "UPLOAD_ERROR": "שגיאת העלאה לא ידועה: {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "לא ניתן היה להעלות את השינויים שלך בכמה סנכרונים ברצף. הם נשארים במכשיר זה והסנכרון ממשיך לנסות. אם זה נמשך, בדוק את שרת הסנכרון או את הגדרות הפרוקסי.",
-        "UPLOAD_OPS_REJECTED": "שרת הסנכרון דחה {{count}} שינויים, ולכן הם לא יגיעו למכשירים האחרים שלך. אם זה ממשיך לקרות, כתוב אל contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "שרת הסנכרון דחה {{count}} שינויים, ולכן הם לא יגיעו למכשירים האחרים שלך. אם זה ממשיך לקרות, דווח על כך ב-https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "הסנכרון ניקה רשומות של מכשירים ישנים ({{originalSize}} ← {{maxSize}}). זה תקין. כדי לנקות אותן לתמיד: סנכרן את כל המכשירים, ואז ייצא וייבא מחדש גיבוי (הגדרות ← ייבוא/ייצוא).",
         "VERSION_TOO_OLD": "גרסת האפליקציה שלך ישנה מדי עבור הנתונים המסונכרנים.",
         "VERSION_UNSUPPORTED": "לא ניתן לסנכרן: חלק מהנתונים המסונכרנים הם מגרסת אפליקציה שאינה נתמכת עוד. הסנכרון מושהה לפניהם; ייתכן שעדכון האפליקציה במכשירים האחרים יעזור.",
@@ -2518,7 +2518,7 @@
       "KB_ENTER_TXT": "הזן את הכותרת הרצויה למשימה ולחץ על המקש <kbd>Enter</kbd>. <strong>חזור על כך עד שיהיו לך לפחות 4 משימות עם כותרות שונות</strong>.",
       "KB_FOCUSED_TITLE": "משימה במיקוד",
       "KB_FOCUSED_TXT": "רואה את <span class=\"shepherd-colored-border\">המסגרת הצבעונית</span> סביב המשימה הראשונה? היא מציינת שהמשימה במיקוד. כדי לבטל את המיקוד, לחץ במקום אחר.",
-      "KB_INTRO": "<p>הדרך היעילה ביותר להשתמש ב-Super Productivity היא באמצעות קיצורי המקלדת. אל דאגה, רק כמה מהם חשובים :)</p><p>את רובם אפשר להגדיר תחת {{path}}, אבל בוא נתחיל במשהו מעשי יותר.</p>",
+      "KB_INTRO": "<p>הדרך היעילה ביותר להשתמש ב-Work Manager היא באמצעות קיצורי המקלדת. אל דאגה, רק כמה מהם חשובים :)</p><p>את רובם אפשר להגדיר תחת {{path}}, אבל בוא נתחיל במשהו מעשי יותר.</p>",
       "KB_LOST_TITLE": "מיקוד משימות",
       "KB_LOST_TXT": "אם המיקוד אבד, תמיד אפשר ללחוץ על המקש {{key}} כדי לעבור לרשימה הראשית ולמקד את המשימה הראשונה.",
       "KB_MORE_TITLE": "עוד קיצורים למשימות",
@@ -2645,11 +2645,11 @@
     "IMPORT_FROM_MS_TODO": "ייבא מ-Microsoft To Do",
     "IMPORT_FROM_TODOIST": "ייבא מ-Todoist",
     "IMPORT_FROM_URL": "ייבא מכתובת URL",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "אנא הזן את כתובת ה-URL המלאה של קובץ ה-JSON לגיבוי של Super Productivity לייבוא.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "אנא הזן את כתובת ה-URL המלאה של קובץ ה-JSON לגיבוי של Work Manager לייבוא.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "ייבא מכתובת URL",
     "OPEN_IMPORT_FROM_URL_DIALOG": "ייבא מכתובת URL",
     "PRIVACY_EXPORT": "ייצא נתונים (בעילום שם)",
-    "PRIVACY_EXPORT_DESCRIPTION": "ייצא נתונים אנונימיים (לשליחה ל-contact@super-productivity.com לצורך ניפוי שגיאות)",
+    "PRIVACY_EXPORT_DESCRIPTION": "ייצא נתונים אנונימיים (לצורך ניפוי שגיאות)",
     "S_BACKUP_DOWNLOADED": "גיבוי יוצא",
     "S_BACKUP_SAVED_TO": "הגיבוי נשמר ב-{{path}}",
     "S_ERR_IMPORT_FAILED": "ייבוא הנתונים נכשל",
@@ -2729,7 +2729,7 @@
       "BOARDS": "תצוגות",
       "BOARDS_HINT": "תצוגות שמורות בתפריט הצד. כל אחת מציגה משימות מכל הפרויקטים לפי תגית, פרויקט, תאריך יעד או מצב השלמה, בעמודה אחת או יותר, כמו לוח קנבן או מטריצת אייזנהאואר.",
       "DONATE_PAGE": "דף תרומה",
-      "DONATE_PAGE_HINT": "מציג פריט בתפריט עם דרכים לתמוך בפיתוח האפליקציה.",
+      "DONATE_PAGE_HINT": "מציג פריט בתפריט לתמיכה ביוצר המקורי של Super Productivity.",
       "EXTEND_WITH_PLUGINS": "מצא תכונות נוספות בתוספים",
       "FINISH_DAY": "סיום יום",
       "FINISH_DAY_HINT": "כפתור מתחת למשימות של היום שפותח סיכום של היום שלך ומעביר משימות שהושלמו לארכיון.",
@@ -2790,7 +2790,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "ייבא אוטומטית אירועים כמשימות ליום הנוכחי",
-      "BROWSER_WARNING": "עקב מגבלות דפדפן ו-WebView <b>זה ככל הנראה לא יעבוד עם גרסאות דפדפן האינטרנט או אנדרואיד של Super Productivity.<br /> אנא <a href=\"https://super-productivity.com/download/\">הורד את גרסת שולחן העבודה</a> כדי להשתמש בתכונה זו!</b>",
+      "BROWSER_WARNING": "עקב מגבלות דפדפן ו-WebView <b>זה ככל הנראה לא יעבוד עם גרסאות דפדפן האינטרנט או אנדרואיד של Work Manager.<br /> אנא <a href=\"https://github.com/2TKs2/work-manager/releases\">הורד את גרסת שולחן העבודה</a> כדי להשתמש בתכונה זו!</b>",
       "CAL_COLOR": "צבע לוח שנה",
       "CAL_PATH": "כתובת URL של מקור ה-iCal",
       "CAL_NAME": "שם תצוגה (אופציונלי)",
@@ -2890,7 +2890,7 @@
       "EXPAND_SUB_TASKS": "הרחב תת-משימות",
       "GLOBAL_ADD_NOTE": "הוסף הערה חדשה",
       "GLOBAL_ADD_TASK": "הוסף משימה חדשה",
-      "GLOBAL_SHOW_HIDE": "הצג/הסתר את Super Productivity",
+      "GLOBAL_SHOW_HIDE": "הצג/הסתר את Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "התחל/עצור מעקב זמן עבור המשימה הפעילה האחרונה",
       "GLOBAL_TOGGLE_TASK_WIDGET": "הצג/הסתר ווידג'ט משימות",
       "GO_TO_DAILY_AGENDA": "עבור לסדר יום",
@@ -3029,7 +3029,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "מאפשר לסקריפטים מקומיים לשלוט באפליקציה הפועלת דרך http://127.0.0.1:3876. הבקשות דורשות את אסימון הגישה המוצג למטה; שמור אותו בסוד וצור אותו מחדש אם ייתכן שנחשף. כל תוכנה שפועלת בשמך במחשב זה יכולה לקרוא את האסימון ולשנות את המשימות שלך. הגדרה זו חלה על מחשב זה בלבד ואינה מסונכרנת.",
       "LOCAL_REST_API_TOKEN": "אסימון גישה",
       "LOCAL_REST_API_TOKEN_REGENERATE": "צור מחדש אסימון גישה",
-      "LOCAL_REST_API_TOKEN_ERROR": "לא ניתן היה לשמור את אסימון הגישה, ולכן ה-API אינו פועל. ודא ש-Super Productivity יכול לכתוב לתיקיית הנתונים שלו, ולאחר מכן השתמש ב'צור מחדש' כדי לנסות שוב.",
+      "LOCAL_REST_API_TOKEN_ERROR": "לא ניתן היה לשמור את אסימון הגישה, ולכן ה-API אינו פועל. ודא ש-Work Manager יכול לכתוב לתיקיית הנתונים שלו, ולאחר מכן השתמש ב'צור מחדש' כדי לנסות שוב.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "לא ניתן היה לשמור את אסימון הגישה החדש. האסימון הקודם עדיין תקף.",
       "LOCAL_REST_API_TOGGLE_ERROR": "לא ניתן היה לשמור את ההגדרה של REST API המקומי.",
       "LOCAL_REST_API_STATUS_LISTENING": "פועל בכתובת {{url}}",
@@ -3089,7 +3089,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "אפשרות ברירת מחדל של תזכורת שנבחרת בעת יצירת משימות",
       "DISABLE_REMINDERS": "בטל את כל התזכורות",
       "DUE_DATE_NOTIFICATION_HOUR": "שעה להצגת התראות משימות מתוכננות (0-23)",
-      "HELP": "<p><strong>חשוב:</strong> תזכורות משתמשות ב-<strong>התראות מקומיות</strong>, לא בהתראות דחיפה (Push). פירוש הדבר שהאפליקציה צריכה להיפתח לפחות פעם אחת במכשיר שלך כדי שתזכורות יתוזמנו. תזכורות שהוגדרו במכשיר אחר יופיעו רק לאחר שהאפליקציה תסתנכרן במכשיר היעד.</p><p>ב-<strong>iOS</strong>, ודא שהתראות מופעלות עבור Super Productivity בהגדרות המכשיר שלך תחת 'הגדרות' > 'התראות'.</p>",
+      "HELP": "<p><strong>חשוב:</strong> תזכורות משתמשות ב-<strong>התראות מקומיות</strong>, לא בהתראות דחיפה (Push). פירוש הדבר שהאפליקציה צריכה להיפתח לפחות פעם אחת במכשיר שלך כדי שתזכורות יתוזמנו. תזכורות שהוגדרו במכשיר אחר יופיעו רק לאחר שהאפליקציה תסתנכרן במכשיר היעד.</p><p>ב-<strong>iOS</strong>, ודא שהתראות מופעלות עבור Work Manager בהגדרות המכשיר שלך תחת 'הגדרות' > 'התראות'.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "הצג באנר ספירה לאחור לפני שהתזכורות מגיעות לזמנן",
       "IS_FOCUS_WINDOW": "מקד חלון אפליקציה כאשר תזכורת מופעלת",
       "NOTIFY_ON_DUE_DATE": "הצג התראות עבור משימות המתוכננות להיום",
@@ -3261,7 +3261,7 @@
     "DELETE_PROJECT": "מחק פרויקט",
     "DELETE_TAG": "מחק תגית",
     "DISABLE_FEATURE": "בטל תכונה",
-    "DONATE": "תמוך בנו",
+    "DONATE": "תרומה",
     "DUPLICATE_PROJECT": "שכפל",
     "EML_EMPTY": "לדוא\"ל שהושמט אין שולח או נושא",
     "EML_PARSE_ERROR": "סליחה, לא יכולנו לקרוא את קובץ הדוא\"ל הזה. ייתכן שהוא מושחת או אינו נתמך.",
@@ -3432,7 +3432,7 @@
     "ADD_UNASSIGNED_TASK": "הוסף משימה לא משויכת",
     "CLAIM": "תבוע בעלות",
     "CLAIM_ALREADY_TAKEN": "מישהו אחר כבר לקח את המשימה הזו.",
-    "CLAIM_IMPORT_FAILED": "המשימה נלקחה ב-Plainspace. ‏Super Productivity לא הצליחה להוסיף אותה לרשימה שלך.",
+    "CLAIM_IMPORT_FAILED": "המשימה נלקחה ב-Plainspace. ‏Work Manager לא הצליח להוסיף אותה לרשימה שלך.",
     "CLAIM_POOL_TITLE": "זמין לתביעת בעלות",
     "CLAIM_REQUEST_FAILED": "לא ניתן לקחת את המשימה הזו. בדוק את החיבור ונסה שוב.",
     "CLAIM_SUCCESS": "תביעת הבעלות על המשימה הצליחה והיא נוספה לרשימה שלך.",
@@ -3467,7 +3467,7 @@
       "OTHER_ACCOUNT": "חשבון זה אינו חבר ב-Space של פרויקט זה. התחבר עם החשבון שאיתו שיתפת אותו.",
       "RATE_LIMITED": "יותר מדי ניסיונות. אנא המתן {{minutes}} דקות ונסה שוב.",
       "REPLACE": "החלף מפתח",
-      "REPLACE_WARNING": "ההחלפה מנתקת את המפתח הישן. Super Productivity במכשירים האחרים שלך יקבל את המפתח החדש בסנכרון (ללא סנכרון תתבקש להתחבר בהם מחדש); כל אפליקציה אחרת שמשתמשת במפתח הישן זקוקה לחדש.",
+      "REPLACE_WARNING": "ההחלפה מנתקת את המפתח הישן. Work Manager במכשירים האחרים שלך יקבל את המפתח החדש בסנכרון (ללא סנכרון תתבקש להתחבר בהם מחדש); כל אפליקציה אחרת שמשתמשת במפתח הישן זקוקה לחדש.",
       "RESEND": "שלח קוד שוב",
       "RESEND_IN": "שליחה חוזרת בעוד {{seconds}} שנ'",
       "RETRY": "נסה שוב",
@@ -3525,7 +3525,7 @@
     "SHARE_SUCCESS": "פרויקט שותף ב-Plainspace. משימות המוקצות לך יובאו אוטומטית.",
     "SPACE_PICKER": {
       "CREATE_NEW": "צור מרחב חדש",
-      "DATA_NOTICE": "כותרות, מצב השלמה וזמנים מתוזמנים של משימות משותפות נשמרים ב-{{host}}. הערות, תת-משימות וזמן שנרשם נשארים ב-Super Productivity.",
+      "DATA_NOTICE": "כותרות, מצב השלמה וזמנים מתוזמנים של משימות משותפות נשמרים ב-{{host}}. הערות, תת-משימות וזמן שנרשם נשארים ב-Work Manager.",
       "DISCONNECT": "נתק חשבון",
       "DISCONNECT_HINT": "הניתוק מסיר את החשבון השמור ממכשיר זה. אינטגרציות פרויקט קיימות ממשיכות להסתנכרן. כדי לעצור אותן, פתח כל אינטגרציית Plainspace רלוונטית בחלונית ספקי ה-Issues ובחר בסמל גלגל השיניים שלה ← מחק.",
       "ERROR": "לא ניתן היה להגיע ל-Plainspace. בדוק את החיבור שלך ושבאסימון שלך עדיין בתוקף, ואז נסה שוב.",
@@ -3663,7 +3663,7 @@
       "COPY_PROMPT": "העתק הנחיה ל-AI שלך",
       "COPY_FAILED": "ההעתקה ללוח נכשלה.",
       "COPY_PROMPT_HINT": "הדבק את ההנחיה שהועתקה בצ'אט AI כמו ChatGPT, Claude או Gemini. לאחר מכן הדבק כאן את התשובה.",
-      "SAFETY_HINT": "תוספים יכולים לקרוא ולשנות את הנתונים שלך. נסה תוספים חדשים תחילה על נתוני בדיקה, למשל ב-test-app.super-productivity.com.",
+      "SAFETY_HINT": "תוספים יכולים לקרוא ולשנות את הנתונים שלך. נסה תוספים חדשים תחילה על נתוני בדיקה.",
       "NEXT": "הבא: הדבק את התשובה",
       "STEP_PASTE": "2. הדבק את תשובת ה-AI",
       "ANSWER_LABEL": "התשובה המלאה של ה-AI",
@@ -3691,7 +3691,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "לא ניתן היה להתחבר לגשר הרצת Node.js. אנא נסה לבטל ולהפעיל מחדש את התוסף.",
     "PLUGIN_LOAD_FAILED": "התוסף \"{{pluginName}}\" נכשל בטעינה: {{error}}",
     "COMMUNITY_PLUGINS": "תוספי קהילה",
-    "COMMUNITY_WARNING": "לא נבדק על ידי צוות Super Productivity. ההתקנה על אחריותך בלבד.",
+    "COMMUNITY_WARNING": "לא נבדק. ההתקנה על אחריותך בלבד.",
     "COMMUNITY_GET_LISTED": "איך להציג כאן את התוסף שלך",
     "COMMUNITY_INSTALL": "התקן v{{version}}",
     "COMMUNITY_UPDATE": "עדכן ל-v{{version}}",
@@ -3715,7 +3715,7 @@
       "TITLE_CHANGED": "נתונים שתוסף זה שולח מחוץ למכשיר שלך (השתנו בגרסה זו)",
       "NONE": "אינו שולח נתונים מחוץ למכשיר שלך.",
       "NOT_DECLARED": "תוסף זה אינו מציין אילו נתונים הוא שולח.",
-      "DECLARED_BY_AUTHOR": "הוצהר על ידי מפתח התוסף; Super Productivity אינו יכול לבדוק זאת.",
+      "DECLARED_BY_AUTHOR": "הוצהר על ידי מפתח התוסף; Work Manager אינו יכול לבדוק זאת.",
       "USER_SERVER": "{{recipient}} (השרת שתזין, לפי תנאי המפעיל שלו)",
       "ONLY_IF_TURNED_ON": "רק אם תפעיל זאת: {{data}}",
       "PRIVACY_POLICY": "מדיניות פרטיות",

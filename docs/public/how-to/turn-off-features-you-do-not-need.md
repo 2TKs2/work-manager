@@ -1,12 +1,12 @@
 ---
 title: Turn off features you do not need
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Turn off features you do not need
 
-> **How-to guide**: Shows how to switch off the parts of Super Productivity that you do not use.
+> **How-to guide**: Shows how to switch off the parts of Work Manager that you do not use.
 > Use it when the side menu or the header shows features that get in your way.
 
 Turning a feature off hides it and stops what it does.
@@ -44,7 +44,7 @@ To turn off time tracking this way, right-click the play button in the header wh
 
 The **Time tracking** switch also sits at the top of **Settings → Time & Tracking**.
 
-A new install starts with the Schedule, Views, Habits, Focus mode, Finish day, and the issues panel switched off.
+A new install starts with the Schedule, Views, Habits, Focus mode, Finish day, the issues panel, and the Donate page switched off.
 An install that already holds data keeps the switches that you set.
 
 ## Check the result
@@ -54,6 +54,6 @@ With **Time tracking** off, the play buttons are gone from the header and from t
 
 ## Related
 
-- [Your first week with Super Productivity](../explanation/your-first-week.md) — what each part of the app is for
-- [Settings and preferences](https://super-productivity.com/docs/reference/settings-and-preferences/) — every setting
+- [Your first week with Work Manager](../explanation/your-first-week.md) — what each part of the app is for
+- [Settings and preferences](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.02-Settings-and-Preferences.md) — every setting
 - [Set up personal to-do lists](set-up-personal-to-do-lists.md) — a setup that needs few features

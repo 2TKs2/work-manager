@@ -13,7 +13,7 @@ import {
 import { ActivatedRoute, Router } from '@angular/router';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { Subscription } from 'rxjs';
-import type { PluginTaskDetailContext } from '@super-productivity/plugin-api';
+import type { PluginTaskDetailContext } from '@work-manager/plugin-api';
 import { trigger, transition, style, animate } from '@angular/animations';
 import { ANI_ENTER_TIMING } from '../../../ui/animations/animation.const';
 import { PAGE_ENTER_FROM } from '../../../ui/animations/warp-route';

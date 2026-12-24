@@ -16,7 +16,7 @@ const SETUP = Buffer.from('signed installer');
 const GENUINE = {
   status: 'Valid',
   signer: 'CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US',
-  product: 'Super Productivity',
+  product: 'Work Manager',
   productVersion: '20.5.0',
 };
 
@@ -31,7 +31,7 @@ const release = (over = {}) => ({
   tag_name: 'v20.5.0',
   assets: [
     {
-      name: 'Super-Productivity-Setup.exe',
+      name: 'Work-Manager-Setup.exe',
       size: SETUP.length,
       digest: `sha256:${createHash('sha256').update(SETUP).digest('hex')}`,
     },
@@ -58,6 +58,7 @@ test.beforeEach(() => {
     signature: GENUINE,
     release: release(),
     body: SETUP,
+    isSetupSigned: true,
     requests: [],
     progress: [],
     closeRequests: 0,
@@ -70,7 +71,7 @@ test.beforeEach(() => {
         getVersion: () => '20.4.0',
         getPath: (name) =>
           name === 'exe'
-            ? path.join(tmp, 'install', 'Super Productivity.exe')
+            ? path.join(tmp, 'install', 'Work Manager.exe')
             : path.join(tmp, name),
       }),
       ipcMain: { handle: (channel, handler) => handlers.set(channel, handler) },
@@ -90,7 +91,12 @@ test.beforeEach(() => {
         webContents: { send: (_channel, percent) => state.progress.push(percent) },
       }),
     },
-    './various-shared': { quitApp: () => {} },
+    './various-shared': {
+      quitApp: () => {},
+      get IS_SETUP_SIGNED() {
+        return state.isSetupSigned;
+      },
+    },
     './shared-with-frontend/get-dist-channel': { getDistChannel: () => state.channel },
     'node:child_process': {
       execFile: (_file, _args, { env }, callback) =>
@@ -117,7 +123,7 @@ test.afterEach(() => {
 
 const download = () => handlers.get(IPC.SELF_UPDATE_DOWNLOAD)();
 const install = () => handlers.get(IPC.SELF_UPDATE_INSTALL)();
-const updateDir = () => path.join(tmp, 'temp', 'super-productivity-update');
+const updateDir = () => path.join(tmp, 'temp', 'work-manager-update');
 
 test('looks for the installation where electron-builder registers it', () => {
   const { NSIS_INSTALL_KEY } = load();
@@ -139,6 +145,10 @@ test('is only offered for an installer build that is registered for this user', 
   assert.equal(await isSupported(), false);
 
   state.registered = 'True';
+  state.isSetupSigned = false;
+  assert.equal(await isSupported(), false);
+
+  state.isSetupSigned = true;
   for (const channel of ['win-portable', 'win-store', 'mac-dmg', 'linux-appimage']) {
     state.channel = channel;
     assert.equal(await isSupported(), false, channel);
@@ -158,8 +168,8 @@ test('downloads, reports progress and installs only after the app has quit', asy
   assert.deepEqual(
     state.requests.map(({ url }) => url),
     [
-      'https://api.github.com/repos/super-productivity/super-productivity/releases/latest',
-      'https://github.com/super-productivity/super-productivity/releases/download/v20.5.0/Super-Productivity-Setup.exe',
+      'https://api.github.com/repos/2TKs2/work-manager/releases/latest',
+      'https://github.com/2TKs2/work-manager/releases/download/v20.5.0/Work-Manager-Setup.exe',
     ],
   );
   assert.ok(state.requests.every(({ init }) => init.credentials === 'omit'));

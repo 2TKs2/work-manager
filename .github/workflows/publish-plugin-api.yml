@@ -1,14 +1,14 @@
 name: Publish Plugin API Types
 
-# Publishes @super-productivity/plugin-api to npm on every stable release,
+# Publishes @work-manager/plugin-api to npm on every stable release,
 # versioned like the app: plugin-api@X.Y.Z describes the plugin API of
-# Super Productivity X.Y.Z, so a plugin built against it sets
+# Work Manager X.Y.Z, so a plugin built against it sets
 # minSupVersion: "X.Y.Z". The repo copy of the package keeps a placeholder
 # version; the published one is set here from the release tag.
 #
 # Uses npm trusted publishing (OIDC), so no token lives in the repo. One-time
 # setup on npmjs.com: package → Settings → Trusted publisher → GitHub Actions,
-# repository super-productivity/super-productivity, workflow
+# repository 2TKs2/work-manager, workflow
 # publish-plugin-api.yml. Without it the publish step fails; nothing else does.
 #
 # To re-run a failed publish, run this workflow by hand and pick the release
@@ -79,8 +79,8 @@ jobs:
         env:
           VERSION: ${{ steps.tag.outputs.version }}
         run: |
-          if npm view "@super-productivity/plugin-api@$VERSION" version 2>/dev/null | grep -qx "$VERSION"; then
-            echo "@super-productivity/plugin-api@$VERSION is already on npm; nothing to do."
+          if npm view "@work-manager/plugin-api@$VERSION" version 2>/dev/null | grep -qx "$VERSION"; then
+            echo "@work-manager/plugin-api@$VERSION is already on npm; nothing to do."
             echo "published=true" >> "$GITHUB_OUTPUT"
           else
             echo "published=false" >> "$GITHUB_OUTPUT"

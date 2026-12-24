@@ -6,19 +6,9 @@ const path = require('node:path');
 const DOCUMENT_EXTENSIONS = new Set(['.md', '.markdown', '.html', '.htm']);
 const MARKDOWN_EXTENSIONS = new Set(['.md', '.markdown']);
 const EXTERNAL_TARGET = /^(?:[a-z][a-z\d+.-]*:|\/\/)/i;
-// The website builds its /docs/ pages from docs/public and docs/wiki, and one link to a page it
-// does not have fails that build and stops every deploy of the site (#12677). So these absolute
-// links are checked too, against the page each file becomes there.
-const WEBSITE_DOCS_TARGET =
-  /^https?:\/\/(?:www\.)?super-productivity\.com\/docs(?![\w-])([^?#]*)(?:\?[^#]*)?(?:#(.*))?$/i;
-// Wiki pages carry their section as a number. Guides for contributors have a path of their own,
-// which only the wiki's sidebar tells apart, so either path of section 2 is accepted.
-const WIKI_SECTION_PATHS = {
-  1: ['tutorials'],
-  2: ['how-to', 'contributing'],
-  3: ['reference'],
-  4: ['explanation'],
-};
+// The docs are read on GitHub, so absolute links to them there are checked too.
+const REPOSITORY_DOCS_TARGET =
+  /^https:\/\/github\.com\/2TKs2\/work-manager\/blob\/master\/(docs\/[^?#]*)(?:\?[^#]*)?(?:#(.*))?$/;
 const MAX_DOCUMENT_BYTES = 1024 * 1024;
 const MAX_LINE_LENGTH = 16 * 1024;
 const MAX_DIAGNOSTICS = 100;
@@ -479,44 +469,6 @@ const anchorsFromDocument = (filePath) => {
   return { anchors };
 };
 
-const markdownFilesIn = (directory) =>
-  fs.existsSync(directory)
-    ? fs
-        .readdirSync(directory)
-        .filter((name) => MARKDOWN_EXTENSIONS.has(path.extname(name).toLowerCase()))
-    : [];
-
-/** Path below /docs/ on the website → the file its page is built from. */
-const websitePages = (boundary) => {
-  const pages = new Map();
-  const wikiDir = path.join(boundary, 'docs', 'wiki');
-  for (const name of markdownFilesIn(wikiDir)) {
-    const [, section, minor, title] =
-      name.match(/^([1-4])\.(\d+)[a-z]?-(.+)\.[^.]+$/) ?? [];
-    const sectionPaths = WIKI_SECTION_PATHS[section] ?? [];
-    if (Number(minor) === 0) {
-      pages.set(sectionPaths[0], path.join(wikiDir, name));
-      continue;
-    }
-    for (const sectionPath of sectionPaths) {
-      const pageName = headingSlug(title).replace(/_/g, '-');
-      pages.set(`${sectionPath}/${pageName}`, path.join(wikiDir, name));
-    }
-  }
-  // A page in docs/public replaces the wiki page with the same path.
-  const publicDir = path.join(boundary, 'docs', 'public');
-  for (const sectionPath of Object.values(WIKI_SECTION_PATHS).flat()) {
-    for (const name of markdownFilesIn(path.join(publicDir, sectionPath))) {
-      const pageName = headingSlug(path.parse(name).name);
-      pages.set(`${sectionPath}/${pageName}`, path.join(publicDir, sectionPath, name));
-    }
-  }
-  if (pages.size > 0) {
-    pages.set('', path.join(wikiDir, 'Home.md'));
-  }
-  return pages;
-};
-
 const checkAnchor = ({ anchorCache, filePath, fragment }) => {
   let anchorResult = anchorCache.get(filePath);
   if (!anchorResult) {
@@ -529,13 +481,13 @@ const checkAnchor = ({ anchorCache, filePath, fragment }) => {
   return anchorResult.anchors.has(fragment) ? {} : { issue: 'missing anchor' };
 };
 
-const resolveTarget = ({ anchorCache, boundary, pages, sourceFile, target }) => {
-  const websiteTarget = pages.size > 0 && target.trim().match(WEBSITE_DOCS_TARGET);
-  if (websiteTarget) {
-    const [, pagePath, fragment] = websiteTarget;
-    const filePath = pages.get(pagePath.replace(/^\/|\/$/g, ''));
-    if (!filePath) {
-      return { issue: 'no such page on the website' };
+const resolveTarget = ({ anchorCache, boundary, sourceFile, target }) => {
+  const repositoryTarget = target.trim().match(REPOSITORY_DOCS_TARGET);
+  if (repositoryTarget) {
+    const [, pagePath, fragment] = repositoryTarget;
+    const filePath = path.join(boundary, decodeTargetPart(pagePath));
+    if (!isWithin(boundary, filePath) || !fs.existsSync(filePath)) {
+      return { issue: 'no such page in the repository' };
     }
     return fragment
       ? checkAnchor({ anchorCache, filePath, fragment: decodeTargetPart(fragment) })
@@ -594,7 +546,6 @@ const checkDocLinks = (inputs) => {
   const boundary = findRepositoryBoundary(firstExistingInput);
   const brokenLinks = [];
   const anchorCache = new Map();
-  const pages = websitePages(boundary);
   let total = 0;
 
   const record = (problem) => {
@@ -651,7 +602,6 @@ const checkDocLinks = (inputs) => {
         const result = resolveTarget({
           anchorCache,
           boundary,
-          pages,
           sourceFile,
           target: link.target,
         });

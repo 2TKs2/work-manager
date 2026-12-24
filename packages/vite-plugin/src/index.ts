@@ -2,7 +2,7 @@ import { Plugin } from 'vite';
 import path from 'path';
 import fs from 'fs';
 
-export interface SuperProductivityPluginOptions {
+export interface WorkManagerPluginOptions {
   /**
    * Whether to inline assets (JS/CSS) into index.html.
    * Useful for plugins with UI that need to be single-file.
@@ -16,13 +16,11 @@ export interface SuperProductivityPluginOptions {
   copyTo?: string;
 }
 
-export const superProductivityPlugin = (
-  options: SuperProductivityPluginOptions = {},
-): Plugin => {
+export const workManagerPlugin = (options: WorkManagerPluginOptions = {}): Plugin => {
   const { inlineAssets = true, copyTo } = options;
 
   return {
-    name: 'super-productivity-plugin',
+    name: 'work-manager-plugin',
     config: () => {
       return {
         build: {

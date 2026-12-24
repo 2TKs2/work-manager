@@ -2,7 +2,7 @@ import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
 
 describe('Markdown Parser Integration - 4-space indented subtasks', () => {
-  it('should create proper parent-child relationships for 4-space indented subtasks when syncing to empty SP', () => {
+  it('should create proper parent-child relationships for 4-space indented subtasks when syncing to empty WM', () => {
     const markdown = `- [ ] then i am adding tasks
     - [ ] yeah and sub tasks nicely
     - [ ] or is it?
@@ -17,7 +17,7 @@ describe('Markdown Parser Integration - 4-space indented subtasks', () => {
     expect(parsedTasks[2].parentId).toBe('temp_0');
     expect(parsedTasks[3].parentId).toBe('temp_0');
 
-    // Step 2: Generate operations for empty SP
+    // Step 2: Generate operations for empty WM
     const spTasks: any[] = [];
     const projectId = 'test-project';
     const operations = generateTaskOperations(parsedTasks, spTasks, projectId);

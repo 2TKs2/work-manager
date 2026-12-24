@@ -1,5 +1,5 @@
 import { createSignal, createEffect, For, Show, onMount } from 'solid-js';
-import { Task, Project } from '@super-productivity/plugin-api';
+import { Task, Project } from '@work-manager/plugin-api';
 import { useTranslate } from '../utils/useTranslate';
 import './App.css';
 
@@ -84,7 +84,7 @@ function App() {
     }
   });
 
-  // Refresh data from Super Productivity
+  // Refresh data from Work Manager
   const refreshData = async () => {
     try {
       const [tasksData, projectsData] = await Promise.all([
@@ -231,7 +231,7 @@ function App() {
       </Show>
 
       <footer class="text-muted text-sm">
-        <p>Built with Solid.js and Super Productivity Plugin API</p>
+        <p>Built with Solid.js and Work Manager Plugin API</p>
       </footer>
     </div>
   );

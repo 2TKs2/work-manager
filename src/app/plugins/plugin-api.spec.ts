@@ -10,7 +10,7 @@ import {
   PluginManifest,
   PluginAPI as PublicPluginAPI,
   Task,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 describe('PluginAPI', () => {
   let pluginAPI: PluginAPI;

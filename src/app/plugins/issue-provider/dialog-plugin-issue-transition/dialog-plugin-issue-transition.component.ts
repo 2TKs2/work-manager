@@ -11,7 +11,7 @@ import { MatFormField, MatLabel } from '@angular/material/form-field';
 import { MatIcon } from '@angular/material/icon';
 import { MatOption, MatSelect } from '@angular/material/select';
 import { TranslatePipe } from '@ngx-translate/core';
-import type { PluginIssueTransition } from '@super-productivity/plugin-api';
+import type { PluginIssueTransition } from '@work-manager/plugin-api';
 import { T } from '../../../t.const';
 
 export interface DialogPluginIssueTransitionData {

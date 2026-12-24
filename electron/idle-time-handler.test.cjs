@@ -80,7 +80,7 @@ const createHandler = async ({ isSnap = false } = {}) => {
   process.env.XDG_SESSION_TYPE = 'wayland';
   process.env.XDG_CURRENT_DESKTOP = 'GNOME';
   if (isSnap) {
-    process.env.SNAP = '/snap/superproductivity/current';
+    process.env.SNAP = '/snap/workmanager/current';
   }
   delete require.cache[handlerModulePath];
   const { IdleTimeHandler } = require(handlerModulePath);

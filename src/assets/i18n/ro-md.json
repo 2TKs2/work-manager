@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Ignoră",
       "INSTALL": "Instalează",
-      "MSG": "Vrei să instalezi Super Productivity ca PWA (Progressive Web App)?"
+      "MSG": "Vrei să instalezi Work Manager ca PWA (Progressive Web App)?"
     },
     "B_OFFLINE": "Ești deconectat de la internet. Sincronizarea și solicitarea datelor furnizorului de probleme nu vor funcționa.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Nu acum",
-      "MSG": "Folosești Super Productivity de ceva timp. Configurează sincronizarea pentru a face o copie de rezervă a datelor tale și a le păstra în siguranță pe toate dispozitivele.",
+      "MSG": "Folosești Work Manager de ceva timp. Configurează sincronizarea pentru a face o copie de rezervă a datelor tale și a le păstra în siguranță pe toate dispozitivele.",
       "SETUP": "Configurează sincronizarea"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Se descarcă versiunea {{version}}…",
       "FAILED": "Actualizarea nu a reușit. O poți instala de pe pagina de descărcare.",
       "LATER": "Mai tîrziu",
-      "MSG": "O nouă versiune de Super Productivity este disponibilă ({{version}}).",
-      "READY": "Versiunea {{version}} este gata. Super Productivity se închide, o instalează și se redeschide într-un minut sau două.",
+      "MSG": "O nouă versiune de Work Manager este disponibilă ({{version}}).",
+      "READY": "Versiunea {{version}} este gata. Work Manager se închide, o instalează și se redeschide într-un minut sau două.",
       "RESTART": "Repornește acum",
       "UPDATE": "Actualizează"
     },
@@ -63,7 +63,7 @@
   },
   "CONFIRM": {
     "DELETE_SECTION": "Ești sigur că vrei să ștergi această secțiune? Sarcinile din ea vor fi mutate în lista de sarcini.",
-    "RELOAD_AFTER_IDB_ERROR": "Eroare bază de date - Aplicația se va reporni\n\nSuper Productivity nu poate salva datele! Acest lucru este de obiecei cauzat de:\n• Spațiu insuficient pe disc (cel mai frecvent)\n• Actualizare de aplicație în fundal\n• Pentru utilizatorii variantei Snap pe Linux: rulează 'snap set core experimental.refresh-app-awareness=true'\n\nSchimbările tale recente ar putea să nu fie salvate. Te rog eliberează spațiu pe disc dacă nu este suficient disponibil. Aplicația se va reporni după ce închizi acest dialog.",
+    "RELOAD_AFTER_IDB_ERROR": "Eroare bază de date - Aplicația se va reporni\n\nWork Manager nu poate salva datele! Acest lucru este de obiecei cauzat de:\n• Spațiu insuficient pe disc (cel mai frecvent)\n• Actualizare de aplicație în fundal\n• Pentru utilizatorii variantei Snap pe Linux: rulează 'snap set core experimental.refresh-app-awareness=true'\n\nSchimbările tale recente ar putea să nu fie salvate. Te rog eliberează spațiu pe disc dacă nu este suficient disponibil. Aplicația se va reporni după ce închizi acest dialog.",
     "RESTORE_FILE_BACKUP": "Se pare că NU există DATE, dar există backup-uri disponibile la \"{{dir}}\". Vrei să restaurezi ultimul backup din {{from}}?",
     "RESTORE_FILE_BACKUP_ANDROID": "Se pare că NU există DATE, dar există un backup disponibil. Vrei să îl restaurezi?",
     "RESTORE_FILE_BACKUP_MOBILE": "Nu au fost găsite date pe acest dispozitiv, dar este disponibil un backup pentru restaurare (tasks: {{tasks}}, projects: {{projects}}). Restaurezi?",
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Donează prin GitHub Sponsors",
-    "INTRO_1": "Super Productivity este finanțat în întregime de comunitatea. Nu există urmărire, nici reclame, nici colectare de date — sarcinile rămîn pe dispozitivul tău.",
-    "INTRO_2": "Dacă apreciezi această abordare și vrei să păstrezi proiectul sănătos și în evoluție, o donație voluntară este apreciată."
+    "INTRO_1": "Work Manager se bazează pe aplicația open-source Super Productivity. Nu există urmărire, nici reclame, nici colectare de date — sarcinile rămîn pe dispozitivul tău.",
+    "INTRO_2": "Dacă apreciezi această aplicație, îl poți susține pe autorul original al Super Productivity printr-o donație voluntară."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Salvează",
       "DESTINATION": "Inbox",
-      "NEXT_OPEN": "Adăugat cînd vei redeschide Super Productivity",
+      "NEXT_OPEN": "Adăugat cînd vei redeschide Work Manager",
       "SAVE_ERROR": "Nu s-a putut salva. Te rugăm să încerci din nou.",
       "IMPORT_ERROR": "Nu s-a putut importa conținutul partajat. A fost păstrat pe acest dispozitiv; redeschide aplicația pentru a încerca din nou.",
       "INVALID": "Partajează un link sau un text (pînă la 100.000 de caractere)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Cod, design, traduceri și altele",
       "FEEDBACK_PRIVATE": "Scrie-i întreținătorului pe e-mail",
       "FEEDBACK_PRIVATE_DESC": "Trimite un mesaj privat",
-      "FEEDBACK_PUBLIC": "Postează pe GitHub Discussions",
+      "FEEDBACK_PUBLIC": "Postează pe GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "Alții pot vedea și răspunde",
       "FEEDBACK_TITLE": "Cum vrei să ajuți?",
-      "TITLE": "Îți place Super Productivity?",
+      "TITLE": "Îți place Work Manager?",
       "TXT": "Este un proiect gratuit și open-source realizat de pasionați — fără urmărire, fără reclame. O notă sau un mesaj scurt ajută mai mulți oameni să-l descopere."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Jeton de acces"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Aici poți configura Super Productivity pentru a lista problemele deschise pe Gitea pentru un repository specific în panoul de creare a sarcinilor în modul de planificare zilnic. Acestea vor fi listate ca sugestii și vor conține o legătură către problemă și mai multe informații despre acesta.</p> <p>În plus, poți adăuga și importa automat toate problemele deschise.</p><p>Pentru a fenta limitele de utilizare și acces, poți folosi un jeton de acces."
+        "HELP": "<p>Aici poți configura Work Manager pentru a lista problemele deschise pe Gitea pentru un repository specific în panoul de creare a sarcinilor în modul de planificare zilnic. Acestea vor fi listate ca sugestii și vor conține o legătură către problemă și mai multe informații despre acesta.</p> <p>În plus, poți adăuga și importa automat toate problemele deschise.</p><p>Pentru a fenta limitele de utilizare și acces, poți folosi un jeton de acces."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Asignat lui",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Această integrare probabil nu va funcționa în navigatorul tău web. Te rugăm să descarci versiunea desktop sau Android a Super Productivity!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Această integrare probabil nu va funcționa în navigatorul tău web. Te rugăm să descarci versiunea desktop sau Android a Work Manager!",
       "DEFAULT": {
         "ISSUE_STR": "problemă",
         "ISSUES_STR": "probleme"
       },
       "DEFAULT_NOTE_LABEL": "Notița implicită pentru sarcini importate",
       "DEFAULT_PROJECT_DESCRIPTION": "Proiectul pentru sarcini create din probleme.",
-      "DEFAULT_PROJECT_LABEL": "Proiectul implicit pentru Super Productivity",
+      "DEFAULT_PROJECT_LABEL": "Proiectul implicit pentru Work Manager",
       "DEFAULT_TAGS_LABEL": "Etichete implicite pentru sarcini importate",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Import automat în proiectul implicit (necesită proiect implicit)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: Pentru a preveni blocarea API-ului, accesul a fost blocat de Super Productivity. Probabil ar trebui să verifici setările Jira!",
+        "BLOCK_ACCESS_MSG": "Jira: Pentru a preveni blocarea API-ului, accesul a fost blocat de Work Manager. Probabil ar trebui să verifici setările Jira!",
         "BLOCK_ACCESS_UNBLOCK": "Deblochează"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira: Trimite jurnal lucru"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL folosit pentru importul automat al problemelor în Super Productivity",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL folosit pentru importul automat al problemelor în Work Manager",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "Deschide dialogul pentru a trimite worklog la Jira cînd subtask-ul este finalizat",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "Verifică dacă problema la care lucrezi este atribuită utilizatorului curent",
         "IS_SYNC_DEADLINE_TO_JIRA": "Setează data scadentă din Jira după termenul limită al sarcinii",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Se încarcă graficul...",
         "CHART_SAVED_TO_DEVICE": "Graficul a fost salvat pe dispozitiv",
         "CHART_SAVED_TO_PATH": "Graficul a fost salvat în {{path}}",
-        "CHART_SHARE_TAGLINE": "Cu aplicația Super Productivity",
+        "CHART_SHARE_TAGLINE": "Cu aplicația Work Manager",
         "ENABLE_DAILY_SUMMARY": "Activează rezumatul zilnic",
         "EVALUATION_OVER_TIME": "Impact și energie în timp",
         "FOCUS_SESSION_TRENDS": "Sesiuni de concentrare în timp",
         "HEATMAP_SHARE_FAILED": "Partajarea hărții termice a eșuat",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Cu aplicația Super Productivity",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Cu aplicația Work Manager",
         "HEATMAP_SHARED_TO_DEVICE": "Harta termică a fost salvată în memoria dispozitivului",
         "HEATMAP_SHARED_TO_PATH": "Harta termică a fost salvată la {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Nu s-au colectat încă date suplimentare. Folosește formularul din panoul \"Evaluare\" al rezumatului zilnic pentru asta.",
@@ -1248,7 +1248,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Deblochează",
-        "P1": "Acest dispozitiv nu a putut decripta sarcinile sincronizate. Parola poate fi scrisă greșit sau poate a fost schimbată pe alt dispozitiv, așa că introdu mai întîi din nou parola folosită pe celelalte dispozitive. Dacă parola corectă tot nu funcționează, datele sincronizate pot fi deteriorate: scrie la contact@super-productivity.com înainte de a o lua de la capăt.",
+        "P1": "Acest dispozitiv nu a putut decripta sarcinile sincronizate. Parola poate fi scrisă greșit sau poate a fost schimbată pe alt dispozitiv, așa că introdu mai întîi din nou parola folosită pe celelalte dispozitive. Dacă parola corectă tot nu funcționează, datele sincronizate pot fi deteriorate: raportează pe https://github.com/2TKs2/work-manager/issues înainte de a o lua de la capăt.",
         "P2_FORGOT_PW": "<strong>Ai uitat-o?</strong> Pe un dispozitiv care încă se sincronizează, deschide setările de sincronizare și alege „Schimbă parola”. Apoi introdu aici parola nouă.",
         "P3_START_OVER": "Dacă nu poți recupera parola, lasă serverul de sincronizare așa cum este — datele tale de acolo rămîn intacte. Pentru a le șterge și a începe de la zero de pe acest dispozitiv, închide această fereastră și folosește <strong>Forțare suprascriere</strong> în Setări → Sincronizare și Backup → Sincronizare.",
         "PASSWORD": "Parolă",
@@ -1373,7 +1373,7 @@
         "WAITING_TITLE": "Finalizează autentificarea în navigator"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Pentru a adăuga alt dispozitiv, deschide Super Productivity pe el, alege Sincronizare, apoi Autentificare, și întrodu parola de criptare.",
+        "ADD_DEVICE": "Pentru a adăuga alt dispozitiv, deschide Work Manager pe el, alege Sincronizare, apoi Autentificare, și întrodu parola de criptare.",
         "BACK": "Înapoi la sarcinile mele",
         "TASK_COUNT": "Sarcini pe acest dispozitiv: {{count}}",
         "TEXT": "Acest dispozitiv este sincronizat. Modificările noi se sincronizează automat.",
@@ -1554,7 +1554,7 @@
           "CAPTURE_CONNECTIONS": "Asistenți conectați",
           "CAPTURE_A_COPY_CODE": "Copiază codul de conectare",
           "CAPTURE_INFO": "Permite asistenților AI să adauge sarcini în Intrări. Nu îți pot citi sarcinile sau datele sincronizate.",
-          "CAPTURE_SHARE_INFO": "Pe Android, conținutul partajat către Super Productivity este trimis tot așa, criptat pe telefon, astfel încît celelalte dispozitive îl primesc fără ca aplicația să fie deschisă pe telefon.",
+          "CAPTURE_SHARE_INFO": "Pe Android, conținutul partajat către Work Manager este trimis tot așa, criptat pe telefon, astfel încît celelalte dispozitive îl primesc fără ca aplicația să fie deschisă pe telefon.",
           "CAPTURE_L_CLIENT_NAME": "Numele asistentului",
           "CAPTURE_L_MCP_URL": "URL-ul serverului pentru asistenți (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: rulează asta într-un terminal",
@@ -1617,7 +1617,7 @@
           "PASSWORD_MIN_LENGTH": "Parola trebuie să aibă cel puțin 8 caractere",
           "PASSWORDS_DONT_MATCH": "Parolele nu se potrivesc",
           "REMOVE_ENCRYPTION_WARNING": "Eliminarea criptării va șterge toate datele serverului și va reîncărca datele tale fără criptare. Toate dispozitivele vor trebui să reconfigureze.",
-          "SERVER_URL_DESCRIPTION": "Lasă neschimbat pentru serverul oficial, sau întrodu un URL custom de server",
+          "SERVER_URL_DESCRIPTION": "Lasă neschimbat pentru serverul proiectului original Super Productivity, sau întrodu un URL custom de server",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Dezactivează SuperSync",
           "SETUP_ENCRYPTION_BTN": "Setează parola",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Folosește aceeași parolă pe toate dispozitivele. O parolă uitată poate fi resetată prin suprascrierea datelor de la distanță.",
@@ -1640,22 +1640,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "ID-ul aplicației (clientului) din înregistrarea aplicației Microsoft Entra",
-          "INFO_TEXT": "Autentificarea Microsoft 365 folosește OAuth. Completează mai întîi clientul și tenantul, apoi autentifică-te. <strong>Folosești propria înregistrare de aplicație Entra?</strong> Pe desktop, înregistrează URI-ul de redirecționare <code>superproductivity://oauth-callback/onedrive</code> la „Mobile and desktop applications”, activează „Allow public client flows” și acordă permisiunea delegată <code>Files.ReadWrite.AppFolder</code>. Vezi <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">ghidul de configurare OneDrive</a>.",
+          "INFO_TEXT": "Autentificarea Microsoft 365 folosește OAuth. Completează mai întîi clientul și tenantul, apoi autentifică-te. <strong>Folosești propria înregistrare de aplicație Entra?</strong> Pe desktop, înregistrează URI-ul de redirecționare <code>workmanager://oauth-callback/onedrive</code> la „Mobile and desktop applications”, activează „Allow public client flows” și acordă permisiunea delegată <code>Files.ReadWrite.AppFolder</code>. Vezi <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">ghidul de configurare OneDrive</a>.",
           "L_CLIENT_ID": "ID aplicație (client)",
           "L_SYNC_FOLDER_PATH": "Cale dosar sincronizare",
           "L_TENANT_ID": "ID chiriaș",
           "L_USE_CUSTOM_APP": "Folosește propria înregistrare de aplicație Microsoft Entra",
           "OFFICIAL_MODE_INFO": "Se folosește autentificarea integrată Microsoft 365 pentru această aplicație. Treci la modul personalizat doar dacă ai nevoie de propria înregistrare de aplicație Entra.",
           "PLATFORM_INFO": "Sincronizarea OneDrive este disponibilă doar în aplicațiile desktop și mobile, nu și în versiunea din browser.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Stocat în dosarul de aplicație OneDrive (de ex. super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Stocat în dosarul de aplicație OneDrive (de ex. work-manager)",
           "TENANT_ID_DESCRIPTION": "Folosește 'common' pentru autentificarea multi-chiriaș",
           "USE_CUSTOM_APP_DESCRIPTION": "Activează această opțiune dacă vrei să furnezi propriul tău ID de Aplicație (Client)"
         },
         "TITLE": "Sincronizare",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Ca să funcționeze în browser:</strong> Trebuie să permiți Super Productivity să facă cereri CORS către serverul tău. Pentru Nextcloud, o abordare este să permiți \"https://app.super-productivity.com\" prin aplicația <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Consultă <a href='https://github.com/nextcloud/server/issues/3131'>această discuție GitHub</a> pentru mai multe informații.",
-          "D_SYNC_FOLDER_PATH": "Calea relativă la rădăcina serverului WebDAV unde vor fi stocate fișierele de sincronizare (de ex. '/super-productivity' sau '/'). Aceasta NU este calea internă a directorului serverului tău.",
-          "INFO": "<strong>Atenție:</strong> sincronizarea WebDAV generică este <strong>experimentală și oferită ca atare, fără asistență</strong>. WebDAV diferă enorm de la un server la altul, iar marea majoritate a problemelor vin din configurarea sau particularitățile furnizorului tău (CORS, autentificare, comportament nestandard, blocarea fișierelor etc.), <strong>nu din Super Productivity</strong>. Nu putem depana servere WebDAV individuale, așa că rezolvă aceste probleme cu furnizorul tău și nu ni le raporta ca erori. Dacă folosești Nextcloud, alege opțiunea dedicată Nextcloud. Pentru o sincronizare fiabilă și cu asistență completă, ia în calcul Dropbox sau SuperSync.",
+          "CORS_INFO": "<strong>Ca să funcționeze în browser:</strong> Trebuie să permiți Work Manager să facă cereri CORS către serverul tău. Pentru Nextcloud, o abordare este să permiți adresa la care deschizi Work Manager (de ex. \"https://work-manager.example.com\") prin aplicația <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Consultă <a href='https://github.com/nextcloud/server/issues/3131'>această discuție GitHub</a> pentru mai multe informații.",
+          "D_SYNC_FOLDER_PATH": "Calea relativă la rădăcina serverului WebDAV unde vor fi stocate fișierele de sincronizare (de ex. '/work-manager' sau '/'). Aceasta NU este calea internă a directorului serverului tău.",
+          "INFO": "<strong>Atenție:</strong> sincronizarea WebDAV generică este <strong>experimentală și oferită ca atare, fără asistență</strong>. WebDAV diferă enorm de la un server la altul, iar marea majoritate a problemelor vin din configurarea sau particularitățile furnizorului tău (CORS, autentificare, comportament nestandard, blocarea fișierelor etc.), <strong>nu din Work Manager</strong>. Nu putem depana servere WebDAV individuale, așa că rezolvă aceste probleme cu furnizorul tău și nu ni le raporta ca erori. Dacă folosești Nextcloud, alege opțiunea dedicată Nextcloud. Pentru o sincronizare fiabilă, ia în calcul Dropbox sau SuperSync.",
           "L_BASE_URL": "URL de bază",
           "L_PASSWORD": "Parolă",
           "L_SYNC_FOLDER_PATH": "Calea folderului de sincronizare",
@@ -1693,16 +1693,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Date criptate primite dar nu este configurată nicio parolă de criptare. Te rog să îți setezi parola de criptare în setările de sincronizare.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Criptarea este necesară pentru SuperSync. Te rog să setezi o parolă de criptare pentru a continua sincronizarea.",
         "ERROR_CORS": "Eroare sincronizare WebDAV: Cererea de rețea a eșuat.\n\nAcest lucru ar putea fi o problemă CORS. Te rog să te asiguri că:\n• Serverul tău WebDAV permite cererile Cross-Origin\n• URL-ul serverului este corect și accesibil\n• Ai o conexiune funcțională la internet",
-        "ERROR_PAYLOAD_TOO_LARGE": "Eroare de sincronizare: datele tale sînt prea mari pentru a fi încărcate.\n\nServerul de sincronizare a respins încărcarea deoarece este prea mare sau prea complexă. Datele NU au fost sincronizate, dar sînt în continuare pe acest dispozitiv.\n\nScrie la contact@super-productivity.com ca să te putem ajuta.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Eroare de sincronizare: datele tale sînt prea mari pentru a fi încărcate.\n\nServerul de sincronizare a respins încărcarea deoarece este prea mare sau prea complexă. Datele NU au fost sincronizate, dar sînt în continuare pe acest dispozitiv.\n\nRaportează pe https://github.com/2TKs2/work-manager/issues ca să te putem ajuta.",
         "ERROR_PERMISSION": "Acces refuzat la fișier. Te rog să verifici permisiunile sistemului de fișiere.",
         "ERROR_PERMISSION_FLATPAK": "Acces refuzat la fișier. Acordă permisiunea de sistem via Flatseal sau folosește un path din ~/.var/app/",
-        "ERROR_PERMISSION_SNAP": "Acces refuzat la fișier. Rulează 'snap connect superproductivity:home' sau folosește un path din ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Acces refuzat la fișier. Rulează 'snap connect workmanager:home' sau folosește un path din ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Datele de sincronizare de la distanță sînt ilizibile (posibil trunchiate sau corupte). Datele tale locale sînt în siguranță. Poți suprascrie datele de la distanță cu datele tale locale.",
         "ERROR_REMOTE_FILE_EMPTY": "Fișierul de sincronizare remote este gol. Acest lucru poate întîmpla după o sincronizare întreruptă. Suprascrie remote cu datele tale locale?",
         "ERROR_REMOTE_FILE_LOCKED": "Fișierul de sincronizare remote este blocat de server. Acest lucru poate fi rezolvat la următoarea încercare de sincronizare.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Serverul de sincronizare a răspuns cu o pagină web în loc de datele tale de sincronizare (de exemplu o pagină de autentificare, de proxy sau de eroare). Datele de la distanță sînt probabil intacte — verifică adresa serverului, datele de autentificare și rețeaua, apoi încearcă din nou. Dacă problema persistă, poți suprascrie datele de la distanță din Setări de sincronizare → Forțează suprascrierea.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Datele de sincronizare de la distanță folosesc o versiune de format incompatibilă. Asigură-te că toate dispozitivele rulează aceeași versiune de Super Productivity.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Sincronizarea a eșuat: certificatul serverului nu este de încredere pe acest dispozitiv, a expirat sau nu corespunde adresei serverului.\n\nPentru un certificat autosemnat sau o autoritate de certificare privată, caută „certificat CA” în Setările Android și instalează-l acolo (nu ca „certificat de utilizator pentru VPN și aplicații”). Certificatul trebuie să conțină adresa serverului ca Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Ghid pas cu pas</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Datele de sincronizare de la distanță folosesc o versiune de format incompatibilă. Asigură-te că toate dispozitivele rulează aceeași versiune de Work Manager.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Sincronizarea a eșuat: certificatul serverului nu este de încredere pe acest dispozitiv, a expirat sau nu corespunde adresei serverului.\n\nPentru un certificat autosemnat sau o autoritate de certificare privată, caută „certificat CA” în Setările Android și instalează-l acolo (nu ca „certificat de utilizator pentru VPN și aplicații”). Certificatul trebuie să conțină adresa serverului ca Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Ghid pas cu pas</a>",
         "WARN_CLIENT_ID_REGENERATED": "ID-ul dispozitivului de sincronizare era invalid și a fost regenerat. O problemă de sincronizare poate apărea la următoarea sincronizare.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Eroare în timpul sincronizării. Nu se pot citi datele de la distanță. Poate că ai activat criptarea și parola locală nu se potrivește cu cea folosită pentru criptarea datelor de la distanță?",
         "FINISH_DAY_SYNC_ERROR": "Eroare de sincronizare la finalizarea zilei. Te rog să încerci din nou.",
@@ -1716,7 +1716,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Modificările descărcate nu au putut fi aplicate complet. Sincronizarea este pusă pe pauză pentru a-ți proteja datele. Repornește aplicația pentru a reîncerca. Dacă problema persistă, restaurează un backup.",
         "INITIAL_SYNC_ERROR": "Sincronizarea inițială a eșuat",
         "INTEGRITY_CHECK_FAILED": "Problemă de integritate a datelor detectată. A fost încercată repararea automată. Dacă întîmpini probleme, te rog să reîncarci aplicația.",
-        "INTEGRITY_TAMPER_DETECTED": "Sincronizare oprită: datele trimise de server nu au trecut o verificare de integritate. Datele tale locale sînt în siguranță. Pe un dispozitiv actualizat despre care ai verificat că are toate datele actuale, exportă o copie de rezervă, apoi folosește „Forțează suprascrierea” în setările avansate de sincronizare. Ține celelalte dispozitive offline pînă se termină. În caz contrar, oprește-te și contactează asistența.",
+        "INTEGRITY_TAMPER_DETECTED": "Sincronizare oprită: datele trimise de server nu au trecut o verificare de integritate. Datele tale locale sînt în siguranță. Pe un dispozitiv actualizat despre care ai verificat că are toate datele actuale, exportă o copie de rezervă, apoi folosește „Forțează suprascrierea” în setările avansate de sincronizare. Ține celelalte dispozitive offline pînă se termină. În caz contrar, oprește-te și raportează pe https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Codul de autorizare a fost respins. Te rog să încerci din nou autentificarea și să te asiguri că copiezi codul exact.",
         "INVALID_OPERATION_PAYLOAD": "Operațiune invalidă detectată. Modificările s-ar putea să nu fie salvate - te rog să reîncarci aplicația.",
         "LEGACY_FORMAT_DETECTED": "Nepotrivire în formatul de sincronizare: stocarea de la distanță a fost scrisă ultima dată de o versiune mai veche a aplicației (v16.x sau anterior) care folosește un format de sincronizare diferit. Te rugăm actualizează toate dispozitivele tale la aceeași versiune a aplicației. \"Forța suprascriere\" deblochează acest dispozitiv prin scrierea noului format alături de fișierele moștenite; folosește-o doar dacă niciun dispozitiv mai vechi nu va sincroniza cu această sursă de la distanță, în caz contrar vor diverge în tăcere de pe acest dispozitiv.",
@@ -1730,7 +1730,7 @@
         "NETWORK_ERROR": "Cererea de sincronizare a eșuat din cauza unei probleme temporare de rețea. Modificările tale rămîn locale și sincronizarea va fi încercată din nou.",
         "NEWER_VERSION_AVAILABLE": "Unele modificări sînt dintr-o versiune mai nouă a aplicației. Ia în calcul actualizarea pentru compatibilitate deplină.",
         "OAUTH_STATE_INVALID": "Incompatibilitate stare OAuth — URL-ul de callback nu corespunde cu cererea acestui dispozitiv. Te rugăm să încerci autentificarea din nou.",
-        "ONEDRIVE_AUTH_FAILED": "Autentificarea OneDrive a eșuat la pasul de jeton ({{error}}). Acest lucru înseamnă de obicei că înregistrarea aplicației tale Microsoft Entra nu este configurată ca client public. Consultă <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">ghidul de configurare OneDrive</a>.",
+        "ONEDRIVE_AUTH_FAILED": "Autentificarea OneDrive a eșuat la pasul de jeton ({{error}}). Acest lucru înseamnă de obicei că înregistrarea aplicației tale Microsoft Entra nu este configurată ca client public. Consultă <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">ghidul de configurare OneDrive</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Unele operațiuni de sincronizare au eșuat și nu pot fi aplicate. Datele pot fi incomplete.",
         "OVERWRITE_SERVER_FAILED": "Suprascrierea datelor serverului a eșuat: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Unele modificări descărcate nu au putut fi aplicate. Sincronizarea este în pauză pentru a-ți proteja datele. Repornește aplicația pentru a încerca din nou.",
@@ -1756,7 +1756,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Sincronizarea s-a oprit deoarece unele modificări nu pot fi îmbinate în siguranță. Alege „Rezolvă...” sau sincronizează manual pentru a decide ce versiune păstrezi. Toate datele dintr-o parte vor fi înlocuite. Te rugăm să raportezi acest cod: {{details}}",
         "UPLOAD_ERROR": "Eroare de încărcare necunoscută (Setările sînt corecte?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Modificările tale nu au putut fi încărcate la mai multe sincronizări la rînd. Rămîn pe acest dispozitiv, iar sincronizarea continuă să reîncerce. Dacă situația persistă, verifică serverul de sincronizare sau setările proxy.",
-        "UPLOAD_OPS_REJECTED": "Serverul a respins {{count}} modificări, așa că nu vor ajunge pe celelalte dispozitive. Dacă se repetă, scrie la contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Serverul a respins {{count}} modificări, așa că nu vor ajunge pe celelalte dispozitive. Dacă se repetă, raportează pe https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Sincronizarea a urmărit {{originalSize}} dispozitive/navigatoare web, depășind limita de {{maxSize}}. Dispozitivele inactive au fost eliminate. Ia în calcul o resetare a sincronizării dacă întîlnești probleme.",
         "VERSION_TOO_OLD": "Versiunea aplicației este prea veche pentru datele sincronizate. Te rugăm să actualizezi!",
         "VERSION_UNSUPPORTED": "Nu se poate sincroniza: unele date provin dintr-o versiune a aplicației care nu mai este acceptată. Sincronizarea se oprește înaintea lor; actualizarea aplicației pe celelalte dispozitive poate ajuta.",
@@ -2544,7 +2544,7 @@
       "KB_ENTER_TXT": "Introdu titlul dorit pentru sarcină și apasă tasta <kbd>Enter</kbd>. <strong>Repetă pînă ai cel puțin 4 sarcini cu titluri diferite</strong>.",
       "KB_FOCUSED_TITLE": "O sarcină selectată",
       "KB_FOCUSED_TXT": "Vezi <span class=\"shepherd-colored-border\">chenarul colorat</span> din jurul primei sarcini? Înseamnă că sarcina este selectată. Pentru a o deselecta, dă clic în altă parte.",
-      "KB_INTRO": "<p>Cel mai eficient mod de a folosi Super Productivity sînt scurtăturile de la tastatură. Nicio grijă, doar cîteva sînt importante :)</p><p>Pe majoritatea le poți configura în {{path}}, dar să începem cu ceva mai practic.</p>",
+      "KB_INTRO": "<p>Cel mai eficient mod de a folosi Work Manager sînt scurtăturile de la tastatură. Nicio grijă, doar cîteva sînt importante :)</p><p>Pe majoritatea le poți configura în {{path}}, dar să începem cu ceva mai practic.</p>",
       "KB_LOST_TITLE": "Selectarea sarcinilor",
       "KB_LOST_TXT": "Dacă pierzi selecția, poți folosi oricînd tasta {{key}} pentru a merge la lista principală și a selecta prima sarcină.",
       "KB_MORE_TITLE": "Mai multe scurtături pentru sarcini",
@@ -2671,11 +2671,11 @@
     "IMPORT_FROM_MS_TODO": "Importă din Microsoft To Do",
     "IMPORT_FROM_TODOIST": "Importă din Todoist",
     "IMPORT_FROM_URL": "Importă din URL",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Te rog să întroduci URL-ul complet al fișierului de backup JSON al Super Productivity pentru import.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Te rog să întroduci URL-ul complet al fișierului de backup JSON al Work Manager pentru import.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Importă din URL",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Importă din URL",
     "PRIVACY_EXPORT": "Exportă date (anonimizate)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Exportă date anonimizate (pentru trimitere la contact@super-productivity.com pentru depanare)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Exportă date anonimizate (pentru depanare)",
     "S_BACKUP_DOWNLOADED": "Copia de rezervă a fost exportată",
     "S_BACKUP_SAVED_TO": "Backup salvat în {{path}}",
     "S_ERR_IMPORT_FAILED": "Importarea datelor a eșuat",
@@ -2755,7 +2755,7 @@
       "BOARDS": "Vizualizări",
       "BOARDS_HINT": "Vizualizări salvate în meniul lateral. Fiecare arată sarcini din toate proiectele după etichetă, proiect, scadență sau stare de finalizare, într-una sau mai multe coloane, ca o tablă Kanban sau o matrice Eisenhower.",
       "DONATE_PAGE": "Pagină de donații",
-      "DONATE_PAGE_HINT": "Afișează o intrare în meniu cu modalități de a susține dezvoltarea aplicației.",
+      "DONATE_PAGE_HINT": "Afișează o intrare în meniu pentru a-l susține pe autorul original al Super Productivity.",
       "EXTEND_WITH_PLUGINS": "Găsește mai multe funcții în Plugin-uri",
       "FINISH_DAY": "Încheie ziua",
       "FINISH_DAY_HINT": "Un buton sub sarcinile de azi care deschide un rezumat al zilei și mută sarcinile finalizate în arhivă.",
@@ -2816,7 +2816,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Importă automat evenimentele ca sarcini pentru ziua curentă",
-      "BROWSER_WARNING": "Din cauza restricțiilor cross-origin și WebView, <b>probabil că NU va funcționa în versiunea de browser sau în aplicația Android Super Productivity.<br /> <a href=\"https://super-productivity.com/download/\">Descarcă versiunea desktop</a> pentru a folosi această funcție!</b>",
+      "BROWSER_WARNING": "Din cauza restricțiilor cross-origin și WebView, <b>probabil că NU va funcționa în versiunea de browser sau în aplicația Android Work Manager.<br /> <a href=\"https://github.com/2TKs2/work-manager/releases\">Descarcă versiunea desktop</a> pentru a folosi această funcție!</b>",
       "CAL_COLOR": "Culoarea calendarului",
       "CAL_PATH": "URL-ul sursei iCal",
       "CAL_NAME": "Nume afișat (opțional)",
@@ -2827,7 +2827,7 @@
       "FILTER_INCLUDE_REGEX": "Include evenimentele care se potrivesc cu expresia regulată (opțional)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Doar evenimentele al căror titlu se potrivește cu această expresie regulată vor fi afișate. Lasă gol pentru a include toate evenimentele. Exemplu: întîlnire|standup",
       "INVALID_REGEX": "Expresie regulată invalidă",
-      "HELP": "Poți integra calendare pentru a fi amintit și le poți adăuga ca sarcini în Super Productivity. Integrarea funcționează prin utilizarea formatului iCal. Pentru ca aceasta să funcționeze, calendarele trebuie să fie accesibile fie prin internet, fie prin sistemul de fișiere.",
+      "HELP": "Poți integra calendare pentru a fi amintit și le poți adăuga ca sarcini în Work Manager. Integrarea funcționează prin utilizarea formatului iCal. Pentru ca aceasta să funcționeze, calendarele trebuie să fie accesibile fie prin internet, fie prin sistemul de fișiere.",
       "REFERENCE_CALENDAR": "Calendar de referință (doar afișare, fără creare de sarcini)",
       "SHOW_BANNER_THRESHOLD": "Afișează o notificare X minute înainte de eveniment (lasă gol pentru dezactivat)"
     },
@@ -2916,7 +2916,7 @@
       "EXPAND_SUB_TASKS": "Extinde subsarcinile",
       "GLOBAL_ADD_NOTE": "Adaugă o notiță nouă",
       "GLOBAL_ADD_TASK": "Adaugă o sarcină nouă",
-      "GLOBAL_SHOW_HIDE": "Afișează/ascunde Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Afișează/ascunde Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Comută urmărirea timpului pentru ultima sarcină activă",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Afișează/Ascunde widgetul de sarcini",
       "GO_TO_DAILY_AGENDA": "Mergi la agendă",
@@ -3055,7 +3055,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Permite scripturilor locale să controleze aplicația prin http://127.0.0.1:3876. Cererile necesită tokenul de acces afișat mai jos; păstrează-l secret și regenerează-l dacă e posibil să fi fost expus. Orice aplicație care rulează cu utilizatorul tău pe acest computer poate citi tokenul și îți poate modifica sarcinile. Setarea se aplică doar acestui computer și nu se sincronizează.",
       "LOCAL_REST_API_TOKEN": "Token de acces",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Regenerează tokenul de acces",
-      "LOCAL_REST_API_TOKEN_ERROR": "Tokenul de acces nu a putut fi salvat, așa că API-ul nu rulează. Verifică dacă Super Productivity poate scrie în folderul său de date, apoi folosește Regenerează pentru a încerca din nou.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Tokenul de acces nu a putut fi salvat, așa că API-ul nu rulează. Verifică dacă Work Manager poate scrie în folderul său de date, apoi folosește Regenerează pentru a încerca din nou.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Noul token de acces nu a putut fi salvat. Tokenul anterior este încă valabil.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Setarea API-ului REST local nu a putut fi salvată.",
       "LOCAL_REST_API_STATUS_LISTENING": "Rulează la {{url}}",
@@ -3115,7 +3115,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Opțiunea implicită de memento selectată la crearea sarcinilor",
       "DISABLE_REMINDERS": "Dezactivează toate mementourile",
       "DUE_DATE_NOTIFICATION_HOUR": "Ora notificărilor pentru sarcini planificate (0-23)",
-      "HELP": "<p><strong>Important:</strong> Mementourile folosesc <strong>notificări locale</strong>, nu notificări push. Aceasta înseamnă că aplicația trebuie să fi fost deschisă cel puțin o dată pe dispozitiv pentru ca mementourile să fie programate. Mementourile setate pe alt dispozitiv vor apărea doar după sincronizarea aplicației pe dispozitivul țintă.</p><p>Pe <strong>iOS</strong>, asigurați-vă că notificările sînt activate pentru Super Productivity în setările dispozitivului la \"Setări\" > \"Notificări\".</p>",
+      "HELP": "<p><strong>Important:</strong> Mementourile folosesc <strong>notificări locale</strong>, nu notificări push. Aceasta înseamnă că aplicația trebuie să fi fost deschisă cel puțin o dată pe dispozitiv pentru ca mementourile să fie programate. Mementourile setate pe alt dispozitiv vor apărea doar după sincronizarea aplicației pe dispozitivul țintă.</p><p>Pe <strong>iOS</strong>, asigurați-vă că notificările sînt activate pentru Work Manager în setările dispozitivului la \"Setări\" > \"Notificări\".</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Afișează banner de numărătoare inversă înainte ca mementourile să fie scadente",
       "IS_FOCUS_WINDOW": "Focalizează pe fereastra aplicației cînd se activează mementoul",
       "NOTIFY_ON_DUE_DATE": "Afișează notificări pentru sarcinile planificate azi",
@@ -3287,7 +3287,7 @@
     "DELETE_PROJECT": "Șterge proiect",
     "DELETE_TAG": "Șterge etichetă",
     "DISABLE_FEATURE": "Dezactivează funcționalitatea",
-    "DONATE": "Susține-ne",
+    "DONATE": "Donează",
     "DUPLICATE_PROJECT": "Duplică",
     "EML_EMPTY": "Mesajul de e-mail plasat nu are expeditor sau subiect",
     "EML_PARSE_ERROR": "Ne pare rău, nu am putut citi acel fișier de e-mail. Este posibil să fie deteriorat sau să nu fie acceptat.",
@@ -3458,7 +3458,7 @@
     "ADD_UNASSIGNED_TASK": "Adaugă o sarcină neatribuită",
     "CLAIM": "Revendică",
     "CLAIM_ALREADY_TAKEN": "Altcineva a preluat deja această sarcină.",
-    "CLAIM_IMPORT_FAILED": "Sarcina a fost preluată în Plainspace. Super Productivity nu a putut-o adăuga la lista ta.",
+    "CLAIM_IMPORT_FAILED": "Sarcina a fost preluată în Plainspace. Work Manager nu a putut-o adăuga la lista ta.",
     "CLAIM_POOL_TITLE": "Disponibil pentru revendicare",
     "CLAIM_REQUEST_FAILED": "Sarcina nu a putut fi preluată. Verifică conexiunea și încearcă din nou.",
     "CLAIM_SUCCESS": "Sarcina a fost revendicată și adăugată la lista ta.",
@@ -3493,7 +3493,7 @@
       "OTHER_ACCOUNT": "Acel cont nu este membru al Space-ului acestui proiect. Conectează-te cu contul cu care l-ai partajat.",
       "RATE_LIMITED": "Prea multe încercări. Așteaptă {{minutes}} minute, apoi încearcă din nou.",
       "REPLACE": "Înlocuiește cheia",
-      "REPLACE_WARNING": "Înlocuirea deconectează cheia veche. Super Productivity de pe celelalte dispozitive primește noua cheie la sincronizare (fără sincronizare, îți cer să te reconectezi); orice altă aplicație care folosește cheia veche are nevoie de cea nouă.",
+      "REPLACE_WARNING": "Înlocuirea deconectează cheia veche. Work Manager de pe celelalte dispozitive primește noua cheie la sincronizare (fără sincronizare, îți cer să te reconectezi); orice altă aplicație care folosește cheia veche are nevoie de cea nouă.",
       "RESEND": "Retrimite codul",
       "RESEND_IN": "Retrimite în {{seconds}} s",
       "RETRY": "Reîncearcă",
@@ -3551,7 +3551,7 @@
     "SHARE_SUCCESS": "Proiectul a fost partajat pe Plainspace. Sarcinile atribuiteți vor fi importate automat.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Creează un spațiu nou",
-      "DATA_NOTICE": "Titlurile, starea de finalizare și orele programate ale sarcinilor partajate sînt stocate pe {{host}}. Notițele, subsarcinile și timpul contorizat rămîn în Super Productivity.",
+      "DATA_NOTICE": "Titlurile, starea de finalizare și orele programate ale sarcinilor partajate sînt stocate pe {{host}}. Notițele, subsarcinile și timpul contorizat rămîn în Work Manager.",
       "DISCONNECT": "Deconectează contul",
       "DISCONNECT_HINT": "Deconectarea elimină contul salvat de pe acest dispozitiv. Integrările de proiect existente continuă să se sincronizeze. Pentru a le opri, deschide fiecare integrare Plainspace relevantă în panoul furnizorilor de sarcini și alege pictograma roții dințate → Șterge.",
       "ERROR": "Nu se poate ajunge la Plainspace. Verifică conexiunea și dacă jetonul este încă valid, apoi încearcă din nou.",
@@ -3690,7 +3690,7 @@
       "COPY_PROMPT": "Copiază promptul pentru AI-ul tău",
       "COPY_FAILED": "Copierea în clipboard a eșuat.",
       "COPY_PROMPT_HINT": "Lipește promptul copiat într-un chat AI precum ChatGPT, Claude sau Gemini. Apoi lipește răspunsul aici.",
-      "SAFETY_HINT": "Plugin-urile îți pot citi și modifica datele. Încearcă-le pe cele noi mai întîi pe date de test, de ex. la test-app.super-productivity.com.",
+      "SAFETY_HINT": "Plugin-urile îți pot citi și modifica datele. Încearcă-le pe cele noi mai întîi pe date de test.",
       "NEXT": "Următorul pas: lipește răspunsul",
       "STEP_PASTE": "2. Lipește răspunsul AI-ului",
       "ANSWER_LABEL": "Răspunsul complet al AI-ului",
@@ -3718,7 +3718,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Nu s-a putut conecta la podul de execuție Node.js. Te rugăm să încerci să dezactivezi și să reactivezi plugin-ul.",
     "PLUGIN_LOAD_FAILED": "Plugin-ul \"{{pluginName}}\" nu a reușit să se încarce: {{error}}",
     "COMMUNITY_PLUGINS": "Plugin-uri din comunitate",
-    "COMMUNITY_WARNING": "Plugin-urile din comunitate nu sînt verificate de echipa Super Productivity. Instalează-le pe propriul risc.",
+    "COMMUNITY_WARNING": "Plugin-urile din comunitate nu sînt verificate. Instalează-le pe propriul risc.",
     "COMMUNITY_GET_LISTED": "Fă ca plugin-ul tău să apară aici",
     "COMMUNITY_INSTALL": "Instalează v{{version}}",
     "COMMUNITY_UPDATE": "Actualizează la v{{version}}",
@@ -3742,7 +3742,7 @@
       "TITLE_CHANGED": "Date pe care acest plugin le trimite în afara dispozitivului tău (modificat în această versiune)",
       "NONE": "Nu trimite date în afara dispozitivului tău.",
       "NOT_DECLARED": "Acest plugin nu precizează ce date trimite.",
-      "DECLARED_BY_AUTHOR": "Declarat de autorul plugin-ului; Super Productivity nu poate verifica.",
+      "DECLARED_BY_AUTHOR": "Declarat de autorul plugin-ului; Work Manager nu poate verifica.",
       "USER_SERVER": "{{recipient}} (serverul pe care îl întroduci, conform termenilor operatorului său)",
       "ONLY_IF_TURNED_ON": "Doar dacă îl activezi: {{data}}",
       "PRIVACY_POLICY": "Politica de confidențialitate",

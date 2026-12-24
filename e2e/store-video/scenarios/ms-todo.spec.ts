@@ -134,7 +134,7 @@ test.describe('@video Microsoft To Do migration reel', () => {
     const intro = await showEndCard(page, {
       title: 'Leaving Microsoft To Do?',
       subtitle: 'Bring your lists with you.',
-      logo: { src: '/assets/icons/sp.svg', monochrome: true },
+      logo: { src: '/assets/icons/wm.svg', monochrome: true },
     });
     await loopBoundary(page, 'out', 0);
     markBeatsStart();
@@ -242,9 +242,9 @@ test.describe('@video Microsoft To Do migration reel', () => {
     markScene(page, 'Your tasks. Your device.');
     await showEndCard(page, {
       title: 'Your tasks. Your device.',
-      subtitle: 'Super Productivity',
-      stats: ['Free · Open source · Works offline', 'super-productivity.com'],
-      logo: { src: '/assets/icons/sp.svg', monochrome: true },
+      subtitle: 'Work Manager',
+      stats: ['Free · Open source · Works offline', 'github.com/2TKs2/work-manager'],
+      logo: { src: '/assets/icons/wm.svg', monochrome: true },
     });
     void caption?.hide();
     await hold(3000);

@@ -3,7 +3,7 @@
   <!-- Prevent restored legacy launch_mode from pinning fresh installs to online mode. -->
   <exclude
     domain="sharedpref"
-    path="com.superproductivity.superproductivity_preferences.xml" />
+    path="com.twotk.workmanager_preferences.xml" />
   <!--
     BackgroundSyncCredentialStore is EncryptedSharedPreferences. Its master key
     lives in the device-bound Android Keystore, which backup never carries over,
@@ -12,7 +12,7 @@
   -->
   <exclude
     domain="sharedpref"
-    path="SuperProductivitySync.xml" />
+    path="WorkManagerSync.xml" />
   <!--
     Per-device WebView verdict. block_override is the user's decision to bypass
     the block screen on THIS device; restoring it elsewhere silently disarms a
@@ -29,7 +29,7 @@
   -->
   <exclude
     domain="sharedpref"
-    path="SuperProductivityTracking.xml" />
+    path="WorkManagerTracking.xml" />
   <!--
     LaunchUrlReplayGuard's last base URL is stamped against THIS install's
     update time; restored onto a newer install it would drop the first
@@ -37,7 +37,7 @@
   -->
   <exclude
     domain="sharedpref"
-    path="SuperProductivityLaunchUrl.xml" />
+    path="WorkManagerLaunchUrl.xml" />
   <!--
     Per-widget project selections are keyed by appWidgetId, which a restore or
     device transfer does not preserve, and the pending "open project" request

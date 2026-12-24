@@ -29,7 +29,7 @@ describe('global-error-handler.util', () => {
       expect(consoleOutput).toContain('META:');
       expect(consoleOutput).toContain('at function1\nat function2');
       expect(consoleOutput).not.toMatch(/###|<!--|```/);
-      expect(params.get('environment-version')).toContain('SP');
+      expect(params.get('environment-version')).toContain('WM');
       expect(params.has('body')).toBe(false);
     });
 
@@ -37,7 +37,7 @@ describe('global-error-handler.util', () => {
       const params = new URL(getGithubBugReportUrl()).searchParams;
 
       expect(params.get('template')).toBe('bug_report.yml');
-      expect(params.get('environment-version')).toContain('SP');
+      expect(params.get('environment-version')).toContain('WM');
     });
 
     it('should include additional error logs in plain text', () => {
@@ -88,7 +88,7 @@ describe('global-error-handler.util', () => {
     it('should return meta info string', () => {
       const meta = getSimpleMeta();
       expect(meta).toContain('META:');
-      expect(meta).toContain('SP');
+      expect(meta).toContain('WM');
     });
   });
 

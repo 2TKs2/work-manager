@@ -1,11 +1,11 @@
 import { Injectable, inject } from '@angular/core';
 import { HttpClient, HttpErrorResponse, HttpHeaders } from '@angular/common/http';
 import { firstValueFrom, Subject } from 'rxjs';
-import { OAuthFlowConfig, OAuthTokenResult } from '@super-productivity/plugin-api';
+import { OAuthFlowConfig, OAuthTokenResult } from '@work-manager/plugin-api';
 import { generateCodeChallenge, generateCodeVerifier } from '@sp/sync-providers/pkce';
 import { PluginOAuthTokens } from './plugin-oauth.model';
 import { IS_ELECTRON } from '../../app.constants';
-import { IS_NATIVE_PLATFORM, IS_ANDROID_NATIVE } from '../../util/is-native-platform';
+import { IS_NATIVE_PLATFORM } from '../../util/is-native-platform';
 import { PluginLog } from '../../core/log';
 import {
   validateOAuthRedirectUri,
@@ -99,12 +99,9 @@ export class PluginOAuthService {
       return redirectUri;
     }
     if (IS_NATIVE_PLATFORM) {
-      // Google's platform clients: the scheme must match the platform's app identifier.
-      // Android: applicationId from build.gradle
-      // iOS: bundle ID (matches Capacitor appId)
-      return IS_ANDROID_NATIVE
-        ? 'com.superproductivity.superproductivity:/plugin-oauth-callback'
-        : 'com.super-productivity.app:/plugin-oauth-callback';
+      // Google's platform clients: the scheme must match the platform's app identifier,
+      // which is the same for Android (applicationId) and iOS (bundle ID).
+      return 'com.twotk.workmanager:/plugin-oauth-callback';
     }
     return `${window.location.origin}${getWebOAuthCallbackPath(document.baseURI)}`;
   }

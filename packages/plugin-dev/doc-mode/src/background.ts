@@ -21,7 +21,7 @@ import {
   type ActiveWorkContext,
   type PluginAPI,
   type WorkContextChangePayload,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import {
   loadEnabledCtxIds,
   migrateToKeyedPersistence,

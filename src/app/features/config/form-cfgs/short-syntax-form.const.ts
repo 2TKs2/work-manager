@@ -6,7 +6,7 @@ export const SHORT_SYNTAX_FORM_CFG: ConfigFormSection<ShortSyntaxConfig> = {
   title: T.GCF.SHORT_SYNTAX.TITLE,
   key: 'shortSyntax',
   help: T.GCF.SHORT_SYNTAX.HELP,
-  docsUrl: `${DOCS_URL}reference/short-syntax/`,
+  docsUrl: `${DOCS_URL}3.04-Short-Syntax.md`,
   items: [
     {
       key: 'isEnableProject',

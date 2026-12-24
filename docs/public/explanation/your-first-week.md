@@ -1,12 +1,12 @@
 ---
-title: Your first week with Super Productivity
+title: Your first week with Work Manager
 type: explanation
-domain: super-productivity
+domain: work-manager
 ---
 
-# Your first week with Super Productivity
+# Your first week with Work Manager
 
-> **Explanation**: Explores how Super Productivity organizes tasks: where a task lives, which views show it,
+> **Explanation**: Explores how Work Manager organizes tasks: where a task lives, which views show it,
 > what its dates mean, and which features you can leave switched off.
 
 In the first week the same task shows up in several places, and a place you expect to find it in stays empty.
@@ -40,7 +40,7 @@ A task carries any number of tags, and a tag view lists the tasks that carry it,
 
 The app has no "area" level above projects.
 To keep work and private tasks apart, group projects into folders: see [Separate work and private tasks](../how-to/separate-work-and-private-tasks.md).
-[Projects vs tags](https://super-productivity.com/docs/explanation/project-view/#projects-vs-tags) covers the comparison in more depth.
+[Projects vs tags](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.06-Project-View.md#projects-vs-tags) covers the comparison in more depth.
 
 ## Today, the Planner, and the Schedule are views by date
 
@@ -56,7 +56,7 @@ Removing a task from Today clears its date and leaves the task in its project.
 | Schedule | A time grid by day, week, or month                 | At what time does it fit?   | Off         |
 
 A task planned for an earlier day and not done moves to **From previous days**, below the main list in Today.[^overdue]
-[Today, Planner and Schedule compared](https://super-productivity.com/docs/explanation/planner-view/#today-planner-and-schedule-compared) describes the three views side by side.
+[Today, Planner and Schedule compared](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.03-Planner-View.md#today-planner-and-schedule-compared) describes the three views side by side.
 
 ## A task has a planned date and can have a deadline
 
@@ -75,7 +75,7 @@ A deadline does not put a task into Today before its day.
 On the deadline day, an unfinished task with no planned date, or with a planned date in the past, moves into Today.
 A task that you planned for a later day stays on that day.[^deadline-auto-plan]
 
-[Deadline vs. schedule](https://super-productivity.com/docs/how-to/add-tasks/#deadline-vs-schedule) lists the buttons and shortcuts for each date.
+[Deadline vs. schedule](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.03-Add-Tasks.md#deadline-vs-schedule) lists the buttons and shortcuts for each date.
 
 ## A project backlog stays closed until you open it
 
@@ -100,7 +100,7 @@ The **Finish day** feature replaces that button in Today with **Finish Day**, wh
 
 Archived tasks leave the lists and stay in your data.
 To find one, open the ⋮ menu in the header of Today, a project, or a tag and choose **History**, or use **Search**, which includes archived tasks.[^history-menu]
-[Task archiving](https://super-productivity.com/docs/explanation/task-archiving/) explains what the archive keeps.
+[Task archiving](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.20-Task-Archiving.md) explains what the archive keeps.
 
 ## A task opens in two ways
 
@@ -140,7 +140,7 @@ If you do not track time, switch it off: the play buttons disappear, and your ta
 
 Your data stays on the device, and sync is off until you set it up.[^sync-default]
 One device needs no sync at all.
-For a second device, [Choose a sync backend](https://super-productivity.com/docs/how-to/choose-sync-backend/) compares the options.
+For a second device, [Choose a sync backend](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.08-Choose-Sync-Backend.md) compares the options.
 
 ## What this means for your first week
 
@@ -163,9 +163,9 @@ Inside the app, **Help → Quick tour** walks through the same basics on your ow
 ## Related
 
 - [Turn off features you do not need](../how-to/turn-off-features-you-do-not-need.md) — the switches behind **App Features**
-- [First steps](https://super-productivity.com/docs/tutorials/first-steps/) — the guided start
-- [The Today view](https://super-productivity.com/docs/explanation/the-today-view/) — Today in depth
-- [Inbox view](https://super-productivity.com/docs/explanation/inbox-view/) — the Inbox in depth
+- [First steps](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/1.01-First-Steps.md) — the guided start
+- [The Today view](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.01-The-Today-View.md) — Today in depth
+- [Inbox view](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.02-Inbox-View.md) — the Inbox in depth
 
 [^task-model]: `src/app/features/tasks/task.model.ts:L100-L243` — a task has one `projectId` and a list of `tagIds`.
 

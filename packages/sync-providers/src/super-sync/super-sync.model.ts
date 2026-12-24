@@ -1,6 +1,6 @@
 /**
- * Suggested default base URL for hosts that target the
- * Super-Productivity-hosted SuperSync server. This is a hint for the
+ * Suggested default base URL for hosts that target the SuperSync server
+ * of the original Super Productivity project. This is a hint for the
  * host application — the package itself never falls back to this URL
  * implicitly. Hosts that point at a different server simply ignore
  * this constant and supply their own `defaultBaseUrl` via

@@ -1,4 +1,4 @@
-import { PluginAPI } from '@super-productivity/plugin-api';
+import { PluginAPI } from '@work-manager/plugin-api';
 import { RawAttachment, RawGraphData, RawList, RawTask } from './from-graph';
 
 export const GRAPH_ORIGIN = 'https://graph.microsoft.com';

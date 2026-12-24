@@ -1,5 +1,5 @@
 /**
- * Internal Plainspace issue shape used across the SP provider.
+ * Internal Plainspace issue shape used across the WM provider.
  *
  * The real Plainspace integration API returns an `SPTask`
  * (`GET {host}/api/integration/tasks`).
@@ -19,14 +19,14 @@ export type PlainspaceIssue = Readonly<{
   projectId: string;
   /**
    * ISO instant the task is scheduled for (Plainspace `scheduledAt`), or null
-   * when unscheduled. Maps to SP's `task.dueWithTime`. For recurring Plainspace
-   * items this is the *next* occurrence — the server advances it, SP just tracks
+   * when unscheduled. Maps to WM's `task.dueWithTime`. For recurring Plainspace
+   * items this is the *next* occurrence — the server advances it, WM just tracks
    * it.
    */
   scheduledAt: string | null;
   /**
    * Whether the task repeats in Plainspace. The cadence stays Plainspace-side;
-   * SP only carries the yes/no to flag recurrence.
+   * WM only carries the yes/no to flag recurrence.
    */
   isRecurring: boolean;
 }>;

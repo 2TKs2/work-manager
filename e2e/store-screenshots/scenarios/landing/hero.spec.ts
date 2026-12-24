@@ -1,5 +1,5 @@
 /**
- * Homepage hero for super-productivity.com: the Today list mid-morning, one task
+ * Homepage hero: the Today list mid-morning, one task
  * done and one timer running, in light and dark.
  *
  * Captured through the `landingHero` project (1000×720 CSS at 2×, see

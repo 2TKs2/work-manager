@@ -37,14 +37,14 @@ import { START_MINIMIZED_ARG } from './start-minimized';
 import * as fs from 'fs';
 
 const ICONS_FOLDER = __dirname + '/assets/icons/';
-const APP_DISPLAY_NAME = 'Super Productivity';
+const APP_DISPLAY_NAME = 'Work Manager';
 // Filename of the .desktop entry electron-builder installs, i.e.
 // `${linux.executableName}.desktop`. The `.desktop` suffix is required and is
 // what Electron's own default uses: `Browser::SetAsDefaultProtocolClient` hands
 // this value straight to `g_desktop_app_info_new()`, which wants a desktop-file
 // id, while the window identity strips the suffix itself. Coupled to the
 // desktop entry by `tools/verify-linux-wm-class.test.js`.
-const LINUX_DESKTOP_NAME = 'superproductivity.desktop';
+const LINUX_DESKTOP_NAME = 'workmanager.desktop';
 const IS_MAC = process.platform === 'darwin';
 // const DESKTOP_ENV = process.env.DESKTOP_SESSION;
 // const IS_GNOME = DESKTOP_ENV === 'gnome' || DESKTOP_ENV === 'gnome-xorg';
@@ -164,9 +164,9 @@ export const startApp = (): void => {
     // `GetXdgAppId().value_or(Browser::GetName())`, so the app id wins and
     // `setName` below no longer reaches the window identity. Electron's own
     // inference (`lib/browser/init.ts`) slugifies the app name, which happens to
-    // produce the same value today but would become `super-productivity` the
+    // produce the same value today but would become `work-manager` the
     // moment a `productName` is added to package.json, detaching every window
-    // from `superproductivity.desktop`. Must run before the first window is
+    // from `workmanager.desktop`. Must run before the first window is
     // created. #9674, #9450.
     app.setDesktopName(LINUX_DESKTOP_NAME);
 
@@ -237,7 +237,7 @@ export const startApp = (): void => {
   // Electron as a child of node, and macOS doesn't always promote child-
   // spawned Electron processes to a full GUI app — the result is a window
   // with no traffic-lights despite `titleBarStyle: 'hiddenInset'`. The
-  // installed SP build doesn't hit this because it's launched as an .app
+  // installed app doesn't hit this because it's launched as an .app
   // bundle. Gating on `SP_SCREENSHOT_MODE=1` so normal users are unaffected.
   if (IS_MAC && process.env.SP_SCREENSHOT_MODE === '1') {
     appIN.on('ready', () => {

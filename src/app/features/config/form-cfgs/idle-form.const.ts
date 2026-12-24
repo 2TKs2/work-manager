@@ -11,7 +11,7 @@ export const IDLE_FORM_CFG: ConfigFormSection<IdleConfig> = {
   title: T.GCF.IDLE.TITLE,
   key: 'idle',
   help: T.GCF.IDLE.HELP,
-  docsUrl: `${DOCS_URL}explanation/idle-time/`,
+  docsUrl: `${DOCS_URL}4.17-Idle-Time.md`,
   isHideForAndroidApp: true,
   items: [
     {

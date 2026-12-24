@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "user name/project",
-    "PROJECT_HINT": "Project path (namespace/project-slug) or numeric project ID, not the display name (e.g. super-productivity/super-productivity or 12345)",
+    "PROJECT_HINT": "Project path (namespace/project-slug) or numeric project ID, not the display name (e.g. my-group/my-project or 12345)",
     "TOKEN": "Access Token",
     "HOW_TO_GET_TOKEN": "How to get a token?",
     "SCOPE": "Scope",
@@ -21,5 +21,5 @@
     "LABELS": "Labels",
     "DESCRIPTION": "Description"
   },
-  "FORM_HELP": "<p>Here you can configure Super Productivity to list open GitLab (either its the online version or a self-hosted instance) issues for a specific project in the task creation panel in the daily planning view. They will be listed as suggestions and will provide a link to the issue as well as more information about it.</p><p>In addition, you can automatically import all open issues.</p>"
+  "FORM_HELP": "<p>Here you can configure Work Manager to list open GitLab (either its the online version or a self-hosted instance) issues for a specific project in the task creation panel in the daily planning view. They will be listed as suggestions and will provide a link to the issue as well as more information about it.</p><p>In addition, you can automatically import all open issues.</p>"
 }

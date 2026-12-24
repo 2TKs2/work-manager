@@ -25,6 +25,7 @@ import { selectTodayProgress } from '../work-context/store/work-context.selector
 import { DialogPleaseRateComponent } from './dialog-please-rate.component';
 import {
   applyRateDialogResult,
+  IS_LISTED_IN_APP_STORES,
   isProgressWin,
   loadRateDialogState,
   saveRateDialogState,
@@ -42,10 +43,10 @@ export const WIN_PROMPT_DELAY_MS = 3000;
  * to actually show it. We never prompt on cold launch — both stores recommend
  * asking after a positive moment — so an eligible session is only *armed*, and
  * the prompt fires a few seconds after the first productive "win" (see
- * isProgressWin). The prompt is the native review card on Play/iOS, and a calm,
- * non-modal banner elsewhere (the banner opens the full rate/feedback dialog on
- * request, so we never shove a modal in the user's face mid-flow). The Mac App
- * Store build never asks, see shouldShowRateDialog.
+ * isProgressWin). The prompt is a calm, non-modal banner that opens the full
+ * rate/feedback dialog on request, so we never shove a modal in the user's face
+ * mid-flow. With IS_LISTED_IN_APP_STORES the Play and iOS builds show their native
+ * review card instead. The Mac App Store build never asks, see shouldShowRateDialog.
  */
 @Injectable({ providedIn: 'root' })
 export class RatePromptService {
@@ -145,6 +146,7 @@ export class RatePromptService {
     // cadence that's only a deferral to the next window, not a lost lifetime
     // prompt, and Play throttles duplicate requests itself.
     if (
+      IS_LISTED_IN_APP_STORES &&
       IS_ANDROID_WEB_VIEW &&
       !IS_F_DROID_APP &&
       typeof androidInterface.requestReview === 'function'
@@ -158,7 +160,7 @@ export class RatePromptService {
     // cadence only once the request actually resolves — if the plugin rejects
     // (e.g. no active window scene), leave eligibility intact so a later session
     // can retry rather than silently burning this cadence slot.
-    if (IS_IOS_NATIVE) {
+    if (IS_LISTED_IN_APP_STORES && IS_IOS_NATIVE) {
       void StoreReview.requestReview()
         .then(() =>
           saveRateDialogState(
@@ -171,7 +173,7 @@ export class RatePromptService {
       return;
     }
 
-    // Web / Electron / F-Droid: a calm, non-modal banner instead of a blocking
+    // Every other build: a calm, non-modal banner instead of a blocking
     // dialog (honours "flow, not friction"). Merely showing it counts as this
     // tier's prompt, so record 'later' now; the user opens the full dialog only
     // if they choose to, and that dialog's result upgrades the state on close.

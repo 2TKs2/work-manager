@@ -38,7 +38,7 @@ const buildEvent = (uid: string, title: string): string => {
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//SP E2E//EN',
+    'PRODID:-//WM E2E//EN',
     'BEGIN:VEVENT',
     `UID:${uid}`,
     `DTSTAMP:${icalUtc(new Date())}`,

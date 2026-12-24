@@ -1,6 +1,6 @@
 # Todoist import plugin
 
-This bundled, one-time importer adds active Todoist data to Super Productivity.
+This bundled, one-time importer adds active Todoist data to Work Manager.
 It is additive: it never replaces existing app data and is not a live Todoist
 integration.
 
@@ -27,7 +27,7 @@ Current limitations are surfaced in preview and summary:
 
 - nested projects are flattened and sections are not imported;
 - deeper subtasks are re-parented to the top-level ancestor;
-- subtask labels and priorities are omitted because SP subtasks cannot hold tags;
+- subtask labels and priorities are omitted because WM subtasks cannot hold tags;
 - English recurrence rules on top-level tasks become repeat configs (daily,
   weekly, monthly and yearly intervals, weekday lists, "every!" from completion,
   "until" end days; parsed in `src/parse/parse-recurrence.ts`). Anything else —
@@ -35,7 +35,7 @@ Current limitations are surfaced in preview and summary:
   keeps the next due date and the Todoist rule text in the notes;
 - day-based durations, assignees, file attachments, completed history, and
   reminders are not imported; and
-- collision detection sees active SP projects only, so an archived prior import
+- collision detection sees active WM projects only, so an archived prior import
   may not be recognized.
 
 ## Batch invariants

@@ -22,7 +22,7 @@
         <ImageView
             android:layout_width="18dp"
             android:layout_height="18dp"
-            android:src="@drawable/ic_stat_sp"
+            android:src="@drawable/ic_stat_wm"
             android:tint="@color/widget_brand"
             android:contentDescription="" />
 

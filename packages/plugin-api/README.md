@@ -1,24 +1,31 @@
-# @super-productivity/plugin-api
+# @work-manager/plugin-api
 
-Official TypeScript definitions for developing [Super Productivity](https://github.com/super-productivity/super-productivity) plugins.
+Official TypeScript definitions for developing [Work Manager](https://github.com/2TKs2/work-manager) plugins.
 
-Versioned like the app: version X.Y.Z describes the plugin API of Super
-Productivity X.Y.Z. Your manifest's `minSupVersion` is the oldest app version
-your plugin installs on: set it to the oldest version that has every method you
-use, not simply the version you installed. (Versions before 19 were published
-separately and are outdated: if your `package.json` says `^1.0.1`, change it.)
+The types in a checkout describe the plugin API of that app version. Your
+manifest's `minSupVersion` is the oldest app version your plugin installs on: set
+it to the oldest version that has every method you use, not simply the version you
+built against.
 
 New to plugins? Start from the
-[plugin starter](https://github.com/super-productivity/super-productivity/tree/master/packages/plugin-starter)
+[plugin starter](https://github.com/2TKs2/work-manager/tree/master/packages/plugin-starter)
 and the
-[plugin development guide](https://github.com/super-productivity/super-productivity/blob/master/docs/plugin-development.md).
+[plugin development guide](https://github.com/2TKs2/work-manager/blob/master/docs/plugin-development.md).
 The complete API, with comments, is
-[`src/types.ts`](https://github.com/super-productivity/super-productivity/blob/master/packages/plugin-api/src/types.ts).
+[`src/types.ts`](https://github.com/2TKs2/work-manager/blob/master/packages/plugin-api/src/types.ts).
 
 ## Installation
 
+The package is not published on npm. Build it from a fresh clone of the repository.
+If the app's dependencies are already installed in your checkout, leave out `npm ci`:
+it works on the whole repository and would delete them.
+
 ```bash
-npm install --save-dev @super-productivity/plugin-api
+cd packages/plugin-api
+npm ci --ignore-scripts
+npm pack
+cd /path/to/your-plugin
+npm install --save-dev /path/to/work-manager-plugin-api-*.tgz
 ```
 
 ## Usage
@@ -30,7 +37,7 @@ your file for autocomplete and, with `// @ts-check`, type checking:
 
 ```javascript
 // @ts-check
-/// <reference types="@super-productivity/plugin-api/global" />
+/// <reference types="@work-manager/plugin-api/global" />
 
 PluginAPI.registerHook(PluginAPI.Hooks.TASK_COMPLETE, (payload) => {
   console.log('Task completed!', payload.taskId);
@@ -43,12 +50,12 @@ see "Iframe API Surface" in the guide.
 ### TypeScript
 
 Declare the global yourself, or instead put
-`/// <reference types="@super-productivity/plugin-api/global" />` at the very
+`/// <reference types="@work-manager/plugin-api/global" />` at the very
 top of the file and drop the `declare const` line:
 
 ```typescript
-import { PluginHooks } from '@super-productivity/plugin-api';
-import type { PluginAPI as PluginAPIType } from '@super-productivity/plugin-api';
+import { PluginHooks } from '@work-manager/plugin-api';
+import type { PluginAPI as PluginAPIType } from '@work-manager/plugin-api';
 
 declare const PluginAPI: PluginAPIType;
 
@@ -103,7 +110,7 @@ PluginAPI.registerShortcut({
   "version": "1.0.0",
   "minSupVersion": "19.3.0",
   "author": "Your Name",
-  "description": "An awesome plugin for Super Productivity",
+  "description": "An awesome plugin for Work Manager",
   "hooks": ["taskComplete", "taskUpdate"],
   "permissions": ["showSnack", "getTasks", "addTask", "showIndexHtmlAsView"],
   "iFrame": true,
@@ -143,7 +150,7 @@ PluginAPI.registerShortcut({
 ### 1. Available Hooks
 
 See `PluginHooks` in
-[`src/types.ts`](https://github.com/super-productivity/super-productivity/blob/master/packages/plugin-api/src/types.ts)
+[`src/types.ts`](https://github.com/2TKs2/work-manager/blob/master/packages/plugin-api/src/types.ts)
 for the full list and each hook's payload type.
 
 **`PERSISTED_DATA_CHANGED`** fires on any persistent-data change to this
@@ -164,11 +171,11 @@ three of them: `nodeExecution` (a desktop consent prompt), `http` together with
 call only). The others are shown in the plugin's details but not enforced.
 Plugins are not sandboxed, so no permission limits what plugin code can read or
 change; see
-[Security Considerations](https://github.com/super-productivity/super-productivity/blob/master/docs/plugin-development.md#security-considerations).
+[Security Considerations](https://github.com/2TKs2/work-manager/blob/master/docs/plugin-development.md#security-considerations).
 
 Declare what the plugin sends off the device in `dataSharing` (`[]` if
 nothing); the app shows it to users. See
-[Declaring what your plugin sends](https://github.com/super-productivity/super-productivity/blob/master/docs/plugin-development.md#declaring-what-your-plugin-sends-datasharing).
+[Declaring what your plugin sends](https://github.com/2TKs2/work-manager/blob/master/docs/plugin-development.md#declaring-what-your-plugin-sends-datasharing).
 
 - `nodeExecution` - Run Node.js scripts (desktop only, after the user allows it)
 - `http` - Send `PluginAPI.request` calls to the hosts listed in `allowedHosts`
@@ -233,8 +240,8 @@ const state = await PluginAPI.getAppState();
 
 ## License
 
-MIT - See the main Super Productivity repository for details.
+MIT - See the main Work Manager repository for details.
 
 ## Contributing
 
-Please contribute to the main [Super Productivity repository](https://github.com/super-productivity/super-productivity).
+Please contribute to the main [Work Manager repository](https://github.com/2TKs2/work-manager).

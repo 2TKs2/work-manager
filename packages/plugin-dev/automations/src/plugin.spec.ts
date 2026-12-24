@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { PluginAPI } from '@super-productivity/plugin-api';
+import { PluginAPI } from '@work-manager/plugin-api';
 import { RuleRegistry } from './core/rule-registry';
 
 describe('plugin', () => {

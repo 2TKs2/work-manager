@@ -40,7 +40,7 @@ const getVideoProfile = (variant: string): VideoProfile => {
 
   if (variant === 'mobile') {
     return {
-      // A 360x780 CSS viewport activates SP's phone layout; DPR 3 records
+      // A 360x780 CSS viewport activates WM's phone layout; DPR 3 records
       // it at 1080x2340.
       size: { width: 360, height: 780 },
       deviceScaleFactor: 3,
@@ -50,7 +50,7 @@ const getVideoProfile = (variant: string): VideoProfile => {
   if (variant === 'hero' || variant === 'hero-light') {
     return {
       // 4:3 landing-page hero, shown at 768x576 and recorded at 2x for
-      // retina screens. Below 960px SP uses its compact layout.
+      // retina screens. Below 960px WM uses its compact layout.
       size: { width: 768, height: 576 },
       deviceScaleFactor: 2,
     };

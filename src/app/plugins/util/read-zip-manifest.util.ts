@@ -1,4 +1,4 @@
-import type { PluginManifest } from '@super-productivity/plugin-api';
+import type { PluginManifest } from '@work-manager/plugin-api';
 import { MAX_PLUGIN_MANIFEST_SIZE } from '../plugin.const';
 
 /**

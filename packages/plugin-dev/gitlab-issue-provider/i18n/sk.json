@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "(predvolené) ID projektu alebo meno používateľa/projektu",
-    "PROJECT_HINT": "napr. johannesjo/superproduktivita",
+    "PROJECT_HINT": "napr. my-group/my-project",
     "TOKEN": "Prístupový token",
     "HOW_TO_GET_TOKEN": "Ako získať token?",
     "SCOPE": "Rozsah",
@@ -23,5 +23,5 @@
     "LABELS": "Štítky",
     "DESCRIPTION": "Popis"
   },
-  "FORM_HELP": "<p>Here you can configure SuperProductivity to list open GitLab (either its the online version or a self-hosted instance) issues for a specific project in the task creation panel in the daily planning view. They will be listed as suggestions and will provide a link to the issue as well as more information about it.</p> <p>In addition you can automatically add and sync all open issues to your task backlog.</p>"
+  "FORM_HELP": "<p>Here you can configure Work Manager to list open GitLab (either its the online version or a self-hosted instance) issues for a specific project in the task creation panel in the daily planning view. They will be listed as suggestions and will provide a link to the issue as well as more information about it.</p> <p>In addition you can automatically add and sync all open issues to your task backlog.</p>"
 }

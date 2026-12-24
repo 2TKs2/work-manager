@@ -1169,7 +1169,7 @@ export class IssueTwoWaySyncEffects {
 
         // Detect remote changes in mapped fields we did NOT push this cycle — e.g.
         // the task was completed in Plainspace (isDone flipped) while the user was
-        // pushing an unrelated rename/reschedule from SP. `freshIssue` was fetched
+        // pushing an unrelated rename/reschedule from WM. `freshIssue` was fetched
         // before our write, so `freshValues` still carries that un-pulled change.
         // Advancing issueLastUpdated past it would make the poll's "updatedAt
         // unchanged" guard treat it as already-seen and never pull it — silently

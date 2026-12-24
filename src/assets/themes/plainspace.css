@@ -1,12 +1,12 @@
 /**
- * Plainspace Theme for Super Productivity
+ * Plainspace Theme for Work Manager
  * A warm "paper" aesthetic ported from plainspace.org: cream surfaces, a
  * terracotta primary and a teal accent. Light and dark.
  *
  * Mostly colors + surfaces: the surface ladder and ink primitives drive the
  * semantic tokens (--bg, --card-bg, --text-color, …) automatically, and the
  * primary/accent palette ramps recolor the brand. The few non-token rules are
- * the signature paper touches — a squared "graph paper" backdrop (reusing SP's
+ * the signature paper touches — a squared "graph paper" backdrop (reusing WM's
  * body::before layer) and hand-drawn terracotta underlines on headings and
  * collapsible section headers.
  */
@@ -203,7 +203,7 @@ body.isDarkTheme {
 /* ============================================================
  * PAPER BACKDROP — squared "graph paper" ruling
  * ============================================================
- * The only always-present ambient gradient is SP's full-viewport backdrop wash
+ * The only always-present ambient gradient is WM's full-viewport backdrop wash
  * at body::before (a primary-tinted radial glow). The flat paper look has no
  * place for it, so repurpose that same layer into a faint grid. The remaining
  * gradients in the app are all contextual — the read-only-calendar hatch and

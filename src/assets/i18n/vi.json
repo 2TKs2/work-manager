@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Bỏ qua",
       "INSTALL": "Cài đặt",
-      "MSG": "Bạn có muốn cài đặt Super Productivity dưới dạng PWA (Ứng dụng web tiến bộ) không?"
+      "MSG": "Bạn có muốn cài đặt Work Manager dưới dạng PWA (Ứng dụng web tiến bộ) không?"
     },
     "B_OFFLINE": "Bạn đang ngoại tuyến. Đồng bộ và yêu cầu dữ liệu từ nhà cung cấp sự cố sẽ không hoạt động.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Không phải bây giờ",
-      "MSG": "Bạn đã sử dụng Super Productivity một thời gian. Hãy thiết lập đồng bộ hóa để sao lưu dữ liệu của bạn và giữ an toàn trên mọi thiết bị.",
+      "MSG": "Bạn đã sử dụng Work Manager một thời gian. Hãy thiết lập đồng bộ hóa để sao lưu dữ liệu của bạn và giữ an toàn trên mọi thiết bị.",
       "SETUP": "Thiết lập đồng bộ hóa"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Đang tải phiên bản {{version}}…",
       "FAILED": "Cập nhật không thành công. Bạn có thể cài đặt từ trang tải xuống.",
       "LATER": "Để sau",
-      "MSG": "Đã có phiên bản mới của Super Productivity ({{version}}).",
-      "READY": "Phiên bản {{version}} đã sẵn sàng. Super Productivity sẽ đóng, cài đặt rồi mở lại sau một hoặc hai phút.",
+      "MSG": "Đã có phiên bản mới của Work Manager ({{version}}).",
+      "READY": "Phiên bản {{version}} đã sẵn sàng. Work Manager sẽ đóng, cài đặt rồi mở lại sau một hoặc hai phút.",
       "RESTART": "Khởi động lại ngay",
       "UPDATE": "Cập nhật"
     },
@@ -63,7 +63,7 @@
   },
   "CONFIRM": {
     "DELETE_SECTION": "Bạn có chắc muốn xóa mục này? Các công việc trong đó sẽ được chuyển vào danh sách công việc.",
-    "RELOAD_AFTER_IDB_ERROR": "Lỗi cơ sở dữ liệu - Ứng dụng sẽ khởi động lại\n\nSuper Productivity không thể lưu dữ liệu! Thường do:\n• Không đủ dung lượng đĩa (phổ biến nhất)\n• Cập nhật ứng dụng trong nền\n• Người dùng Linux Snap: chạy 'snap set core experimental.refresh-app-awareness=true'\n\nCác thay đổi gần đây có thể chưa được lưu. Vui lòng giải phóng dung lượng nếu cần. Ứng dụng sẽ khởi động lại sau khi bạn đóng hộp thoại này.",
+    "RELOAD_AFTER_IDB_ERROR": "Lỗi cơ sở dữ liệu - Ứng dụng sẽ khởi động lại\n\nWork Manager không thể lưu dữ liệu! Thường do:\n• Không đủ dung lượng đĩa (phổ biến nhất)\n• Cập nhật ứng dụng trong nền\n• Người dùng Linux Snap: chạy 'snap set core experimental.refresh-app-awareness=true'\n\nCác thay đổi gần đây có thể chưa được lưu. Vui lòng giải phóng dung lượng nếu cần. Ứng dụng sẽ khởi động lại sau khi bạn đóng hộp thoại này.",
     "RESTORE_FILE_BACKUP": "Có vẻ như KHÔNG CÓ DỮ LIỆU, nhưng có bản sao lưu tại \"{{dir}}\". Bạn có muốn khôi phục bản sao lưu mới nhất từ {{from}} không?",
     "RESTORE_FILE_BACKUP_ANDROID": "Có vẻ như KHÔNG CÓ DỮ LIỆU, nhưng có bản sao lưu. Bạn có muốn tải không?",
     "RESTORE_FILE_BACKUP_MOBILE": "Không tìm thấy dữ liệu trên thiết bị này, nhưng có bản sao lưu để khôi phục (công việc: {{tasks}}, dự án: {{projects}}). Khôi phục bản sao lưu này?",
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Quyên góp qua GitHub Sponsors",
-    "INTRO_1": "Super Productivity được tài trợ hoàn toàn bởi cộng đồng. Không có theo dõi, không có quảng cáo, không thu thập dữ liệu — công việc của bạn ở lại trên thiết bị của bạn.",
-    "INTRO_2": "Nếu bạn đánh giá cao cách tiếp cận này và muốn dự án phát triển bền vững, một khoản đóng góp tự nguyện rất được trân trọng."
+    "INTRO_1": "Work Manager được phát triển từ ứng dụng mã nguồn mở Super Productivity. Không có theo dõi, không có quảng cáo, không thu thập dữ liệu — công việc của bạn ở lại trên thiết bị của bạn.",
+    "INTRO_2": "Nếu bạn đánh giá cao ứng dụng này, bạn có thể ủng hộ tác giả gốc của Super Productivity bằng một khoản đóng góp tự nguyện."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Lưu",
       "DESTINATION": "Hộp thư đến",
-      "NEXT_OPEN": "Sẽ được thêm khi bạn mở Super Productivity lần tới",
+      "NEXT_OPEN": "Sẽ được thêm khi bạn mở Work Manager lần tới",
       "SAVE_ERROR": "Không thể lưu. Vui lòng thử lại.",
       "IMPORT_ERROR": "Không thể nhập nội dung được chia sẻ. Nội dung vẫn được giữ trên thiết bị này; hãy mở lại ứng dụng để thử lại.",
       "INVALID": "Hãy chia sẻ một liên kết hoặc văn bản (tối đa 100.000 ký tự)."
@@ -339,7 +339,7 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Mã nguồn, thiết kế, bản dịch và hơn thế nữa",
       "FEEDBACK_PRIVATE": "Gửi email cho người bảo trì",
       "FEEDBACK_PRIVATE_DESC": "Gửi tin nhắn riêng tư",
-      "FEEDBACK_PUBLIC": "Đăng trên GitHub Discussions",
+      "FEEDBACK_PUBLIC": "Đăng trên GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "Người khác có thể xem và trả lời",
       "FEEDBACK_TITLE": "Bạn muốn giúp đỡ bằng cách nào?",
       "TITLE": "🙈 Xin lỗi, nhưng...",
@@ -461,7 +461,7 @@
         "TOKEN": "Token truy cập"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Tại đây bạn có thể cấu hình Super Productivity để liệt kê các sự cố Gitea mở cho một kho lưu trữ cụ thể trong bảng tạo công việc ở chế độ xem lên kế hoạch hàng ngày. Chúng sẽ được liệt kê làm gợi ý và cung cấp liên kết đến sự cố cũng như thêm thông tin về nó.</p><p>Ngoài ra, bạn có thể tự động thêm và nhập tất cả sự cố mở.</p><p>Để vượt qua giới hạn sử dụng và truy cập, bạn có thể cung cấp token truy cập."
+        "HELP": "<p>Tại đây bạn có thể cấu hình Work Manager để liệt kê các sự cố Gitea mở cho một kho lưu trữ cụ thể trong bảng tạo công việc ở chế độ xem lên kế hoạch hàng ngày. Chúng sẽ được liệt kê làm gợi ý và cung cấp liên kết đến sự cố cũng như thêm thông tin về nó.</p><p>Ngoài ra, bạn có thể tự động thêm và nhập tất cả sự cố mở.</p><p>Để vượt qua giới hạn sử dụng và truy cập, bạn có thể cung cấp token truy cập."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Người được giao",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Tích hợp này có thể sẽ không hoạt động trong trình duyệt web của bạn. Vui lòng tải xuống phiên bản máy tính hoặc Android của Super Productivity!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Tích hợp này có thể sẽ không hoạt động trong trình duyệt web của bạn. Vui lòng tải xuống phiên bản máy tính hoặc Android của Work Manager!",
       "DEFAULT": {
         "ISSUE_STR": "sự cố",
         "ISSUES_STR": "sự cố"
       },
       "DEFAULT_NOTE_LABEL": "Ghi chú mặc định cho công việc được nhập",
       "DEFAULT_PROJECT_DESCRIPTION": "Dự án được gán cho công việc tạo từ sự cố.",
-      "DEFAULT_PROJECT_LABEL": "Dự án Super Productivity mặc định",
+      "DEFAULT_PROJECT_LABEL": "Dự án Work Manager mặc định",
       "DEFAULT_TAGS_LABEL": "Nhãn mặc định cho công việc được nhập",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Tự động nhập vào dự án mặc định (yêu cầu dự án mặc định)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: Để tránh bị khóa API, Super Productivity đã chặn truy cập. Bạn có thể nên kiểm tra cài đặt Jira của mình!",
+        "BLOCK_ACCESS_MSG": "Jira: Để tránh bị khóa API, Work Manager đã chặn truy cập. Bạn có thể nên kiểm tra cài đặt Jira của mình!",
         "BLOCK_ACCESS_UNBLOCK": "Mở chặn"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira: Gửi nhật ký làm việc"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL dùng để tự động nhập sự cố vào Super Productivity",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL dùng để tự động nhập sự cố vào Work Manager",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "Mở hộp thoại gửi nhật ký làm việc lên Jira khi công việc con hoàn thành",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "Kiểm tra xem sự cố đang làm có được giao cho người dùng hiện tại không",
         "IS_SYNC_DEADLINE_TO_JIRA": "Đặt ngày đến hạn trong Jira theo hạn chót của công việc",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Đang tải biểu đồ...",
         "CHART_SAVED_TO_DEVICE": "Đã lưu ảnh biểu đồ vào thiết bị",
         "CHART_SAVED_TO_PATH": "Đã lưu ảnh biểu đồ vào {{path}}",
-        "CHART_SHARE_TAGLINE": "Với ứng dụng Super Productivity",
+        "CHART_SHARE_TAGLINE": "Với ứng dụng Work Manager",
         "ENABLE_DAILY_SUMMARY": "Bật tổng kết hàng ngày",
         "EVALUATION_OVER_TIME": "Tác động & năng lượng theo thời gian",
         "FOCUS_SESSION_TRENDS": "Phiên tập trung theo thời gian",
         "HEATMAP_SHARE_FAILED": "Chia sẻ bản đồ nhiệt thất bại",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Với ứng dụng Super Productivity",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Với ứng dụng Work Manager",
         "HEATMAP_SHARED_TO_DEVICE": "Đã lưu bản đồ nhiệt vào bộ nhớ thiết bị",
         "HEATMAP_SHARED_TO_PATH": "Đã lưu bản đồ nhiệt vào {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Chưa có dữ liệu bổ sung. Hãy dùng biểu mẫu trong mục \"Đánh giá\" của phần tổng kết ngày để ghi lại.",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Mở khóa",
-        "P1": "Thiết bị này không giải mã được công việc đã đồng bộ. Có thể mật khẩu bị gõ sai hoặc đã được đổi trên thiết bị khác, vì vậy trước hết hãy nhập lại mật khẩu bạn dùng trên các thiết bị khác. Nếu mật khẩu đúng vẫn không được, dữ liệu đồng bộ có thể đã hỏng: hãy viết thư tới contact@super-productivity.com trước khi bắt đầu lại.",
+        "P1": "Thiết bị này không giải mã được công việc đã đồng bộ. Có thể mật khẩu bị gõ sai hoặc đã được đổi trên thiết bị khác, vì vậy trước hết hãy nhập lại mật khẩu bạn dùng trên các thiết bị khác. Nếu mật khẩu đúng vẫn không được, dữ liệu đồng bộ có thể đã hỏng: hãy báo cáo tại https://github.com/2TKs2/work-manager/issues trước khi bắt đầu lại.",
         "P2_FORGOT_PW": "<strong>Bạn quên mật khẩu?</strong> Trên một thiết bị vẫn đồng bộ được, mở cài đặt đồng bộ và chọn \"Đổi mật khẩu\". Sau đó nhập mật khẩu mới tại đây.",
         "P3_START_OVER": "Nếu bạn không thể khôi phục mật khẩu, hãy để nguyên máy chủ đồng bộ — dữ liệu của bạn ở đó vẫn nguyên vẹn. Để xóa và bắt đầu lại từ thiết bị này, hãy đóng cửa sổ này và dùng <strong>Buộc ghi đè</strong> trong Cài đặt → Đồng bộ & Sao lưu → Đồng bộ.",
         "PASSWORD": "Mật khẩu",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "Hoàn tất đăng nhập trong trình duyệt"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Để thêm thiết bị khác, hãy mở Super Productivity trên thiết bị đó, chọn Đồng bộ, rồi Đăng nhập và nhập mật khẩu mã hóa của bạn.",
+        "ADD_DEVICE": "Để thêm thiết bị khác, hãy mở Work Manager trên thiết bị đó, chọn Đồng bộ, rồi Đăng nhập và nhập mật khẩu mã hóa của bạn.",
         "BACK": "Quay lại công việc của tôi",
         "TASK_COUNT": "Công việc trên thiết bị này: {{count}}",
         "TEXT": "Thiết bị này đã được đồng bộ. Các thay đổi mới sẽ tự động đồng bộ.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "Trợ lý đã kết nối",
           "CAPTURE_A_COPY_CODE": "Sao chép mã kết nối",
           "CAPTURE_INFO": "Cho phép trợ lý AI thêm công việc vào Hộp thư đến của bạn. Chúng không thể đọc công việc hay dữ liệu đồng bộ của bạn.",
-          "CAPTURE_SHARE_INFO": "Trên Android, nội dung chia sẻ tới Super Productivity cũng được gửi theo cách này, được mã hóa trên điện thoại, nên các thiết bị khác của bạn nhận được mà không cần mở ứng dụng trên điện thoại.",
+          "CAPTURE_SHARE_INFO": "Trên Android, nội dung chia sẻ tới Work Manager cũng được gửi theo cách này, được mã hóa trên điện thoại, nên các thiết bị khác của bạn nhận được mà không cần mở ứng dụng trên điện thoại.",
           "CAPTURE_L_CLIENT_NAME": "Tên trợ lý",
           "CAPTURE_L_MCP_URL": "URL máy chủ cho trợ lý (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: chạy lệnh này trong terminal",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "Mật khẩu ít nhất 8 ký tự",
           "PASSWORDS_DONT_MATCH": "Mật khẩu không khớp",
           "REMOVE_ENCRYPTION_WARNING": "Xóa dữ liệu máy chủ và tải lại không mã hóa.",
-          "SERVER_URL_DESCRIPTION": "Giữ nguyên để dùng máy chủ chính thức, hoặc nhập URL máy chủ tùy chỉnh",
+          "SERVER_URL_DESCRIPTION": "Giữ nguyên để dùng máy chủ của dự án gốc Super Productivity, hoặc nhập URL máy chủ tùy chỉnh",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Tắt SuperSync",
           "SETUP_ENCRYPTION_BTN": "Đặt mật khẩu",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Dùng cùng mật khẩu mọi thiết bị.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "ID ứng dụng (máy khách) từ đăng ký ứng dụng Microsoft Entra của bạn",
-          "INFO_TEXT": "Xác thực Microsoft 365 sử dụng OAuth. Trước tiên hãy điền ID máy khách và đối tượng thuê, sau đó xác thực. <strong>Bạn đang dùng đăng ký ứng dụng Entra của riêng mình?</strong> Trên máy tính, hãy đăng ký URI chuyển hướng <code>superproductivity://oauth-callback/onedrive</code> trong \"Mobile and desktop applications\", bật \"Allow public client flows\" và cấp quyền được ủy quyền <code>Files.ReadWrite.AppFolder</code>. Xem <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">hướng dẫn thiết lập OneDrive</a>.",
+          "INFO_TEXT": "Xác thực Microsoft 365 sử dụng OAuth. Trước tiên hãy điền ID máy khách và đối tượng thuê, sau đó xác thực. <strong>Bạn đang dùng đăng ký ứng dụng Entra của riêng mình?</strong> Trên máy tính, hãy đăng ký URI chuyển hướng <code>workmanager://oauth-callback/onedrive</code> trong \"Mobile and desktop applications\", bật \"Allow public client flows\" và cấp quyền được ủy quyền <code>Files.ReadWrite.AppFolder</code>. Xem <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">hướng dẫn thiết lập OneDrive</a>.",
           "L_CLIENT_ID": "ID ứng dụng (máy khách)",
           "L_SYNC_FOLDER_PATH": "Đường dẫn thư mục đồng bộ",
           "L_TENANT_ID": "ID đối tượng thuê",
           "L_USE_CUSTOM_APP": "Dùng đăng ký ứng dụng Microsoft Entra của riêng tôi",
           "OFFICIAL_MODE_INFO": "Đang dùng tính năng đăng nhập Microsoft 365 tích hợp sẵn cho ứng dụng này. Chỉ chuyển sang chế độ tùy chỉnh nếu bạn cần dùng đăng ký ứng dụng Entra của riêng mình.",
           "PLATFORM_INFO": "Đồng bộ OneDrive chỉ khả dụng trong ứng dụng máy tính và di động, không khả dụng trong phiên bản trình duyệt.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Được lưu trong Thư mục ứng dụng OneDrive của bạn (ví dụ: super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Được lưu trong Thư mục ứng dụng OneDrive của bạn (ví dụ: work-manager)",
           "TENANT_ID_DESCRIPTION": "Dùng 'common' để đăng nhập nhiều đối tượng thuê",
           "USE_CUSTOM_APP_DESCRIPTION": "Bật tùy chọn này nếu bạn muốn cung cấp ID ứng dụng (máy khách) của riêng mình"
         },
         "TITLE": "Đồng bộ",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Để dùng được trong trình duyệt web:</strong> Bạn cần cho phép Super Productivity gửi yêu cầu CORS đến máy chủ của mình. Với Nextcloud, một cách là cho phép \"https://app.super-productivity.com\" qua ứng dụng <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Xem <a href='https://github.com/nextcloud/server/issues/3131'>chủ đề GitHub này</a> để biết thêm.",
-          "D_SYNC_FOLDER_PATH": "Đường dẫn tương đối đến thư mục gốc WebDAV (vd: '/super-productivity'). KHÔNG phải đường dẫn nội bộ máy chủ.",
-          "INFO": "<strong>Cảnh báo:</strong> Đồng bộ WebDAV chung là tính năng <strong>thử nghiệm, được cung cấp nguyên trạng và không có hỗ trợ</strong>. Cách triển khai WebDAV rất khác nhau giữa các máy chủ, và phần lớn sự cố đồng bộ là do thiết lập hoặc đặc điểm của nhà cung cấp (CORS, xác thực, hành vi không chuẩn, khóa tệp, v.v.), <strong>không phải do Super Productivity</strong>. Chúng tôi không thể gỡ lỗi từng máy chủ WebDAV, vì vậy hãy xử lý với nhà cung cấp và đừng báo cho chúng tôi như lỗi. Nếu dùng Nextcloud, hãy chọn tùy chọn Nextcloud riêng. Để đồng bộ ổn định và được hỗ trợ đầy đủ, hãy cân nhắc Dropbox hoặc SuperSync.",
+          "CORS_INFO": "<strong>Để dùng được trong trình duyệt web:</strong> Bạn cần cho phép Work Manager gửi yêu cầu CORS đến máy chủ của mình. Với Nextcloud, một cách là cho phép địa chỉ mà bạn dùng để mở Work Manager (ví dụ: \"https://work-manager.example.com\") qua ứng dụng <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Xem <a href='https://github.com/nextcloud/server/issues/3131'>chủ đề GitHub này</a> để biết thêm.",
+          "D_SYNC_FOLDER_PATH": "Đường dẫn tương đối đến thư mục gốc WebDAV (vd: '/work-manager'). KHÔNG phải đường dẫn nội bộ máy chủ.",
+          "INFO": "<strong>Cảnh báo:</strong> Đồng bộ WebDAV chung là tính năng <strong>thử nghiệm, được cung cấp nguyên trạng và không có hỗ trợ</strong>. Cách triển khai WebDAV rất khác nhau giữa các máy chủ, và phần lớn sự cố đồng bộ là do thiết lập hoặc đặc điểm của nhà cung cấp (CORS, xác thực, hành vi không chuẩn, khóa tệp, v.v.), <strong>không phải do Work Manager</strong>. Chúng tôi không thể gỡ lỗi từng máy chủ WebDAV, vì vậy hãy xử lý với nhà cung cấp và đừng báo cho chúng tôi như lỗi. Nếu dùng Nextcloud, hãy chọn tùy chọn Nextcloud riêng. Để đồng bộ ổn định, hãy cân nhắc Dropbox hoặc SuperSync.",
           "L_BASE_URL": "URL cơ sở",
           "L_PASSWORD": "Mật khẩu",
           "L_SYNC_FOLDER_PATH": "Đường dẫn đồng bộ",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Cần mật khẩu mã hóa.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "SuperSync bắt buộc phải mã hóa. Vui lòng đặt mật khẩu mã hóa để tiếp tục đồng bộ.",
         "ERROR_CORS": "Lỗi đồng bộ WebDAV: Yêu cầu mạng thất bại.\n\nĐây có thể là vấn đề CORS. Hãy đảm bảo:\n• Máy chủ WebDAV cho phép yêu cầu Cross-Origin\n• URL máy chủ chính xác và truy cập được\n• Kết nối internet của bạn hoạt động",
-        "ERROR_PAYLOAD_TOO_LARGE": "Lỗi đồng bộ: Dữ liệu của bạn quá lớn để tải lên.\n\nMáy chủ đồng bộ đã từ chối vì dữ liệu quá lớn hoặc quá phức tạp. Dữ liệu CHƯA được đồng bộ nhưng vẫn còn trên thiết bị này.\n\nVui lòng viết thư đến contact@super-productivity.com để chúng tôi hỗ trợ.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Lỗi đồng bộ: Dữ liệu của bạn quá lớn để tải lên.\n\nMáy chủ đồng bộ đã từ chối vì dữ liệu quá lớn hoặc quá phức tạp. Dữ liệu CHƯA được đồng bộ nhưng vẫn còn trên thiết bị này.\n\nVui lòng báo cáo tại https://github.com/2TKs2/work-manager/issues để chúng tôi hỗ trợ.",
         "ERROR_PERMISSION": "Truy cập tệp bị từ chối. Vui lòng kiểm tra quyền của hệ thống tệp.",
         "ERROR_PERMISSION_FLATPAK": "Truy cập tệp bị từ chối. Hãy cấp quyền hệ thống tệp qua Flatseal hoặc dùng đường dẫn trong ~/.var/app/",
-        "ERROR_PERMISSION_SNAP": "Truy cập tệp bị từ chối. Hãy chạy 'snap connect superproductivity:home' hoặc dùng đường dẫn trong ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Truy cập tệp bị từ chối. Hãy chạy 'snap connect workmanager:home' hoặc dùng đường dẫn trong ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Không đọc được dữ liệu đồng bộ từ xa (có thể bị cắt cụt hoặc hỏng). Dữ liệu cục bộ của bạn vẫn an toàn. Bạn có thể ghi đè dữ liệu từ xa bằng dữ liệu cục bộ.",
         "ERROR_REMOTE_FILE_EMPTY": "Tệp đồng bộ từ xa trống. Điều này có thể xảy ra sau khi đồng bộ bị gián đoạn. Ghi đè tệp từ xa bằng dữ liệu cục bộ của bạn?",
         "ERROR_REMOTE_FILE_LOCKED": "Tệp đồng bộ từ xa đang bị máy chủ khóa. Lần đồng bộ tiếp theo có thể khắc phục được.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Máy chủ đồng bộ trả về một trang web thay vì dữ liệu đồng bộ của bạn (ví dụ trang đăng nhập, proxy hoặc trang lỗi). Dữ liệu từ xa của bạn nhiều khả năng vẫn nguyên vẹn — hãy kiểm tra URL máy chủ, thông tin đăng nhập và mạng, rồi thử lại. Nếu vấn đề vẫn tiếp diễn, bạn có thể ghi đè dữ liệu từ xa qua Cài đặt đồng bộ → Buộc ghi đè.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Dữ liệu đồng bộ từ xa dùng phiên bản định dạng không tương thích. Hãy đảm bảo mọi thiết bị chạy cùng một phiên bản Super Productivity.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Đồng bộ thất bại: chứng chỉ của máy chủ không được tin cậy trên thiết bị này, đã hết hạn hoặc không khớp với địa chỉ máy chủ.\n\nVới chứng chỉ tự ký hoặc CA riêng, hãy tìm \"Chứng chỉ CA\" trong Cài đặt Android và cài đặt ở đó (không phải dưới dạng \"Chứng chỉ người dùng ứng dụng và VPN\"). Chứng chỉ phải liệt kê địa chỉ máy chủ làm Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Hướng dẫn từng bước</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Dữ liệu đồng bộ từ xa dùng phiên bản định dạng không tương thích. Hãy đảm bảo mọi thiết bị chạy cùng một phiên bản Work Manager.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Đồng bộ thất bại: chứng chỉ của máy chủ không được tin cậy trên thiết bị này, đã hết hạn hoặc không khớp với địa chỉ máy chủ.\n\nVới chứng chỉ tự ký hoặc CA riêng, hãy tìm \"Chứng chỉ CA\" trong Cài đặt Android và cài đặt ở đó (không phải dưới dạng \"Chứng chỉ người dùng ứng dụng và VPN\"). Chứng chỉ phải liệt kê địa chỉ máy chủ làm Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Hướng dẫn từng bước</a>",
         "WARN_CLIENT_ID_REGENERATED": "ID thiết bị đã tạo lại.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Không đọc được dữ liệu từ xa.",
         "FINISH_DAY_SYNC_ERROR": "Lỗi đồng bộ khi kết thúc ngày. Vui lòng thử lại.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Không thể áp dụng xong các thay đổi đã tải xuống. Đồng bộ đã tạm dừng để bảo vệ dữ liệu của bạn. Hãy khởi động lại ứng dụng để thử lại. Nếu sự cố tiếp diễn, hãy khôi phục bản sao lưu.",
         "INITIAL_SYNC_ERROR": "Đồng bộ ban đầu thất bại",
         "INTEGRITY_CHECK_FAILED": "Vấn đề dữ liệu. Đã sửa.",
-        "INTEGRITY_TAMPER_DETECTED": "Đồng bộ đã dừng: dữ liệu máy chủ trả về không vượt qua kiểm tra toàn vẹn. Dữ liệu cục bộ của bạn vẫn an toàn. Trên một thiết bị đã cập nhật mà bạn đã xác nhận có đầy đủ dữ liệu mới nhất, hãy xuất bản sao lưu, rồi dùng \"Buộc ghi đè\" trong cài đặt đồng bộ nâng cao. Giữ các thiết bị khác ngoại tuyến cho đến khi xong. Nếu không, hãy dừng lại và liên hệ hỗ trợ.",
+        "INTEGRITY_TAMPER_DETECTED": "Đồng bộ đã dừng: dữ liệu máy chủ trả về không vượt qua kiểm tra toàn vẹn. Dữ liệu cục bộ của bạn vẫn an toàn. Trên một thiết bị đã cập nhật mà bạn đã xác nhận có đầy đủ dữ liệu mới nhất, hãy xuất bản sao lưu, rồi dùng \"Buộc ghi đè\" trong cài đặt đồng bộ nâng cao. Giữ các thiết bị khác ngoại tuyến cho đến khi xong. Nếu không, hãy dừng lại và báo cáo tại https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Mã ủy quyền bị từ chối. Vui lòng xác thực lại và nhớ sao chép chính xác mã.",
         "INVALID_OPERATION_PAYLOAD": "Phát hiện thao tác không hợp lệ. Thay đổi có thể chưa được lưu, vui lòng tải lại.",
         "LEGACY_FORMAT_DETECTED": "Định dạng đồng bộ không khớp: dữ liệu từ xa được ghi lần cuối bởi phiên bản ứng dụng cũ (v16.x trở về trước) dùng định dạng đồng bộ khác. Vui lòng cập nhật tất cả thiết bị lên cùng một phiên bản. \"Buộc ghi đè\" cho phép thiết bị này tiếp tục bằng cách ghi định dạng mới bên cạnh các tệp cũ; chỉ dùng khi không còn thiết bị cũ nào đồng bộ với nơi lưu trữ này, nếu không dữ liệu của chúng sẽ âm thầm khác với thiết bị này.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "Yêu cầu đồng bộ thất bại do sự cố mạng tạm thời. Các thay đổi của bạn vẫn được giữ cục bộ và quá trình đồng bộ sẽ thử lại.",
         "NEWER_VERSION_AVAILABLE": "Phiên bản mới hơn có sẵn.",
         "OAUTH_STATE_INVALID": "Trạng thái OAuth không khớp — URL gọi lại không khớp với yêu cầu của thiết bị này. Vui lòng thử xác thực lại.",
-        "ONEDRIVE_AUTH_FAILED": "Đăng nhập OneDrive thất bại ở bước token ({{error}}). Điều này thường có nghĩa là đăng ký ứng dụng Microsoft Entra của bạn chưa được thiết lập làm máy khách công khai. Xem <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">hướng dẫn thiết lập OneDrive</a>.",
+        "ONEDRIVE_AUTH_FAILED": "Đăng nhập OneDrive thất bại ở bước token ({{error}}). Điều này thường có nghĩa là đăng ký ứng dụng Microsoft Entra của bạn chưa được thiết lập làm máy khách công khai. Xem <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">hướng dẫn thiết lập OneDrive</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Thao tác thất bại vĩnh viễn.",
         "OVERWRITE_SERVER_FAILED": "Ghi đè thất bại: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Không áp dụng được một số thay đổi đã tải xuống. Đồng bộ đang tạm dừng để bảo vệ dữ liệu của bạn. Khởi động lại ứng dụng để thử lại.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Đồng bộ đã dừng vì một số thay đổi không thể hợp nhất an toàn. Chọn \"Giải quyết…\" hoặc đồng bộ thủ công để quyết định giữ phiên bản nào. Việc này thay thế toàn bộ dữ liệu ở một phía. Vui lòng báo mã này: {{details}}",
         "UPLOAD_ERROR": "Lỗi tải lên: {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Các thay đổi của bạn không thể tải lên trong nhiều lần đồng bộ liên tiếp. Chúng vẫn ở trên thiết bị này và đồng bộ tiếp tục thử lại. Nếu tình trạng này tiếp diễn, hãy kiểm tra máy chủ đồng bộ hoặc cài đặt proxy.",
-        "UPLOAD_OPS_REJECTED": "Máy chủ đồng bộ từ chối {{count}} thay đổi nên chúng sẽ không đến được các thiết bị khác. Nếu việc này lặp lại, hãy viết thư tới contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Máy chủ đồng bộ từ chối {{count}} thay đổi nên chúng sẽ không đến được các thiết bị khác. Nếu việc này lặp lại, hãy báo cáo tại https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Đồng bộ đã dọn các mục thiết bị cũ ({{originalSize}} → {{maxSize}}). Điều này là bình thường. Để xóa hẳn: đồng bộ tất cả thiết bị, sau đó xuất rồi nhập lại một bản sao lưu (Cài đặt → Nhập/Xuất).",
         "VERSION_TOO_OLD": "Phiên bản ứng dụng của bạn quá cũ so với dữ liệu đã đồng bộ. Vui lòng cập nhật!",
         "VERSION_UNSUPPORTED": "Không thể đồng bộ: một số dữ liệu đến từ phiên bản ứng dụng không còn được hỗ trợ. Đồng bộ dừng trước chúng; cập nhật ứng dụng trên các thiết bị khác có thể giúp ích.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "Nhập tiêu đề cho công việc rồi nhấn phím <kbd>Enter</kbd>. <strong>Lặp lại vài lần cho đến khi có ít nhất 4 công việc với tiêu đề khác nhau</strong>.",
       "KB_FOCUSED_TITLE": "Công việc đang được chọn",
       "KB_FOCUSED_TXT": "Bạn có thấy <span class=\"shepherd-colored-border\">viền màu</span> quanh công việc đầu tiên không? Nó cho biết công việc đang được chọn. Để bỏ chọn, hãy nhấp vào chỗ khác.",
-      "KB_INTRO": "<p>Cách dùng Super Productivity hiệu quả nhất là bằng phím tắt. Đừng lo, chỉ có vài phím là quan trọng :)</p><p>Bạn có thể tùy chỉnh hầu hết phím tắt trong {{path}}, nhưng hãy bắt đầu với điều thực tế hơn.</p>",
+      "KB_INTRO": "<p>Cách dùng Work Manager hiệu quả nhất là bằng phím tắt. Đừng lo, chỉ có vài phím là quan trọng :)</p><p>Bạn có thể tùy chỉnh hầu hết phím tắt trong {{path}}, nhưng hãy bắt đầu với điều thực tế hơn.</p>",
       "KB_LOST_TITLE": "Chọn công việc",
       "KB_LOST_TXT": "Nếu không còn công việc nào được chọn, bạn luôn có thể nhấn phím {{key}} để về danh sách chính và chọn công việc đầu tiên.",
       "KB_MORE_TITLE": "Thêm phím tắt cho công việc",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Nhập từ Microsoft To Do",
     "IMPORT_FROM_TODOIST": "Nhập từ Todoist",
     "IMPORT_FROM_URL": "Nhập từ URL",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Vui lòng nhập URL đầy đủ của tệp JSON sao lưu Super Productivity để nhập.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Vui lòng nhập URL đầy đủ của tệp JSON sao lưu Work Manager để nhập.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Nhập từ URL",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Nhập từ URL",
     "PRIVACY_EXPORT": "Xuất dữ liệu (ẩn danh)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Xuất dữ liệu ẩn danh (để gửi đến contact@super-productivity.com để gỡ lỗi)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Xuất dữ liệu ẩn danh (để gỡ lỗi)",
     "S_BACKUP_DOWNLOADED": "Đã xuất bản sao lưu",
     "S_BACKUP_SAVED_TO": "Đã lưu bản sao lưu vào {{path}}",
     "S_ERR_IMPORT_FAILED": "Nhập dữ liệu thất bại",
@@ -2754,7 +2754,7 @@
       "BOARDS": "Chế độ xem",
       "BOARDS_HINT": "Các chế độ xem đã lưu trong menu bên. Mỗi chế độ xem hiển thị công việc từ tất cả dự án theo nhãn, dự án, ngày đến hạn hoặc trạng thái hoàn thành, trong một hoặc nhiều cột, giống như bảng Kanban hoặc ma trận Eisenhower.",
       "DONATE_PAGE": "Trang quyên góp",
-      "DONATE_PAGE_HINT": "Hiển thị một mục menu với các cách ủng hộ việc phát triển ứng dụng.",
+      "DONATE_PAGE_HINT": "Hiển thị một mục menu để ủng hộ tác giả gốc của Super Productivity.",
       "EXTEND_WITH_PLUGINS": "Tìm thêm tính năng trong Plugin",
       "FINISH_DAY": "Kết thúc ngày",
       "FINISH_DAY_HINT": "Một nút bên dưới công việc hôm nay, mở bản tổng kết ngày và chuyển các công việc đã xong vào lưu trữ.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Tự động nhập sự kiện làm công việc cho ngày hiện tại",
-      "BROWSER_WARNING": "Do hạn chế cross-origin và WebView, <b>tính năng này có thể sẽ KHÔNG hoạt động trên phiên bản trình duyệt web hoặc ứng dụng Android của Super Productivity.<br /> Vui lòng <a href=\"https://super-productivity.com/download/\">tải xuống phiên bản máy tính</a> để sử dụng tính năng này!</b>",
+      "BROWSER_WARNING": "Do hạn chế cross-origin và WebView, <b>tính năng này có thể sẽ KHÔNG hoạt động trên phiên bản trình duyệt web hoặc ứng dụng Android của Work Manager.<br /> Vui lòng <a href=\"https://github.com/2TKs2/work-manager/releases\">tải xuống phiên bản máy tính</a> để sử dụng tính năng này!</b>",
       "CAL_COLOR": "Màu lịch",
       "CAL_PATH": "URL của nguồn iCal",
       "CAL_NAME": "Tên hiển thị (tùy chọn)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "Bao gồm sự kiện khớp regex (tùy chọn)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Chỉ các sự kiện có tiêu đề khớp với biểu thức chính quy này mới được hiển thị. Để trống để bao gồm tất cả sự kiện. Ví dụ: họp|họp hàng ngày",
       "INVALID_REGEX": "Biểu thức chính quy không hợp lệ",
-      "HELP": "Bạn có thể tích hợp lịch để được nhắc nhở và thêm chúng làm công việc trong Super Productivity. Tích hợp hoạt động bằng định dạng iCal. Để hoạt động, lịch của bạn cần có thể truy cập qua internet hoặc hệ thống tệp.",
+      "HELP": "Bạn có thể tích hợp lịch để được nhắc nhở và thêm chúng làm công việc trong Work Manager. Tích hợp hoạt động bằng định dạng iCal. Để hoạt động, lịch của bạn cần có thể truy cập qua internet hoặc hệ thống tệp.",
       "REFERENCE_CALENDAR": "Lịch tham khảo (chỉ hiển thị, không tạo công việc)",
       "SHOW_BANNER_THRESHOLD": "Hiển thị thông báo X trước sự kiện (để trống để tắt)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "Mở rộng công việc con",
       "GLOBAL_ADD_NOTE": "Thêm ghi chú mới",
       "GLOBAL_ADD_TASK": "Thêm công việc mới",
-      "GLOBAL_SHOW_HIDE": "Hiện/ẩn Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Hiện/ẩn Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Bắt đầu/dừng theo dõi thời gian cho công việc đang hoạt động cuối",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Hiển thị/ẩn tiện ích công việc",
       "GO_TO_DAILY_AGENDA": "Đến lịch trình hàng ngày",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Cho phép các tập lệnh cục bộ điều khiển ứng dụng đang chạy qua http://127.0.0.1:3876. Yêu cầu cần có mã truy cập hiển thị bên dưới; hãy giữ kín và tạo lại nếu có thể đã bị lộ. Mọi ứng dụng chạy bằng tài khoản của bạn trên máy tính này đều có thể đọc mã và sửa công việc của bạn. Cài đặt này chỉ áp dụng cho máy tính này và không được đồng bộ.",
       "LOCAL_REST_API_TOKEN": "Token truy cập",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Tạo lại token truy cập",
-      "LOCAL_REST_API_TOKEN_ERROR": "Không lưu được token truy cập, nên API không chạy. Hãy kiểm tra xem Super Productivity có ghi được vào thư mục dữ liệu của nó không, rồi dùng Tạo lại để thử lại.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Không lưu được token truy cập, nên API không chạy. Hãy kiểm tra xem Work Manager có ghi được vào thư mục dữ liệu của nó không, rồi dùng Tạo lại để thử lại.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Không lưu được token truy cập mới. Token trước đó vẫn còn hiệu lực.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Không thể lưu cài đặt REST API cục bộ.",
       "LOCAL_REST_API_STATUS_LISTENING": "Đang chạy tại {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Tùy chọn nhắc nhở mặc định khi tạo công việc",
       "DISABLE_REMINDERS": "Tắt tất cả nhắc nhở",
       "DUE_DATE_NOTIFICATION_HOUR": "Giờ hiển thị thông báo công việc đã lên kế hoạch (0-23)",
-      "HELP": "<p><strong>Quan trọng:</strong> Nhắc nhở sử dụng <strong>thông báo cục bộ</strong>, không phải thông báo đẩy. Điều này có nghĩa là ứng dụng cần được mở ít nhất một lần trên thiết bị của bạn để nhắc nhở được lên lịch. Nhắc nhở đặt trên thiết bị khác sẽ chỉ xuất hiện sau khi ứng dụng đồng bộ trên thiết bị đích.</p><p>Trên <strong>iOS</strong>, hãy đảm bảo thông báo được bật cho Super Productivity trong cài đặt thiết bị của bạn tại 'Cài đặt' > 'Thông báo'.</p>",
+      "HELP": "<p><strong>Quan trọng:</strong> Nhắc nhở sử dụng <strong>thông báo cục bộ</strong>, không phải thông báo đẩy. Điều này có nghĩa là ứng dụng cần được mở ít nhất một lần trên thiết bị của bạn để nhắc nhở được lên lịch. Nhắc nhở đặt trên thiết bị khác sẽ chỉ xuất hiện sau khi ứng dụng đồng bộ trên thiết bị đích.</p><p>Trên <strong>iOS</strong>, hãy đảm bảo thông báo được bật cho Work Manager trong cài đặt thiết bị của bạn tại 'Cài đặt' > 'Thông báo'.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Hiển thị biểu ngữ đếm ngược trước khi nhắc nhở đến hạn",
       "IS_FOCUS_WINDOW": "Tập trung cửa sổ ứng dụng khi nhắc nhở được kích hoạt",
       "NOTIFY_ON_DUE_DATE": "Hiển thị thông báo cho công việc dự định hôm nay",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "Thêm công việc chưa giao",
     "CLAIM": "Nhận việc",
     "CLAIM_ALREADY_TAKEN": "Người khác đã nhận công việc này.",
-    "CLAIM_IMPORT_FAILED": "Đã nhận công việc trong Plainspace. Super Productivity không thể thêm vào danh sách của bạn.",
+    "CLAIM_IMPORT_FAILED": "Đã nhận công việc trong Plainspace. Work Manager không thể thêm vào danh sách của bạn.",
     "CLAIM_POOL_TITLE": "Công việc có thể nhận",
     "CLAIM_REQUEST_FAILED": "Không thể nhận công việc này. Hãy kiểm tra kết nối và thử lại.",
     "CLAIM_SUCCESS": "Đã nhận công việc và thêm vào danh sách của bạn.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "Tài khoản đó không phải là thành viên của Space của dự án này. Hãy kết nối bằng tài khoản bạn đã chia sẻ cùng.",
       "RATE_LIMITED": "Quá nhiều lần thử. Vui lòng đợi {{minutes}} phút rồi thử lại.",
       "REPLACE": "Thay khóa",
-      "REPLACE_WARNING": "Thay khóa sẽ ngắt kết nối khóa cũ. Super Productivity trên các thiết bị khác của bạn sẽ nhận khóa mới khi đồng bộ (nếu không đồng bộ, chúng sẽ yêu cầu bạn kết nối lại); mọi ứng dụng khác đang dùng khóa cũ đều cần khóa mới.",
+      "REPLACE_WARNING": "Thay khóa sẽ ngắt kết nối khóa cũ. Work Manager trên các thiết bị khác của bạn sẽ nhận khóa mới khi đồng bộ (nếu không đồng bộ, chúng sẽ yêu cầu bạn kết nối lại); mọi ứng dụng khác đang dùng khóa cũ đều cần khóa mới.",
       "RESEND": "Gửi lại mã",
       "RESEND_IN": "Gửi lại sau {{seconds}} giây",
       "RETRY": "Thử lại",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "Đã chia sẻ dự án trên Plainspace. Các công việc được giao cho bạn sẽ tự động được nhập.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Tạo không gian mới",
-      "DATA_NOTICE": "Tiêu đề, trạng thái hoàn thành và thời gian đã lên lịch của các công việc được chia sẻ được lưu trên {{host}}. Ghi chú, công việc con và thời gian đã theo dõi vẫn ở trong Super Productivity.",
+      "DATA_NOTICE": "Tiêu đề, trạng thái hoàn thành và thời gian đã lên lịch của các công việc được chia sẻ được lưu trên {{host}}. Ghi chú, công việc con và thời gian đã theo dõi vẫn ở trong Work Manager.",
       "DISCONNECT": "Ngắt kết nối tài khoản",
       "DISCONNECT_HINT": "Ngắt kết nối sẽ xóa tài khoản đã lưu khỏi thiết bị này. Các tích hợp dự án hiện có vẫn tiếp tục đồng bộ. Để dừng chúng, hãy mở từng tích hợp Plainspace liên quan trong bảng nhà cung cấp công việc và chọn biểu tượng bánh răng → Xóa.",
       "ERROR": "Không thể kết nối với Plainspace. Hãy kiểm tra kết nối và đảm bảo token vẫn còn hợp lệ, rồi thử lại.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "Sao chép prompt cho AI của bạn",
       "COPY_FAILED": "Sao chép vào bảng tạm thất bại.",
       "COPY_PROMPT_HINT": "Dán prompt đã sao chép vào một cuộc trò chuyện AI như ChatGPT, Claude hoặc Gemini. Sau đó dán câu trả lời của nó vào đây.",
-      "SAFETY_HINT": "Plugin có thể đọc và thay đổi dữ liệu của bạn. Hãy thử plugin mới trên dữ liệu thử nghiệm trước, vd. tại test-app.super-productivity.com.",
+      "SAFETY_HINT": "Plugin có thể đọc và thay đổi dữ liệu của bạn. Hãy thử plugin mới trên dữ liệu thử nghiệm trước.",
       "NEXT": "Tiếp: dán câu trả lời",
       "STEP_PASTE": "2. Dán câu trả lời của AI",
       "ANSWER_LABEL": "Toàn bộ câu trả lời của AI",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Không thể kết nối với cầu nối thực thi Node.js. Vui lòng thử tắt rồi bật lại plugin.",
     "PLUGIN_LOAD_FAILED": "Không thể tải plugin \"{{pluginName}}\": {{error}}",
     "COMMUNITY_PLUGINS": "Plugin cộng đồng",
-    "COMMUNITY_WARNING": "Plugin cộng đồng không được đội ngũ Super Productivity kiểm duyệt. Bạn tự chịu rủi ro khi cài đặt.",
+    "COMMUNITY_WARNING": "Plugin cộng đồng không được kiểm duyệt. Bạn tự chịu rủi ro khi cài đặt.",
     "COMMUNITY_GET_LISTED": "Đưa plugin của bạn lên đây",
     "COMMUNITY_INSTALL": "Cài đặt v{{version}}",
     "COMMUNITY_UPDATE": "Cập nhật lên v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "Dữ liệu plugin này gửi ra khỏi thiết bị của bạn (đã thay đổi trong phiên bản này)",
       "NONE": "Không gửi dữ liệu nào ra khỏi thiết bị của bạn.",
       "NOT_DECLARED": "Plugin này không cho biết nó gửi dữ liệu gì.",
-      "DECLARED_BY_AUTHOR": "Do tác giả plugin khai báo; Super Productivity không thể kiểm tra.",
+      "DECLARED_BY_AUTHOR": "Do tác giả plugin khai báo; Work Manager không thể kiểm tra.",
       "USER_SERVER": "{{recipient}} (máy chủ bạn nhập, theo điều khoản của bên vận hành)",
       "ONLY_IF_TURNED_ON": "Chỉ khi bạn bật: {{data}}",
       "PRIVACY_POLICY": "Chính sách quyền riêng tư",

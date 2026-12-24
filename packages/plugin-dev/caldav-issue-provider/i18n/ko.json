@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "작업이 추가될 때 하위 작업도 가져오기",
     "POLL_INTERVAL_MINUTES": "확인 간격(분)",
     "DELETE_ON_SERVER": "연결된 작업이 삭제되면 CalDAV 작업 삭제",
-    "DELETE_ON_SERVER_DESC": "Super Productivity에서 삭제한 작업만 해당됩니다. 단일 작업은 실행 취소 기간이 지난 후 서버에서 삭제되고, 여러 개를 선택한 작업은 확인 직후 삭제됩니다."
+    "DELETE_ON_SERVER_DESC": "Work Manager에서 삭제한 작업만 해당됩니다. 단일 작업은 실행 취소 기간이 지난 후 서버에서 삭제되고, 여러 개를 선택한 작업은 확인 직후 삭제됩니다."
   },
   "DISPLAY": {
     "SUMMARY": "요약",

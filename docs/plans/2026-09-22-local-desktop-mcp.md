@@ -1,4 +1,4 @@
-# Local desktop MCP for Super Productivity
+# Local desktop MCP for Work Manager
 
 Implementation plan · 22 September 2026 · **rev. 4** · shipped in #10251 (see §8). Revised after three independent reviews: repo claims, external facts, and an implementation-readiness review. The rev. 1–3 history is in git (`git log -p -- docs/plans/2026-09-22-local-desktop-mcp.md`).
 
@@ -16,14 +16,14 @@ Implementation plan · 22 September 2026 · **rev. 4** · shipped in #10251 (see
 
 ## 1. Why, and why this shape
 
-- **Demand.** Two community MCP servers are listed in `community-plugins.json`: ≈120★ and ≈81★. Both pair an external MCP server with an SP plugin the user uploads by hand, which gets the full plugin API; one needs Python (`pip install mcp`), the other `npx` plus the plugin's Node-execution consent (checked 2026-09). First-party support adds four things:
+- **Demand.** Two community MCP servers are listed in `community-plugins.json`: ≈120★ and ≈81★. Both pair an external MCP server with a WM plugin the user uploads by hand, which gets the full plugin API; one needs Python (`pip install mcp`), the other `npx` plus the plugin's Node-execution consent (checked 2026-09). First-party support adds four things:
   - scoped credentials (read-only, notes opt-in, capture-only)
   - no plugin upload, and no runtime install for HTTP clients
   - bounded, content-minimal responses
   - supported setup
 - **No SDK.** The AGENTS.md dependency rule applies. `@modelcontextprotocol/sdk@1.30.0` pulls in 17 runtime dependencies (express, hono, cors, jose, ajv, …). Neither SDK 1.30 nor 2.0 implements the current 2026-07-28 revision anyway.
 - **Protocol: 2025-11-25 ("legacy era") only in v1.** Under the 2026-07-28 `basic/versioning.mdx` §Backward Compatibility rules, a dual-era client falls back to `initialize` when it gets a 400 without a recognised modern error body. A legacy-only server therefore works with every client. v1 never emits the modern-only errors (`-32020`, `-32022`), because they would make a modern client treat the server as modern.
-- **Claude Desktop needs stdio.** Its config only accepts stdio entries, and custom connectors run from Anthropic's cloud, so they cannot reach localhost. It is served by a zero-dependency `.mcpb` Node bridge in `tools/mcpb/`. Re-running SP's own binary as a stdio shim was rejected:
+- **Claude Desktop needs stdio.** Its config only accepts stdio entries, and custom connectors run from Anthropic's cloud, so they cannot reach localhost. It is served by a zero-dependency `.mcpb` Node bridge in `tools/mcpb/`. Re-running WM's own binary as a stdio shim was rejected:
   - On Linux the launcher is a shell wrapper.
   - Under Snap on Wayland, the wrapper injects `--ozone-platform=x11`, which Node rejects.
   - It is fragile on AppImage, appx, Flatpak and MAS.
@@ -67,7 +67,7 @@ Implementation plan · 22 September 2026 · **rev. 4** · shipped in #10251 (see
 - **MAS risks and mitigations:**
   - App Review may reject it under 2.4.5(i), "entitlement without matching functionality". Precedent: Iris, 2026-05. Mitigation: ship it in its own release. The review notes name the feature: "Local REST API / assistant access, off by default, Settings → Misc, 127.0.0.1 only". Include screenshots. If rejected, revert this commit only.
   - Attack surface: nothing listens unless the user enables it. The bind is explicitly `127.0.0.1`, which causes no firewall prompt.
-  - 2.5.2: SP never writes other apps' configs. 2.4.5(iii): nothing outlives the app.
+  - 2.5.2: WM never writes other apps' configs. 2.4.5(iii): nothing outlives the app.
   - Before merging, confirm the EPERM on a MAS dev build without the entitlement. That is the observed instance.
 
 ## 4. REST readiness fix (own commit)
@@ -139,7 +139,7 @@ Reads are forwarded to the existing REST routes. The MCP module in main then app
 
 - **Location.** `tools/mcpb/`, outside the root workspace and outside the packaged app (`electron-builder.yaml` `files` only lists `electron/**` and the Angular dist).
 - **Contents.**
-  - `server.js`: readline plus `http`, no dependencies. It forwards each JSON-RPC line to `http://127.0.0.1:3876/mcp` with the bearer from `user_config.token` (sensitive). If SP is down, it returns a JSON-RPC error.
+  - `server.js`: readline plus `http`, no dependencies. It forwards each JSON-RPC line to `http://127.0.0.1:3876/mcp` with the bearer from `user_config.token` (sensitive). If WM is down, it returns a JSON-RPC error.
   - `manifest.json`.
   - `pack.js`: zips with `fflate`, which is already a root dependency.
 - Wiring it as a release asset and offering it for download in-app are follow-ups.
@@ -189,7 +189,7 @@ Strings are added only to `en.json`, via `T`.
   - routing next to REST
 - **Renderer specs:** settings fields, readiness gate, capture outcomes.
 - **Manual, still to be done:**
-  - Claude Code: `claude mcp add --scope user --transport http superproductivity http://127.0.0.1:3876/mcp --header "Authorization: Bearer <token>"`.
+  - Claude Code: `claude mcp add --scope user --transport http workmanager http://127.0.0.1:3876/mcp --header "Authorization: Bearer <token>"`.
   - Codex.
   - Claude Desktop via `.mcpb`.
   - MAS dev build.

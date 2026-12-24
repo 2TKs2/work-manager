@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Nhập cả công việc con khi thêm công việc",
     "POLL_INTERVAL_MINUTES": "Khoảng thời gian kiểm tra (phút)",
     "DELETE_ON_SERVER": "Xóa công việc CalDAV khi công việc liên kết bị xóa",
-    "DELETE_ON_SERVER_DESC": "Chỉ áp dụng cho công việc bị xóa trong Super Productivity. Một công việc đơn lẻ sẽ bị xóa trên máy chủ khi hết thời gian hoàn tác; nhiều công việc được chọn sẽ bị xóa ngay sau khi bạn xác nhận."
+    "DELETE_ON_SERVER_DESC": "Chỉ áp dụng cho công việc bị xóa trong Work Manager. Một công việc đơn lẻ sẽ bị xóa trên máy chủ khi hết thời gian hoàn tác; nhiều công việc được chọn sẽ bị xóa ngay sau khi bạn xác nhận."
   },
   "DISPLAY": {
     "SUMMARY": "Tóm tắt",

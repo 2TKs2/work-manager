@@ -1,7 +1,7 @@
 ---
 title: Self-host SuperSync in five minutes
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Self-host SuperSync in five minutes
@@ -38,7 +38,7 @@ Run these commands on the host:
 2. Download the Compose file:
 
    ```bash
-   base=https://raw.githubusercontent.com/super-productivity/super-productivity/master
+   base=https://raw.githubusercontent.com/2TKs2/work-manager/master
    curl -fsSLO "$base/packages/super-sync-server/self-host/compose.yaml"
    ```
 
@@ -77,7 +77,7 @@ On a LAN name, do this once on each device, including the one you use to create 
    The page itself is not protected, so a fingerprint on the page proves nothing.
 3. Trust the certificate, following the steps on the page for your system.
 
-For the per-system steps and other ports, see [HTTPS certificates](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#https-certificates) in the server README.
+For the per-system steps and other ports, see [HTTPS certificates](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#https-certificates) in the server README.
 
 ## Create the owner account
 
@@ -96,7 +96,7 @@ This account is the owner.
 
 ## Connect the app
 
-1. In Super Productivity, open **Settings → Sync & Backup** and click **Set up sync**.
+1. In Work Manager, open **Settings → Sync & Backup** and click **Set up sync**.
 2. Click the server icon (**Change server**) and enter `https://<your hostname>` as the **Server address**.
 3. Click **Sign in with SuperSync**.
 4. In the browser that opens, sign in with your passkey, check that the code matches the one the app shows, and approve the device.
@@ -106,7 +106,7 @@ This account is the owner.
 To add another device, repeat these steps on it and enter the same encryption password.
 
 To invite another person, open **Account Settings** on the server page and create an invite link.
-For invite rules and lost passkeys, see [Running without SMTP](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#running-without-smtp).
+For invite rules and lost passkeys, see [Running without SMTP](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#running-without-smtp).
 
 ## Add Plainspace for shared lists
 
@@ -124,12 +124,12 @@ PLAINSPACE_SMTP_FROM=noreply@example.com
 Apps that sync with this server then sign in to your Plainspace instead of `plainspace.org`.
 Plainspace creates its keys on first start.
 Back up the `plainspace-keys` and `db-secrets` volumes with the others: without the keys, the stored email addresses cannot be read.
-For every setting, see [Plainspace for collaboration](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#plainspace-for-collaboration).
+For every setting, see [Plainspace for collaboration](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#plainspace-for-collaboration).
 
 ## Use your existing reverse proxy
 
 If another proxy already serves ports 80 and 443, leave out the bundled Caddy and let your proxy forward to SuperSync.
-Follow [Behind your own reverse proxy](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#behind-your-own-reverse-proxy) in the server README.
+Follow [Behind your own reverse proxy](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#behind-your-own-reverse-proxy) in the server README.
 Use one of its proxy recipes: your proxy must keep query strings out of its logs, because released apps still send a long-lived sync token in the WebSocket URL.
 
 ## Deploy on Coolify, Dokploy, or Portainer
@@ -139,7 +139,7 @@ Use one of its proxy recipes: your proxy must keep query strings out of its logs
   Read the setup code from the log of the `supersync` container in Portainer.
   This is not tested on Portainer yet.
 - **Coolify and Dokploy:** these run their own proxy on ports 80 and 443, so the bundled Caddy cannot start there.
-  Use the [own-proxy recipe](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#behind-your-own-reverse-proxy) instead.
+  Use the [own-proxy recipe](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#behind-your-own-reverse-proxy) instead.
   It combines several Compose files and is not tested on these platforms.
 
 ## Pin a release
@@ -153,7 +153,7 @@ SUPERSYNC_IMAGE=ghcr.io/super-productivity/supersync:stable
 
 `stable` follows the newest release.
 For one fixed release, use `supersync:vX.Y.Z`.
-For the web app of that release at `https://<your hostname>/app/`, use `supersync:vX.Y.Z-bundle`.
+`supersync:vX.Y.Z-bundle` also serves a web app at `https://<your hostname>/app/`, but that is the original project's Super Productivity, not Work Manager.
 Both need the first release after v20.3.2 or later, and `-bundle` images do not exist before it.
 Older images cannot read the database password or generate the JWT secret this Compose file relies on, so they fail to start.
 
@@ -172,7 +172,7 @@ Never run `docker compose down -v`: it deletes the volumes.
 
 ## Related
 
-- [Single-file Compose stack](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#single-file-compose-stack) — every setting of the stack
-- [Running without SMTP](https://github.com/super-productivity/super-productivity/blob/master/packages/super-sync-server/README.md#running-without-smtp) — owner, invites, lost passkeys
-- [Choose a sync backend](https://super-productivity.com/docs/how-to/choose-sync-backend/) — SuperSync, WebDAV, Dropbox, or a folder
-- [Run with Docker](https://super-productivity.com/docs/how-to/run-with-docker/) — the web app container and WebDAV
+- [Single-file Compose stack](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#single-file-compose-stack) — every setting of the stack
+- [Running without SMTP](https://github.com/2TKs2/work-manager/blob/master/packages/super-sync-server/README.md#running-without-smtp) — owner, invites, lost passkeys
+- [Choose a sync backend](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.08-Choose-Sync-Backend.md) — SuperSync, WebDAV, Dropbox, or a folder
+- [Run with Docker](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.13-Run-with-Docker.md) — the web app container and WebDAV

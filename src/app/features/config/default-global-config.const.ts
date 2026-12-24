@@ -32,7 +32,7 @@ export const DEFAULT_GLOBAL_CONFIG: GlobalConfigState = {
     isProjectNotesEnabled: true,
     isSyncIconEnabled: true,
     isSearchEnabled: true,
-    isDonatePageEnabled: true,
+    isDonatePageEnabled: false,
     isHabitsEnabled: true,
     isFinishDayEnabled: true,
   },
@@ -261,7 +261,7 @@ export const DEFAULT_GLOBAL_CONFIG: GlobalConfigState = {
       baseUrl: null,
       userName: null,
       password: null,
-      syncFolderPath: 'super-productivity',
+      syncFolderPath: 'work-manager',
     },
 
     superSync: {
@@ -286,14 +286,14 @@ export const DEFAULT_GLOBAL_CONFIG: GlobalConfigState = {
       loginName: null,
       userName: null,
       password: null,
-      syncFolderPath: 'super-productivity',
+      syncFolderPath: 'work-manager',
     },
 
     oneDrive: {
       useCustomApp: !HAS_OFFICIAL_ONEDRIVE_CLIENT_ID,
       clientId: OFFICIAL_ONEDRIVE_CLIENT_ID,
       tenantId: 'common',
-      syncFolderPath: 'Super Productivity',
+      syncFolderPath: 'Work Manager',
     },
   },
 } as const;

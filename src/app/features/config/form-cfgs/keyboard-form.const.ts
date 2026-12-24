@@ -30,7 +30,7 @@ export const KEYBOARD_SETTINGS_FORM_CFG: ConfigFormSection<KeyboardConfig> = {
   title: T.GCF.KEYBOARD.TITLE,
   key: 'keyboard',
   help: T.GCF.KEYBOARD.HELP,
-  docsUrl: `${DOCS_URL}reference/keyboard-shortcuts/`,
+  docsUrl: `${DOCS_URL}3.03-Keyboard-Shortcuts.md`,
   isHideForAndroidApp: true,
   items: [
     // SYSTEM WIDE

@@ -1,10 +1,11 @@
-# Publishing @super-productivity/plugin-api
+# Publishing @work-manager/plugin-api
 
 ## How it is published
 
+The package is not published on npm yet. That needs the npm scope
+`@work-manager` and trusted publishing (see below). Then
 [`publish-plugin-api.yml`](../../.github/workflows/publish-plugin-api.yml)
-publishes this package to npm on every stable app release, with the app's
-version: `plugin-api@19.4.0` describes the plugin API of Super Productivity
+publishes it on every stable app release, with the app's version: `plugin-api@19.4.0` describes the plugin API of Work Manager
 19.4.0, so plugin authors can tell which app version added what they use and
 set `minSupVersion` (the oldest app version a plugin installs on) accordingly.
 
@@ -18,7 +19,7 @@ set `minSupVersion` (the oldest app version a plugin installs on) accordingly.
   cut before this workflow existed lack the global types and are not
   republished.
 - Authentication is npm trusted publishing (OIDC): on npmjs.com, the package's
-  Settings → Trusted publisher lists this repository and `publish-plugin-api.yml`.
+  Settings → Trusted publisher has to list this repository and `publish-plugin-api.yml`.
   No npm token is stored in the repository.
 
 Like `@types/vscode`, a minor version may tighten types. Exported symbols are
@@ -42,12 +43,12 @@ not withdrawn: third-party plugins depend on them (see
 cd packages/plugin-api
 npm pack                       # prepack builds dist/, then writes a .tgz
 cd /path/to/your-plugin
-npm install --save-dev /path/to/super-productivity-plugin-api-*.tgz
+npm install --save-dev /path/to/work-manager-plugin-api-*.tgz
 ```
 
 ## Package contents
 
 - `dist/` — compiled `index`, `types`, `issue-provider-types` and `global`
 - `global.d.ts` — entry point for
-  `/// <reference types="@super-productivity/plugin-api/global" />`, which
+  `/// <reference types="@work-manager/plugin-api/global" />`, which
   declares the global `PluginAPI` for plain-JavaScript plugins

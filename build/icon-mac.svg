@@ -12,14 +12,29 @@
       width="822"
       height="822"
       rx="183"
-      fill="#0B77D2"
+      fill="url(#brand)"
     />
   </g>
   <path
-    d="M263 528.788L514.234 760.08L761.85 263L496.615 632.602L263 528.788Z"
+    d="M9.29 18.37L17.41 38.69L24.85 23.56A4.4 4.4 0 0 1 32.81 23.69L39.85 39.32L54.68 10.2A4.4 4.4 0 0 1 62.52 14.2L43.52 51.5A4.4 4.4 0 0 1 35.59 51.31L28.62 35.83L20.95 51.44A4.4 4.4 0 0 1 12.91 51.13L1.11 21.63A4.4 4.4 0 0 1 9.29 18.37Z"
     fill="white"
+    transform="translate(250.604 257.18) scale(8.22)"
   />
   <defs>
+    <linearGradient
+      id="brand"
+      x1="101"
+      y1="101"
+      x2="923"
+      y2="923"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#14B8A6" />
+      <stop
+        offset="1"
+        stop-color="#0F766E"
+      />
+    </linearGradient>
     <filter
       id="app-icon-shadow"
       x="79"

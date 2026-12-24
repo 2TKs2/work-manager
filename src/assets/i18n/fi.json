@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Ohita",
       "INSTALL": "Asenna",
-      "MSG": "Haluatko asentaa Super Productivityn PWA-sovellukseksi?"
+      "MSG": "Haluatko asentaa Work Managerin PWA-sovellukseksi?"
     },
     "B_OFFLINE": "Olet irti internetistä. Synkronointi ja tiedustelut ongelmanantajien tiedoista eivät toimi.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Ei nyt",
-      "MSG": "Olet käyttänyt Super Productivitya jo jonkin aikaa. Määritä synkronointi varmuuskopioidaksesi tietosi ja pitääksesi ne turvassa kaikilla laitteilla.",
+      "MSG": "Olet käyttänyt Work Manageria jo jonkin aikaa. Määritä synkronointi varmuuskopioidaksesi tietosi ja pitääksesi ne turvassa kaikilla laitteilla.",
       "SETUP": "Määritä synkronointi"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Ladataan versiota {{version}}…",
       "FAILED": "Päivitys ei onnistunut. Voit asentaa sen sen sijaan lataussivulta.",
       "LATER": "Myöhemmin",
-      "MSG": "Uusi versio Super Productivitysta on saatavilla ({{version}}).",
-      "READY": "Versio {{version}} on valmis. Super Productivity sulkeutuu, asentaa sen ja avautuu uudelleen minuutin tai parin kuluessa.",
+      "MSG": "Uusi versio Work Managerista on saatavilla ({{version}}).",
+      "READY": "Versio {{version}} on valmis. Work Manager sulkeutuu, asentaa sen ja avautuu uudelleen minuutin tai parin kuluessa.",
       "RESTART": "Käynnistä uudelleen",
       "UPDATE": "Päivitä"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Lahjoita GitHub Sponsorsin kautta",
-    "INTRO_1": "Super Productivity on täysin yhteisön rahoittama. Ei seurantaa, ei mainoksia eikä tiedonkeruuta — tehtäväsi pysyvät laitteellasi.",
-    "INTRO_2": "Jos arvostat tätä lähestymistapaa ja haluat pitää projektin terveenä ja kehittyvänä, vapaaehtoinen lahjoitus on erittäin arvostettu."
+    "INTRO_1": "Work Manager perustuu avoimen lähdekoodin sovellukseen Super Productivity. Ei seurantaa, ei mainoksia eikä tiedonkeruuta — tehtäväsi pysyvät laitteellasi.",
+    "INTRO_2": "Jos arvostat tätä sovellusta, voit tukea Super Productivity -sovelluksen alkuperäistä tekijää vapaaehtoisella lahjoituksella."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Tallenna",
       "DESTINATION": "Saapuneet",
-      "NEXT_OPEN": "Lisätään, kun avaat Super Productivityn seuraavan kerran",
+      "NEXT_OPEN": "Lisätään, kun avaat Work Managerin seuraavan kerran",
       "SAVE_ERROR": "Tallennus epäonnistui. Yritä uudelleen.",
       "IMPORT_ERROR": "Jaetun sisällön tuonti epäonnistui. Se on säilytetty tällä laitteella; avaa sovellus uudelleen yrittääksesi uudelleen.",
       "INVALID": "Jaa linkki tai tekstiä (enintään 100 000 merkkiä)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Koodi, suunnittelu, käännökset ja muuta",
       "FEEDBACK_PRIVATE": "Lähetä sähköpostia ylläpitäjälle",
       "FEEDBACK_PRIVATE_DESC": "Lähetä yksityinen viesti",
-      "FEEDBACK_PUBLIC": "Kirjoita GitHub Discussionsiin",
+      "FEEDBACK_PUBLIC": "Kirjoita GitHub Issuesiin",
       "FEEDBACK_PUBLIC_DESC": "Muut näkevät ja voivat vastata",
       "FEEDBACK_TITLE": "Miten haluaisit auttaa?",
-      "TITLE": "Pidätkö Super Productivitysta?",
+      "TITLE": "Pidätkö Work Managerista?",
       "TXT": "Se on ilmainen avoimen lähdekoodin projekti, jonka tekevät innokkaat harrastajat – ei seurantaa eikä mainoksia. Arvostelu tai lyhyt viesti auttaa useampia löytämään sen."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Käyttöoikeustunnus"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Tässä voit määrittää SuperProductivityn listamaan avoimet Gitea-ongelmat tietystä arkistosta tehtävänluontipaneelissa päivittäisessä suunnittelinäkymässä. Ne listataan ehdotuksina ja tarjoavat linkin ongelmaan sekä lisätietoja siitä.</p> <p>Lisäksi voit automaattisesti lisätä ja tuoda kaikki avoimet ongelmat.</p><p>Käyttörajoitusten ja pääsyn saamiseksi voit antaa käyttöoikeustunnuksen."
+        "HELP": "<p>Tässä voit määrittää Work Managerin listamaan avoimet Gitea-ongelmat tietystä arkistosta tehtävänluontipaneelissa päivittäisessä suunnittelinäkymässä. Ne listataan ehdotuksina ja tarjoavat linkin ongelmaan sekä lisätietoja siitä.</p> <p>Lisäksi voit automaattisesti lisätä ja tuoda kaikki avoimet ongelmat.</p><p>Käyttörajoitusten ja pääsyn saamiseksi voit antaa käyttöoikeustunnuksen."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Vastuuhenkilö",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Tämä integraatio ei todennäköisesti toimi selaimessasi. Lataa Super Productivityn työpöytä- tai Android-versio!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Tämä integraatio ei todennäköisesti toimi selaimessasi. Lataa Work Managerin työpöytä- tai Android-versio!",
       "DEFAULT": {
         "ISSUE_STR": "ongelma",
         "ISSUES_STR": "ongelmat"
       },
       "DEFAULT_NOTE_LABEL": "Tuotujen tehtävien oletusmuistiinpano",
       "DEFAULT_PROJECT_DESCRIPTION": "Projekti, joka on osoitettu ongelmista luoduille tehtäville.",
-      "DEFAULT_PROJECT_LABEL": "Super Productivityn oletusprojekti",
+      "DEFAULT_PROJECT_LABEL": "Work Managerin oletusprojekti",
       "DEFAULT_TAGS_LABEL": "Tuotujen tehtävien oletustunnisteet",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Tuo automaattisesti oletusprojektiin (vaatii oletusprojektin)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: Estääkseen pääsyn API:sta, Super Productivity on estänyt pääsyn. Sinun pitäisi todennäköisesti tarkistaa Jira-asetuksesi!",
+        "BLOCK_ACCESS_MSG": "Jira: Estääkseen pääsyn API:sta, Work Manager on estänyt pääsyn. Sinun pitäisi todennäköisesti tarkistaa Jira-asetuksesi!",
         "BLOCK_ACCESS_UNBLOCK": "Poista esto"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira: Lähetä työloki"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL, jota käytetään ongelmien automaattiseen tuomiseen Super Productivityyn",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL, jota käytetään ongelmien automaattiseen tuomiseen Work Manageriin",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "Avaa ikkuna työlokin lähettämiseen Jiraan, kun alitehtävä on valmis",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "Tarkista onko tällä hetkellä työn alla oleva ongelma osoitettu nykyiselle käyttäjälle",
         "IS_SYNC_DEADLINE_TO_JIRA": "Aseta Jiran eräpäivä tehtävän määräajan mukaan",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Ladataan kaaviota...",
         "CHART_SAVED_TO_DEVICE": "Kaavio tallennettu laitteelle",
         "CHART_SAVED_TO_PATH": "Kaavio tallennettu: {{path}}",
-        "CHART_SHARE_TAGLINE": "Super Productivity -sovelluksella",
+        "CHART_SHARE_TAGLINE": "Work Manager -sovelluksella",
         "ENABLE_DAILY_SUMMARY": "Ota päivän yhteenveto käyttöön",
         "EVALUATION_OVER_TIME": "Vaikutus ja energia ajan mittaan",
         "FOCUS_SESSION_TRENDS": "Keskittymisjaksot ajan mittaan",
         "HEATMAP_SHARE_FAILED": "Lämpökartan jakaminen epäonnistui",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Super Productivity -sovelluksella",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Work Manager -sovelluksella",
         "HEATMAP_SHARED_TO_DEVICE": "Lämpökartta tallennettu laitteen tallennustilaan",
         "HEATMAP_SHARED_TO_PATH": "Lämpökartta tallennettu kohteeseen {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Ei vielä kerättyjä lisätietoja. Käytä lomaketta päivittäisen yhteenvedon \"Arviointi\"-paneelissa tehdäksesi niin.",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Avaa lukitus",
-        "P1": "Tämä laite ei pystynyt purkamaan synkronoitujen tehtäviesi salausta. Salasanassa voi olla kirjoitusvirhe tai se on voitu vaihtaa toisella laitteella, joten anna ensin uudelleen muilla laitteillasi käyttämäsi salasana. Jos oikea salasana ei vieläkään toimi, synkronoidut tiedot voivat olla vioittuneet: kirjoita osoitteeseen contact@super-productivity.com ennen kuin aloitat alusta.",
+        "P1": "Tämä laite ei pystynyt purkamaan synkronoitujen tehtäviesi salausta. Salasanassa voi olla kirjoitusvirhe tai se on voitu vaihtaa toisella laitteella, joten anna ensin uudelleen muilla laitteillasi käyttämäsi salasana. Jos oikea salasana ei vieläkään toimi, synkronoidut tiedot voivat olla vioittuneet: ilmoita siitä osoitteessa https://github.com/2TKs2/work-manager/issues ennen kuin aloitat alusta.",
         "P2_FORGOT_PW": "<strong>Unohditko sen?</strong> Avaa synkronointiasetukset laitteella, joka vielä synkronoituu, ja valitse ”Vaihda salasana”. Anna sitten uusi salasana tässä.",
         "P3_START_OVER": "Jos et pysty palauttamaan salasanaa, jätä synkronointipalvelin ennalleen — tietosi siellä pysyvät tallessa. Jos haluat poistaa ne ja aloittaa alusta tältä laitteelta, sulje tämä ikkuna ja käytä <strong>Pakota korvaus</strong> -toimintoa kohdassa Asetukset → Synkronointi ja varmuuskopiointi → Synkronointi.",
         "PASSWORD": "Salasana",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "Viimeistele kirjautuminen selaimessa"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Lisätäksesi toisen laitteen avaa Super Productivity siellä, valitse Synkronointi ja sitten Kirjaudu ja syötä salaussalasanasi.",
+        "ADD_DEVICE": "Lisätäksesi toisen laitteen avaa Work Manager siellä, valitse Synkronointi ja sitten Kirjaudu ja syötä salaussalasanasi.",
         "BACK": "Takaisin tehtäviini",
         "TASK_COUNT": "Tehtäviä tällä laitteella: {{count}}",
         "TEXT": "Tämä laite on synkronoitu. Uudet muutokset synkronoidaan automaattisesti.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "Yhdistetyt avustajat",
           "CAPTURE_A_COPY_CODE": "Kopioi yhdistämiskoodi",
           "CAPTURE_INFO": "Antaa tekoälyavustajien lisätä tehtäviä Saapuneisiin. Ne eivät voi lukea tehtäviäsi tai synkronointitietojasi.",
-          "CAPTURE_SHARE_INFO": "Androidilla Super Productivityyn tehdyt jaot lähetetään myös tätä kautta puhelimessa salattuina, joten muut laitteesi saavat ne ilman, että sovellusta avataan puhelimessa.",
+          "CAPTURE_SHARE_INFO": "Androidilla Work Manageriin tehdyt jaot lähetetään myös tätä kautta puhelimessa salattuina, joten muut laitteesi saavat ne ilman, että sovellusta avataan puhelimessa.",
           "CAPTURE_L_CLIENT_NAME": "Avustajan nimi",
           "CAPTURE_L_MCP_URL": "Palvelimen URL avustajille (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: suorita tämä päätteessä",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "Salasanan on oltava vähintään 8 merkkiä",
           "PASSWORDS_DONT_MATCH": "Salasanat eivät täsmää",
           "REMOVE_ENCRYPTION_WARNING": "Salauksen poistaminen poistaa kaikki palvelimen tiedot ja lataa tietosi uudelleen ilman salausta. Kaikkien laitteiden asetukset on määritettävä uudelleen.",
-          "SERVER_URL_DESCRIPTION": "Jätä ennalleen viralliselle palvelimelle tai syötä mukautetun palvelimen URL",
+          "SERVER_URL_DESCRIPTION": "Jätä ennalleen alkuperäisen Super Productivity -projektin palvelimelle tai syötä mukautetun palvelimen URL",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Poista SuperSync käytöstä",
           "SETUP_ENCRYPTION_BTN": "Aseta salasana",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Käytä samaa salasanaa kaikilla laitteilla. Unohdetun salasanan voi nollata korvaamalla etätiedot.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Microsoft Entra -sovellusrekisteröinnin sovellustunnus (asiakastunnus)",
-          "INFO_TEXT": "Microsoft 365 -todennus käyttää OAuthia. Anna ensin asiakas- ja vuokraajatunnus ja todenna sitten. <strong>Käytätkö omaa Entra-sovellusrekisteröintiä?</strong> Rekisteröi työpöytäversiossa uudelleenohjauksen URI <code>superproductivity://oauth-callback/onedrive</code> kohtaan \"Mobile and desktop applications\", ota \"Allow public client flows\" käyttöön ja myönnä delegoitu <code>Files.ReadWrite.AppFolder</code>-käyttöoikeus. Katso <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-määritysohje</a>.",
+          "INFO_TEXT": "Microsoft 365 -todennus käyttää OAuthia. Anna ensin asiakas- ja vuokraajatunnus ja todenna sitten. <strong>Käytätkö omaa Entra-sovellusrekisteröintiä?</strong> Rekisteröi työpöytäversiossa uudelleenohjauksen URI <code>workmanager://oauth-callback/onedrive</code> kohtaan \"Mobile and desktop applications\", ota \"Allow public client flows\" käyttöön ja myönnä delegoitu <code>Files.ReadWrite.AppFolder</code>-käyttöoikeus. Katso <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-määritysohje</a>.",
           "L_CLIENT_ID": "Sovellustunnus (asiakastunnus)",
           "L_SYNC_FOLDER_PATH": "Synkronointikansion polku",
           "L_TENANT_ID": "Vuokraajatunnus",
           "L_USE_CUSTOM_APP": "Käytä omaa Microsoft Entra -sovellusrekisteröintiä",
           "OFFICIAL_MODE_INFO": "Tässä sovelluksessa käytetään sisäänrakennettua Microsoft 365 -kirjautumista. Vaihda mukautettuun tilaan vain, jos tarvitset oman Entra-sovellusrekisteröinnin.",
           "PLATFORM_INFO": "OneDrive-synkronointi on käytettävissä vain työpöytä- ja mobiilisovelluksissa, ei selainversiossa.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Tallennetaan OneDrive-sovelluskansioosi (esim. super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Tallennetaan OneDrive-sovelluskansioosi (esim. work-manager)",
           "TENANT_ID_DESCRIPTION": "Käytä arvoa 'common' usean vuokraajan kirjautumiseen",
           "USE_CUSTOM_APP_DESCRIPTION": "Ota käyttöön, jos haluat antaa oman sovellustunnuksen (asiakastunnuksen)"
         },
         "TITLE": "Synkronointi",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Käyttö verkkoselaimessa:</strong> Super Productivityn CORS-pyynnöt palvelimellesi on sallittava. Nextcloudissa voit esimerkiksi sallia osoitteen \"https://app.super-productivity.com\" <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>-sovelluksella. Lisätietoja on <a href='https://github.com/nextcloud/server/issues/3131'>tässä GitHub-ketjussa</a>.",
-          "D_SYNC_FOLDER_PATH": "Polku suhteessa WebDAV-palvelimen juureen, johon synkronointitiedostot tallennetaan (esim. '/super-productivity' tai '/'). Tämä EI ole palvelimesi sisäinen hakemistopolku.",
-          "INFO": "<strong>Varoitus:</strong> Yleinen WebDAV-synkronointi on <strong>kokeellinen, ja se tarjotaan sellaisenaan ilman tukea</strong>. WebDAV-toteutukset eroavat valtavasti palvelimittain, ja valtaosa ongelmista johtuu palveluntarjoajan asetuksista tai erikoisuuksista (CORS, todennus, standardista poikkeava toiminta, tiedostojen lukitus jne.), <strong>ei Super Productivitystä</strong>. Emme voi selvittää yksittäisten WebDAV-palvelimien vikoja, joten selvitä ne palveluntarjoajasi kanssa äläkä ilmoita niitä meille virheinä. Jos käytät Nextcloudia, valitse sen oma vaihtoehto. Luotettavaan ja täysin tuettuun synkronointiin sopivat Dropbox ja SuperSync.",
+          "CORS_INFO": "<strong>Käyttö verkkoselaimessa:</strong> Work Managerin CORS-pyynnöt palvelimellesi on sallittava. Nextcloudissa voit esimerkiksi sallia osoitteen, jossa avaat Work Managerin (kuten \"https://work-manager.example.com\"), <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>-sovelluksella. Lisätietoja on <a href='https://github.com/nextcloud/server/issues/3131'>tässä GitHub-ketjussa</a>.",
+          "D_SYNC_FOLDER_PATH": "Polku suhteessa WebDAV-palvelimen juureen, johon synkronointitiedostot tallennetaan (esim. '/work-manager' tai '/'). Tämä EI ole palvelimesi sisäinen hakemistopolku.",
+          "INFO": "<strong>Varoitus:</strong> Yleinen WebDAV-synkronointi on <strong>kokeellinen, ja se tarjotaan sellaisenaan ilman tukea</strong>. WebDAV-toteutukset eroavat valtavasti palvelimittain, ja valtaosa ongelmista johtuu palveluntarjoajan asetuksista tai erikoisuuksista (CORS, todennus, standardista poikkeava toiminta, tiedostojen lukitus jne.), <strong>ei Work Managerista</strong>. Emme voi selvittää yksittäisten WebDAV-palvelimien vikoja, joten selvitä ne palveluntarjoajasi kanssa äläkä ilmoita niitä meille virheinä. Jos käytät Nextcloudia, valitse sen oma vaihtoehto. Luotettavaan synkronointiin sopivat Dropbox ja SuperSync.",
           "L_BASE_URL": "Perus-URL",
           "L_PASSWORD": "Salasana",
           "L_SYNC_FOLDER_PATH": "Synkronointikansion polku",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Salattuja tietoja vastaanotettiin, mutta salaussalasanaa ei ole määritetty. Aseta salaussalasanasi synkronointiasetuksissa.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Salaus vaaditaan SuperSyncille. Aseta salaussalasana jatkaaksesi synkronointia.",
         "ERROR_CORS": "WebDAV-synkronoinnin virhe: Verkkopyyntö epäonnistui.\n\nTämä saattaa olla CORS-ongelma. Varmista:\n• WebDAV-palvelimesi sallii Cross-Origin -pyynnöt\n• Palvelimen URL on oikea ja saatavilla\n• Sinulla on toimiva internetyhteys",
-        "ERROR_PAYLOAD_TOO_LARGE": "Synkronointivirhe: Tietosi ovat liian suuret lähetettäviksi.\n\nSynkronointipalvelin hylkäsi lähetyksen liian suurena tai monimutkaisena. Tietoja EI synkronoitu, mutta ne ovat edelleen tällä laitteella.\n\nKirjoita osoitteeseen contact@super-productivity.com, niin voimme auttaa.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Synkronointivirhe: Tietosi ovat liian suuret lähetettäviksi.\n\nSynkronointipalvelin hylkäsi lähetyksen liian suurena tai monimutkaisena. Tietoja EI synkronoitu, mutta ne ovat edelleen tällä laitteella.\n\nIlmoita siitä osoitteessa https://github.com/2TKs2/work-manager/issues, niin voimme auttaa.",
         "ERROR_PERMISSION": "Tiedoston käyttö estetty. Tarkista tiedostojärjestelmän käyttöoikeudet.",
         "ERROR_PERMISSION_FLATPAK": "Tiedoston käyttö estetty. Myönnä tiedostojärjestelmän käyttöoikeus Flatsealilla tai käytä polkua, joka sijaitsee ~/var/app/ sisällä.",
-        "ERROR_PERMISSION_SNAP": "Tiedoston käyttö estetty. Suorita 'snap connect superproductivity:home' tai käytä polkua, joka sijaitsee ~/snap/superproductivity/common/ sisällä.",
+        "ERROR_PERMISSION_SNAP": "Tiedoston käyttö estetty. Suorita 'snap connect workmanager:home' tai käytä polkua, joka sijaitsee ~/snap/workmanager/common/ sisällä.",
         "ERROR_REMOTE_FILE_CORRUPTED": "Etäsynkronointitietoja ei voi lukea, sillä ne voivat olla vajaita tai vioittuneita. Paikalliset tietosi ovat turvassa. Voit korvata etätiedot paikallisilla tiedoillasi.",
         "ERROR_REMOTE_FILE_EMPTY": "Etäsynkronointitiedosto on tyhjä. Näin voi käydä keskeytyneen synkronoinnin jälkeen. Korvataanko etätiedot paikallisilla tiedoillasi?",
         "ERROR_REMOTE_FILE_LOCKED": "Palvelin on lukinnut etäsynkronointitiedoston. Ongelma voi ratketa seuraavalla synkronointiyrityksellä.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Synkronointipalvelin vastasi verkkosivulla synkronointitietojesi sijaan (esim. kirjautumis-, välityspalvelin- tai virhesivulla). Etätietosi ovat todennäköisesti ehjät — tarkista palvelimen osoite, tunnukset ja verkkoyhteys ja yritä uudelleen. Jos ongelma jatkuu, voit ylikirjoittaa etätiedot kohdasta Synkronointiasetukset → Pakota ylikirjoitus.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Etäsynkronointitiedot käyttävät yhteensopimatonta muotoversiota. Varmista, että kaikilla laitteilla on sama Super Productivity -versio.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synkronointi epäonnistui: palvelimen varmenteeseen ei luoteta tällä laitteella, se on vanhentunut tai se ei vastaa palvelimen osoitetta.\n\nItse allekirjoitetun varmenteen tai yksityisen varmentajan tapauksessa hae Androidin asetuksista \"CA-varmenne\" ja asenna se sieltä (ei \"VPN- ja sovelluskäyttäjän varmenteena\"). Varmenteessa on oltava palvelimen osoite Subject Alternative Name -kentässä. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Vaiheittainen opas</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Etäsynkronointitiedot käyttävät yhteensopimatonta muotoversiota. Varmista, että kaikilla laitteilla on sama Work Manager -versio.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synkronointi epäonnistui: palvelimen varmenteeseen ei luoteta tällä laitteella, se on vanhentunut tai se ei vastaa palvelimen osoitetta.\n\nItse allekirjoitetun varmenteen tai yksityisen varmentajan tapauksessa hae Androidin asetuksista \"CA-varmenne\" ja asenna se sieltä (ei \"VPN- ja sovelluskäyttäjän varmenteena\"). Varmenteessa on oltava palvelimen osoite Subject Alternative Name -kentässä. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Vaiheittainen opas</a>",
         "WARN_CLIENT_ID_REGENERATED": "Synkronointilaitteen tunnus oli virheellinen, joten se luotiin uudelleen. Seuraavassa synkronoinnissa voi ilmetä ristiriita.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Synkronointivirhe. Etätietojen lukeminen epäonnistui. Ehkä otit salauksen käyttöön ja paikallinen salasanasi ei vastaa etätietojen salaukseen käytettyä salasanaa?",
         "FINISH_DAY_SYNC_ERROR": "Synkronointivirhe päivän päättämisen yhteydessä. Yritä uudelleen.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Ladattuja muutoksia ei voitu ottaa kokonaan käyttöön. Synkronointi keskeytettiin tietojesi suojaamiseksi. Yritä uudelleen käynnistämällä sovellus. Jos ongelma toistuu, palauta varmuuskopio.",
         "INITIAL_SYNC_ERROR": "Ensimmäinen synkronointi epäonnistui",
         "INTEGRITY_CHECK_FAILED": "Tietojen eheysvirhe havaittu. Automaattinen korjaus yritetty. Jos koet ongelmia, lataa sovellus uudelleen.",
-        "INTEGRITY_TAMPER_DETECTED": "Synkronointi pysäytetty: palvelimen palauttamat tiedot eivät läpäisseet eheystarkistusta. Paikalliset tietosi ovat turvassa. Vie varmuuskopio päivitetyllä laitteella, jolla olet varmistanut olevan kaikki ajantasaiset tiedot, ja käytä sitten ”Pakota korvaus”-toimintoa synkronoinnin lisäasetuksissa. Pidä muut laitteet offline-tilassa, kunnes se on valmis. Muussa tapauksessa lopeta ja ota yhteyttä tukeen.",
+        "INTEGRITY_TAMPER_DETECTED": "Synkronointi pysäytetty: palvelimen palauttamat tiedot eivät läpäisseet eheystarkistusta. Paikalliset tietosi ovat turvassa. Vie varmuuskopio päivitetyllä laitteella, jolla olet varmistanut olevan kaikki ajantasaiset tiedot, ja käytä sitten ”Pakota korvaus”-toimintoa synkronoinnin lisäasetuksissa. Pidä muut laitteet offline-tilassa, kunnes se on valmis. Muussa tapauksessa lopeta ja ilmoita siitä osoitteessa https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Valtuutuskoodi hylättiin. Yritä todennusta uudelleen ja varmista, että kopioit koodin tarkasti.",
         "INVALID_OPERATION_PAYLOAD": "Virheellinen toiminto havaittu. Muutoksia ei ehkä tallennettu – lataa sivu uudelleen.",
         "LEGACY_FORMAT_DETECTED": "Synkronointimuoto ei täsmää: etätallennustilan tiedot on viimeksi kirjoitettu sovelluksen vanhemmalla versiolla (v16.x tai vanhempi), joka käyttää eri synkronointimuotoa. Päivitä kaikki laitteesi samaan sovellusversioon. \"Pakota korvaus\" vapauttaa tämän laitteen kirjoittamalla uuden muodon vanhojen tiedostojen rinnalle. Käytä sitä vain, jos yksikään vanhempi laite ei enää synkronoi tähän etäsijaintiin, sillä muuten laitteiden tiedot erkaantuvat huomaamatta toisistaan.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "Synkronointipyyntö epäonnistui tilapäisen verkko-ongelman vuoksi. Muutoksesi säilyvät paikallisina, ja synkronointia yritetään uudelleen.",
         "NEWER_VERSION_AVAILABLE": "Osa muutoksista on uudemmasta sovellusversiosta. Harkitse päivitystä täyden yhteensopivuuden saamiseksi.",
         "OAUTH_STATE_INVALID": "OAuth state ei täsmää — takaisinkutsu-URL ei vastannut tämän laitteen pyyntöä. Yritä todentaa uudelleen.",
-        "ONEDRIVE_AUTH_FAILED": "OneDrive-kirjautuminen epäonnistui käyttöoikeustunnuksen käsittelyvaiheessa ({{error}}). Tämä tarkoittaa yleensä, ettei Microsoft Entra -sovellusrekisteröintiäsi ole määritetty julkiseksi asiakkaaksi. Katso <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-määritysohje</a>.",
+        "ONEDRIVE_AUTH_FAILED": "OneDrive-kirjautuminen epäonnistui käyttöoikeustunnuksen käsittelyvaiheessa ({{error}}). Tämä tarkoittaa yleensä, ettei Microsoft Entra -sovellusrekisteröintiäsi ole määritetty julkiseksi asiakkaaksi. Katso <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-määritysohje</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Osa synkronointitoiminnoista epäonnistui eikä niitä voitu soveltaa. Tiedot voivat olla puutteellisia.",
         "OVERWRITE_SERVER_FAILED": "Palvelimen tietojen korvaaminen epäonnistui: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Joitakin ladattuja muutoksia ei voitu ottaa käyttöön. Synkronointi on keskeytetty tietojesi suojaamiseksi. Yritä uudelleen käynnistämällä sovellus uudestaan.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Synkronointi pysähtyi, koska joitakin muutoksia ei voi yhdistää turvallisesti. Valitse ”Ratkaise…” tai synkronoi itse ja päätä, kumpi versio säilytetään. Toisen puolen kaikki tiedot korvataan. Ilmoita meille tämä koodi: {{details}}",
         "UPLOAD_ERROR": "Tuntematon latausvirhe (asetukset oikein?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Muutoksiasi ei voitu lähettää useaan synkronointiin peräkkäin. Ne pysyvät tällä laitteella, ja synkronointia yritetään jatkuvasti uudelleen. Jos tämä jatkuu, tarkista synkronointipalvelimesi tai välityspalvelimesi asetukset.",
-        "UPLOAD_OPS_REJECTED": "Synkronointipalvelin hylkäsi {{count}} muutosta, joten ne eivät siirry muille laitteillesi. Jos tämä toistuu, kirjoita osoitteeseen contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Synkronointipalvelin hylkäsi {{count}} muutosta, joten ne eivät siirry muille laitteillesi. Jos tämä toistuu, ilmoita siitä osoitteessa https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Synkronointi on seurannut {{originalSize}} laitetta/selainta, ylittäen rajan {{maxSize}}. Passiiviset laitemerkinnät karsittiin. Harkitse synkronoinnin nollausta, jos koet ongelmia.",
         "VERSION_TOO_OLD": "Sovellusversiosi on liian vanha synkronoiduille tiedoille. Päivitä!",
         "VERSION_UNSUPPORTED": "Synkronointi ei onnistu: osa tiedoista on sovellusversiosta, jota ei enää tueta. Synkronointi pysähtyy ennen niitä. Sovelluksen päivittäminen muilla laitteillasi voi auttaa.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "Kirjoita tehtävälle otsikko ja paina <kbd>Enter</kbd>. <strong>Toista tämä, kunnes sinulla on vähintään 4 eri nimistä tehtävää</strong>.",
       "KB_FOCUSED_TITLE": "Kohdistettu tehtävä",
       "KB_FOCUSED_TXT": "Näetkö <span class=\"shepherd-colored-border\">värillisen reunuksen</span> ensimmäisen tehtävän ympärillä? Se tarkoittaa, että tehtävä on kohdistettuna. Poista kohdistus napsauttamalla muualla.",
-      "KB_INTRO": "<p>Super Productivityä käyttää tehokkaimmin pikanäppäimillä. Ei huolta, tärkeitä on vain kourallinen :)</p><p>Voit muuttaa useimpia niistä kohdassa {{path}}, mutta aloitetaan jostain käytännöllisemmästä.</p>",
+      "KB_INTRO": "<p>Work Manageria käyttää tehokkaimmin pikanäppäimillä. Ei huolta, tärkeitä on vain kourallinen :)</p><p>Voit muuttaa useimpia niistä kohdassa {{path}}, mutta aloitetaan jostain käytännöllisemmästä.</p>",
       "KB_LOST_TITLE": "Tehtävien kohdistaminen",
       "KB_LOST_TXT": "Jos kohdistus katoaa, pääset näppäimellä {{key}} aina päänäkymän luetteloon ja ensimmäiseen tehtävään.",
       "KB_MORE_TITLE": "Lisää tehtävien pikanäppäimiä",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Tuo Microsoft To Dosta",
     "IMPORT_FROM_TODOIST": "Tuo Todoistista",
     "IMPORT_FROM_URL": "Tuo URL-osoitteesta",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Anna koko URL-osoite Super Productivityn varmuuskopio JSON-tiedostolle, jonka haluat tuoda.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Anna koko URL-osoite Work Managerin varmuuskopio JSON-tiedostolle, jonka haluat tuoda.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Tuo URL-osoitteesta",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Tuo URL-osoitteesta",
     "PRIVACY_EXPORT": "Vie tiedot (anonyymit)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Vie anonyymit tiedot (lähetettäväksi osoitteeseen contact@super-productivity.com vianetsintää varten)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Vie anonyymit tiedot (vianetsintää varten)",
     "S_BACKUP_DOWNLOADED": "Varmuuskopio viety",
     "S_BACKUP_SAVED_TO": "Varmuuskopio tallennettu: {{path}}",
     "S_ERR_IMPORT_FAILED": "Tietojen tuonti epäonnistui",
@@ -2754,7 +2754,7 @@
       "BOARDS": "Näkymät",
       "BOARDS_HINT": "Tallennetut näkymät sivuvalikossa. Jokainen näyttää tehtävät kaikista projekteista tunnisteen, projektin, eräpäivän tai valmiustilan mukaan yhdessä tai useammassa sarakkeessa, kuten Kanban-taulu tai Eisenhowerin matriisi.",
       "DONATE_PAGE": "Lahjoitussivu",
-      "DONATE_PAGE_HINT": "Näyttää valikkokohdan, jossa on tapoja tukea sovelluksen kehitystä.",
+      "DONATE_PAGE_HINT": "Näyttää valikkokohdan, jonka kautta voi tukea Super Productivity -sovelluksen alkuperäistä tekijää.",
       "EXTEND_WITH_PLUGINS": "Löydä lisää ominaisuuksia laajennuksista",
       "FINISH_DAY": "Päätä päivä",
       "FINISH_DAY_HINT": "Painike tämän päivän tehtävien alla, joka avaa päiväsi yhteenvedon ja siirtää valmiit tehtävät arkistoon.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Tuo nykyisen päivän tapahtumat automaattisesti tehtäviksi",
-      "BROWSER_WARNING": "Cross-origin- ja WebView-rajoitusten vuoksi <b>tämä EI todennäköisesti toimi Super Productivityn selain- tai Android-versiossa.<br /> <a href=\"https://super-productivity.com/download/\">Lataa työpöytäversio</a> käyttääksesi tätä ominaisuutta!</b>",
+      "BROWSER_WARNING": "Cross-origin- ja WebView-rajoitusten vuoksi <b>tämä EI todennäköisesti toimi Work Managerin selain- tai Android-versiossa.<br /> <a href=\"https://github.com/2TKs2/work-manager/releases\">Lataa työpöytäversio</a> käyttääksesi tätä ominaisuutta!</b>",
       "CAL_COLOR": "Kalenterin väri",
       "CAL_PATH": "iCal-lähteen URL",
       "CAL_NAME": "Näytettävä nimi (valinnainen)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "Sisällytä säännölliseen lausekkeeseen täsmäävät tapahtumat (valinnainen)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Vain tapahtumat, joiden otsikko täsmää tähän säännölliseen lausekkeeseen, näytetään. Jätä tyhjäksi sisällyttääksesi kaikki tapahtumat. Esimerkki: meeting|standup",
       "INVALID_REGEX": "Virheellinen säännöllinen lauseke",
-      "HELP": "Voit integroida kalenterit saadaksesi muistutuksia ja lisätäksesi niitä tehtävinä Super Productivityyn. Integraatio toimii käyttämällä iCal-muotoa. Jotta tämä toimii, kalenterisi täytyy olla saatavilla joko internetin kautta tai tiedostojärjestelmän kautta.",
+      "HELP": "Voit integroida kalenterit saadaksesi muistutuksia ja lisätäksesi niitä tehtävinä Work Manageriin. Integraatio toimii käyttämällä iCal-muotoa. Jotta tämä toimii, kalenterisi täytyy olla saatavilla joko internetin kautta tai tiedostojärjestelmän kautta.",
       "REFERENCE_CALENDAR": "Viitekalenteri (vain näyttö, ei tehtävien luontia)",
       "SHOW_BANNER_THRESHOLD": "Näytä ilmoitus X ennen tapahtumaa (tyhjä pois käytöstä)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "Laajenna alitehtävät",
       "GLOBAL_ADD_NOTE": "Lisää uusi muistiinpano",
       "GLOBAL_ADD_TASK": "Lisää uusi tehtävä",
-      "GLOBAL_SHOW_HIDE": "Näytä/Piilota Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Näytä/Piilota Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Vaihda ajanseuranta viimeisimmälle aktiiviselle tehtävälle",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Näytä tai piilota tehtäväpienoisohjelma",
       "GO_TO_DAILY_AGENDA": "Siirry asialistaan",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Sallii paikallisten skriptien ohjata sovellusta osoitteessa http://127.0.0.1:3876. Pyynnöt vaativat alla näkyvän käyttötunnisteen. Pidä se salassa ja luo uusi, jos se on voinut paljastua. Mikä tahansa käyttäjätililläsi tällä tietokoneella toimiva ohjelma voi lukea tunnisteen ja muuttaa tehtäviäsi. Asetus koskee vain tätä tietokonetta, eikä sitä synkronoida.",
       "LOCAL_REST_API_TOKEN": "Käyttöoikeustunniste",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Luo käyttöoikeustunniste uudelleen",
-      "LOCAL_REST_API_TOKEN_ERROR": "Käyttöoikeustunnistetta ei voitu tallentaa, joten API ei ole käynnissä. Tarkista, että Super Productivity voi kirjoittaa datakansioonsa, ja yritä sitten uudelleen Luo uudelleen -toiminnolla.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Käyttöoikeustunnistetta ei voitu tallentaa, joten API ei ole käynnissä. Tarkista, että Work Manager voi kirjoittaa datakansioonsa, ja yritä sitten uudelleen Luo uudelleen -toiminnolla.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Uutta käyttöoikeustunnistetta ei voitu tallentaa. Edellinen tunniste on yhä voimassa.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Paikallisen REST API -asetuksen tallentaminen epäonnistui.",
       "LOCAL_REST_API_STATUS_LISTENING": "Käynnissä osoitteessa {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Oletusmuistutusvaihtoehto valittu tehtäviä luotaessa",
       "DISABLE_REMINDERS": "Poista kaikki muistutukset käytöstä",
       "DUE_DATE_NOTIFICATION_HOUR": "Suunniteltujen tehtävien ilmoitusten tunti (0–23)",
-      "HELP": "<p><strong>Tärkeää:</strong> Muistutukset käyttävät <strong>paikallisia ilmoituksia</strong>, eivät push-ilmoituksia. Tämä tarkoittaa, että sovellus on täytynyt avata vähintään kerran laitteellasi, jotta muistutukset ajoitetaan. Toisella laitteella asetetut muistutukset näkyvät vasta, kun sovellus synkronoi kohdelaitteella.</p><p><strong>iOS</strong>-laitteella varmista, että ilmoitukset on otettu käyttöön Super Productivitylle laitteen asetuksissa kohdassa 'Asetukset' > 'Ilmoitukset'.</p>",
+      "HELP": "<p><strong>Tärkeää:</strong> Muistutukset käyttävät <strong>paikallisia ilmoituksia</strong>, eivät push-ilmoituksia. Tämä tarkoittaa, että sovellus on täytynyt avata vähintään kerran laitteellasi, jotta muistutukset ajoitetaan. Toisella laitteella asetetut muistutukset näkyvät vasta, kun sovellus synkronoi kohdelaitteella.</p><p><strong>iOS</strong>-laitteella varmista, että ilmoitukset on otettu käyttöön Work Managerille laitteen asetuksissa kohdassa 'Asetukset' > 'Ilmoitukset'.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Näytä laskuribanneri ennen kuin muistutukset erääntyvät",
       "IS_FOCUS_WINDOW": "Tuo sovellusikkuna etualalle muistutuksen lauetessa",
       "NOTIFY_ON_DUE_DATE": "Näytä ilmoitukset tälle päivälle suunnitelluista tehtävistä",
@@ -3286,7 +3286,7 @@
     "DELETE_PROJECT": "Poista projekti",
     "DELETE_TAG": "Poista tunniste",
     "DISABLE_FEATURE": "Poista ominaisuus käytöstä",
-    "DONATE": "Tue meitä",
+    "DONATE": "Lahjoita",
     "DUPLICATE_PROJECT": "Monista",
     "EML_EMPTY": "Pudotetussa sähköpostiviestissä ei ole lähettäjää eikä aihetta",
     "EML_PARSE_ERROR": "Sähköpostitiedostoa ei voitu lukea. Se voi olla vioittunut tai sitä ei tueta.",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "Lisää tehtävä ilman tekijää",
     "CLAIM": "Varaa itsellesi",
     "CLAIM_ALREADY_TAKEN": "Joku muu on jo ottanut tämän tehtävän.",
-    "CLAIM_IMPORT_FAILED": "Tehtävä otettiin Plainspacessa. Super Productivity ei voinut lisätä sitä luetteloosi.",
+    "CLAIM_IMPORT_FAILED": "Tehtävä otettiin Plainspacessa. Work Manager ei voinut lisätä sitä luetteloosi.",
     "CLAIM_POOL_TITLE": "Varattavissa",
     "CLAIM_REQUEST_FAILED": "Tehtävää ei voitu ottaa. Tarkista yhteys ja yritä uudelleen.",
     "CLAIM_SUCCESS": "Tehtävä varattiin sinulle ja lisättiin listaasi.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "Tämä tili ei ole tämän projektin Spacen jäsen. Yhdistä tilillä, jonka kanssa jaoit sen.",
       "RATE_LIMITED": "Liian monta yritystä. Odota {{minutes}} minuuttia ja yritä sitten uudelleen.",
       "REPLACE": "Korvaa avain",
-      "REPLACE_WARNING": "Korvaaminen katkaisee vanhan avaimen yhteyden. Super Productivity muilla laitteillasi saa uuden avaimen synkronoidessaan (ilman synkronointia ne pyytävät yhdistämään uudelleen); kaikki muut vanhaa avainta käyttävät sovellukset tarvitsevat uuden.",
+      "REPLACE_WARNING": "Korvaaminen katkaisee vanhan avaimen yhteyden. Work Manager muilla laitteillasi saa uuden avaimen synkronoidessaan (ilman synkronointia ne pyytävät yhdistämään uudelleen); kaikki muut vanhaa avainta käyttävät sovellukset tarvitsevat uuden.",
       "RESEND": "Lähetä koodi uudelleen",
       "RESEND_IN": "Lähetä uudelleen {{seconds}} s kuluttua",
       "RETRY": "Yritä uudelleen",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "Projekti jaettiin Plainspacessa. Sinulle osoitetut tehtävät tuodaan automaattisesti.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Luo uusi työtila",
-      "DATA_NOTICE": "Jaettujen tehtävien otsikot, valmiustila ja aikataulutetut ajat tallennetaan palvelimelle {{host}}. Muistiinpanot, alitehtävät ja seurattu aika pysyvät Super Productivityssä.",
+      "DATA_NOTICE": "Jaettujen tehtävien otsikot, valmiustila ja aikataulutetut ajat tallennetaan palvelimelle {{host}}. Muistiinpanot, alitehtävät ja seurattu aika pysyvät Work Managerissa.",
       "DISCONNECT": "Katkaise tilin yhteys",
       "DISCONNECT_HINT": "Yhteyden katkaiseminen poistaa tallennetun tilin tältä laitteelta. Olemassa olevat projekti-integraatiot jatkavat synkronointia. Pysäytä ne avaamalla kukin Plainspace-integraatio tehtävälähteiden paneelissa ja valitsemalla sen rataskuvake → Poista.",
       "ERROR": "Plainspaceen ei saatu yhteyttä. Tarkista yhteys ja varmista, että tunnus on edelleen voimassa, ja yritä sitten uudelleen.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "Kopioi kehote tekoälyllesi",
       "COPY_FAILED": "Leikepöydälle kopiointi epäonnistui.",
       "COPY_PROMPT_HINT": "Liitä kopioitu kehote tekoälykeskusteluun, kuten ChatGPT:hen, Claudeen tai Geminiin. Liitä sitten sen vastaus tähän.",
-      "SAFETY_HINT": "Laajennukset voivat lukea ja muuttaa tietojasi. Kokeile uusia ensin testitiedoilla, esim. osoitteessa test-app.super-productivity.com.",
+      "SAFETY_HINT": "Laajennukset voivat lukea ja muuttaa tietojasi. Kokeile uusia ensin testitiedoilla.",
       "NEXT": "Seuraavaksi: liitä vastaus",
       "STEP_PASTE": "2. Liitä tekoälyn vastaus",
       "ANSWER_LABEL": "Tekoälyn koko vastaus",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Node.js-suoritussiltaan ei voitu muodostaa yhteyttä. Kokeile poistaa lisäosa käytöstä ja ottaa se uudelleen käyttöön.",
     "PLUGIN_LOAD_FAILED": "Lisäosan \"{{pluginName}}\" lataaminen epäonnistui: {{error}}",
     "COMMUNITY_PLUGINS": "Yhteisön laajennukset",
-    "COMMUNITY_WARNING": "Super Productivity -tiimi ei tarkasta yhteisön laajennuksia. Asennat ne omalla vastuullasi.",
+    "COMMUNITY_WARNING": "Yhteisön laajennuksia ei tarkasteta. Asennat ne omalla vastuullasi.",
     "COMMUNITY_GET_LISTED": "Saa laajennuksesi näkymään täällä",
     "COMMUNITY_INSTALL": "Asenna v{{version}}",
     "COMMUNITY_UPDATE": "Päivitä versioon v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "Tiedot, jotka tämä laajennus lähettää laitteeltasi (muuttunut tässä versiossa)",
       "NONE": "Ei lähetä tietoja laitteeltasi.",
       "NOT_DECLARED": "Tämä laajennus ei kerro, mitä tietoja se lähettää.",
-      "DECLARED_BY_AUTHOR": "Laajennuksen tekijän ilmoittama; Super Productivity ei voi tarkistaa sitä.",
+      "DECLARED_BY_AUTHOR": "Laajennuksen tekijän ilmoittama; Work Manager ei voi tarkistaa sitä.",
       "USER_SERVER": "{{recipient}} (antamasi palvelin, sen ylläpitäjän ehdoin)",
       "ONLY_IF_TURNED_ON": "Vain jos otat sen käyttöön: {{data}}",
       "PRIVACY_POLICY": "Tietosuojakäytäntö",

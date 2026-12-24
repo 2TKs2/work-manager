@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Impor juga subtugas saat tugas ditambahkan",
     "POLL_INTERVAL_MINUTES": "Interval polling (menit)",
     "DELETE_ON_SERVER": "Hapus tugas CalDAV saat tugas yang ditautkan dihapus",
-    "DELETE_ON_SERVER_DESC": "Hanya tugas yang dihapus di Super Productivity. Satu tugas dihapus di server setelah masa pembatalannya lewat; beberapa tugas yang dipilih langsung setelah Anda mengonfirmasi."
+    "DELETE_ON_SERVER_DESC": "Hanya tugas yang dihapus di Work Manager. Satu tugas dihapus di server setelah masa pembatalannya lewat; beberapa tugas yang dipilih langsung setelah Anda mengonfirmasi."
   },
   "DISPLAY": {
     "SUMMARY": "Ringkasan",

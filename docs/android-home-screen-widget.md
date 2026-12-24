@@ -34,7 +34,7 @@ The checkbox and the header's "+" are 48dp wide; rows keep their compact height.
 
 Tapping a widget's header or a row opens its list in the app: the project or
 tag, or Today. An Overdue widget opens Today, whose overdue panel lists the same
-tasks (plus missed deadlines). A Today widget opens Today through the `com.super-productivity.app://today`
+tasks (plus missed deadlines). A Today widget opens Today through the `com.twotk.workmanager://today`
 URL, like the launcher shortcut, so it does not depend on the configured start
 page. A pending quick add's checkbox opens the same list, where the app imports
 the task.
@@ -68,7 +68,7 @@ the relaunch after a package update, does not repeat the navigation.
   TypeScript contract is
   `src/app/features/widget/widget-data.model.ts`.
 - Kotlin parses the versioned `v: 1` shape in
-  `android/app/src/main/java/com/superproductivity/superproductivity/widget/WidgetData.kt`.
+  `android/app/src/main/java/com/twotk/workmanager/widget/WidgetData.kt`.
   Unknown versions fail closed to an empty list.
 - Native checkbox taps write only to `WidgetDoneQueue`. The renderer overlays
   queued target states immediately; Angular later drains, deduplicates, and

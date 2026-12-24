@@ -1,5 +1,8 @@
 # Market scorecard
 
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
+
 **Snapshot 2026-12, as of Nov 30, 2026** · SP v20.2.0, plus unreleased changes
 on `master` up to `d65f06f` · target, competitor set and method: [README.md](README.md)
 

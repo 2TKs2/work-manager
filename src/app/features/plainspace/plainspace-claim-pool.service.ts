@@ -221,7 +221,7 @@ export class PlainspaceClaimPoolService {
   }
 
   /**
-   * Claims an unclaimed task in Plainspace and returns the linked SP task ID
+   * Claims an unclaimed task in Plainspace and returns the linked WM task ID
    * when that task is in this project.
    */
   async claim(projectId: string, taskId: string): Promise<string | undefined> {

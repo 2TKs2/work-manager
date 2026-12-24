@@ -1,7 +1,7 @@
-import { BatchOperation, PluginAPI, Task } from '@super-productivity/plugin-api';
+import { BatchOperation, PluginAPI, Task } from '@work-manager/plugin-api';
 import { ImportPlan, ProjectImportPlan, TaskFollowUp } from './plan-import';
 
-/** SP's virtual Today tag — must never land in task.tagIds (sync rule #5). */
+/** WM's virtual Today tag — must never land in task.tagIds (sync rule #5). */
 const TODAY_TAG_ID = 'TODAY';
 
 /** Report follow-up progress in steps of this many tasks. */

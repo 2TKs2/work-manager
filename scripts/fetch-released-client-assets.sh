@@ -4,7 +4,8 @@
 #
 #   scripts/fetch-released-client-assets.sh <out-dir> <tag>...
 #
-# For each tag, downloads that GitHub release's app-play-release.apk, checks it
+# For each tag, downloads the app-play-release.apk of that Super Productivity
+# release (the app Work Manager is based on, with the same sync format), checks it
 # against the SHA-256 pinned below and extracts only its assets/public directory
 # to <out-dir>/<tag>, with index.html at the root. Nothing is rebuilt or patched.
 #

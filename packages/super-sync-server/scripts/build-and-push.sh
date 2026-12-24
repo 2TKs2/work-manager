@@ -15,7 +15,7 @@
 #     GHCR_USER=your-github-username   # GitHub account used to log in to GHCR
 #     GHCR_TOKEN=your-github-token
 #   Optional:
-#     GHCR_NAMESPACE=super-productivity  # image owner; defaults to the org
+#     GHCR_NAMESPACE=2tks2  # image owner (GitHub user or org, lowercase); this is the default
 
 set -e
 
@@ -31,10 +31,11 @@ if [ -f "$SERVER_DIR/.env" ]; then
 fi
 
 # Configuration
-# Publish under the super-productivity org namespace to match the CI workflow
-# (.github/workflows/supersync-docker.yml), docker-compose.yml and the Helm
-# chart. Override GHCR_NAMESPACE only when pushing to a fork/personal registry.
-GHCR_NAMESPACE="${GHCR_NAMESPACE:-super-productivity}"
+# Publish under the repository owner's namespace (GHCR names must be lowercase).
+# docker-compose.yml and the Helm chart default to the original project's image
+# ghcr.io/super-productivity/supersync: set SUPERSYNC_IMAGE (compose) or
+# image.repository (Helm) to run the image pushed here.
+GHCR_NAMESPACE="${GHCR_NAMESPACE:-2tks2}"
 # GHCR login user: a GitHub *account* with write access to the namespace's
 # packages (you cannot authenticate as an org). Required only when pushing.
 GITHUB_USER="${GHCR_USER:-}"

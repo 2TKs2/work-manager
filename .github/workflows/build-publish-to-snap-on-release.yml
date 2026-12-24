@@ -31,7 +31,7 @@ jobs:
           mkdir -p .tmp/snap-release
           gh release download "$RELEASE_TAG" \
             --repo "$GITHUB_REPOSITORY" \
-            --pattern 'superProductivity-*.snap' \
+            --pattern 'workManager-*.snap' \
             --dir .tmp/snap-release
 
           SNAP_COUNT=$(find .tmp/snap-release -maxdepth 1 -type f -name '*.snap' | wc -l | tr -d '[:space:]')
@@ -144,6 +144,6 @@ jobs:
 #        env:
 #          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
 #
-#      - run: snapcraft upload .tmp/app-builds/superProductivity*.snap --release stable
+#      - run: snapcraft upload .tmp/app-builds/workManager*.snap --release stable
 #        env:
 #          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}

@@ -1,7 +1,7 @@
 import { mdToSp } from '../../sync/md-to-sp';
 import { parseMarkdownWithHeader } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 
 // Mock dependencies
 jest.mock('../../sync/markdown-parser');
@@ -30,7 +30,7 @@ const mockPluginAPI = {
 
 (global as any).PluginAPI = mockPluginAPI;
 
-describe('MD to SP Sync - Complete Tests', () => {
+describe('MD to WM Sync - Complete Tests', () => {
   const mockProjectId = 'test-project';
   const mockMarkdownContent = `- [ ] Task 1
   - [ ] Subtask 1
@@ -51,7 +51,7 @@ describe('MD to SP Sync - Complete Tests', () => {
   });
 
   describe('mdToSp', () => {
-    it('should successfully sync markdown to SP', async () => {
+    it('should successfully sync markdown to WM', async () => {
       const mockParsedTasks = [
         {
           id: 'task1',
@@ -137,7 +137,7 @@ describe('MD to SP Sync - Complete Tests', () => {
       expect(mockPluginAPI.batchUpdateForProject).not.toHaveBeenCalled();
     });
 
-    it('should handle existing tasks in SP', async () => {
+    it('should handle existing tasks in WM', async () => {
       const existingTasks: Task[] = [
         {
           id: 'existing1',

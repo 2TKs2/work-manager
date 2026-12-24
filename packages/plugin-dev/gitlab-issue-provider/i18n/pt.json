@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "Caminho completo ou nome de usuário / projeto",
-    "PROJECT_HINT": "e.g. johannesjo/super-produtividade",
+    "PROJECT_HINT": "e.g. my-group/my-project",
     "TOKEN": "Token de acesso",
     "HOW_TO_GET_TOKEN": "Como obter um token?",
     "SCOPE": "escopo",
@@ -23,5 +23,5 @@
     "LABELS": "Etiquetas",
     "DESCRIPTION": "Descrição"
   },
-  "FORM_HELP": "<p> Aqui você pode configurar o SuperProductivity para listar problemas abertos do GitLab (seja a versão on-line ou uma instância auto-hospedada) para um projeto específico no painel de criação de tarefas na exibição de planejamento diário. Eles serão listados como sugestões e fornecerão um link para o problema, além de mais informações sobre o assunto. </p> <p> Além disso, você pode adicionar e sincronizar automaticamente todos os problemas em aberto no backlog de tarefas. </p>"
+  "FORM_HELP": "<p> Aqui você pode configurar o Work Manager para listar problemas abertos do GitLab (seja a versão on-line ou uma instância auto-hospedada) para um projeto específico no painel de criação de tarefas na exibição de planejamento diário. Eles serão listados como sugestões e fornecerão um link para o problema, além de mais informações sobre o assunto. </p> <p> Além disso, você pode adicionar e sincronizar automaticamente todos os problemas em aberto no backlog de tarefas. </p>"
 }

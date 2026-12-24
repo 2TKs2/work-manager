@@ -5,8 +5,8 @@
   "version": "1.0.0",
   "minSupVersion": "18.0.0",
   "description": "Turn the time you tracked on a project into an invoice you can print or save as PDF. Remembers which hours are already billed. Everything stays on your device.",
-  "author": "SuperProductivity",
-  "homepage": "https://github.com/super-productivity/super-productivity",
+  "author": "Work Manager",
+  "homepage": "https://github.com/2TKs2/work-manager",
   "hooks": [],
   "permissions": [
     "getTasks",

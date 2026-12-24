@@ -49,7 +49,7 @@ export const DEFAULT_CALENDAR_CFG: CalendarProviderCfg = {
 export const CALENDAR_FORM_CFG_NEW: ConfigFormSection<IssueProviderCalendar> = {
   title: 'CALENDAR',
   help: T.GCF.CALENDARS.HELP,
-  docsUrl: `${DOCS_URL}how-to/manage-task-integrations/`,
+  docsUrl: `${DOCS_URL}2.07-Manage-Task-Integrations.md`,
   key: 'ICAL',
   items: [
     ...(!IS_ELECTRON

@@ -1,4 +1,4 @@
-import { PluginWorkSession } from '@super-productivity/plugin-api';
+import { PluginWorkSession } from '@work-manager/plugin-api';
 
 /** Shorter sessions are accidental starts or quick switches, not work worth an event. */
 export const MIN_WORK_SESSION_MS = 60 * 1000;

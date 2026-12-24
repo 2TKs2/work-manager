@@ -129,7 +129,7 @@ describe('Error Scenarios and Boundary Conditions', () => {
       expect(Array.isArray(operations)).toBe(true);
     });
 
-    it('should handle SP tasks with invalid data', () => {
+    it('should handle WM tasks with invalid data', () => {
       const spTasks = [
         { id: null, title: 'Null ID' } as any,
         { id: '', title: 'Empty ID' } as any,

@@ -8,7 +8,7 @@ import {
   PluginHeaderBtnCfg,
   PluginNodeScriptRequest,
 } from './plugin-api.model';
-import { BatchUpdateRequest, SnackCfg } from '@super-productivity/plugin-api';
+import { BatchUpdateRequest, SnackCfg } from '@work-manager/plugin-api';
 import { TaskCopy } from '../features/tasks/task.model';
 import { ProjectCopy } from '../features/project/project.model';
 import { TagCopy } from '../features/tag/tag.model';

@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "新增任務時也匯入子任務",
     "POLL_INTERVAL_MINUTES": "輪詢間隔（分鐘）",
     "DELETE_ON_SERVER": "刪除連結的任務時，一併刪除 CalDAV 任務",
-    "DELETE_ON_SERVER_DESC": "僅限在 Super Productivity 中刪除的任務。單一任務會在復原期限過後從伺服器刪除；多個選取的任務則會在您確認後立即刪除。"
+    "DELETE_ON_SERVER_DESC": "僅限在 Work Manager 中刪除的任務。單一任務會在復原期限過後從伺服器刪除；多個選取的任務則會在您確認後立即刪除。"
   },
   "DISPLAY": {
     "SUMMARY": "摘要",

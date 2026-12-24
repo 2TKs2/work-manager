@@ -367,7 +367,7 @@ describe('PlainspaceSyncAdapterService', () => {
       title: 'Buy milk',
       scheduledAt: null,
     });
-    // No numeric issue number -> the SP title keeps no '#123' prefix.
+    // No numeric issue number -> the WM title keeps no '#123' prefix.
     expect((res as { issueNumber?: number }).issueNumber).toBeUndefined();
   });
 

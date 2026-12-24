@@ -1,8 +1,8 @@
 {
-  "name": "my-super-productivity-plugin",
+  "name": "my-work-manager-plugin",
   "version": "1.0.0",
   "private": true,
-  "description": "A Super Productivity plugin",
+  "description": "A Work Manager plugin",
   "scripts": {
     "pack": "node scripts/pack.mjs"
   },

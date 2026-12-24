@@ -16,7 +16,7 @@ import { PlainspaceConnectionStateService } from './plainspace-connection-state.
 export const PLAINSPACE_MAX_TITLE_LENGTH = 500;
 
 /**
- * Field mappings between Super Productivity and Plainspace:
+ * Field mappings between Work Manager and Plainspace:
  * - `isDone` → `done`
  * - `title` → `title`
  * - `dueWithTime` → `scheduledAt`
@@ -100,7 +100,7 @@ export class PlainspaceSyncAdapterService implements IssueSyncAdapter<Plainspace
    * Creates the task in Plainspace when it is first added to a Plainspace-backed
    * project (via the generic `autoCreateIssueOnTaskAdd$` effect), then hands the
    * created issue back so the effect can link it and seed the two-way-sync
-   * baseline. No `issueNumber`: Plainspace tasks have no numeric id, so the SP
+   * baseline. No `issueNumber`: Plainspace tasks have no numeric id, so the WM
    * title stays as typed (no `#123` prefix).
    */
   async createIssue(
@@ -115,7 +115,7 @@ export class PlainspaceSyncAdapterService implements IssueSyncAdapter<Plainspace
   }
 
   /**
-   * Deletes the task in Plainspace when its SP task is deleted (via the generic
+   * Deletes the task in Plainspace when its WM task is deleted (via the generic
    * `deleteIssueOnTaskDelete$` effects, after the undo window). Without this the
    * next poll re-imports the still-assigned task, so it can never be deleted.
    */

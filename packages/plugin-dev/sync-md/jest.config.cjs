@@ -24,6 +24,6 @@ module.exports = {
   setupFilesAfterEnv: ['<rootDir>/src/setupTests.ts'],
   moduleNameMapper: {
     '^(\\.{1,2}/.*)\\.js$': '$1',
-    '^@super-productivity/plugin-api$': '<rootDir>/../../plugin-api/src/index.ts',
+    '^@work-manager/plugin-api$': '<rootDir>/../../plugin-api/src/index.ts',
   },
 };

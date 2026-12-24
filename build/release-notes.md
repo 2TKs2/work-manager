@@ -1,6 +1,8 @@
-For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).
+For downloads and platform-specific notes: [see the docs](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.01-Downloads%20and%20Install.md).
 
-## Super Productivity 20.4.0
+## Work Manager 20.4.0
+
+Based on Super Productivity 20.4.0. The numbers refer to issues of that project.
 
 ### Tasks and time tracking
 
@@ -19,7 +21,7 @@ For all current downloads, package links, and platform-specific notes: [see the 
 
 ### Languages and integrations
 
-- Use Super Productivity in Hebrew with a right-to-left layout. (#11087)
+- Use Work Manager in Hebrew with a right-to-left layout. (#11087)
 - Microsoft To Do imports now include upcoming reminders. GitLab issue descriptions appear in task notes. (#12386, #12397)
 - Find Daily Report and Vikunja in the community plugin catalog. (#12331, #10583)
 

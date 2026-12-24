@@ -29,5 +29,5 @@
     "TIME_SPENT": "Brukt tid",
     "DESCRIPTION": "Beskrivelse"
   },
-  "FORM_HELP": "<p>Her kan du konfigurere SuperProductivity til å liste åpne Redmine (enten det er den nettbaserte versjonen eller en selvhostet instans) problemer for et spesifikt prosjekt i opprettingspanelet for oppgaver i den daglige planleggingsvisningen. De vil bli listet som forslag og vil gi en lenke til problemet samt mer informasjon om det.</p><p>I tillegg kan du automatisk importere alle åpne problemer.</p>"
+  "FORM_HELP": "<p>Her kan du konfigurere Work Manager til å liste åpne Redmine (enten det er den nettbaserte versjonen eller en selvhostet instans) problemer for et spesifikt prosjekt i opprettingspanelet for oppgaver i den daglige planleggingsvisningen. De vil bli listet som forslag og vil gi en lenke til problemet samt mer informasjon om det.</p><p>I tillegg kan du automatisk importere alle åpne problemer.</p>"
 }

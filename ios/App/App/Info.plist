@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>Super Productivity</string>
+	<string>Work Manager</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Super Productivity</string>
+	<string>Work Manager</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -68,9 +68,9 @@
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
 	<key>NSUserNotificationsUsageDescription</key>
-	<string>Super Productivity uses notifications to remind you about tasks and scheduled events.</string>
+	<string>Work Manager uses notifications to remind you about tasks and scheduled events.</string>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Super Productivity uses your local network to sync with sync servers you host yourself, such as a WebDAV or Super Sync server on your network.</string>
+	<string>Work Manager uses your local network to sync with sync servers you host yourself, such as a WebDAV or Super Sync server on your network.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>fetch</string>
@@ -92,7 +92,7 @@
 	<array>
 		<dict>
 			<key>UIApplicationShortcutItemType</key>
-			<string>com.super-productivity.app.quick-action.add-task</string>
+			<string>com.twotk.workmanager.quick-action.add-task</string>
 			<key>UIApplicationShortcutItemTitle</key>
 			<string>New Task</string>
 			<key>UIApplicationShortcutItemIconSymbolName</key>
@@ -100,12 +100,12 @@
 			<key>UIApplicationShortcutItemUserInfo</key>
 			<dict>
 				<key>url</key>
-				<string>com.super-productivity.app://add-task</string>
+				<string>com.twotk.workmanager://add-task</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>UIApplicationShortcutItemType</key>
-			<string>com.super-productivity.app.quick-action.today</string>
+			<string>com.twotk.workmanager.quick-action.today</string>
 			<key>UIApplicationShortcutItemTitle</key>
 			<string>Today</string>
 			<key>UIApplicationShortcutItemIconSymbolName</key>
@@ -113,12 +113,12 @@
 			<key>UIApplicationShortcutItemUserInfo</key>
 			<dict>
 				<key>url</key>
-				<string>com.super-productivity.app://today</string>
+				<string>com.twotk.workmanager://today</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>UIApplicationShortcutItemType</key>
-			<string>com.super-productivity.app.quick-action.inbox</string>
+			<string>com.twotk.workmanager.quick-action.inbox</string>
 			<key>UIApplicationShortcutItemTitle</key>
 			<string>Inbox</string>
 			<key>UIApplicationShortcutItemIconSymbolName</key>
@@ -126,7 +126,7 @@
 			<key>UIApplicationShortcutItemUserInfo</key>
 			<dict>
 				<key>url</key>
-				<string>com.super-productivity.app://inbox</string>
+				<string>com.twotk.workmanager://inbox</string>
 			</dict>
 		</dict>
 	</array>
@@ -135,7 +135,7 @@
 		<dict>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>com.super-productivity.app</string>
+				<string>com.twotk.workmanager</string>
 			</array>
 			<key>CFBundleURLName</key>
 			<string>OAuth Callback</string>

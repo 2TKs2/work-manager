@@ -64,8 +64,8 @@ const contributingPages = (sidebarSource) => {
   let inContributing = false;
   for (const line of sidebarSource.split(/\r?\n/)) {
     if (/^#{2,3}\s/.test(line)) inContributing = /^###\s.*contribut/i.test(line);
-    const item = line.match(/^\s*[-*]\s+\[\[([^\]|#]+)/);
-    if (item && inContributing) pages.add(item[1].trim());
+    const item = line.match(/^\s*[-*]\s+(?:\[\[([^\]|#]+)|\[[^\]]*\]\(([^)#]+)\.md)/);
+    if (item && inContributing) pages.add(decodeURIComponent(item[1] ?? item[2]).trim());
   }
   return pages;
 };

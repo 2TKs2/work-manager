@@ -1,4 +1,4 @@
-import { BatchTaskCreate } from '@super-productivity/plugin-api';
+import { BatchTaskCreate } from '@work-manager/plugin-api';
 import { TodoistImportModel, TodoistTask } from '../parse/normalized-model';
 import { BATCH_CHUNK_SIZE, planImport } from './plan-import';
 
@@ -146,7 +146,7 @@ describe('planImport', () => {
         }),
         { priorityMapping: 'eisenhower' },
       );
-      // reused by title → lands in SP's existing EM_URGENT / EM_IMPORTANT tags
+      // reused by title → lands in WM's existing EM_URGENT / EM_IMPORTANT tags
       expect(plan.tagTitles.sort()).toEqual(['important', 'urgent']);
       expect(plan.projects[0].followUps).toEqual([
         { tempId: 'temp-p1', tagTitles: ['urgent', 'important'] },

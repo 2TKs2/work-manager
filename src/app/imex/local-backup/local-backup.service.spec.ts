@@ -302,8 +302,8 @@ describe('LocalBackupService', () => {
   });
 
   describe('iOS backup ring (#7901)', () => {
-    const PRIMARY = 'super-productivity-backup.json';
-    const PREV = 'super-productivity-backup.prev.json';
+    const PRIMARY = 'work-manager-backup.json';
+    const PREV = 'work-manager-backup.prev.json';
 
     type LocalBackupServiceWithIosRing = {
       _readIOSExistingSlotOrThrow: (path: string) => Promise<string | null>;
@@ -1650,38 +1650,38 @@ describe('LocalBackupService', () => {
       });
 
       it('still holds the 50-task backup after the store restarted near-empty', async () => {
-        files.set('super-productivity-backup.json', JSON.stringify(makeState(50)));
+        files.set('work-manager-backup.json', JSON.stringify(makeState(50)));
 
         await runBackupCycles(AFTER_UNRESTORED_BLANK_BOOT);
 
         expect(
           taskCountsInSlots(files, [
-            'super-productivity-backup.json',
-            'super-productivity-backup.prev.json',
+            'work-manager-backup.json',
+            'work-manager-backup.prev.json',
           ]),
         ).toEqual([5, 50]);
       });
 
       it('leaves both files alone while the state is unchanged', async () => {
-        files.set('super-productivity-backup.json', JSON.stringify(makeState(10)));
-        files.set('super-productivity-backup.prev.json', JSON.stringify(makeState(9)));
+        files.set('work-manager-backup.json', JSON.stringify(makeState(10)));
+        files.set('work-manager-backup.prev.json', JSON.stringify(makeState(9)));
 
         await runBackupCycles([makeState(10), makeState(10)]);
 
         expect(seams()._writeIOSFile).not.toHaveBeenCalled();
         expect(
           taskCountsInSlots(files, [
-            'super-productivity-backup.json',
-            'super-productivity-backup.prev.json',
+            'work-manager-backup.json',
+            'work-manager-backup.prev.json',
           ]),
         ).toEqual([10, 9]);
       });
 
       it('keeps the previous file when it exists but cannot be read', async () => {
-        files.set('super-productivity-backup.json', JSON.stringify(makeState(3)));
-        files.set('super-productivity-backup.prev.json', JSON.stringify(makeState(50)));
+        files.set('work-manager-backup.json', JSON.stringify(makeState(3)));
+        files.set('work-manager-backup.prev.json', JSON.stringify(makeState(50)));
         (seams()._readIOSFileRaw as jasmine.Spy).and.callFake(async (p: string) => {
-          if (p === 'super-productivity-backup.prev.json') {
+          if (p === 'work-manager-backup.prev.json') {
             throw new Error('transient read failure');
           }
           return files.get(p) as string;
@@ -1691,8 +1691,8 @@ describe('LocalBackupService', () => {
 
         expect(
           taskCountsInSlots(files, [
-            'super-productivity-backup.json',
-            'super-productivity-backup.prev.json',
+            'work-manager-backup.json',
+            'work-manager-backup.prev.json',
           ]),
         ).toEqual([40, 50]);
       });

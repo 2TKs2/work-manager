@@ -1,5 +1,8 @@
 # Retention: find out why people stop using SP, and fix the top causes
 
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
+
 > **Status: Planned 2026-11-13.** Investigation and coordination only. Fixes are made in the plans and issues each cause links to, not here.
 >
 > **Owner / tracking:** Unassigned. Complaints log: [2026-11-13-retention-quit-log.md](2026-11-13-retention-quit-log.md).

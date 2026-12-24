@@ -1,4 +1,4 @@
-import { BatchTaskCreate } from '@super-productivity/plugin-api';
+import { BatchTaskCreate } from '@work-manager/plugin-api';
 import { MsTodoImportModel, MsTodoList, MsTodoTask } from '../parse/normalized-model';
 import { BATCH_CHUNK_SIZE, buildProjectTitles, planImport } from './plan-import';
 

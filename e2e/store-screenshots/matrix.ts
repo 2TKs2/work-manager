@@ -44,7 +44,7 @@ export const VIEWPORTS = {
   ipad13: { width: 2064, height: 2752, deviceScaleFactor: 2, isMobile: true },
   /** Google Play phone portrait. CSS 412×915 @3x → 1236×2745.
    *  Matches modern flagships (Pixel 7/8, Galaxy S22+, OnePlus 11). 412 CSS
-   *  stays below the 768px breakpoint so SP still renders its phone layout. */
+   *  stays below the 768px breakpoint so WM still renders its phone layout. */
   androidPhone: { width: 1236, height: 2745, deviceScaleFactor: 3, isMobile: true },
   /** Google Play 7" tablet landscape. CSS 960×600 @2x → 1920×1200.
    *  Portrait (600 CSS) was below the 768 desktop breakpoint and rendered
@@ -75,7 +75,7 @@ export const MOBILE_VIEWPORTS = [
 ] as const satisfies readonly ViewportName[];
 
 /**
- * "Phone-class": viewports < 768 CSS px wide where SP renders its mobile
+ * "Phone-class": viewports < 768 CSS px wide where WM renders its mobile
  * layout (bottom-nav, no side panels). These run `scenarios/mobile/`.
  */
 export const PHONE_VIEWPORTS = [
@@ -84,7 +84,7 @@ export const PHONE_VIEWPORTS = [
 ] as const satisfies readonly ViewportName[];
 
 /**
- * "Tablet-class": viewports ≥ 768 CSS px wide where SP renders the desktop
+ * "Tablet-class": viewports ≥ 768 CSS px wide where WM renders the desktop
  * layout (sidenav, panels) but the canvas is taller-than-wide (iPad / 10"
  * portrait) or narrower than the desktopMaster (7" landscape). Routing these
  * to the desktop spec would push side panels off-screen; routing them to the

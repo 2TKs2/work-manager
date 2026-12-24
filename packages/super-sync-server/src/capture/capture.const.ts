@@ -44,13 +44,12 @@ export const CAPTURE_DEVICE_ID_MAX_CHARS = 100;
 export const CAPTURE_TOKEN_PREFIX = 'sp_cap_';
 
 export const CAPTURE_SAVED_TEXT =
-  'Saved. It will appear in your Super Productivity Inbox the next time the app syncs.';
+  'Saved. It will appear in your Work Manager Inbox the next time the app syncs.';
 export const CAPTURE_SAVED_PROJECT_TEXT =
-  'Saved. It will appear in that Super Productivity project the next time the ' +
+  'Saved. It will appear in that Work Manager project the next time the ' +
   'app syncs, or in the Inbox if no single eligible project has this name.';
-export const CAPTURE_SWITCHED_OFF_TEXT =
-  'AI capture is switched off in Super Productivity.';
-export const CAPTURE_REVOKED_TEXT = 'This connection was removed in Super Productivity.';
+export const CAPTURE_SWITCHED_OFF_TEXT = 'AI capture is switched off in Work Manager.';
+export const CAPTURE_REVOKED_TEXT = 'This connection was removed in Work Manager.';
 export const CAPTURE_DAILY_LIMIT_TEXT =
   'This connection reached its daily limit of new tasks. Try again tomorrow.';
 export const CAPTURE_QUEUE_FULL_TEXT =

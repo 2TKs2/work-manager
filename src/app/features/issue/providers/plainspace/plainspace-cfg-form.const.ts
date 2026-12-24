@@ -67,5 +67,5 @@ export const PLAINSPACE_CONFIG_FORM_SECTION: ConfigFormSection<IssueProviderPlai
     key: 'PLAINSPACE',
     items: PLAINSPACE_CONFIG_FORM,
     help: T.PLAINSPACE.FORM_SECTION.HELP,
-    docsUrl: `${DOCS_URL}how-to/manage-task-integrations/`,
+    docsUrl: `${DOCS_URL}2.07-Manage-Task-Integrations.md`,
   };

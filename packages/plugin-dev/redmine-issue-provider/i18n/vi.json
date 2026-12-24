@@ -29,5 +29,5 @@
     "TIME_SPENT": "Thời gian đã dùng",
     "DESCRIPTION": "Mô tả"
   },
-  "FORM_HELP": "<p>Cấu hình Super Productivity liệt kê sự cố Redmine.</p><p>Tự động nhập tất cả sự cố mở.</p>"
+  "FORM_HELP": "<p>Cấu hình Work Manager liệt kê sự cố Redmine.</p><p>Tự động nhập tất cả sự cố mở.</p>"
 }

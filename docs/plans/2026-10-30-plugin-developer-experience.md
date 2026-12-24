@@ -96,8 +96,8 @@ third-party code; downloading the folder does the same); a load-unpacked mode
 - **Version = app version**, set in CI from the release tag (`npm pkg set`;
   `npm version` would reinstall the root workspace); the repo copy keeps its
   `1.0.1` placeholder (renaming it would churn two lockfiles; PUBLISHING.md says
-  it is a placeholder). `plugin-api@19.4.0` describes the API of Super
-  Productivity 19.4.0. `minSupVersion` stays "the oldest app version that has
+  it is a placeholder). `plugin-api@19.4.0` describes the API of Work
+  Manager 19.4.0. `minSupVersion` stays "the oldest app version that has
   every method you use", not the version you build against, so plugins keep
   installing on slower release channels. Like `@types/vscode`, a minor version may tighten types (e.g.
   `PluginHookHandler` gained typed payloads since 1.0.1); symbols are not
@@ -105,7 +105,7 @@ third-party code; downloading the folder does the same); a load-unpacked mode
 - `vite-plugin` stays unpublished: no community plugin uses Vite, and publishing
   it would freeze its hard-coded `src/` layout as a contract.
 - **Maintainer action:** on npmjs.com, add a trusted publisher for
-  `@super-productivity/plugin-api` (repository + `publish-plugin-api.yml`).
+  `@work-manager/plugin-api` (repository + `publish-plugin-api.yml`).
 
 ### 2. Global types and `author`
 
@@ -113,7 +113,7 @@ third-party code; downloading the folder does the same); a load-unpacked mode
   with a TSDoc note that iframe code gets a filtered subset. No `window.PluginAPI`
   (it would imply the full API in iframes). A package-root `global.d.ts` shim
   (`/// <reference path="./dist/global.d.ts" />`, added to `files`) makes
-  `/// <reference types="@super-productivity/plugin-api/global" />` resolve
+  `/// <reference types="@work-manager/plugin-api/global" />` resolve
   without an `exports` map (which would break deep imports that work today);
   `typesVersions` maps the `global` subpath so it also resolves under
   `node16`/`nodenext` ESM. `prepack` (not `prepublishOnly`) builds `dist/`, so a
@@ -138,7 +138,7 @@ third-party code; downloading the folder does the same); a load-unpacked mode
     names on every OS), prints the SHA-256 a community listing needs, refuses
     a manifest without `id`/`name`/`version`.
   - `package.json` with no dependencies; the README's optional
-    `npm install --save-dev @super-productivity/plugin-api` adds autocomplete.
+    `npm install --save-dev @work-manager/plugin-api` adds autocomplete.
     The starter packs and installs without `npm install`, so it is usable before
     a 19.x package is on npm.
   - A GitHub release workflow (`.github/workflows/release.yml`) that packs and

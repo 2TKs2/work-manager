@@ -11,7 +11,7 @@ import {
   providerToken,
 } from '../../utils/plainspace-fake';
 
-// Connect to Plainspace, or sign up, inside SP: email → 6-digit code → key,
+// Connect to Plainspace, or sign up, inside WM: email → 6-digit code → key,
 // through the endpoints Plainspace's own connect page uses. Plainspace has no
 // E2E harness here, so they are a stateful `page.route` fake answering with the
 // real wire shapes (see plainspace-fake.ts).

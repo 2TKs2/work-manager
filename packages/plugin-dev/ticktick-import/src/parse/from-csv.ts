@@ -54,7 +54,7 @@ const findHeader = (rows: string[][]): number =>
 
 /**
  * A task with a duration ends at `Due Date`; for all-day tasks over several days
- * that is even the day after the last one. SP plans the start, so read it first.
+ * that is even the day after the last one. WM plans the start, so read it first.
  */
 const parseDue = (row: Row): { dueDay: string | null; dueWithTime: number | null } => {
   const ms = parseInstant(row('Start Date')) ?? parseInstant(row('Due Date'));
@@ -111,11 +111,11 @@ const buildNotes = (parts: string[]): { notes: string; isCut: boolean } => {
  *
  * - only open tasks (Status 0) are imported; completed, archived and
  *   won't-do rows are counted and skipped,
- * - the task tree is flattened to SP's 2 levels: deeper tasks are
+ * - the task tree is flattened to WM's 2 levels: deeper tasks are
  *   re-parented to their root ancestor; a task whose parent is not imported
  *   becomes a root,
  * - checklist items become sub-tasks of root tasks; on sub-tasks (which
- *   cannot have children in SP) they stay as a markdown checklist in notes.
+ *   cannot have children in WM) they stay as a markdown checklist in notes.
  */
 export const parseTickTickCsv = (
   text: string,
@@ -191,7 +191,7 @@ const toTask = (
     ? splitChecklist(content)
     : { items: [], description: content.trim() };
   const repeat = row('Repeat').trim();
-  // sub-tasks cannot have children in SP — keep their checklist readable in notes
+  // sub-tasks cannot have children in WM — keep their checklist readable in notes
   const nestedChecklist = parentExtId && items.length ? checklistToMarkdown(items) : '';
   const { notes, isCut: isNotesCut } = buildNotes([
     description,

@@ -1,12 +1,12 @@
 ---
 title: Time-block your day
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Time-block your day
 
-> **How-to guide**: Shows how to give each of today's tasks a slot on a time grid in Super Productivity.
+> **How-to guide**: Shows how to give each of today's tasks a slot on a time grid in Work Manager.
 > Use it when a list alone does not tell you whether the day's work fits into your hours.
 
 The Schedule is off on a new install, so the first step switches it on.
@@ -74,7 +74,7 @@ The time grid shows each of today's tasks as a block as long as its estimate.
 
 ## Related
 
-- [Your first week with Super Productivity](../explanation/your-first-week.md) — planned days, times, and deadlines
-- [Schedule view](https://super-productivity.com/docs/explanation/schedule-view/) — how the Schedule lays out tasks
-- [Time estimates](https://super-productivity.com/docs/explanation/time-estimates/) — what an estimate changes
-- [Manage scheduled tasks](https://super-productivity.com/docs/how-to/manage-scheduled-tasks/) — move or clear a start time
+- [Your first week with Work Manager](../explanation/your-first-week.md) — planned days, times, and deadlines
+- [Schedule view](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.04-Schedule-View.md) — how the Schedule lays out tasks
+- [Time estimates](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.08-Time-Estimates.md) — what an estimate changes
+- [Manage scheduled tasks](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.05-Manage-Scheduled-Tasks.md) — move or clear a start time

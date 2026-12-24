@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "무시",
       "INSTALL": "설치",
-      "MSG": "PWA로 Super Productivity를 설치하시겠습니까?"
+      "MSG": "PWA로 Work Manager를 설치하시겠습니까?"
     },
     "B_OFFLINE": "인터넷 연결이 끊어졌습니다. 이슈 제공자 데이터 동기화 및 요청이 작동하지 않습니다.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "지금 안 함",
-      "MSG": "Super Productivity를 사용하신 지 꽤 되셨네요. 동기화를 설정하여 데이터를 백업하고 모든 기기에서 안전하게 보관하세요.",
+      "MSG": "Work Manager를 사용하신 지 꽤 되셨네요. 동기화를 설정하여 데이터를 백업하고 모든 기기에서 안전하게 보관하세요.",
       "SETUP": "동기화 설정"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "버전 {{version}} 다운로드 중…",
       "FAILED": "업데이트하지 못했습니다. 대신 다운로드 페이지에서 설치할 수 있습니다.",
       "LATER": "나중에",
-      "MSG": "Super Productivity의 새 버전을 사용할 수 있습니다 ({{version}}).",
-      "READY": "버전 {{version}}이(가) 준비되었습니다. Super Productivity가 닫히고 설치를 마친 뒤 1~2분 안에 다시 열립니다.",
+      "MSG": "Work Manager의 새 버전을 사용할 수 있습니다 ({{version}}).",
+      "READY": "버전 {{version}}이(가) 준비되었습니다. Work Manager가 닫히고 설치를 마친 뒤 1~2분 안에 다시 열립니다.",
       "RESTART": "지금 다시 시작",
       "UPDATE": "업데이트"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "GitHub Sponsors로 후원하기",
-    "INTRO_1": "Super Productivity는 전적으로 커뮤니티의 지원으로 운영됩니다. 추적, 광고, 데이터 수집이 없으며 — 작업 데이터는 기기에 보관됩니다.",
-    "INTRO_2": "이러한 접근 방식을 중요하게 생각하시고 프로젝트가 건강하게 발전하기를 원하신다면, 자발적인 후원을 크게 감사드립니다."
+    "INTRO_1": "Work Manager는 오픈 소스 앱 Super Productivity를 기반으로 합니다. 추적, 광고, 데이터 수집이 없으며 — 작업 데이터는 기기에 보관됩니다.",
+    "INTRO_2": "이 앱이 마음에 드신다면 자발적인 후원으로 Super Productivity의 원작자를 지원하실 수 있습니다."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "저장",
       "DESTINATION": "받은 편지함",
-      "NEXT_OPEN": "다음에 Super Productivity를 열 때 추가됩니다",
+      "NEXT_OPEN": "다음에 Work Manager를 열 때 추가됩니다",
       "SAVE_ERROR": "저장할 수 없습니다. 다시 시도하세요.",
       "IMPORT_ERROR": "공유된 콘텐츠를 가져올 수 없습니다. 이 기기에 보관되어 있으며, 앱을 다시 열면 재시도합니다.",
       "INVALID": "링크 또는 텍스트(최대 100,000자)를 공유하세요."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "코드, 디자인, 번역 등",
       "FEEDBACK_PRIVATE": "관리자에게 이메일",
       "FEEDBACK_PRIVATE_DESC": "비공개 메시지 보내기",
-      "FEEDBACK_PUBLIC": "GitHub Discussions에 게시",
+      "FEEDBACK_PUBLIC": "GitHub Issues에 게시",
       "FEEDBACK_PUBLIC_DESC": "다른 사람이 보고 답글 가능",
       "FEEDBACK_TITLE": "어떻게 도와주시겠어요?",
-      "TITLE": "Super Productivity가 마음에 드시나요?",
+      "TITLE": "Work Manager가 마음에 드시나요?",
       "TXT": "무료 오픈소스 프로젝트로 애호가들이 만들었습니다 — 추적도 광고도 없습니다. 평가나 짧은 메시지가 더 많은 사람들이 이 앱을 발견하는 데 도움이 됩니다."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "액세스 토큰"
       },
       "FORM_SECTION": {
-        "HELP": "<p>여기에서 일일 계획 보기의 작업 만들기 패널에서 특정 리포지토리에 대해 열려 있는 Gitea 이슈를 나열하도록 SuperProductivity를 구성할 수 있습니다. 이슈는 제안 사항으로 나열되며 이슈에 대한 링크와 자세한 정보를 제공합니다.</p> <p>또한 열려 있는 모든 이슈를 자동으로 추가하고 가져올 수 있습니다.</p><p>사용량 제한을 통과하고 액세스하려면 액세스 토큰을 제공할 수 있습니다."
+        "HELP": "<p>여기에서 일일 계획 보기의 작업 만들기 패널에서 특정 리포지토리에 대해 열려 있는 Gitea 이슈를 나열하도록 Work Manager를 구성할 수 있습니다. 이슈는 제안 사항으로 나열되며 이슈에 대한 링크와 자세한 정보를 제공합니다.</p> <p>또한 열려 있는 모든 이슈를 자동으로 추가하고 가져올 수 있습니다.</p><p>사용량 제한을 통과하고 액세스하려면 액세스 토큰을 제공할 수 있습니다."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "담당자",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "이 통합 기능은 브라우저에서 작동하지 않을 수 있습니다. 데스크톱 또는 Android 버전의 Super Productivity를 다운로드하세요!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "이 통합 기능은 브라우저에서 작동하지 않을 수 있습니다. 데스크톱 또는 Android 버전의 Work Manager를 다운로드하세요!",
       "DEFAULT": {
         "ISSUE_STR": "이슈",
         "ISSUES_STR": "이슈"
       },
       "DEFAULT_NOTE_LABEL": "가져온 작업의 기본 노트",
       "DEFAULT_PROJECT_DESCRIPTION": "이슈에서 생성된 작업에 프로젝트가 할당됩니다.",
-      "DEFAULT_PROJECT_LABEL": "기본 Super Productivity 프로젝트",
+      "DEFAULT_PROJECT_LABEL": "기본 Work Manager 프로젝트",
       "DEFAULT_TAGS_LABEL": "가져온 작업의 기본 태그",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "기본 프로젝트로 자동 가져오기(기본 프로젝트 필요)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: API에서 종료되는 것을 막기 위해 Super Productivity가 액세스를 차단했습니다. 아마도 Jira 설정을 확인해야 합니다!",
+        "BLOCK_ACCESS_MSG": "Jira: API에서 종료되는 것을 막기 위해 Work Manager가 액세스를 차단했습니다. 아마도 Jira 설정을 확인해야 합니다!",
         "BLOCK_ACCESS_UNBLOCK": "차단 해제"
       },
       "CFG_CMP": {
@@ -765,12 +765,12 @@
         "CHART_LOADING": "차트 불러오는 중...",
         "CHART_SAVED_TO_DEVICE": "차트 이미지를 기기에 저장했습니다",
         "CHART_SAVED_TO_PATH": "차트 이미지를 {{path}}에 저장했습니다",
-        "CHART_SHARE_TAGLINE": "Super Productivity 앱으로 만들었습니다",
+        "CHART_SHARE_TAGLINE": "Work Manager 앱으로 만들었습니다",
         "ENABLE_DAILY_SUMMARY": "일일 요약 켜기",
         "EVALUATION_OVER_TIME": "시간에 따른 성과 및 에너지",
         "FOCUS_SESSION_TRENDS": "시간별 집중 세션 추이",
         "HEATMAP_SHARE_FAILED": "히트맵을 공유하지 못했습니다",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Super Productivity 앱으로",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Work Manager 앱으로",
         "HEATMAP_SHARED_TO_DEVICE": "히트맵을 기기 저장소에 저장했습니다",
         "HEATMAP_SHARED_TO_PATH": "히트맵을 {{path}}에 저장했습니다",
         "NO_ADDITIONAL_DATA_YET": "아직 추가 데이터를 수집하지 않았습니다. 일일 요약의 '평가' 패널에서 양식을 사용하세요.",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "잠금 해제",
-        "P1": "이 기기에서 동기화된 작업을 복호화하지 못했습니다. 비밀번호를 잘못 입력했거나 다른 기기에서 변경했을 수 있으니, 먼저 다른 기기에서 쓰는 비밀번호를 다시 입력하세요. 올바른 비밀번호로도 안 되면 동기화된 데이터가 손상되었을 수 있습니다. 새로 시작하기 전에 contact@super-productivity.com으로 문의하세요.",
+        "P1": "이 기기에서 동기화된 작업을 복호화하지 못했습니다. 비밀번호를 잘못 입력했거나 다른 기기에서 변경했을 수 있으니, 먼저 다른 기기에서 쓰는 비밀번호를 다시 입력하세요. 올바른 비밀번호로도 안 되면 동기화된 데이터가 손상되었을 수 있습니다. 새로 시작하기 전에 https://github.com/2TKs2/work-manager/issues 페이지에 알려 주세요.",
         "P2_FORGOT_PW": "<strong>잊으셨나요?</strong> 아직 동기화되는 기기에서 동기화 설정을 열고 \"비밀번호 변경\"을(를) 선택하세요. 그런 다음 여기에 새 비밀번호를 입력하세요.",
         "P3_START_OVER": "비밀번호를 복구할 수 없다면 동기화 서버를 그대로 두세요. 서버의 데이터는 그대로 유지됩니다. 데이터를 지우고 이 기기에서 다시 시작하려면 이 창을 닫고 설정 → 동기화 및 백업 → 동기화에서 <strong>강제 덮어쓰기</strong>를 사용하세요.",
         "PASSWORD": "암호",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "브라우저에서 로그인을 완료하세요"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "다른 기기를 추가하려면 해당 기기에서 Super Productivity를 열고 동기화, 로그인을 차례로 선택한 다음 암호화 비밀번호를 입력하세요.",
+        "ADD_DEVICE": "다른 기기를 추가하려면 해당 기기에서 Work Manager를 열고 동기화, 로그인을 차례로 선택한 다음 암호화 비밀번호를 입력하세요.",
         "BACK": "내 작업으로 돌아가기",
         "TASK_COUNT": "이 기기의 작업: {{count}}",
         "TEXT": "이 기기는 동기화되었습니다. 새 변경 사항은 자동으로 동기화됩니다.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "연결된 어시스턴트",
           "CAPTURE_A_COPY_CODE": "연결 코드 복사",
           "CAPTURE_INFO": "AI 어시스턴트가 받은 편지함에 작업을 추가할 수 있습니다. 어시스턴트는 작업이나 동기화 데이터를 읽을 수 없습니다.",
-          "CAPTURE_SHARE_INFO": "Android에서는 Super Productivity로 공유한 항목도 이 방식으로 휴대폰에서 암호화되어 전송되므로, 휴대폰에서 앱을 열지 않아도 다른 기기에서 받을 수 있습니다.",
+          "CAPTURE_SHARE_INFO": "Android에서는 Work Manager로 공유한 항목도 이 방식으로 휴대폰에서 암호화되어 전송되므로, 휴대폰에서 앱을 열지 않아도 다른 기기에서 받을 수 있습니다.",
           "CAPTURE_L_CLIENT_NAME": "어시스턴트 이름",
           "CAPTURE_L_MCP_URL": "어시스턴트용 서버 URL (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: 터미널에서 실행",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "비밀번호는 최소 8자 이상이어야 합니다",
           "PASSWORDS_DONT_MATCH": "비밀번호가 일치하지 않습니다",
           "REMOVE_ENCRYPTION_WARNING": "암호화를 제거하면 모든 서버 데이터가 삭제되고 데이터가 암호화 없이 다시 업로드됩니다. 모든 기기에서 재설정이 필요합니다.",
-          "SERVER_URL_DESCRIPTION": "공식 서버를 사용하려면 그대로 두거나 사용자 지정 서버 URL을 입력하세요",
+          "SERVER_URL_DESCRIPTION": "원래 프로젝트 Super Productivity의 서버를 사용하려면 그대로 두거나 사용자 지정 서버 URL을 입력하세요",
           "SETUP_DISABLE_SUPERSYNC_BTN": "SuperSync 비활성화",
           "SETUP_ENCRYPTION_BTN": "비밀번호 설정",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "모든 기기에서 동일한 비밀번호를 사용하세요. 잊어버린 비밀번호는 원격 데이터를 덮어써서 재설정할 수 있습니다.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Microsoft Entra 앱 등록의 애플리케이션(클라이언트) ID",
-          "INFO_TEXT": "Microsoft 365 인증은 OAuth를 사용합니다. 먼저 클라이언트와 테넌트를 입력한 다음 인증하세요. <strong>자체 Entra 앱 등록을 사용하시나요?</strong> 데스크톱에서는 \"모바일 및 데스크톱 애플리케이션\" 아래에 리디렉션 URI <code>superproductivity://oauth-callback/onedrive</code>를 등록하고, \"퍼블릭 클라이언트 흐름 허용\"을 활성화한 후 <code>Files.ReadWrite.AppFolder</code> 위임 권한을 부여하세요. <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 설정 가이드</a>를 참조하세요.",
+          "INFO_TEXT": "Microsoft 365 인증은 OAuth를 사용합니다. 먼저 클라이언트와 테넌트를 입력한 다음 인증하세요. <strong>자체 Entra 앱 등록을 사용하시나요?</strong> 데스크톱에서는 \"모바일 및 데스크톱 애플리케이션\" 아래에 리디렉션 URI <code>workmanager://oauth-callback/onedrive</code>를 등록하고, \"퍼블릭 클라이언트 흐름 허용\"을 활성화한 후 <code>Files.ReadWrite.AppFolder</code> 위임 권한을 부여하세요. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 설정 가이드</a>를 참조하세요.",
           "L_CLIENT_ID": "애플리케이션(클라이언트) ID",
           "L_SYNC_FOLDER_PATH": "동기화 폴더 경로",
           "L_TENANT_ID": "테넌트 ID",
           "L_USE_CUSTOM_APP": "자체 Microsoft Entra 앱 등록 사용",
           "OFFICIAL_MODE_INFO": "이 앱에 내장된 Microsoft 365 로그인을 사용합니다. 자체 Entra 앱 등록이 필요한 경우에만 사용자 지정 모드로 전환하세요.",
           "PLATFORM_INFO": "OneDrive 동기화는 데스크톱 및 모바일 앱에서만 사용할 수 있으며 브라우저 버전에서는 사용할 수 없습니다.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "OneDrive 앱 폴더 아래에 저장됩니다(예: super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "OneDrive 앱 폴더 아래에 저장됩니다(예: work-manager)",
           "TENANT_ID_DESCRIPTION": "다중 테넌트 로그인에는 'common'을 사용하세요",
           "USE_CUSTOM_APP_DESCRIPTION": "자체 애플리케이션(클라이언트) ID를 제공하려면 활성화하세요"
         },
         "TITLE": "동기화",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>웹 브라우저에서 사용하려면:</strong> 서버가 Super Productivity의 CORS 요청을 허용해야 합니다. Nextcloud에서는 <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> 앱으로 \"https://app.super-productivity.com\"을 허용하는 방법이 있습니다. 자세한 내용은 <a href='https://github.com/nextcloud/server/issues/3131'>GitHub 스레드</a>를 참조하세요.",
-          "D_SYNC_FOLDER_PATH": "동기화 파일이 저장될 WebDAV 서버 루트 기준 경로 (예: '/super-productivity' 또는 '/'). 서버의 내부 디렉토리 경로가 아닙니다.",
-          "INFO": "<strong>경고:</strong> 일반 WebDAV 동기화는 <strong>실험적 기능이며 지원 없이 있는 그대로 제공</strong>됩니다. WebDAV 구현은 서버마다 크게 다르고, 동기화 문제의 대부분은 제공업체의 설정이나 특성(CORS, 인증, 비표준 동작, 파일 잠금 등) 때문이며 <strong>Super Productivity 때문이 아닙니다</strong>. 개별 WebDAV 서버는 저희가 디버그할 수 없으니 제공업체와 해결하시고 버그로 신고하지 말아 주세요. Nextcloud를 사용한다면 전용 Nextcloud 옵션을 사용하세요. 안정적이고 완전히 지원되는 동기화를 원하면 Dropbox나 SuperSync를 고려하세요.",
+          "CORS_INFO": "<strong>웹 브라우저에서 사용하려면:</strong> 서버가 Work Manager의 CORS 요청을 허용해야 합니다. Nextcloud에서는 <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> 앱으로 Work Manager를 여는 주소(예: \"https://work-manager.example.com\")를 허용하는 방법이 있습니다. 자세한 내용은 <a href='https://github.com/nextcloud/server/issues/3131'>GitHub 스레드</a>를 참조하세요.",
+          "D_SYNC_FOLDER_PATH": "동기화 파일이 저장될 WebDAV 서버 루트 기준 경로 (예: '/work-manager' 또는 '/'). 서버의 내부 디렉토리 경로가 아닙니다.",
+          "INFO": "<strong>경고:</strong> 일반 WebDAV 동기화는 <strong>실험적 기능이며 지원 없이 있는 그대로 제공</strong>됩니다. WebDAV 구현은 서버마다 크게 다르고, 동기화 문제의 대부분은 제공업체의 설정이나 특성(CORS, 인증, 비표준 동작, 파일 잠금 등) 때문이며 <strong>Work Manager 때문이 아닙니다</strong>. 개별 WebDAV 서버는 저희가 디버그할 수 없으니 제공업체와 해결하시고 버그로 신고하지 말아 주세요. Nextcloud를 사용한다면 전용 Nextcloud 옵션을 사용하세요. 안정적인 동기화를 원하면 Dropbox나 SuperSync를 고려하세요.",
           "L_BASE_URL": "기본 URL",
           "L_PASSWORD": "암호",
           "L_SYNC_FOLDER_PATH": "폴더 경로 동기화",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "암호화된 데이터를 수신했지만 암호화 비밀번호가 설정되어 있지 않습니다. 동기화 설정에서 암호화 비밀번호를 설정하세요.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "SuperSync에는 암호화가 필요합니다. 동기화를 계속하려면 암호화 비밀번호를 설정하세요.",
         "ERROR_CORS": "WebDAV 동기화 오류: 네트워크 요청 실패.\n\nCORS 문제일 수 있습니다. 다음을 확인하세요:\n• WebDAV 서버가 교차 출처 요청을 허용하는지\n• 서버 URL이 올바르고 접근 가능한지\n• 인터넷 연결이 작동하는지",
-        "ERROR_PAYLOAD_TOO_LARGE": "동기화 오류: 데이터가 너무 커서 업로드할 수 없습니다.\n\n업로드가 너무 크거나 복잡하여 동기화 서버에서 거부했습니다. 데이터는 동기화되지 않았지만 이 기기에 그대로 남아 있습니다.\n\n도와드릴 수 있도록 contact@super-productivity.com으로 문의해 주세요.",
+        "ERROR_PAYLOAD_TOO_LARGE": "동기화 오류: 데이터가 너무 커서 업로드할 수 없습니다.\n\n업로드가 너무 크거나 복잡하여 동기화 서버에서 거부했습니다. 데이터는 동기화되지 않았지만 이 기기에 그대로 남아 있습니다.\n\n도와드릴 수 있도록 https://github.com/2TKs2/work-manager/issues 페이지에 알려 주세요.",
         "ERROR_PERMISSION": "파일 접근 거부. 파일 시스템 권한을 확인하세요.",
         "ERROR_PERMISSION_FLATPAK": "파일 접근 거부. Flatseal을 통해 파일 시스템 권한을 부여하거나 ~/.var/app/ 내의 경로를 사용하세요",
-        "ERROR_PERMISSION_SNAP": "파일 접근 거부. 'snap connect superproductivity:home'을 실행하거나 ~/snap/superproductivity/common/ 내의 경로를 사용하세요",
+        "ERROR_PERMISSION_SNAP": "파일 접근 거부. 'snap connect workmanager:home'을 실행하거나 ~/snap/workmanager/common/ 내의 경로를 사용하세요",
         "ERROR_REMOTE_FILE_CORRUPTED": "원격 동기화 데이터를 읽을 수 없습니다(잘렸거나 손상되었을 수 있음). 로컬 데이터는 안전합니다. 로컬 데이터로 원격 데이터를 덮어쓸 수 있습니다.",
         "ERROR_REMOTE_FILE_EMPTY": "원격 동기화 파일이 비어 있습니다. 동기화가 중단된 후 발생할 수 있습니다. 로컬 데이터로 원격 데이터를 덮어쓸까요?",
         "ERROR_REMOTE_FILE_LOCKED": "원격 동기화 파일이 서버에 의해 잠겨 있습니다. 다음 동기화 시도에서 해결될 수 있습니다.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "동기화 서버가 동기화 데이터 대신 웹 페이지(예: 로그인, 프록시, 오류 페이지)를 반환했습니다. 원격 데이터는 손상되지 않고 안전할 것입니다. 서버 URL, 자격 증명, 네트워크 상태를 확인한 후 다시 시도하세요. 문제가 계속되면 동기화 설정 → 강제 덮어쓰기에서 원격 데이터를 덮어쓸 수 있습니다.",
-        "ERROR_SYNC_VERSION_MISMATCH": "원격 동기화 데이터가 호환되지 않는 형식 버전을 사용합니다. 모든 기기에서 같은 버전의 Super Productivity를 실행하는지 확인하세요.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "동기화 실패: 서버의 인증서가 이 기기에서 신뢰되지 않거나, 만료되었거나, 서버 주소와 일치하지 않습니다.\n\n자체 서명 인증서나 사설 CA의 경우 Android 설정에서 \"CA 인증서\"를 검색하여 그곳에 설치하세요(\"VPN 및 앱 사용자 인증서\"로 설치하지 마세요). 인증서에는 서버 주소가 주체 대체 이름(Subject Alternative Name)으로 포함되어 있어야 합니다. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">단계별 가이드</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "원격 동기화 데이터가 호환되지 않는 형식 버전을 사용합니다. 모든 기기에서 같은 버전의 Work Manager를 실행하는지 확인하세요.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "동기화 실패: 서버의 인증서가 이 기기에서 신뢰되지 않거나, 만료되었거나, 서버 주소와 일치하지 않습니다.\n\n자체 서명 인증서나 사설 CA의 경우 Android 설정에서 \"CA 인증서\"를 검색하여 그곳에 설치하세요(\"VPN 및 앱 사용자 인증서\"로 설치하지 마세요). 인증서에는 서버 주소가 주체 대체 이름(Subject Alternative Name)으로 포함되어 있어야 합니다. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">단계별 가이드</a>",
         "WARN_CLIENT_ID_REGENERATED": "동기화 기기 ID가 유효하지 않아 다시 생성되었습니다. 다음 동기화에서 충돌이 발생할 수 있습니다.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "동기화 중 오류. 원격 데이터를 읽을 수 없습니다. 암호화를 활성화했는데 로컬 비밀번호가 원격 데이터를 암호화하는 데 사용된 비밀번호와 일치하지 않을 수 있습니다.",
         "FINISH_DAY_SYNC_ERROR": "하루 마감 중 동기화 오류. 다시 시도하세요.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "다운로드한 변경 사항을 모두 적용하지 못했습니다. 데이터 보호를 위해 동기화가 일시 중지되었습니다. 다시 시도하려면 앱을 재시작하세요. 문제가 계속되면 백업을 복원하세요.",
         "INITIAL_SYNC_ERROR": "초기 동기화 실패",
         "INTEGRITY_CHECK_FAILED": "데이터 무결성 문제가 감지되었습니다. 자동 복구를 시도했습니다. 문제가 발생하면 앱을 다시 로드하세요.",
-        "INTEGRITY_TAMPER_DETECTED": "동기화 중지됨: 서버가 보낸 데이터가 보안 무결성 검사를 통과하지 못했습니다. 로컬 데이터는 안전합니다. 최신 데이터가 모두 있음을 확인한 업데이트된 기기에서 백업을 내보낸 다음, 고급 동기화 설정에서 \"강제 덮어쓰기\"을(를) 사용하세요. 끝날 때까지 다른 기기는 오프라인으로 두세요. 확인할 수 없다면 중단하고 지원팀에 문의하세요.",
+        "INTEGRITY_TAMPER_DETECTED": "동기화 중지됨: 서버가 보낸 데이터가 보안 무결성 검사를 통과하지 못했습니다. 로컬 데이터는 안전합니다. 최신 데이터가 모두 있음을 확인한 업데이트된 기기에서 백업을 내보낸 다음, 고급 동기화 설정에서 \"강제 덮어쓰기\"을(를) 사용하세요. 끝날 때까지 다른 기기는 오프라인으로 두세요. 확인할 수 없다면 중단하고 https://github.com/2TKs2/work-manager/issues 페이지에 알려 주세요.",
         "INVALID_AUTH_CODE": "인증 코드가 거부되었습니다. 다시 인증하고 코드를 정확하게 복사했는지 확인하세요.",
         "INVALID_OPERATION_PAYLOAD": "잘못된 작업이 감지되었습니다. 변경 사항이 저장되지 않을 수 있습니다 - 다시 로드하세요.",
         "LEGACY_FORMAT_DETECTED": "동기화 형식이 일치하지 않습니다. 원격 저장소는 다른 동기화 형식을 사용하는 이전 앱 버전(v16.x 이하)에서 마지막으로 작성되었습니다. 모든 기기를 같은 앱 버전으로 업데이트하세요. \"강제 덮어쓰기\"는 기존 파일 옆에 새 형식을 기록하여 이 기기의 차단을 해제합니다. 더 이상 이전 기기가 이 원격 저장소와 동기화하지 않을 때만 사용하세요. 그렇지 않으면 해당 기기들이 이 기기와 조용히 달라질 수 있습니다.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "일시적인 네트워크 문제로 동기화 요청에 실패했습니다. 변경 사항은 로컬에 유지되며 동기화가 다시 시도됩니다.",
         "NEWER_VERSION_AVAILABLE": "일부 변경 사항이 최신 앱 버전에서 발생했습니다. 완벽한 호환성을 위해 업데이트를 고려하세요.",
         "OAUTH_STATE_INVALID": "OAuth state 값 불일치 — 콜백 URL이 이 기기의 요청과 일치하지 않습니다. 인증을 다시 시도해 주세요.",
-        "ONEDRIVE_AUTH_FAILED": "토큰 단계에서 OneDrive 로그인에 실패했습니다({{error}}). 일반적으로 Microsoft Entra 앱 등록이 퍼블릭 클라이언트로 설정되지 않은 경우 발생합니다. <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 설정 가이드</a>를 참조하세요.",
+        "ONEDRIVE_AUTH_FAILED": "토큰 단계에서 OneDrive 로그인에 실패했습니다({{error}}). 일반적으로 Microsoft Entra 앱 등록이 퍼블릭 클라이언트로 설정되지 않은 경우 발생합니다. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 설정 가이드</a>를 참조하세요.",
         "OPERATION_PERMANENTLY_FAILED": "일부 동기화 작업이 실패하여 적용할 수 없습니다. 데이터가 불완전할 수 있습니다.",
         "OVERWRITE_SERVER_FAILED": "서버 데이터 덮어쓰기 실패: {{message}}",
         "PARTIAL_APPLY_FAILURE": "다운로드한 변경 사항 일부를 적용할 수 없습니다. 데이터를 보호하기 위해 동기화를 일시 중지했습니다. 앱을 다시 시작해 재시도하세요.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "안전하게 병합할 수 없는 변경 사항이 있어 동기화를 중지했습니다. \"해결…\"을(를) 선택하거나 수동으로 동기화하여 유지할 버전을 고르세요. 한쪽의 모든 데이터가 바뀝니다. 다음 코드를 알려 주세요: {{details}}",
         "UPLOAD_ERROR": "알 수 없는 업로드 오류 (설정이 올바른가요?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "여러 번의 동기화 동안 연속으로 변경 사항을 업로드할 수 없었습니다. 변경 사항은 이 기기에 남아 있으며 동기화는 계속 재시도합니다. 이 문제가 계속되면 동기화 서버 또는 프록시 설정을 확인하세요.",
-        "UPLOAD_OPS_REJECTED": "동기화 서버가 변경 사항 {{count}}개를 거부하여 다른 기기에 전달되지 않습니다. 계속 발생하면 contact@super-productivity.com으로 문의하세요.",
+        "UPLOAD_OPS_REJECTED": "동기화 서버가 변경 사항 {{count}}개를 거부하여 다른 기기에 전달되지 않습니다. 계속 발생하면 https://github.com/2TKs2/work-manager/issues 페이지에 알려 주세요.",
         "VECTOR_CLOCK_LIMIT_REACHED": "동기화가 {{originalSize}}개의 기기/브라우저를 추적했으며 {{maxSize}}의 한도를 초과했습니다. 비활성 기기 항목이 정리되었습니다. 문제가 발생하면 동기화 재설정을 고려하세요.",
         "VERSION_TOO_OLD": "앱 버전이 동기화된 데이터에 비해 너무 오래되었습니다. 업데이트하세요!",
         "VERSION_UNSUPPORTED": "동기화할 수 없음: 더 이상 지원되지 않는 앱 버전의 데이터가 있습니다. 그 앞에서 동기화를 멈췄습니다. 다른 기기의 앱을 업데이트하면 도움이 될 수 있습니다.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "작업 제목을 입력하고 <kbd>Enter</kbd> 키를 누르세요. <strong>제목이 다른 작업이 4개 이상 될 때까지 반복하세요</strong>.",
       "KB_FOCUSED_TITLE": "포커스된 작업",
       "KB_FOCUSED_TXT": "첫 번째 작업 둘레에 <span class=\"shepherd-colored-border\">색 테두리</span>가 보이나요? 작업이 포커스되었다는 뜻입니다. 포커스를 해제하려면 다른 곳을 클릭하세요.",
-      "KB_INTRO": "<p>Super Productivity를 가장 효율적으로 쓰는 방법은 키보드 단축키입니다. 걱정 마세요, 중요한 것은 몇 개뿐입니다 :)</p><p>대부분은 {{path}}에서 설정할 수 있지만, 먼저 실용적인 것부터 시작해 봅시다.</p>",
+      "KB_INTRO": "<p>Work Manager를 가장 효율적으로 쓰는 방법은 키보드 단축키입니다. 걱정 마세요, 중요한 것은 몇 개뿐입니다 :)</p><p>대부분은 {{path}}에서 설정할 수 있지만, 먼저 실용적인 것부터 시작해 봅시다.</p>",
       "KB_LOST_TITLE": "작업에 포커스 두기",
       "KB_LOST_TXT": "포커스를 잃었다면 언제든지 {{key}} 키로 기본 목록으로 이동해 첫 번째 작업에 포커스를 둘 수 있습니다.",
       "KB_MORE_TITLE": "작업 단축키 더 보기",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Microsoft To Do에서 가져오기",
     "IMPORT_FROM_TODOIST": "Todoist에서 가져오기",
     "IMPORT_FROM_URL": "URL에서 가져오기",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "가져오려는 Super Productivity 백업 JSON 파일의 전체 URL을 입력하세요.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "가져오려는 Work Manager 백업 JSON 파일의 전체 URL을 입력하세요.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "URL에서 가져오기",
     "OPEN_IMPORT_FROM_URL_DIALOG": "URL에서 가져오기",
     "PRIVACY_EXPORT": "데이터 내보내기(익명화됨)",
-    "PRIVACY_EXPORT_DESCRIPTION": "익명화된 데이터 내보내기(디버깅을 위해 contact@super-productivity.com 으로 보내기)",
+    "PRIVACY_EXPORT_DESCRIPTION": "익명화된 데이터 내보내기(디버깅용)",
     "S_BACKUP_DOWNLOADED": "백업을 내보냈습니다",
     "S_BACKUP_SAVED_TO": "백업을 {{path}}에 저장했습니다",
     "S_ERR_IMPORT_FAILED": "데이터 가져오기 실패",
@@ -2754,7 +2754,7 @@
       "BOARDS": "뷰",
       "BOARDS_HINT": "사이드 메뉴에 저장된 뷰입니다. 각 뷰는 모든 프로젝트의 작업을 태그, 프로젝트, 기한 또는 완료 상태별로 칸반 보드나 아이젠하워 매트릭스처럼 하나 이상의 열에 표시합니다.",
       "DONATE_PAGE": "후원 페이지",
-      "DONATE_PAGE_HINT": "앱 개발을 후원하는 방법이 담긴 메뉴 항목을 표시합니다.",
+      "DONATE_PAGE_HINT": "Super Productivity의 원작자를 후원하는 메뉴 항목을 표시합니다.",
       "EXTEND_WITH_PLUGINS": "플러그인에서 더 많은 기능 찾기",
       "FINISH_DAY": "하루 마무리",
       "FINISH_DAY_HINT": "오늘 작업 아래에 있는 버튼으로, 하루 요약을 열고 완료된 작업을 보관함으로 옮깁니다.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "현재 날짜의 이벤트를 작업으로 자동 가져오기",
-      "BROWSER_WARNING": "교차 출처 및 WebView 제한으로 인해 <b>Super Productivity의 웹 브라우저 버전이나 Android 앱에서는 작동하지 않을 가능성이 높습니다.<br /> 이 기능을 사용하려면 <a href=\"https://super-productivity.com/download/\">데스크톱 버전을 다운로드</a>하세요!</b>",
+      "BROWSER_WARNING": "교차 출처 및 WebView 제한으로 인해 <b>Work Manager의 웹 브라우저 버전이나 Android 앱에서는 작동하지 않을 가능성이 높습니다.<br /> 이 기능을 사용하려면 <a href=\"https://github.com/2TKs2/work-manager/releases\">데스크톱 버전을 다운로드</a>하세요!</b>",
       "CAL_COLOR": "캘린더 색상",
       "CAL_PATH": "ICal 소스의 URL",
       "CAL_NAME": "표시 이름(선택 사항)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "정규식과 일치하는 이벤트 포함(선택 사항)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "제목이 이 정규식과 일치하는 이벤트만 표시합니다. 모든 이벤트를 포함하려면 비워 두세요. 예: meeting|standup",
       "INVALID_REGEX": "잘못된 정규식",
-      "HELP": "캘린더를 통합하여 알림을 받고 Super Productivity 내에서 작업으로 추가할 수 있습니다. 통합은 iCal 형식을 사용하여 작동합니다. 이 기능을 사용하려면 인터넷이나 파일 시스템을 통해 캘린더에 액세스할 수 있어야 합니다.",
+      "HELP": "캘린더를 통합하여 알림을 받고 Work Manager 내에서 작업으로 추가할 수 있습니다. 통합은 iCal 형식을 사용하여 작동합니다. 이 기능을 사용하려면 인터넷이나 파일 시스템을 통해 캘린더에 액세스할 수 있어야 합니다.",
       "REFERENCE_CALENDAR": "참조 캘린더(표시 전용, 작업 생성 없음)",
       "SHOW_BANNER_THRESHOLD": "이벤트 전에 알림 X 표시(비활성화하면 비어 있음)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "하위 작업 확장",
       "GLOBAL_ADD_NOTE": "새 노트 추가",
       "GLOBAL_ADD_TASK": "새 작업 추가",
-      "GLOBAL_SHOW_HIDE": "Super Productivity 표시/숨기기",
+      "GLOBAL_SHOW_HIDE": "Work Manager 표시/숨기기",
       "GLOBAL_TOGGLE_TASK_START": "마지막 활성 작업에 대한 시간 추적 토글",
       "GLOBAL_TOGGLE_TASK_WIDGET": "작업 위젯 표시/숨기기",
       "GO_TO_DAILY_AGENDA": "일정 목록으로 이동",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "로컬 스크립트가 http://127.0.0.1:3876을 통해 실행 중인 앱을 제어할 수 있게 합니다. 요청에는 아래에 표시된 액세스 토큰이 필요합니다. 토큰을 비공개로 유지하고, 노출되었을 수 있으면 다시 생성하세요. 이 컴퓨터에서 내 사용자로 실행되는 모든 프로그램이 토큰을 읽고 작업을 수정할 수 있습니다. 이 설정은 이 컴퓨터에만 적용되며 동기화되지 않습니다.",
       "LOCAL_REST_API_TOKEN": "액세스 토큰",
       "LOCAL_REST_API_TOKEN_REGENERATE": "액세스 토큰 다시 생성",
-      "LOCAL_REST_API_TOKEN_ERROR": "액세스 토큰을 저장하지 못해 API를 실행할 수 없습니다. Super Productivity가 데이터 폴더에 쓰기 권한이 있는지 확인한 후, 토큰 재발급을 시도하세요.",
+      "LOCAL_REST_API_TOKEN_ERROR": "액세스 토큰을 저장하지 못해 API를 실행할 수 없습니다. Work Manager가 데이터 폴더에 쓰기 권한이 있는지 확인한 후, 토큰 재발급을 시도하세요.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "새 액세스 토큰을 저장하지 못했습니다. 이전 토큰은 계속 유효합니다.",
       "LOCAL_REST_API_TOGGLE_ERROR": "로컬 REST API 설정을 저장할 수 없습니다.",
       "LOCAL_REST_API_STATUS_LISTENING": "{{url}}에서 실행 중",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "작업 생성 시 기본 알림 옵션 선택",
       "DISABLE_REMINDERS": "모든 알림 비활성화",
       "DUE_DATE_NOTIFICATION_HOUR": "계획된 작업 알림을 표시할 시(0-23)",
-      "HELP": "<p><strong>중요:</strong> 알림은 푸시 알림이 아닌 <strong>로컬 알림</strong>을 사용합니다. 알림이 예약되려면 기기에서 앱이 한 번 이상 열려 있어야 합니다. 다른 기기에서 설정한 알림은 대상 기기에서 앱이 동기화된 후에만 표시됩니다.</p><p><strong>iOS</strong>에서는 기기 설정 > '알림'에서 Super Productivity에 대한 알림이 활성화되어 있는지 확인하세요.</p>",
+      "HELP": "<p><strong>중요:</strong> 알림은 푸시 알림이 아닌 <strong>로컬 알림</strong>을 사용합니다. 알림이 예약되려면 기기에서 앱이 한 번 이상 열려 있어야 합니다. 다른 기기에서 설정한 알림은 대상 기기에서 앱이 동기화된 후에만 표시됩니다.</p><p><strong>iOS</strong>에서는 기기 설정 > '알림'에서 Work Manager에 대한 알림이 활성화되어 있는지 확인하세요.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "미리 알림 기한 전에 카운트다운 배너 표시하기",
       "IS_FOCUS_WINDOW": "알림 트리거 시 앱 창 포커스",
       "NOTIFY_ON_DUE_DATE": "오늘로 계획된 작업에 대한 알림 표시",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "담당자 없는 작업 추가",
     "CLAIM": "내가 맡기",
     "CLAIM_ALREADY_TAKEN": "다른 사람이 이미 이 작업을 맡았습니다.",
-    "CLAIM_IMPORT_FAILED": "Plainspace에서 작업을 맡았습니다. Super Productivity가 목록에 추가할 수 없었습니다.",
+    "CLAIM_IMPORT_FAILED": "Plainspace에서 작업을 맡았습니다. Work Manager가 목록에 추가할 수 없었습니다.",
     "CLAIM_POOL_TITLE": "맡을 수 있는 작업",
     "CLAIM_REQUEST_FAILED": "이 작업을 맡을 수 없습니다. 연결을 확인하고 다시 시도하세요.",
     "CLAIM_SUCCESS": "작업을 맡아 목록에 추가했습니다.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "해당 계정은 이 프로젝트 스페이스의 멤버가 아닙니다. 공유할 때 사용한 계정으로 연결하세요.",
       "RATE_LIMITED": "시도 횟수가 너무 많습니다. {{minutes}}분 후에 다시 시도하세요.",
       "REPLACE": "키 교체",
-      "REPLACE_WARNING": "교체하면 이전 키의 연결이 끊어집니다. 다른 기기의 Super Productivity는 동기화할 때 새 키를 받습니다(동기화하지 않으면 다시 연결하라는 요청이 표시됩니다). 이전 키를 사용하는 다른 앱에는 새 키가 필요합니다.",
+      "REPLACE_WARNING": "교체하면 이전 키의 연결이 끊어집니다. 다른 기기의 Work Manager는 동기화할 때 새 키를 받습니다(동기화하지 않으면 다시 연결하라는 요청이 표시됩니다). 이전 키를 사용하는 다른 앱에는 새 키가 필요합니다.",
       "RESEND": "코드 다시 보내기",
       "RESEND_IN": "{{seconds}}초 후 다시 보내기",
       "RETRY": "다시 시도",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "프로젝트를 Plainspace에 공유했습니다. 나에게 할당된 작업을 자동으로 가져옵니다.",
     "SPACE_PICKER": {
       "CREATE_NEW": "새 Space 만들기",
-      "DATA_NOTICE": "공유 작업의 제목, 완료 상태 및 예정 시간은 {{host}}에 저장됩니다. 노트, 하위 작업 및 추적한 시간은 Super Productivity에 남습니다.",
+      "DATA_NOTICE": "공유 작업의 제목, 완료 상태 및 예정 시간은 {{host}}에 저장됩니다. 노트, 하위 작업 및 추적한 시간은 Work Manager에 남습니다.",
       "DISCONNECT": "계정 연결 해제",
       "DISCONNECT_HINT": "연결을 해제하면 저장된 계정이 이 기기에서 제거됩니다. 기존 프로젝트 통합은 계속 동기화됩니다. 이를 중지하려면 이슈 제공자 패널에서 해당 Plainspace 통합을 각각 열고 톱니바퀴 아이콘 → 삭제를 선택하세요.",
       "ERROR": "Plainspace에 연결할 수 없습니다. 연결 상태와 토큰의 유효성을 확인한 후 다시 시도하세요.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "AI용 프롬프트 복사",
       "COPY_FAILED": "클립보드에 복사하지 못했습니다.",
       "COPY_PROMPT_HINT": "복사한 프롬프트를 ChatGPT, Claude 또는 Gemini 같은 AI 채팅에 붙여넣으세요. 그런 다음 답변을 여기에 붙여넣으세요.",
-      "SAFETY_HINT": "플러그인은 데이터를 읽고 변경할 수 있습니다. 새 플러그인은 먼저 테스트 데이터로 시도해 보세요(예: test-app.super-productivity.com).",
+      "SAFETY_HINT": "플러그인은 데이터를 읽고 변경할 수 있습니다. 새 플러그인은 먼저 테스트 데이터로 시도해 보세요.",
       "NEXT": "다음: 답변 붙여넣기",
       "STEP_PASTE": "2. AI의 답변 붙여넣기",
       "ANSWER_LABEL": "AI의 전체 답변",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Node.js 실행 브리지에 연결할 수 없습니다. 플러그인을 비활성화한 후 다시 활성화해 보세요.",
     "PLUGIN_LOAD_FAILED": "플러그인 \"{{pluginName}}\"을(를) 불러오지 못했습니다: {{error}}",
     "COMMUNITY_PLUGINS": "커뮤니티 플러그인",
-    "COMMUNITY_WARNING": "커뮤니티 플러그인은 Super Productivity 팀의 검토를 받지 않았습니다. 설치에 따른 위험은 사용자에게 있습니다.",
+    "COMMUNITY_WARNING": "커뮤니티 플러그인은 검토를 받지 않았습니다. 설치에 따른 위험은 사용자에게 있습니다.",
     "COMMUNITY_GET_LISTED": "내 플러그인을 여기에 표시하기",
     "COMMUNITY_INSTALL": "v{{version}} 설치",
     "COMMUNITY_UPDATE": "v{{version}}(으)로 업데이트",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "이 플러그인이 기기 밖으로 보내는 데이터 (이 버전에서 변경됨)",
       "NONE": "기기 밖으로 데이터를 보내지 않습니다.",
       "NOT_DECLARED": "이 플러그인은 어떤 데이터를 보내는지 밝히지 않습니다.",
-      "DECLARED_BY_AUTHOR": "플러그인 작성자가 선언한 내용이며, Super Productivity에서 확인할 수 없습니다.",
+      "DECLARED_BY_AUTHOR": "플러그인 작성자가 선언한 내용이며, Work Manager에서 확인할 수 없습니다.",
       "USER_SERVER": "{{recipient}} (입력한 서버, 해당 운영자의 약관 적용)",
       "ONLY_IF_TURNED_ON": "켠 경우에만: {{data}}",
       "PRIVACY_POLICY": "개인정보 처리방침",

@@ -246,7 +246,7 @@ const buildNotes = (
  *
  * - completed (`checked`) and deleted items are skipped, as are archived /
  *   deleted projects (and their items),
- * - the item tree is flattened to SP's 2 levels: any task deeper than one
+ * - the item tree is flattened to WM's 2 levels: any task deeper than one
  *   level is re-parented to its root ancestor in DFS (reading) order,
  * - items whose parent is missing (completed/deleted) are treated as roots.
  */
@@ -277,7 +277,7 @@ export const parseSyncResponse = (
   }
   // parent-first DFS: `child_order` is per-parent in Todoist, so a flat sort
   // would interleave unrelated siblings; this keeps children next to their
-  // (flattened-away) parent in the SP sidebar
+  // (flattened-away) parent in the WM sidebar
   const orderedProjects: TodoistProject[] = [];
   const projectChildren = new Map<string | null, TodoistProject[]>();
   for (const p of projects) {
@@ -431,7 +431,7 @@ export const parseSyncResponse = (
       localDayStr(dueWithTime) === localDayStr(dueWithTime - startOfNextDayDiffMs);
     const nextDay =
       parsedDueDay ?? (dueWithTime && isOnLogicalDay ? localDayStr(dueWithTime) : null);
-    // Super Productivity cannot repeat sub-tasks
+    // Work Manager cannot repeat sub-tasks
     const schedule =
       repeatRule && !rootExtId && nextDay
         ? parseTodoistRecurrence(repeatRule, nextDay)

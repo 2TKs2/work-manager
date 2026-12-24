@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Overse",
       "INSTALL": "Installer",
-      "MSG": "Vil du installere Super Productivity som en PWA?"
+      "MSG": "Vil du installere Work Manager som en PWA?"
     },
     "B_OFFLINE": "Du er koblet fra internett. Synkronisering og å be om data fra leverandører fungerer ikke.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Ikke nå",
-      "MSG": "Du har brukt Super Productivity en stund. Sett opp synkronisering for å sikkerhetskopiere dataene dine og holde dem trygge på tvers av enheter.",
+      "MSG": "Du har brukt Work Manager en stund. Sett opp synkronisering for å sikkerhetskopiere dataene dine og holde dem trygge på tvers av enheter.",
       "SETUP": "Sett opp synkronisering"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Laster ned versjon {{version}} …",
       "FAILED": "Oppdateringen virket ikke. Du kan installere den fra nedlastingssiden i stedet.",
       "LATER": "Senere",
-      "MSG": "En ny versjon av Super Productivity er tilgjengelig ({{version}}).",
-      "READY": "Versjon {{version}} er klar. Super Productivity lukkes, installerer den og åpnes igjen i løpet av et minutt eller to.",
+      "MSG": "En ny versjon av Work Manager er tilgjengelig ({{version}}).",
+      "READY": "Versjon {{version}} er klar. Work Manager lukkes, installerer den og åpnes igjen i løpet av et minutt eller to.",
       "RESTART": "Start på nytt nå",
       "UPDATE": "Oppdater"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Doner via GitHub Sponsors",
-    "INTRO_1": "Super Productivity finansieres helt av fellesskapet. Det er ingen sporing, ingen annonser, og ingen datainnsamling — oppgavene dine forblir på enheten din.",
-    "INTRO_2": "Hvis du verdsetter denne tilnærmingen og ønsker å holde prosjektet sunt og i utvikling, er en frivillig donasjon svært verdsatt."
+    "INTRO_1": "Work Manager er basert på appen Super Productivity, som har åpen kildekode. Det er ingen sporing, ingen annonser, og ingen datainnsamling — oppgavene dine forblir på enheten din.",
+    "INTRO_2": "Hvis du setter pris på denne appen, kan du støtte den opprinnelige utvikleren av Super Productivity med en frivillig donasjon."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Lagre",
       "DESTINATION": "Innboks",
-      "NEXT_OPEN": "Legges til neste gang du åpner Super Productivity",
+      "NEXT_OPEN": "Legges til neste gang du åpner Work Manager",
       "SAVE_ERROR": "Kunne ikke lagre. Prøv igjen.",
       "IMPORT_ERROR": "Kunne ikke importere delt innhold. Det er beholdt på denne enheten; åpne appen på nytt for å prøve igjen.",
       "INVALID": "Del en lenke eller tekst (opptil 100 000 tegn)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Kode, design, oversettelser og mer",
       "FEEDBACK_PRIVATE": "Send e-post til vedlikeholder",
       "FEEDBACK_PRIVATE_DESC": "Send en privat melding",
-      "FEEDBACK_PUBLIC": "Skriv på GitHub Discussions",
+      "FEEDBACK_PUBLIC": "Skriv på GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "Andre kan se og svare",
       "FEEDBACK_TITLE": "Hvordan vil du hjelpe?",
-      "TITLE": "Liker du Super Productivity?",
+      "TITLE": "Liker du Work Manager?",
       "TXT": "Det er et gratis prosjekt med åpen kildekode laget av entusiaster – ingen sporing, ingen reklame. En vurdering eller kort melding hjelper flere å finne det."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Access Token"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Her kan du konfigurere SuperProductivity til å liste åpne Gitea-problemer for et spesifikt repository i opprettingspanelet for oppgaver i den daglige planleggingsvisningen. De vil bli listet som forslag og vil gi en lenke til problemet samt mer informasjon om det.</p> <p>I tillegg kan du automatisk legge til og importere alle åpne problemer.</p><p>For å komme forbi bruksgrensene og få tilgang kan du gi et tilgangstoken."
+        "HELP": "<p>Her kan du konfigurere Work Manager til å liste åpne Gitea-problemer for et spesifikt repository i opprettingspanelet for oppgaver i den daglige planleggingsvisningen. De vil bli listet som forslag og vil gi en lenke til problemet samt mer informasjon om det.</p> <p>I tillegg kan du automatisk legge til og importere alle åpne problemer.</p><p>For å komme forbi bruksgrensene og få tilgang kan du gi et tilgangstoken."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Mottaker",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Denne integrasjonen vil sannsynligvis ikke fungere i nettleseren din. Last ned Desktop- eller Android-versjonen av Super Productivity!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Denne integrasjonen vil sannsynligvis ikke fungere i nettleseren din. Last ned Desktop- eller Android-versjonen av Work Manager!",
       "DEFAULT": {
         "ISSUE_STR": "sak",
         "ISSUES_STR": "saker"
       },
       "DEFAULT_NOTE_LABEL": "Standardnotat for importerte oppgaver",
       "DEFAULT_PROJECT_DESCRIPTION": "Prosjekt som er tilordnet oppgaver som er opprettet fra problemer.",
-      "DEFAULT_PROJECT_LABEL": "Standardprosjekt i Super Productivity",
+      "DEFAULT_PROJECT_LABEL": "Standardprosjekt i Work Manager",
       "DEFAULT_TAGS_LABEL": "Standardmerker for importerte oppgaver",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Importer automatisk til standardprosjektet (krever et standardprosjekt)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: For å forhindre at api er stengt, har tilgang blitt blokkert av Super Productivity. Du bør sannsynligvis sjekke Jira-innstillingene dine!",
+        "BLOCK_ACCESS_MSG": "Jira: For å forhindre at api er stengt, har tilgang blitt blokkert av Work Manager. Du bør sannsynligvis sjekke Jira-innstillingene dine!",
         "BLOCK_ACCESS_UNBLOCK": "Fjern blokkering"
       },
       "CFG_CMP": {
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Laster inn diagram...",
         "CHART_SAVED_TO_DEVICE": "Diagrambildet er lagret på enheten",
         "CHART_SAVED_TO_PATH": "Diagrambildet er lagret i {{path}}",
-        "CHART_SHARE_TAGLINE": "Med Super Productivity-appen",
+        "CHART_SHARE_TAGLINE": "Med Work Manager-appen",
         "ENABLE_DAILY_SUMMARY": "Slå på daglig sammendrag",
         "EVALUATION_OVER_TIME": "Effekt og energi over tid",
         "FOCUS_SESSION_TRENDS": "Fokusøkter over tid",
         "HEATMAP_SHARE_FAILED": "Kunne ikke dele varmekartet",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Med Super Productivity-appen",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Med Work Manager-appen",
         "HEATMAP_SHARED_TO_DEVICE": "Varmekartet ble lagret på enheten",
         "HEATMAP_SHARED_TO_PATH": "Varmekartet ble lagret i {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Ingen ytterligere data samlet inn ennå. Bruk skjemaet i det daglige sammendraget \"Evaluering\" -panel for å gjøre det.",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Lås opp",
-        "P1": "Denne enheten klarte ikke å dekryptere de synkroniserte oppgavene dine. Passordet kan være skrevet feil eller endret på en annen enhet, så skriv først inn passordet du bruker på de andre enhetene. Hvis riktig passord fortsatt ikke virker, kan de synkroniserte dataene være skadet: Skriv til contact@super-productivity.com før du begynner på nytt.",
+        "P1": "Denne enheten klarte ikke å dekryptere de synkroniserte oppgavene dine. Passordet kan være skrevet feil eller endret på en annen enhet, så skriv først inn passordet du bruker på de andre enhetene. Hvis riktig passord fortsatt ikke virker, kan de synkroniserte dataene være skadet: Meld fra på https://github.com/2TKs2/work-manager/issues før du begynner på nytt.",
         "P2_FORGOT_PW": "<strong>Glemt det?</strong> På en enhet som fortsatt synkroniserer, åpner du synkroniseringsinnstillingene og velger «Endre passord». Skriv deretter inn det nye passordet her.",
         "P3_START_OVER": "Hvis du ikke kan gjenopprette passordet, la synkroniseringsserveren være som den er — dataene dine der forblir intakte. For å slette dem og begynne på nytt fra denne enheten, lukk dette vinduet og bruk <strong>Tving overskriving</strong> under Innstillinger → Synk og sikkerhetskopi → Synkroniser.",
         "PASSWORD": "Passord",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "Fullfør innloggingen i nettleseren"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "For å legge til en annen enhet, åpne Super Productivity der, velg Synkroniser, deretter Logg inn, og skriv inn krypteringspassordet ditt.",
+        "ADD_DEVICE": "For å legge til en annen enhet, åpne Work Manager der, velg Synkroniser, deretter Logg inn, og skriv inn krypteringspassordet ditt.",
         "BACK": "Tilbake til oppgavene mine",
         "TASK_COUNT": "Oppgaver på denne enheten: {{count}}",
         "TEXT": "Denne enheten er synkronisert. Nye endringer synkroniseres automatisk.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "Tilkoblede assistenter",
           "CAPTURE_A_COPY_CODE": "Kopier tilkoblingskode",
           "CAPTURE_INFO": "Lar AI-assistenter legge til oppgaver i innboksen din. De kan ikke lese oppgavene dine eller synkroniseringsdata.",
-          "CAPTURE_SHARE_INFO": "På Android sendes det du deler til Super Productivity også på denne måten, kryptert på telefonen, slik at de andre enhetene dine får det uten at appen må åpnes på telefonen.",
+          "CAPTURE_SHARE_INFO": "På Android sendes det du deler til Work Manager også på denne måten, kryptert på telefonen, slik at de andre enhetene dine får det uten at appen må åpnes på telefonen.",
           "CAPTURE_L_CLIENT_NAME": "Assistentens navn",
           "CAPTURE_L_MCP_URL": "Server-URL for assistenter (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: kjør dette i en terminal",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "Passordet må være minst 8 tegn",
           "PASSWORDS_DONT_MATCH": "Passordene samsvarer ikke",
           "REMOVE_ENCRYPTION_WARNING": "Fjerning av kryptering vil slette alle serverdata og laste opp dataene dine på nytt uten kryptering. Alle enheter må rekonfigureres.",
-          "SERVER_URL_DESCRIPTION": "La stå som den er for den offisielle serveren, eller skriv inn en egendefinert server-URL",
+          "SERVER_URL_DESCRIPTION": "La stå som den er for serveren til det opprinnelige prosjektet Super Productivity, eller skriv inn en egendefinert server-URL",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Deaktiver SuperSync",
           "SETUP_ENCRYPTION_BTN": "Sett passord",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Bruk samme passord på alle enheter. Et glemt passord kan tilbakestilles ved å overskrive eksterne data.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Program-ID (klient) fra Microsoft Entra-appregistreringen din",
-          "INFO_TEXT": "Microsoft 365-autentisering bruker OAuth. Fyll først inn klient og leier, og autentiser deretter. <strong>Bruker du din egen Entra-appregistrering?</strong> På skrivebordet registrerer du omdirigerings-URI-en <code>superproductivity://oauth-callback/onedrive</code> under «Mobile and desktop applications», aktiverer «Allow public client flows» og gir den delegerte tillatelsen <code>Files.ReadWrite.AppFolder</code>. Se <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">oppsettsveiledningen for OneDrive</a>.",
+          "INFO_TEXT": "Microsoft 365-autentisering bruker OAuth. Fyll først inn klient og leier, og autentiser deretter. <strong>Bruker du din egen Entra-appregistrering?</strong> På skrivebordet registrerer du omdirigerings-URI-en <code>workmanager://oauth-callback/onedrive</code> under «Mobile and desktop applications», aktiverer «Allow public client flows» og gir den delegerte tillatelsen <code>Files.ReadWrite.AppFolder</code>. Se <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">oppsettsveiledningen for OneDrive</a>.",
           "L_CLIENT_ID": "Program-ID (klient)",
           "L_SYNC_FOLDER_PATH": "Bane til synkroniseringsmappe",
           "L_TENANT_ID": "Leier-ID",
           "L_USE_CUSTOM_APP": "Bruk min egen Microsoft Entra-appregistrering",
           "OFFICIAL_MODE_INFO": "Den innebygde Microsoft 365-påloggingen brukes for denne appen. Bytt bare til egendefinert modus hvis du trenger din egen Entra-appregistrering.",
           "PLATFORM_INFO": "OneDrive-synkronisering er bare tilgjengelig i skrivebords- og mobilappene, ikke i nettleserversjonen.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Lagres i OneDrive-appmappen din (f.eks. super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Lagres i OneDrive-appmappen din (f.eks. work-manager)",
           "TENANT_ID_DESCRIPTION": "Bruk 'common' for pålogging med flere leiere",
           "USE_CUSTOM_APP_DESCRIPTION": "Aktiver dette hvis du vil oppgi din egen program-ID (klient)"
         },
         "TITLE": "Synkroniser",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>For å få det til å virke i en nettleser:</strong> Du må tillate at Super Productivity sender CORS-forespørsler til serveren din. For Nextcloud kan du for eksempel tillate «https://app.super-productivity.com» med appen <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Se <a href='https://github.com/nextcloud/server/issues/3131'>denne GitHub-tråden</a> for mer informasjon.",
-          "D_SYNC_FOLDER_PATH": "Sti relativ til WebDAV-serverens rot hvor synkroniseringsfiler vil bli lagret (f.eks. '/super-productivity' eller '/'). Dette er IKKE serverens interne katalogsti.",
-          "INFO": "<strong>Advarsel:</strong> Generell WebDAV-synkronisering er <strong>eksperimentell og leveres som den er, uten støtte</strong>. WebDAV varierer enormt mellom servere, og de aller fleste problemene skyldes oppsettet eller særegenheter hos leverandøren din (CORS, autentisering, avvik fra standarden, fillåsing osv.), <strong>ikke Super Productivity</strong>. Vi kan ikke feilsøke enkelte WebDAV-servere, så løs slike problemer med leverandøren din, og ikke meld dem til oss som feil. Bruker du Nextcloud, velger du det egne Nextcloud-alternativet. For pålitelig synkronisering med full støtte bør du vurdere Dropbox eller SuperSync.",
+          "CORS_INFO": "<strong>For å få det til å virke i en nettleser:</strong> Du må tillate at Work Manager sender CORS-forespørsler til serveren din. For Nextcloud kan du for eksempel tillate adressen du åpner Work Manager på (som «https://work-manager.example.com») med appen <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Se <a href='https://github.com/nextcloud/server/issues/3131'>denne GitHub-tråden</a> for mer informasjon.",
+          "D_SYNC_FOLDER_PATH": "Sti relativ til WebDAV-serverens rot hvor synkroniseringsfiler vil bli lagret (f.eks. '/work-manager' eller '/'). Dette er IKKE serverens interne katalogsti.",
+          "INFO": "<strong>Advarsel:</strong> Generell WebDAV-synkronisering er <strong>eksperimentell og leveres som den er, uten støtte</strong>. WebDAV varierer enormt mellom servere, og de aller fleste problemene skyldes oppsettet eller særegenheter hos leverandøren din (CORS, autentisering, avvik fra standarden, fillåsing osv.), <strong>ikke Work Manager</strong>. Vi kan ikke feilsøke enkelte WebDAV-servere, så løs slike problemer med leverandøren din, og ikke meld dem til oss som feil. Bruker du Nextcloud, velger du det egne Nextcloud-alternativet. For pålitelig synkronisering bør du vurdere Dropbox eller SuperSync.",
           "L_BASE_URL": "Base URL",
           "L_PASSWORD": "Passord",
           "L_SYNC_FOLDER_PATH": "Synkroniseringsmappebane",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Krypterte data mottatt, men ingen krypteringspassord er konfigurert. Sett krypteringspassordet i synkroniseringsinnstillingene.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Kryptering er påkrevd for SuperSync. Sett et krypteringspassord for å fortsette synkroniseringen.",
         "ERROR_CORS": "WebDAV-synkroniseringsfeil: Nettverksforespørsel mislyktes.\n\nDette kan være et CORS-problem. Vennligst sørg for:\n- Ditt WebDAV-server tillater Cross-Origin-forespørsler\n- Server-URL-en er korrekt og tilgjengelig\n- Du har en fungerende internettforbindelse",
-        "ERROR_PAYLOAD_TOO_LARGE": "Synkroniseringsfeil: Dataene dine er for store til å lastes opp.\n\nSynkroniseringsserveren avviste opplastingen fordi den er for stor eller for kompleks. Dataene ble IKKE synkronisert, men de er fortsatt på denne enheten.\n\nSkriv til contact@super-productivity.com, så hjelper vi deg.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Synkroniseringsfeil: Dataene dine er for store til å lastes opp.\n\nSynkroniseringsserveren avviste opplastingen fordi den er for stor eller for kompleks. Dataene ble IKKE synkronisert, men de er fortsatt på denne enheten.\n\nMeld fra på https://github.com/2TKs2/work-manager/issues, så hjelper vi deg.",
         "ERROR_PERMISSION": "Filtilgang nektet. Vennligst sjekk filsystemtillatelsene dine.",
         "ERROR_PERMISSION_FLATPAK": "Filtilgang nektet. Gi filsystemtillatelse via Flatseal eller bruk en sti innenfor ~/.var/app/",
-        "ERROR_PERMISSION_SNAP": "Filtilgang nektet. Kjør 'snap connect superproductivity:home' eller bruk en sti innenfor ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Filtilgang nektet. Kjør 'snap connect workmanager:home' eller bruk en sti innenfor ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Eksterne synkroniseringsdata kan ikke leses (de kan være avkortet eller skadet). De lokale dataene dine er trygge. Du kan overskrive de eksterne dataene med de lokale dataene dine.",
         "ERROR_REMOTE_FILE_EMPTY": "Den eksterne synkroniseringsfilen er tom. Dette kan skje etter en avbrutt synkronisering. Vil du overskrive de eksterne dataene med de lokale dataene dine?",
         "ERROR_REMOTE_FILE_LOCKED": "Den eksterne synkroniseringsfilen er låst av serveren. Dette kan løse seg ved neste synkroniseringsforsøk.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Synkroniseringsserveren svarte med en nettside i stedet for synkroniseringsdataene dine (f.eks. en innloggings-, proxy- eller feilside). Fjerndataene dine er sannsynligvis intakte — sjekk server-URL, påloggingsdetaljer og nettverk, og prøv igjen. Hvis problemet vedvarer, kan du overskrive fjerndataene via Synkroniseringsinnstillinger → Tving overskriving.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Eksterne synkroniseringsdata bruker en inkompatibel formatversjon. Sørg for at alle enheter kjører samme versjon av Super Productivity.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synkroniseringen mislyktes: serverens sertifikat er ikke klarert på denne enheten, er utløpt eller samsvarer ikke med serveradressen.\n\nFor et selvsignert sertifikat eller en privat CA, søk etter «CA-sertifikat» i Android-innstillingene og installer det der (ikke som «VPN- og appbrukersertifikat»). Sertifikatet må oppgi serverens adresse som Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Trinnvis veiledning</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Eksterne synkroniseringsdata bruker en inkompatibel formatversjon. Sørg for at alle enheter kjører samme versjon av Work Manager.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synkroniseringen mislyktes: serverens sertifikat er ikke klarert på denne enheten, er utløpt eller samsvarer ikke med serveradressen.\n\nFor et selvsignert sertifikat eller en privat CA, søk etter «CA-sertifikat» i Android-innstillingene og installer det der (ikke som «VPN- og appbrukersertifikat»). Sertifikatet må oppgi serverens adresse som Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Trinnvis veiledning</a>",
         "WARN_CLIENT_ID_REGENERATED": "Synkroniseringsenhetens ID var ugyldig og er opprettet på nytt. Det kan oppstå en synkroniseringskonflikt ved neste synkronisering.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Feil under synkronisering. Kan ikke lese eksterne data. Kanskje du aktiverte kryptering og det lokale passordet ikke samsvarer med det som ble brukt til å kryptere de eksterne dataene?",
         "FINISH_DAY_SYNC_ERROR": "Synkroniseringsfeil ved avslutning av dagen. Prøv igjen.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Nedlastede endringer kunne ikke tas i bruk fullstendig. Synkroniseringen er satt på pause for å beskytte dataene dine. Start appen på nytt for å prøve igjen. Hvis dette fortsetter å skje, må du gjenopprette en sikkerhetskopi.",
         "INITIAL_SYNC_ERROR": "Første synkronisering mislyktes",
         "INTEGRITY_CHECK_FAILED": "Dataintegritetsproblem oppdaget. Automatisk reparasjon forsøkt. Hvis du opplever problemer, last inn appen på nytt.",
-        "INTEGRITY_TAMPER_DETECTED": "Synkroniseringen stoppet: Dataene fra serveren besto ikke en integritetskontroll. De lokale dataene dine er trygge. På en oppdatert enhet der du har kontrollert at alle gjeldende data finnes, eksporterer du en sikkerhetskopi og bruker deretter «Tving overskriving» i de avanserte synkroniseringsinnstillingene. Hold andre enheter frakoblet til det er ferdig. Hvis ikke, stopp og kontakt brukerstøtten.",
+        "INTEGRITY_TAMPER_DETECTED": "Synkroniseringen stoppet: Dataene fra serveren besto ikke en integritetskontroll. De lokale dataene dine er trygge. På en oppdatert enhet der du har kontrollert at alle gjeldende data finnes, eksporterer du en sikkerhetskopi og bruker deretter «Tving overskriving» i de avanserte synkroniseringsinnstillingene. Hold andre enheter frakoblet til det er ferdig. Hvis ikke, stopp og meld fra på https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Autorisasjonskoden ble avvist. Prøv å autentisere på nytt og sørg for å kopiere koden nøyaktig.",
         "INVALID_OPERATION_PAYLOAD": "Ugyldig operasjon oppdaget. Endringer blir kanskje ikke lagret – last inn på nytt.",
         "LEGACY_FORMAT_DETECTED": "Synkroniseringsformatet samsvarer ikke: Det eksterne lageret ble sist skrevet av en eldre appversjon (v16.x eller tidligere) som bruker et annet synkroniseringsformat. Oppdater alle enhetene dine til samme appversjon. «Tving overskriving» opphever blokkeringen på denne enheten ved å skrive det nye formatet ved siden av de eldre filene. Bruk dette bare hvis ingen eldre enheter skal synkronisere med dette eksterne lageret lenger. Ellers vil de stille avvike fra denne enheten.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "Synkroniseringsforespørselen mislyktes på grunn av et midlertidig nettverksproblem. Endringene dine forblir lokale, og synkroniseringen prøver igjen.",
         "NEWER_VERSION_AVAILABLE": "Noen endringer er fra en nyere appversjon. Vurder å oppdatere for full kompatibilitet.",
         "OAUTH_STATE_INVALID": "OAuth state samsvarer ikke — callback-URL-en samsvarte ikke med forespørselen fra denne enheten. Prøv å autentisere på nytt.",
-        "ONEDRIVE_AUTH_FAILED": "OneDrive-påloggingen mislyktes under tokensteget ({{error}}). Dette betyr vanligvis at Microsoft Entra-appregistreringen din ikke er konfigurert som en offentlig klient. Se <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">oppsettsveiledningen for OneDrive</a>.",
+        "ONEDRIVE_AUTH_FAILED": "OneDrive-påloggingen mislyktes under tokensteget ({{error}}). Dette betyr vanligvis at Microsoft Entra-appregistreringen din ikke er konfigurert som en offentlig klient. Se <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">oppsettsveiledningen for OneDrive</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Noen synkroniseringsoperasjoner mislyktes og kunne ikke brukes. Data kan være ufullstendige.",
         "OVERWRITE_SERVER_FAILED": "Kunne ikke overskrive serverdata: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Noen nedlastede endringer kunne ikke tas i bruk. Synkroniseringen er satt på pause for å beskytte dataene dine. Start appen på nytt for å prøve igjen.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Synkroniseringen stoppet fordi noen endringer ikke kan slås sammen trygt. Velg «Løs…» eller synkroniser manuelt for å bestemme hvilken versjon du vil beholde. Dette erstatter alle data på én side. Rapporter gjerne denne koden: {{details}}",
         "UPLOAD_ERROR": "Ukjent opplastingsfeil (innstillinger korrekte?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Endringene dine kunne ikke lastes opp ved flere synkroniseringer på rad. De blir værende på denne enheten, og synkroniseringen fortsetter å prøve. Hvis dette fortsetter, sjekk synkroniseringsserveren eller proxy-innstillingene.",
-        "UPLOAD_OPS_REJECTED": "Synkroniseringsserveren avviste {{count}} endring(er), så de når ikke de andre enhetene dine. Hvis dette fortsetter, skriv til contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Synkroniseringsserveren avviste {{count}} endring(er), så de når ikke de andre enhetene dine. Hvis dette fortsetter, meld fra på https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Synkronisering har sporet {{originalSize}} enheter/nettlesere, som overskrider grensen på {{maxSize}}. Inaktive enhetsoppføringer ble fjernet. Vurder en synkroniseringstilbakestilling hvis du opplever problemer.",
         "VERSION_TOO_OLD": "Appversjonen din er for gammel for de synkroniserte dataene. Oppdater!",
         "VERSION_UNSUPPORTED": "Kan ikke synkronisere: Noen data kommer fra en appversjon som ikke lenger støttes. Synkroniseringen stopper før dem. Det kan hjelpe å oppdatere appen på de andre enhetene dine.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "Skriv inn tittelen du vil gi oppgaven, og trykk på <kbd>Enter</kbd>. <strong>Gjør dette et par ganger til du har minst 4 oppgaver med forskjellige titler</strong>.",
       "KB_FOCUSED_TITLE": "En oppgave i fokus",
       "KB_FOCUSED_TXT": "Ser du den <span class=\"shepherd-colored-border\">fargede rammen</span> rundt den første oppgaven? Den betyr at oppgaven er i fokus. Klikk et annet sted for å fjerne fokuset.",
-      "KB_INTRO": "<p>Den mest effektive måten å bruke Super Productivity på er med hurtigtastene. Ta det med ro, det er bare en håndfull viktige :)</p><p>De fleste kan du stille inn under {{path}}, men la oss begynne med noe mer praktisk.</p>",
+      "KB_INTRO": "<p>Den mest effektive måten å bruke Work Manager på er med hurtigtastene. Ta det med ro, det er bare en håndfull viktige :)</p><p>De fleste kan du stille inn under {{path}}, men la oss begynne med noe mer praktisk.</p>",
       "KB_LOST_TITLE": "Sette oppgaver i fokus",
       "KB_LOST_TXT": "Hvis du mister fokus, kan du alltid bruke tasten {{key}} for å gå til hovedlisten og sette den første oppgaven i fokus.",
       "KB_MORE_TITLE": "Flere hurtigtaster for oppgaver",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Importer fra Microsoft To Do",
     "IMPORT_FROM_TODOIST": "Importer fra Todoist",
     "IMPORT_FROM_URL": "Importer fra URL",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Vennligst skriv inn den fullstendige URL-en til Super Productivity sikkerhetskopi JSON-filen du ønsker å importere.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Vennligst skriv inn den fullstendige URL-en til Work Manager sikkerhetskopi JSON-filen du ønsker å importere.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Importer fra URL",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Importer fra URL",
     "PRIVACY_EXPORT": "Eksporter data (anonymisert)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Eksporter anonymiserte data (for å sende til contact@super-productivity.com for feilsøking)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Eksporter anonymiserte data (for feilsøking)",
     "S_BACKUP_DOWNLOADED": "Sikkerhetskopien er eksportert",
     "S_BACKUP_SAVED_TO": "Sikkerhetskopien er lagret i {{path}}",
     "S_ERR_IMPORT_FAILED": "Import av data mislyktes",
@@ -2754,7 +2754,7 @@
       "BOARDS": "Visninger",
       "BOARDS_HINT": "Lagrede visninger i sidemenyen. Hver visning viser oppgaver fra alle prosjekter etter merke, prosjekt, forfallsdato eller ferdigstatus, i én eller flere kolonner, som en Kanban-tavle eller en Eisenhower-matrise.",
       "DONATE_PAGE": "Donasjonsside",
-      "DONATE_PAGE_HINT": "Viser et menyvalg med måter å støtte utviklingen av appen på.",
+      "DONATE_PAGE_HINT": "Viser et menyvalg for å støtte den opprinnelige utvikleren av Super Productivity.",
       "EXTEND_WITH_PLUGINS": "Finn flere funksjoner i Plugins",
       "FINISH_DAY": "Avslutt dagen",
       "FINISH_DAY_HINT": "En knapp under dagens oppgaver som åpner et sammendrag av dagen din og flytter ferdige oppgaver til arkivet.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Importer hendelser automatisk som oppgaver for gjeldende dag",
-      "BROWSER_WARNING": "På grunn av cross-origin- og WebView-begrensninger <b>vil dette sannsynligvis IKKE virke i nettleser- eller Android-versjonen av Super Productivity.<br /> <a href=\"https://super-productivity.com/download/\">Last ned skrivebordsversjonen</a> for å bruke denne funksjonen!</b>",
+      "BROWSER_WARNING": "På grunn av cross-origin- og WebView-begrensninger <b>vil dette sannsynligvis IKKE virke i nettleser- eller Android-versjonen av Work Manager.<br /> <a href=\"https://github.com/2TKs2/work-manager/releases\">Last ned skrivebordsversjonen</a> for å bruke denne funksjonen!</b>",
       "CAL_COLOR": "Kalenderfarge",
       "CAL_PATH": "URL til iCal-kilden",
       "CAL_NAME": "Visningsnavn (valgfritt)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "Ta med hendelser som samsvarer med regulært uttrykk (valgfritt)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Bare hendelser med en tittel som samsvarer med dette regulære uttrykket, vises. La feltet stå tomt for å ta med alle hendelser. Eksempel: meeting|standup",
       "INVALID_REGEX": "Ugyldig regulært uttrykk",
-      "HELP": "Du kan integrere kalendere for å bli påminnet og legge dem til som oppgaver i Super Productivity. Integreringen fungerer ved å bruke iCal-formatet. For at dette skal fungere, må kalenderne dine være tilgjengelige enten via Internett eller filsystemet.",
+      "HELP": "Du kan integrere kalendere for å bli påminnet og legge dem til som oppgaver i Work Manager. Integreringen fungerer ved å bruke iCal-formatet. For at dette skal fungere, må kalenderne dine være tilgjengelige enten via Internett eller filsystemet.",
       "REFERENCE_CALENDAR": "Referansekalender (bare visning, ingen oppgaver opprettes)",
       "SHOW_BANNER_THRESHOLD": "Vis et varsel X før hendelsen (blank for deaktivert)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "Vis deloppgaver",
       "GLOBAL_ADD_NOTE": "Legg til et nytt notat",
       "GLOBAL_ADD_TASK": "Legg til ny oppgave",
-      "GLOBAL_SHOW_HIDE": "Vis / skjul Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Vis / skjul Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Bytt tidssporing for siste aktive oppgave",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Vis/skjul oppgavewidgeten",
       "GO_TO_DAILY_AGENDA": "Gå til Agenda",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Lar lokale skript styre appen via http://127.0.0.1:3876. Forespørsler krever tilgangstokenet som vises nedenfor. Hold det hemmelig, og lag et nytt hvis det kan ha blitt kjent for andre. Alle programmer som kjører under brukeren din på denne datamaskinen, kan lese tokenet og endre oppgavene dine. Innstillingen gjelder bare denne datamaskinen og synkroniseres ikke.",
       "LOCAL_REST_API_TOKEN": "Tilgangstoken",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Generer tilgangstoken på nytt",
-      "LOCAL_REST_API_TOKEN_ERROR": "Tilgangstokenet kunne ikke lagres, så API-et kjører ikke. Sjekk at Super Productivity kan skrive til datamappen sin, og bruk deretter Generer på nytt for å prøve igjen.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Tilgangstokenet kunne ikke lagres, så API-et kjører ikke. Sjekk at Work Manager kan skrive til datamappen sin, og bruk deretter Generer på nytt for å prøve igjen.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Det nye tilgangstokenet kunne ikke lagres. Det forrige tokenet er fortsatt gyldig.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Kunne ikke lagre innstillingen for det lokale REST-API-et.",
       "LOCAL_REST_API_STATUS_LISTENING": "Kjører på {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Standard påminnelsesvalg valgt ved oppretting av oppgaver",
       "DISABLE_REMINDERS": "Deaktiver alle påminnelser",
       "DUE_DATE_NOTIFICATION_HOUR": "Time for varsler om planlagte oppgaver (0-23)",
-      "HELP": "<p><strong>Viktig:</strong> Påminnelser bruker <strong>lokale varslinger</strong>, ikke push-varslinger. Dette betyr at appen må ha vært åpnet minst én gang på enheten din for at påminnelser skal bli planlagt. Påminnelser satt på en annen enhet vil bare vises etter at appen synkroniserer på målenheten.</p><p>På <strong>iOS</strong>, sørg for at varslinger er aktivert for Super Productivity i enhetsinnstillingene under «Innstillinger» > «Varslinger».</p>",
+      "HELP": "<p><strong>Viktig:</strong> Påminnelser bruker <strong>lokale varslinger</strong>, ikke push-varslinger. Dette betyr at appen må ha vært åpnet minst én gang på enheten din for at påminnelser skal bli planlagt. Påminnelser satt på en annen enhet vil bare vises etter at appen synkroniserer på målenheten.</p><p>På <strong>iOS</strong>, sørg for at varslinger er aktivert for Work Manager i enhetsinnstillingene under «Innstillinger» > «Varslinger».</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Vis nedtellingsbanner før påminnelser forfaller",
       "IS_FOCUS_WINDOW": "Fokuser appvinduet når påminnelse utløses",
       "NOTIFY_ON_DUE_DATE": "Vis varsler for oppgaver som er planlagt i dag",
@@ -3286,7 +3286,7 @@
     "DELETE_PROJECT": "Slett prosjekt",
     "DELETE_TAG": "Slett merke",
     "DISABLE_FEATURE": "Deaktiver funksjon",
-    "DONATE": "Støtt oss",
+    "DONATE": "Doner",
     "DUPLICATE_PROJECT": "Dupliser",
     "EML_EMPTY": "E-posten som ble sluppet, mangler avsender eller emne",
     "EML_PARSE_ERROR": "Beklager, vi kunne ikke lese denne e-postfilen. Den kan være skadet eller ha et format som ikke støttes.",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "Legg til oppgave uten ansvarlig",
     "CLAIM": "Ta oppgaven",
     "CLAIM_ALREADY_TAKEN": "Noen andre har allerede tatt denne oppgaven.",
-    "CLAIM_IMPORT_FAILED": "Oppgaven er tatt i Plainspace. Super Productivity kunne ikke legge den til i listen din.",
+    "CLAIM_IMPORT_FAILED": "Oppgaven er tatt i Plainspace. Work Manager kunne ikke legge den til i listen din.",
     "CLAIM_POOL_TITLE": "Tilgjengelige oppgaver",
     "CLAIM_REQUEST_FAILED": "Kunne ikke ta denne oppgaven. Sjekk tilkoblingen og prøv igjen.",
     "CLAIM_SUCCESS": "Oppgaven ble tatt og lagt til i listen din.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "Den kontoen er ikke medlem av dette prosjektets Space. Koble til med kontoen du delte det med.",
       "RATE_LIMITED": "For mange forsøk. Vent {{minutes}} minutter, og prøv deretter igjen.",
       "REPLACE": "Erstatt nøkkel",
-      "REPLACE_WARNING": "Hvis du erstatter den, kobles den gamle nøkkelen fra. Super Productivity på de andre enhetene dine får den nye nøkkelen når de synkroniserer (uten synkronisering ber de deg koble til på nytt); andre apper som bruker den gamle nøkkelen, trenger den nye.",
+      "REPLACE_WARNING": "Hvis du erstatter den, kobles den gamle nøkkelen fra. Work Manager på de andre enhetene dine får den nye nøkkelen når de synkroniserer (uten synkronisering ber de deg koble til på nytt); andre apper som bruker den gamle nøkkelen, trenger den nye.",
       "RESEND": "Send koden på nytt",
       "RESEND_IN": "Send på nytt om {{seconds}} s",
       "RETRY": "Prøv igjen",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "Prosjektet ble delt på Plainspace. Oppgaver som tildeles deg, importeres automatisk.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Opprett nytt område",
-      "DATA_NOTICE": "Oppgavetitler, ferdigstatus og planlagte tidspunkter for delte oppgaver lagres på {{host}}. Notater, underoppgaver og registrert tid blir værende i Super Productivity.",
+      "DATA_NOTICE": "Oppgavetitler, ferdigstatus og planlagte tidspunkter for delte oppgaver lagres på {{host}}. Notater, underoppgaver og registrert tid blir værende i Work Manager.",
       "DISCONNECT": "Koble fra kontoen",
       "DISCONNECT_HINT": "Frakobling fjerner den lagrede kontoen fra denne enheten. Eksisterende prosjektintegrasjoner fortsetter å synkronisere. For å stoppe dem åpner du hver aktuelle Plainspace-integrasjon i panelet for oppgaveleverandører og velger tannhjulikonet → Slett.",
       "ERROR": "Kunne ikke nå Plainspace. Sjekk forbindelsen og at tokenet fortsatt er gyldig, og prøv deretter igjen.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "Kopier prompt til AI-en din",
       "COPY_FAILED": "Kopiering til utklippstavlen mislyktes.",
       "COPY_PROMPT_HINT": "Lim inn den kopierte prompten i en AI-chat som ChatGPT, Claude eller Gemini. Lim deretter inn svaret her.",
-      "SAFETY_HINT": "Plugins kan lese og endre dataene dine. Prøv nye på testdata først, f.eks. på test-app.super-productivity.com.",
+      "SAFETY_HINT": "Plugins kan lese og endre dataene dine. Prøv nye på testdata først.",
       "NEXT": "Neste: lim inn svaret",
       "STEP_PASTE": "2. Lim inn svaret fra AI-en",
       "ANSWER_LABEL": "Hele svaret fra AI-en",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Kunne ikke koble til broen for kjøring av Node.js. Prøv å deaktivere og aktivere pluginen på nytt.",
     "PLUGIN_LOAD_FAILED": "Pluginen «{{pluginName}}» kunne ikke lastes inn: {{error}}",
     "COMMUNITY_PLUGINS": "Fellesskapsplugins",
-    "COMMUNITY_WARNING": "Fellesskapsplugins blir ikke gjennomgått av Super Productivity-teamet. Installer dem på egen risiko.",
+    "COMMUNITY_WARNING": "Fellesskapsplugins blir ikke gjennomgått. Installer dem på egen risiko.",
     "COMMUNITY_GET_LISTED": "Få pluginen din vist her",
     "COMMUNITY_INSTALL": "Installer v{{version}}",
     "COMMUNITY_UPDATE": "Oppdater til v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "Data denne pluginen sender fra enheten din (endret i denne versjonen)",
       "NONE": "Sender ingen data fra enheten din.",
       "NOT_DECLARED": "Denne pluginen oppgir ikke hvilke data den sender.",
-      "DECLARED_BY_AUTHOR": "Oppgitt av pluginens utvikler; Super Productivity kan ikke kontrollere det.",
+      "DECLARED_BY_AUTHOR": "Oppgitt av pluginens utvikler; Work Manager kan ikke kontrollere det.",
       "USER_SERVER": "{{recipient}} (serveren du oppgir, under operatørens vilkår)",
       "ONLY_IF_TURNED_ON": "Bare hvis du slår det på: {{data}}",
       "PRIVACY_POLICY": "Personvernerklæring",

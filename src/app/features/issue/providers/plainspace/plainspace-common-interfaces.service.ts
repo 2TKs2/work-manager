@@ -60,7 +60,7 @@ export class PlainspaceCommonInterfacesService extends BaseIssueProviderService<
   getAddTaskData(
     issue: PlainspaceIssue,
   ): Partial<Readonly<TaskCopy>> & { title: string } {
-    // Import Plainspace's `scheduledAt` as the SP task's scheduled time so it
+    // Import Plainspace's `scheduledAt` as the WM task's scheduled time so it
     // shows in the app. A provider-supplied `dueWithTime` is routed by the import
     // pipeline through `addAndSchedule` (sets the time + a reminder + Today
     // membership). Poll updates keep it in sync via the override below.
@@ -229,7 +229,7 @@ export class PlainspaceCommonInterfacesService extends BaseIssueProviderService<
     _allExistingIssueIds: string[],
   ): Promise<IssueDataReduced[]> {
     const cfg = await firstValueFrom(this._getCfgOnce$(issueProviderId));
-    // Only tasks assigned to me become SP tasks; unclaimed tasks are claimed
+    // Only tasks assigned to me become WM tasks; unclaimed tasks are claimed
     // explicitly via the claim pool, never auto-imported.
     try {
       return await this._tracked(

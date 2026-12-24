@@ -74,13 +74,13 @@ describe('search-items.util', () => {
           title: 'Réunion Plan',
           notes: 'Call Bob',
           attachments: [
-            { id: 'link', type: 'LINK', path: 'https://example.com/ticket?id=SP-123' },
+            { id: 'link', type: 'LINK', path: 'https://example.com/ticket?id=WM-123' },
           ],
         }),
       ]);
       expect(item.normTitle).toBe('reunion plan');
       expect(item.normBody).toContain('call bob');
-      expect(item.normBody).toContain('https://example.com/ticket?id=sp-123');
+      expect(item.normBody).toContain('https://example.com/ticket?id=wm-123');
       // The snippet is cut from the notes, not from the text for matching.
       expect(item.body).toBe('Call Bob');
     });

@@ -1,4 +1,4 @@
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 import { readTasksFile } from '../helper/file-utils';
 import { parseMarkdown } from './markdown-parser';
 import { LocalUserCfg } from '../local-config';
@@ -16,7 +16,7 @@ export interface SyncDifference {
 }
 
 /**
- * Verifies that the state between Super Productivity and markdown file is in sync
+ * Verifies that the state between Work Manager and markdown file is in sync
  * Returns true if in sync, false otherwise with details about differences
  */
 export const verifySyncState = async (
@@ -25,7 +25,7 @@ export const verifySyncState = async (
   const differences: SyncDifference[] = [];
 
   try {
-    // Get tasks from SP
+    // Get tasks from WM
     const allTasks = await PluginAPI.getTasks();
     const projects = await PluginAPI.getAllProjects();
     const project = projects.find((p) => p.id === config.projectId);
@@ -37,7 +37,7 @@ export const verifySyncState = async (
       if (spTasks.length > 0) {
         differences.push({
           type: 'missing-in-md',
-          message: `Markdown file is empty but SP has ${spTasks.length} tasks`,
+          message: `Markdown file is empty but WM has ${spTasks.length} tasks`,
         });
       }
       return { isInSync: differences.length === 0, differences };
@@ -67,18 +67,18 @@ export const verifySyncState = async (
         differences.push({
           type: 'missing-in-md',
           taskId,
-          message: `Task "${spTask.title}" exists in SP but not in markdown`,
+          message: `Task "${spTask.title}" exists in WM but not in markdown`,
         });
       }
     }
 
-    // Check for tasks missing in SP
+    // Check for tasks missing in WM
     for (const [taskId, mdTask] of mdTaskMap) {
       if (!spTaskMap.has(taskId)) {
         differences.push({
           type: 'missing-in-sp',
           taskId,
-          message: `Task "${mdTask.title}" exists in markdown but not in SP`,
+          message: `Task "${mdTask.title}" exists in markdown but not in WM`,
         });
       }
     }
@@ -224,7 +224,7 @@ export const logSyncVerification = (
       if (diff.details) {
         // For order mismatches, show the actual arrays for better debugging
         if (diff.type === 'order-mismatch' && diff.details.sp && diff.details.md) {
-          console.log(`    SP order: [${diff.details.sp.join(', ')}]`);
+          console.log(`    WM order: [${diff.details.sp.join(', ')}]`);
           console.log(`    MD order: [${diff.details.md.join(', ')}]`);
         } else {
           console.log(`    Details:`, diff.details);

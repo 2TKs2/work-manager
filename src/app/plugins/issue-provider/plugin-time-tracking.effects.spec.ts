@@ -4,7 +4,7 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing';
 import { TranslateService } from '@ngx-translate/core';
 import { firstValueFrom, of, ReplaySubject } from 'rxjs';
 import { Action } from '@ngrx/store';
-import type { PluginTimeTracking } from '@super-productivity/plugin-api';
+import type { PluginTimeTracking } from '@work-manager/plugin-api';
 import { LOCAL_ACTIONS } from '../../util/local-actions.token';
 import { TaskSharedActions } from '../../root-store/meta/task-shared.actions';
 import { TaskService } from '../../features/tasks/task.service';

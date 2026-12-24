@@ -1,12 +1,5 @@
 import { LS } from '../../core/persistence/storage-keys.const';
-import {
-  DistChannel,
-  detectChannel,
-  getAppVersionStr,
-} from '../../util/get-app-version-str';
-import { MS_STORE_REVIEW_URL } from '../../../../electron/shared-with-frontend/is-external-url-allowed';
-import { getOsLabel } from '../../core/util/get-os-label';
-import { PlatformCode, getCurrentPlatformCode } from '../../core/util/generate-client-id';
+import { DistChannel, detectChannel } from '../../util/get-app-version-str';
 
 // Device-local only. localStorage keys are implicitly excluded from sync exports.
 //
@@ -42,20 +35,10 @@ export const ERROR_SUPPRESSION_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 // wall-clock floor of ~this many days. Afterwards the normal cadence resumes.
 export const FEEDBACK_SUPPRESSION_STARTS = 90;
 
-export const MAINTAINER_EMAIL = 'contact@super-productivity.com';
-const PLAY_STORE_URL =
-  'https://play.google.com/store/apps/details?id=com.superproductivity.superproductivity';
-const APP_STORE_URL = 'https://apps.apple.com/app/id1482572463';
-const HOW_TO_RATE_URL =
-  'https://github.com/super-productivity/super-productivity/blob/master/docs/how-to-rate.md';
-// Web and direct desktop downloads have no app store to rank in; a GitHub star is
-// the equivalent social-proof/discovery signal for them, so that's the CTA there
-// instead of the near-zero-conversion "how to rate" doc.
-const GITHUB_REPO_URL = 'https://github.com/super-productivity/super-productivity';
-export const DISCUSSIONS_URL =
-  'https://github.com/super-productivity/super-productivity/discussions/new';
+const GITHUB_REPO_URL = 'https://github.com/2TKs2/work-manager';
+export const FEEDBACK_URL = 'https://github.com/2TKs2/work-manager/issues/new/choose';
 export const CONTRIBUTING_URL =
-  'https://github.com/super-productivity/super-productivity/blob/master/CONTRIBUTING.md';
+  'https://github.com/2TKs2/work-manager/blob/master/CONTRIBUTING.md';
 
 export interface RateDialogState {
   lastShownAppStartDay: number;
@@ -178,45 +161,13 @@ export interface PrimaryCta {
 }
 
 /**
- * Asks for the rating where this copy of the app was installed. The parameter is
- * a test seam.
+ * The app is in no app store, so every build asks for a GitHub star. Once it is
+ * listed in the App Store and on Google Play, `true` makes the iOS and Play builds
+ * ask with the native review card there instead, see RatePromptService.
  */
-export const getPrimaryCta = (channel: DistChannel = detectChannel()): PrimaryCta => {
-  switch (channel) {
-    // F-Droid has no store ratings, so point those users at the neutral
-    // "how to rate / support" doc instead of the Play listing.
-    case 'android-fdroid':
-      return { labelKey: 'F.D_RATE.A_HOW', url: HOW_TO_RATE_URL };
-    // The play flavor normally uses the native review card and never reaches this
-    // dialog; this is only a fallback if the native flow is unavailable.
-    case 'android-play':
-      return { labelKey: 'F.D_RATE.BTN_RATE_PLAY_STORE', url: PLAY_STORE_URL };
-    case 'ios':
-      return { labelKey: 'F.D_RATE.BTN_RATE_APP_STORE', url: APP_STORE_URL };
-    case 'win-store':
-      return { labelKey: 'F.D_RATE.BTN_RATE_MICROSOFT_STORE', url: MS_STORE_REVIEW_URL };
-    default:
-      return { labelKey: 'F.D_RATE.BTN_STAR_GITHUB', url: GITHUB_REPO_URL };
-  }
-};
+export const IS_LISTED_IN_APP_STORES: boolean = false;
 
-/**
- * Platform line for the feedback mail. Builds on the shared platform code
- * rather than re-checking IS_* flags (#9353); the parameters are test seams.
- */
-export const getPlatformLabel = (
-  platform: PlatformCode = getCurrentPlatformCode(),
-  userAgent: string = navigator.userAgent,
-): string => {
-  if (platform === 'E') {
-    const os = getOsLabel(userAgent);
-    return os ? `Electron · ${os}` : 'Electron';
-  }
-  return { I: 'iOS', A: 'Android', B: 'Web' }[platform];
-};
-
-export const buildFeedbackMailto = (): string => {
-  const subject = 'Super Productivity feedback';
-  const body = `What I'd like to share:\n\n\n---\nApp version: ${getAppVersionStr()}\nPlatform: ${getPlatformLabel()}`;
-  return `mailto:${MAINTAINER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-};
+export const getPrimaryCta = (): PrimaryCta => ({
+  labelKey: 'F.D_RATE.BTN_STAR_GITHUB',
+  url: GITHUB_REPO_URL,
+});

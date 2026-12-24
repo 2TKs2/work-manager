@@ -1,7 +1,7 @@
 /**
  * Tablet capture spec — runs against ipad13 (1032×1376 CSS portrait),
  * android7Tablet (960×600 CSS landscape) and android10Tablet (800×1280 CSS
- * portrait). All render SP's desktop layout (≥ 768 CSS px) but none has the
+ * portrait). All render WM's desktop layout (≥ 768 CSS px) but none has the
  * room for the right-hand notes / schedule day-panel that the desktopMaster
  * scenes rely on, so we keep the scenes panel-free.
  *

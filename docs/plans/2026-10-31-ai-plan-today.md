@@ -84,17 +84,17 @@ main items were spot-checked against the API.
 | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
 | **AI plans my day**                     | #4718 "How to integrate AI?" (closed; maintainer: a plugin with your own key or a local model) · #4885 LLM turns a goal into a plan (closed; maintainer: paste a chatbot's list) · two lines in wishlist discussion #3812 | 0 · 0 · 2                    |
 | **Rule-based auto-scheduling**          | Discussion #6051, community **AutoPlan** plugin ("as if it was an AI, but it isn't"), already one-click in the plugin directory · #10824 reuse today's plan for tomorrow (open) · discussion #5278                        | 6 · 0 · 1                    |
-| **External assistants (MCP, API, CLI)** | #7056 API/CLI so AI agents can control SP (closed, local REST API shipped) · #11246 official CLI and MCP (open) · discussions #4770, #7256, #7895, #8385, #9704, #11350                                                   | 14 · 0 · ≤ 3 each, ~19 total |
+| **External assistants (MCP, API, CLI)** | #7056 API/CLI so AI agents can control WM (closed, local REST API shipped) · #11246 official CLI and MCP (open) · discussions #4770, #7256, #7895, #8385, #9704, #11350                                                   | 14 · 0 · ≤ 3 each, ~19 total |
 | **Against AI**                          | #5952 remove default plugins, "I strongly prefer to not have any AI related tools" (open) · discussion #9120 how to disable auto-scheduling                                                                               | 0 · 0                        |
 
 **What this says:**
 
 - Nobody asks for a built-in AI planner. The two asks were answered "use a
   plugin with your own key", which is this plan.
-- AI interest concentrates on **external** assistants controlling SP (#7056,
+- AI interest concentrates on **external** assistants controlling WM (#7056,
   14 reactions): the agent endpoint and desktop MCP path (§ 9).
 - **Voice capture** is a listed scorecard gap (TickTick, Todoist and To Do List
-  have it) with no SP issue ([gaps](../market/scorecard.md#gaps)).
+  have it) with no WM issue ([gaps](../market/scorecard.md#gaps)).
 - Many users don't want AI (survey Q8, per the maintainer) and #5952 objects to
   AI shipped by default. **Maintainer decision, 2026-10-31:** fine as an
   optional plugin.
@@ -109,7 +109,7 @@ it.
 
 Checked 2026-10-31 by a research subagent from vendor docs, changelogs and
 review sites; no hands-on use. **(2nd)** = secondhand or aggregator only. The
-Ollama endpoint and SP issue numbers were re-checked directly.
+Ollama endpoint and WM issue numbers were re-checked directly.
 
 ### 2.1 Voice and natural-language task apps
 
@@ -615,11 +615,11 @@ deletes stay reviewed either way.
 The agent endpoint plan lets assistants read the day and plan; the desktop MCP
 endpoint on master has read and create tools (`electron/mcp/mcp-tools.ts`).
 Claude, ChatGPT and Gemini apps already have voice, so a user with one of them
-can speak to SP that way today, for capture.
+can speak to WM that way today, for capture.
 
 - **External:** people who plan in conversation with their own assistant and
   subscription. Most AI demand points here (§ 1).
-- **Built-in:** one shortcut inside SP, no chat, results previewed in place.
+- **Built-in:** one shortcut inside WM, no chat, results previewed in place.
 
 They share nothing in v1 and neither blocks the other. If both grow, they
 should share the tool definitions (`add_task`, `update_task`…)
@@ -711,8 +711,8 @@ reordering Today, saved views, sending audio to a model.
    chat. Panel placeholder: "Add, change or find tasks…" plus the platform's
    dictation hint. **No default key:** plugin shortcuts can't carry one
    (`PluginShortcutCfg` has no key field); setup offers to bind one and
-   suggests Ctrl+Shift+K (free in SP's defaults; Ctrl+K is a common
-   command-palette key). The shortcut works only while SP is focused; a
+   suggests Ctrl+Shift+K (free in WM's defaults; Ctrl+K is a common
+   command-palette key). The shortcut works only while WM is focused; a
    system-wide key (like `globalShowHide`) would be a host change, later and
    only on demand.
 
@@ -733,8 +733,8 @@ publishing.
 
 - **License:** MIT, like the app; its "as is" clause covers warranty. No
   EULA.
-- **Bring your own key keeps SP out of the data flow.** Requests go from the
-  device to the provider under the user's own contract; SP receives nothing,
+- **Bring your own key keeps WM out of the data flow.** Requests go from the
+  device to the provider under the user's own contract; WM receives nothing,
   so it is neither controller nor processor. A shared key, proxy or hosted
   tier would change that and is out of scope. No sign-in with a consumer
   Claude subscription; API keys only (secondary sources, Feb 2026; **check** Anthropic's primary

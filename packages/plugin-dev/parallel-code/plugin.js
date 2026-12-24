@@ -1,6 +1,6 @@
 // Parallel Code plugin: adds "Start in Parallel Code" to the task context menu.
 // The link carries only the task id. Parallel Code reads the title, notes,
-// project and issue link through Super Productivity's Local REST API and
+// project and issue link through Work Manager's Local REST API and
 // pre-fills its New Task form; nothing starts until the user confirms there.
 
 // Parallel Code is a desktop app for macOS and Linux; elsewhere the link has

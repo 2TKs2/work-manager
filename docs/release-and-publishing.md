@@ -3,6 +3,16 @@
 > **Status:** Maintained
 >
 > **Last verified against workflows:** 2026-09-12
+>
+> The runbook describes the channels of the original Super Productivity project. Work Manager has no
+> accounts for the stores, Docker Hub, npm or SignPath yet, so only the GitHub release
+> itself can work, and at first only with the Linux files: the Windows job stops without SignPath,
+> the Android job stops without a keystore in the `DROID_*` secrets, and the Mac files are neither
+> signed nor notarized without Apple certificates. Set up a channel before you rely on its section.
+>
+> Two parts are off until you set a repository variable to `true`: the Android build
+> (`ANDROID_SIGNING_ENABLED`, once the `DROID_*` secrets exist) and the deploy of the web app
+> preview (`CLOUDFLARE_PAGES_ENABLED`, once the `CLOUDFLARE_*` secrets exist).
 
 The GitHub Actions workflows are the executable source of truth. Update this
 runbook in the same change whenever their triggers, channels, artifacts, or secret
@@ -34,7 +44,7 @@ grep -rni "not released yet" docs/wiki docs/public
 Remove each note whose feature is in this release. For a feature that stays out (behind a flag, or
 reverted), bump `vX.Y.Z` in its note to the version being released; for a
 reverted feature, remove its documentation too. Commit this on `master` before
-`npm version` and push it together with the version commit, so the daily docs deploy does not present a
+`npm version` and push it together with the version commit, so the docs on `master` do not present a
 feature as shipped long before the release is published.
 
 Start from a clean, current release commit and choose the appropriate semantic
@@ -123,7 +133,7 @@ Wait for every tag workflow to reach a terminal state. At minimum verify:
 
 - the draft release body contains the intended notes;
 - the expected Linux, macOS, signed Windows, Android, and Snap assets are present,
-  including `superProductivity-universal.dmg` and `latest-mac.yml`;
+  including `workManager-universal.dmg` and `latest-mac.yml`;
 - Windows signatures passed verification;
 - the Android final build reached the Play `internal` track;
 - Apple upload/submission has the expected final-versus-pre-release behavior; and
@@ -138,9 +148,11 @@ Releases are immutable once published: GitHub rejects later asset uploads, so a
 missing asset can only ship in a new version (v19.3.1 lost its universal DMG and
 `latest-mac.yml` this way, leaving DMG users on 19.3.0).
 
-Windows installations update themselves from the published release
-([`electron/self-update.ts`](../electron/self-update.ts)): the `vX.Y.Z` tag and the
-asset `Super-Productivity-Setup.exe`, signed as `CN=SignPath Foundation`, are what
+Windows installations can update themselves from the published release
+([`electron/self-update.ts`](../electron/self-update.ts)), but only once it is signed:
+until then, `IS_SETUP_SIGNED` in
+[`electron/various-shared.ts`](../electron/various-shared.ts) keeps this off. The `vX.Y.Z` tag and the
+asset `Work-Manager-Setup.exe`, signed as `CN=SignPath Foundation`, are what
 released versions look for. If one of these changes, released versions send their
 users to the download page. [`windows-self-update.yml`](../.github/workflows/windows-self-update.yml)
 updates an installed build of a branch to the newest published release.
@@ -296,7 +308,7 @@ for secret names. The main operational groups are:
   [Mac App Store signing](mac-app-store-code-signing-guide.md), and
   [certificate renewal](update-mac-certificates.md). The iOS home-screen widget
   requires separate app and extension provisioning profiles; see the
-  [widget signing setup](../ios/App/SupWidget/README.md#one-time-manual-setup-requires-apple-developer-portal--xcode).
+  [widget signing setup](../ios/App/WorkManagerWidget/README.md#one-time-manual-setup-requires-apple-developer-portal--xcode).
 - Windows signing: `SIGNPATH_API_TOKEN` and `SIGNPATH_ORGANIZATION_ID`; the
   project, signing-policy, and artifact-configuration slugs are fixed in
   `.github/workflows/build.yml`.
@@ -340,7 +352,7 @@ for development-only labels, secrets, and personal data before upload.
 - Reducing a new request does not restore quota already consumed. Check the
   SignPath organization page for the active quota period and remaining bytes;
   request an exception from SignPath or wait for the period reset if necessary.
-  Also verify that `SIGNPATH_API_TOKEN` is valid, that the `super-productivity`
+  Also verify that `SIGNPATH_API_TOKEN` is valid, that the `work-manager`
   project, `release-signing` policy, and `github-zip-pe` artifact configuration
   still exist under those exact slugs, and that the GitHub trusted build system
   is authorized for the organization. If those checks do not explain a rejection,

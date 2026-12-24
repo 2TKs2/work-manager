@@ -1,4 +1,4 @@
-import { OAuthFlowConfig } from '@super-productivity/plugin-api';
+import { OAuthFlowConfig } from '@work-manager/plugin-api';
 import { NATIVE_OAUTH_REDIRECT_URI } from './validate-redirect-uri.util';
 
 export interface OAuthPlatform {

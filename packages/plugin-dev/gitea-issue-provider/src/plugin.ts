@@ -3,7 +3,7 @@ import type {
   PluginHttpOptions,
   PluginIssue,
   PluginSearchResult,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import {
   asConfig,
   canConnect,

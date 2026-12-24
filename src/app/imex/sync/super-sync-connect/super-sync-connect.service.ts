@@ -56,8 +56,8 @@ export const normalizeSuperSyncBaseUrl = (input: string): string | null => {
   }
 };
 
-// The form's default too: the official server, or the local one in dev builds
-// and E2E runs.
+// The form's default too: the server of the original Super Productivity project,
+// or the local one in dev builds and E2E runs.
 const defaultBaseUrl = (): string =>
   (DEFAULT_GLOBAL_CONFIG.sync.superSync?.baseUrl ?? '').replace(/\/+$/, '');
 

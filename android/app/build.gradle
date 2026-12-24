@@ -18,7 +18,7 @@ def releaseConfigFields = getBuildConfigFields(appConfig, false)
 
 android {
     defaultConfig {
-        applicationId "com.superproductivity.superproductivity"
+        applicationId "com.twotk.workmanager"
         minSdkVersion 24
         targetSdkVersion 36
         compileSdk 36
@@ -136,7 +136,7 @@ android {
         }
     }
 
-    namespace "com.superproductivity.superproductivity"
+    namespace "com.twotk.workmanager"
 }
 
 dependencies {

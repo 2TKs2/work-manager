@@ -259,8 +259,9 @@ verify_supersync_image_revision() {
         echo "ERROR: The supersync image revision does not match the expected source revision."
         echo "       image: $image_revision"
         echo "       code:  $expected_revision"
-        echo "       Wait for the GHCR image build to finish, build/push the current image,"
-        echo "       or run ./scripts/deploy.sh --build."
+        echo "       The default image is the original Super Productivity project's and never"
+        echo "       matches a Work Manager checkout. Run ./scripts/deploy.sh --build, or build"
+        echo "       and push your own image and set SUPERSYNC_IMAGE."
         exit 1
     fi
 

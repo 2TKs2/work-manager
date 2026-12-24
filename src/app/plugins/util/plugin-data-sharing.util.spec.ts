@@ -1,4 +1,4 @@
-import type { PluginDataDestination } from '@super-productivity/plugin-api';
+import type { PluginDataDestination } from '@work-manager/plugin-api';
 import { T } from '../../t.const';
 import { isDataSharingChanged, renderDataSharingHtml } from './plugin-data-sharing.util';
 

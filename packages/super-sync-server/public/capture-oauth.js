@@ -32,7 +32,7 @@ form.addEventListener('submit', async (event) => {
       status.textContent =
         response.status === 429
           ? 'Too many attempts. Please try again later.'
-          : 'This code or connection has expired or is invalid. Start again from your assistant and create a new code in Super Productivity.';
+          : 'This code or connection has expired or is invalid. Start again from your assistant and create a new code in Work Manager.';
       return;
     }
     const result = await response.json();

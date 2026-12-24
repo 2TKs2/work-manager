@@ -1,5 +1,5 @@
 import typia from 'typia';
-import { SnackCfg } from '@super-productivity/plugin-api';
+import { SnackCfg } from '@work-manager/plugin-api';
 import { snackCfgToSnackParams } from './plugin-api-mapper';
 
 describe('snackCfgToSnackParams', () => {

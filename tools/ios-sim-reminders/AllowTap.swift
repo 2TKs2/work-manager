@@ -5,7 +5,7 @@ import XCTest
 /// answer it, and `simctl privacy` has no notification service.
 final class AllowTap: XCTestCase {
     func testAllowNotifications() {
-        XCUIApplication(bundleIdentifier: "com.super-productivity.app").launch()
+        XCUIApplication(bundleIdentifier: "com.twotk.workmanager").launch()
 
         let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
         let allow = springboard.buttons["Allow"]

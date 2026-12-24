@@ -33,7 +33,7 @@ const MAX_CHARS = 4000;
 // line that merely mentions "download" (e.g. a fix about a download dialog).
 const FOOTER_PATTERNS = [
   /check the wiki/i,
-  /^\s*for all current downloads/i,
+  /^\s*for (all current )?downloads\b/i,
   /^\s*for the latest version/i,
   /^\s*(see|view|read) the (full )?changelog/i,
   /releases\/latest\b/i,

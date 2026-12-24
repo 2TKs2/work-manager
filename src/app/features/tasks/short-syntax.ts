@@ -390,7 +390,7 @@ const parseNthWeekdaySyntax = (
 };
 
 // Todoist-style priority: "p1" is the most important, so it maps to the
-// highest of SP's levels. Only a whole, whitespace-delimited, lowercase word
+// highest of WM's levels. Only a whole, whitespace-delimited, lowercase word
 // counts, which keeps "mp3", "p10", "#p1", "+p1", "p1." and "P1" out — the
 // syntax is on by default, and an uppercase "P1" is far more often part of a
 // title ("Fix P1 incident") than typed as syntax. "p4" is deliberately not a

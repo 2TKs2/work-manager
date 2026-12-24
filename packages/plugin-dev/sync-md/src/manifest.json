@@ -3,12 +3,12 @@
   "manifestVersion": 1,
   "name": "sync.md",
   "version": "2.0.0",
-  "description": "Sync markdown files with SuperProductivity projects",
-  "author": "SuperProductivity",
-  "homepage": "https://github.com/super-productivity/super-productivity",
+  "description": "Sync markdown files with Work Manager projects",
+  "author": "Work Manager",
+  "homepage": "https://github.com/2TKs2/work-manager",
   "repository": {
     "type": "git",
-    "url": "https://github.com/super-productivity/super-productivity.git"
+    "url": "https://github.com/2TKs2/work-manager.git"
   },
   "minSupVersion": "10.0.0",
   "permissions": [

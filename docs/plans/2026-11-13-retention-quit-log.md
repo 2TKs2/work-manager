@@ -1,5 +1,8 @@
 # Retention quit log
 
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
+
 Public reports of people stopping, nearly stopping, or hitting a failure that would plausibly make a typical user quit. This log belongs to the [retention plan](2026-11-13-retention.md), which owns the method and the conclusions. Append monthly; count quarterly.
 
 **Rules:**

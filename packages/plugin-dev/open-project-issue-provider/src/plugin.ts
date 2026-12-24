@@ -4,7 +4,7 @@ import type {
   PluginIssueTransition,
   PluginSearchResult,
   PluginTimeEntry,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import {
   asConfig,
   basicAuth,

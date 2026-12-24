@@ -1,5 +1,8 @@
 # Market position
 
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
+
 Where Super Productivity has to be the best app on the market, which apps we
 measure against, and how the comparison is kept current. The data lives in
 [scorecard.md](scorecard.md); this page holds the target and the method.

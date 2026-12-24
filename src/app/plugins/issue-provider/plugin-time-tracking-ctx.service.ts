@@ -6,7 +6,7 @@ import type {
   IssueProviderPluginDefinition,
   PluginHttp,
   PluginTimeTracking,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { IssueProviderPluginType } from '../../features/issue/issue.model';
 import { selectIssueProviderState } from '../../features/issue/store/issue-provider.selectors';
 import { SnackService } from '../../core/snack/snack.service';

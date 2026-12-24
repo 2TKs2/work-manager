@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Tuo myös alitehtävät, kun tehtävä lisätään",
     "POLL_INTERVAL_MINUTES": "Kyselyväli (minuutteina)",
     "DELETE_ON_SERVER": "Poista CalDAV-tehtävä, kun linkitetty tehtävä poistetaan",
-    "DELETE_ON_SERVER_DESC": "Koskee vain Super Productivityssä poistettuja tehtäviä. Yksittäinen tehtävä poistetaan palvelimelta, kun sen kumoamisaika on kulunut; useat valitut tehtävät heti vahvistuksen jälkeen."
+    "DELETE_ON_SERVER_DESC": "Koskee vain Work Managerissa poistettuja tehtäviä. Yksittäinen tehtävä poistetaan palvelimelta, kun sen kumoamisaika on kulunut; useat valitut tehtävät heti vahvistuksen jälkeen."
   },
   "DISPLAY": {
     "SUMMARY": "Yhteenveto",

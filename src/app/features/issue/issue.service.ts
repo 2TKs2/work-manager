@@ -686,8 +686,8 @@ export class IssueService {
 
     let taskId: string | undefined;
 
-    // parentTaskId is the SP task under which _addSubTasks should attach children.
-    // When the task is added as a sub-task, this is the root SP parent (not the
+    // parentTaskId is the WM task under which _addSubTasks should attach children.
+    // When the task is added as a sub-task, this is the root WM parent (not the
     // newly-added sub-task itself), as the stored tree has only two levels.
     let subTaskParentId: string | undefined;
 

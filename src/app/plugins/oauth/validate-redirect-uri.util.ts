@@ -18,8 +18,7 @@ export const getWebOAuthCallbackPath = (baseUri: string): string =>
  * it. Microsoft accepts custom schemes only as `scheme://…`, so the `scheme:/…` form that
  * Google's platform clients need (see `prepareRedirectUri`) doesn't work for them.
  */
-export const NATIVE_OAUTH_REDIRECT_URI =
-  'com.super-productivity.app://plugin-oauth-callback';
+export const NATIVE_OAUTH_REDIRECT_URI = 'com.twotk.workmanager://plugin-oauth-callback';
 
 export interface RedirectUriPlatform {
   isElectron: boolean;

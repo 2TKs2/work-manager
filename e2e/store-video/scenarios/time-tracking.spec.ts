@@ -33,7 +33,7 @@ test.describe('@video time-tracking reel', () => {
 
     const intro = await showEndCard(page, {
       title: 'Where did the day go?',
-      logo: { src: '/assets/icons/sp.svg', monochrome: true },
+      logo: { src: '/assets/icons/wm.svg', monochrome: true },
     });
     await loopBoundary(page, 'out', 0);
     markBeatsStart();
@@ -133,9 +133,9 @@ test.describe('@video time-tracking reel', () => {
     markScene(page, 'Time, well spent.');
     await showEndCard(page, {
       title: 'Time, well spent.',
-      subtitle: 'Super Productivity',
-      stats: ['super-productivity.com'],
-      logo: { src: '/assets/icons/sp.svg', monochrome: true },
+      subtitle: 'Work Manager',
+      stats: ['github.com/2TKs2/work-manager'],
+      logo: { src: '/assets/icons/wm.svg', monochrome: true },
     });
     void caption?.hide();
     await hold(2500);

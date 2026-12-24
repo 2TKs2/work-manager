@@ -23,8 +23,8 @@ const ROOT = join(__dirname, '..');
 const readRoot = (...p) => readFileSync(join(ROOT, ...p), 'utf8').replace(/\r\n/g, '\n');
 const RES = ['android', 'app', 'src', 'main', 'res'];
 
-const SCHEME = 'com.super-productivity.app';
-const PACKAGE = 'com.superproductivity.superproductivity';
+const SCHEME = 'com.twotk.workmanager';
+const PACKAGE = 'com.twotk.workmanager';
 const TRAMPOLINE = `${PACKAGE}.AppShortcutActivity`;
 
 const SHORTCUTS = readRoot(...RES, 'xml', 'shortcuts.xml');

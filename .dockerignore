@@ -53,6 +53,6 @@ packages/super-sync-server/public/terms.html
 # a local copy must not slip into the server-only image.
 packages/super-sync-server/public/app/
 
-# Our hosted instance's Terms of Service — names German law, a Leipzig venue and our own
-# contact address. Operators supply their own via <DATA_DIR>/legal/terms.html.
+# The original project's Terms of Service for its hosted instance — names German law, a Leipzig
+# venue and its contact address. Operators supply their own via <DATA_DIR>/legal/terms.html.
 packages/super-sync-server/legal/

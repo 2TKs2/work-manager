@@ -125,7 +125,7 @@ jobs:
               <string>manual</string>
               <key>provisioningProfiles</key>
               <dict>
-                  <key>com.super-productivity.app</key>
+                  <key>com.twotk.workmanager</key>
                   <string>${{ env.PROVISIONING_PROFILE_UUID }}</string>
               </dict>
           </dict>
@@ -138,20 +138,20 @@ jobs:
               exit 1
             fi
             /usr/libexec/PlistBuddy -c \
-              "Add :provisioningProfiles:com.super-productivity.app.ShareExtension string $SHARE_PROVISIONING_PROFILE_UUID" \
+              "Add :provisioningProfiles:com.twotk.workmanager.ShareExtension string $SHARE_PROVISIONING_PROFILE_UUID" \
               "$RUNNER_TEMP/ExportOptions.plist"
           fi
 
-          if [ -f ios/App/SupWidget/Info.plist ]; then
+          if [ -f ios/App/WorkManagerWidget/Info.plist ]; then
             if [ -z "${WIDGET_PROVISIONING_PROFILE_UUID:-}" ]; then
-              echo "ERROR: SupWidget target requires the IOS_WIDGET_PROVISION_PROFILE secret"
-              echo "(an App Store profile for com.super-productivity.app.widget; the app"
+              echo "ERROR: WorkManagerWidget target requires the IOS_WIDGET_PROVISION_PROFILE secret"
+              echo "(an App Store profile for com.twotk.workmanager.widget; the app"
               echo "profile must also carry the App Group). Setup steps:"
-              echo "ios/App/SupWidget/README.md"
+              echo "ios/App/WorkManagerWidget/README.md"
               exit 1
             fi
             /usr/libexec/PlistBuddy -c \
-              "Add :provisioningProfiles:com.super-productivity.app.widget string $WIDGET_PROVISIONING_PROFILE_UUID" \
+              "Add :provisioningProfiles:com.twotk.workmanager.widget string $WIDGET_PROVISIONING_PROFILE_UUID" \
               "$RUNNER_TEMP/ExportOptions.plist"
           fi
 
@@ -173,7 +173,7 @@ jobs:
       - name: Upload IPA artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: sup-ios-release
+          name: work-manager-ios-release
           path: ${{ runner.temp }}/ipa-output/*.ipa
 
       - name: Set up Ruby and fastlane

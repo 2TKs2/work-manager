@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "ID projektu lub nazwa użytkownika/projekt",
-    "PROJECT_HINT": "Ścieżka projektu (namespace/project-slug) lub numeryczny identyfikator projektu, a nie wyświetlana nazwa (np. super-productivity/super-productivity lub 12345)",
+    "PROJECT_HINT": "Ścieżka projektu (namespace/project-slug) lub numeryczny identyfikator projektu, a nie wyświetlana nazwa (np. my-group/my-project lub 12345)",
     "TOKEN": "Token dostępu",
     "HOW_TO_GET_TOKEN": "Jak zdobyć token?",
     "SCOPE": "Zakres",
@@ -23,5 +23,5 @@
     "LABELS": "Kategorie",
     "DESCRIPTION": "Opis"
   },
-  "FORM_HELP": "<p>Tutaj możesz skonfigurować Super Productivity tak, aby wyświetlał otwarte zgłoszenia GitLab (zarówno wersji online, jak i instancji hostowanej samodzielnie) dla wybranego projektu w panelu tworzenia zadań w widoku planowania dziennego. Będą one pokazywane jako sugestie i będą zawierały link do zgłoszenia oraz dodatkowe informacje.</p><p>Możesz też automatycznie dodawać i synchronizować wszystkie otwarte zgłoszenia do zaległości.</p>"
+  "FORM_HELP": "<p>Tutaj możesz skonfigurować Work Manager tak, aby wyświetlał otwarte zgłoszenia GitLab (zarówno wersji online, jak i instancji hostowanej samodzielnie) dla wybranego projektu w panelu tworzenia zadań w widoku planowania dziennego. Będą one pokazywane jako sugestie i będą zawierały link do zgłoszenia oraz dodatkowe informacje.</p><p>Możesz też automatycznie dodawać i synchronizować wszystkie otwarte zgłoszenia do zaległości.</p>"
 }

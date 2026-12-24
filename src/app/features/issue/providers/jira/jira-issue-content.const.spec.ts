@@ -5,7 +5,7 @@ import { JiraIssue } from './jira-issue.model';
 
 const makeIssue = (priority?: JiraIssue['priority']): JiraIssue =>
   ({
-    key: 'SP-42',
+    key: 'WM-42',
     summary: 'Fix the thing',
     status: { name: 'In Progress' },
     priority,

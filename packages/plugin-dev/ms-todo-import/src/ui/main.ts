@@ -1,4 +1,4 @@
-import { PluginAPI as PluginApiType, Project } from '@super-productivity/plugin-api';
+import { PluginAPI as PluginApiType, Project } from '@work-manager/plugin-api';
 import { parseGraphData, ParseStrings } from '../parse/from-graph';
 import { loadGraphData } from '../parse/load-graph-data';
 import { MsTodoImportModel } from '../parse/normalized-model';
@@ -25,7 +25,7 @@ const api = (): PluginApiType => window.PluginAPI;
 // Public copy of the privacy statement. The Entra app registration's privacy URL should point
 // here too; it is set in the Azure portal, not in code.
 const PRIVACY_URL =
-  'https://super-productivity.com/docs/how-to/import-from-microsoft-to-do/#privacy';
+  'https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.27-Import-from-Microsoft-To-Do.md#privacy';
 
 const el = <K extends keyof HTMLElementTagNameMap>(
   tag: K,

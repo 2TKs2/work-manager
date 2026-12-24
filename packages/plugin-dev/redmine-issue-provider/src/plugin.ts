@@ -3,7 +3,7 @@ import type {
   PluginIssue,
   PluginSearchResult,
   PluginTimeEntry,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { canConnect, registerIssueProvider, t, toMs } from '../../issue-provider-kit';
 
 /* eslint-disable @typescript-eslint/naming-convention */

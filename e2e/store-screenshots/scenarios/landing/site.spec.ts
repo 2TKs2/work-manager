@@ -1,5 +1,5 @@
 /**
- * Feature screenshots for super-productivity.com pages and blog posts (the
+ * Feature screenshots for website pages and blog posts (the
  * images under the site's `public/images/screenshots/`), from the same seed and
  * demo day as the homepage shots. 1028×768 CSS at 2× → 2056×1536, the 4:3
  * frame those pages already use.

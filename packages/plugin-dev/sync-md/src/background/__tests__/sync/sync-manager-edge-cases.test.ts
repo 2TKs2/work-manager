@@ -94,7 +94,7 @@ describe('Sync Manager - Edge Cases', () => {
         expect.any(Function),
       );
 
-      // Should register SP hooks
+      // Should register WM hooks
       expect(PluginAPI.registerHook).toHaveBeenCalled();
     });
 

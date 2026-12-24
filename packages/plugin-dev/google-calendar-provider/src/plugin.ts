@@ -7,7 +7,7 @@ import type {
   PluginIssue,
   PluginSearchResult,
   PluginWorkSession,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 declare const PluginAPI: {
   registerIssueProvider(definition: IssueProviderPluginDefinition): void;
@@ -183,7 +183,7 @@ const mapEventToSearchResult = (
 /**
  * Derive a deterministic Google Calendar event ID from a task ID.
  * Google Calendar event IDs: base32hex chars (a-v, 0-9), 5-1024 length.
- * SP task IDs are nanoid strings — hex-encode all bytes to stay within charset.
+ * WM task IDs are nanoid strings — hex-encode all bytes to stay within charset.
  */
 const taskIdToGcalEventId = (taskId: string): string =>
   'sp' +
@@ -308,7 +308,7 @@ const isDeclined = (event: GoogleCalendarEvent): boolean =>
   event.attendees?.some((a) => a.self && a.responseStatus === 'declined') ?? false;
 
 /**
- * True for events SuperProductivity itself wrote: auto-time-block mirrors of a
+ * True for events Work Manager itself wrote: auto-time-block mirrors of a
  * local task and logged work sessions (both tagged with
  * `extendedProperties.private.spTaskId` in `timeBlock`). When a read calendar
  * overlaps the time-block calendar, these mirror events get fetched back and would

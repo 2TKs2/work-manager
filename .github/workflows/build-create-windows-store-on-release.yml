@@ -160,7 +160,7 @@ jobs:
           MS_STORE_SELLER_ID: ${{ secrets.MS_STORE_SELLER_ID }}
           MS_STORE_CLIENT_ID: ${{ secrets.MS_STORE_CLIENT_ID }}
           MS_STORE_CLIENT_SECRET: ${{ secrets.MS_STORE_CLIENT_SECRET }}
-          PRODUCT_ID: 9NHFVG8361TW
+          PRODUCT_ID: ${{ secrets.MS_STORE_PRODUCT_ID }}
           SUBMIT: ${{ !contains(github.ref, '-') }}
         run: |
           set -euo pipefail

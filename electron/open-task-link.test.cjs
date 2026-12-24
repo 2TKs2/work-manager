@@ -43,17 +43,17 @@ const setup = () => {
 
 test('a clicked task link opens the task in this app, not via the OS', () => {
   const { click, openedByOs, sent } = setup();
-  click('superproductivity://open-task?id=AbC_123-x');
+  click('workmanager://open-task?id=AbC_123-x');
   assert.deepEqual(sent, [['OPEN_TASK_FROM_APP_URI', { taskId: 'AbC_123-x' }]]);
   assert.deepEqual(openedByOs, []);
 });
 
 test('a clicked link to any other protocol action does nothing', () => {
   const { click, openedByOs, sent } = setup();
-  click('superproductivity://create-task?title=x');
-  click('superproductivity://complete-task?title=x');
-  click('superproductivity://task-toggle-start');
-  click('superproductivity://oauth-callback?code=x');
+  click('workmanager://create-task?title=x');
+  click('workmanager://complete-task?title=x');
+  click('workmanager://task-toggle-start');
+  click('workmanager://oauth-callback?code=x');
   assert.deepEqual(sent, []);
   assert.deepEqual(openedByOs, []);
 });

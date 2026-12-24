@@ -41,7 +41,7 @@ const NAVIGATE_ROUTES: Record<AppUriQuickActionTarget, string> = {
 };
 
 /**
- * Task ids from desktop `superproductivity://open-task?id=` links, forwarded by
+ * Task ids from desktop `workmanager://open-task?id=` links, forwarded by
  * the Electron protocol handler. A token (not a direct import) so tests can
  * provide a fresh stream, like PENDING_CAPACITOR_QUICK_ACTION.
  */

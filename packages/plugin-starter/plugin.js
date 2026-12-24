@@ -1,6 +1,6 @@
 // The app runs this file once when the plugin is enabled and provides the
 // global `PluginAPI`. For autocomplete, see "Autocomplete and type checking"
-// in README.md. Full API: https://github.com/super-productivity/super-productivity/blob/master/packages/plugin-api/src/types.ts
+// in README.md. Full API: https://github.com/2TKs2/work-manager/blob/master/packages/plugin-api/src/types.ts
 
 // A button in the app header.
 PluginAPI.registerHeaderButton({

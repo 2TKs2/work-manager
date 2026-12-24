@@ -1,7 +1,7 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
 import { convertTasksToMarkdown } from '../../sync/sp-to-md';
-import { Task, BatchTaskCreate, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskCreate, BatchTaskUpdate } from '@work-manager/plugin-api';
 
 describe('Parent-Child Relationship Duplication Bug', () => {
   it('should not duplicate subtasks under multiple parents', () => {
@@ -41,7 +41,7 @@ describe('Parent-Child Relationship Duplication Bug', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // Simulate empty SP state (all tasks are new)
+    // Simulate empty WM state (all tasks are new)
     const spTasks: Task[] = [];
 
     const operations = generateTaskOperations(parsedTasks, spTasks, 'INBOX_PROJECT');
@@ -80,7 +80,7 @@ describe('Parent-Child Relationship Duplication Bug', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // After creating these tasks in SP, verify the structure
+    // After creating these tasks in WM, verify the structure
     const spTasks: Task[] = [
       {
         id: 'FLiJU6wLhQEmAA49Ym0a4',
@@ -149,7 +149,7 @@ describe('Parent-Child Relationship Duplication Bug', () => {
     expect(incorrectParentUpdates).toHaveLength(0);
   });
 
-  it('should not duplicate subtasks when converting SP tasks back to markdown', () => {
+  it('should not duplicate subtasks when converting WM tasks back to markdown', () => {
     // This test reproduces the exact bug scenario
     const spTasks: Task[] = [
       {

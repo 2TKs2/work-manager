@@ -828,7 +828,7 @@ describe('IssueService', () => {
     });
 
     it('should add child as a top-level task when parent is archived', async () => {
-      // child-uid: not in SP → returns null (so it gets added fresh)
+      // child-uid: not in WM → returns null (so it gets added fresh)
       // parent-uid: in archive → _tryAddSubTask returns undefined → fallback to top-level
       taskArchiveOrchestratorSpy.checkForTaskWithIssueEverywhere.and.callFake(
         async (id: string) => {
@@ -853,7 +853,7 @@ describe('IssueService', () => {
       expect(taskServiceSpy.addSubTaskTo).not.toHaveBeenCalled();
     });
 
-    it('should add child as top-level task when parent is not in SP yet', async () => {
+    it('should add child as top-level task when parent is not in WM yet', async () => {
       taskArchiveOrchestratorSpy.checkForTaskWithIssueEverywhere.and.resolveTo(null);
 
       await service.addTaskFromIssue({

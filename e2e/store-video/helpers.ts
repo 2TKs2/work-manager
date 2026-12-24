@@ -1,4 +1,4 @@
-/** Super Productivity specifics shared by the reel scenarios. */
+/** Work Manager specifics shared by the reel scenarios. */
 import type { Page } from '@playwright/test';
 
 /** Editorial pause: time for viewers to read. UI readiness belongs in `expect()`. */

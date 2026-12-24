@@ -6,7 +6,7 @@ import { isValidSplitTime } from '../../../util/is-valid-split-time';
 export const SCHEDULE_FORM_CFG: ConfigFormSection<ScheduleConfig> = {
   title: T.GCF.SCHEDULE.TITLE,
   help: T.GCF.SCHEDULE.HELP,
-  docsUrl: `${DOCS_URL}explanation/schedule-view/`,
+  docsUrl: `${DOCS_URL}4.04-Schedule-View.md`,
   key: 'schedule',
   items: [
     {

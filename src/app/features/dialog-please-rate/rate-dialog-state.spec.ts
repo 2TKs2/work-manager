@@ -4,7 +4,6 @@ import {
   RECURRING_INTERVAL_STARTS,
   RateDialogState,
   applyRateDialogResult,
-  getPlatformLabel,
   getPrimaryCta,
   isProgressWin,
   loadRateDialogState,
@@ -12,7 +11,6 @@ import {
   shouldShowRateDialog,
 } from './rate-dialog-state';
 import { LS } from '../../core/persistence/storage-keys.const';
-import { isExternalUrlSchemeAllowed } from '../../../../electron/shared-with-frontend/is-external-url-allowed';
 
 // No recent error — the common case for the existing tier/opt-out tests.
 const NO_ERR = Number.POSITIVE_INFINITY;
@@ -272,49 +270,11 @@ describe('rate-dialog-state', () => {
   });
 
   describe('getPrimaryCta', () => {
-    it('asks for a rating in the store the app came from', () => {
-      expect(getPrimaryCta('android-play').labelKey).toBe('F.D_RATE.BTN_RATE_PLAY_STORE');
-      expect(getPrimaryCta('ios').labelKey).toBe('F.D_RATE.BTN_RATE_APP_STORE');
-      expect(getPrimaryCta('win-store').labelKey).toBe(
-        'F.D_RATE.BTN_RATE_MICROSOFT_STORE',
-      );
-    });
-
-    it('links the F-Droid build to the how-to-rate doc', () => {
-      expect(getPrimaryCta('android-fdroid').labelKey).toBe('F.D_RATE.A_HOW');
-    });
-
-    it('asks for a GitHub star where no store ratings exist', () => {
-      (['web', 'win-nsis', 'mac-dmg', 'linux-flatpak'] as const).forEach((channel) =>
-        expect(getPrimaryCta(channel).labelKey).toBe('F.D_RATE.BTN_STAR_GITHUB'),
-      );
-    });
-
-    it('uses a Microsoft Store link that Electron is allowed to open', () => {
-      expect(isExternalUrlSchemeAllowed(getPrimaryCta('win-store').url)).toBe(true);
-    });
-  });
-
-  describe('getPlatformLabel', () => {
-    it('names the OS for desktop builds', () => {
-      expect(
-        getPlatformLabel('E', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'),
-      ).toBe('Electron · macOS');
-      expect(getPlatformLabel('E', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)')).toBe(
-        'Electron · Windows',
-      );
-      expect(getPlatformLabel('E', 'Mozilla/5.0 (X11; Linux x86_64)')).toBe(
-        'Electron · Linux',
-      );
-      expect(getPlatformLabel('E', 'curl/8.0')).toBe('Electron');
-    });
-
-    it('uses the bare platform name elsewhere', () => {
-      expect(getPlatformLabel('I', 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0)')).toBe(
-        'iOS',
-      );
-      expect(getPlatformLabel('A', 'Mozilla/5.0 (Linux; Android 14)')).toBe('Android');
-      expect(getPlatformLabel('B', 'Mozilla/5.0 (X11; Linux x86_64)')).toBe('Web');
+    it('asks for a GitHub star, because the app has no store listing', () => {
+      expect(getPrimaryCta()).toEqual({
+        labelKey: 'F.D_RATE.BTN_STAR_GITHUB',
+        url: 'https://github.com/2TKs2/work-manager',
+      });
     });
   });
 });

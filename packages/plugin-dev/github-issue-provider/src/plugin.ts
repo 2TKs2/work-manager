@@ -3,7 +3,7 @@ import type {
   PluginHttp,
   PluginIssue,
   PluginSearchResult,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import {
   asConfig,
   canConnect,
@@ -177,7 +177,7 @@ registerIssueProvider({
       key: 'tokenHelp',
       type: 'link',
       label: t('CFG.HOW_TO_GET_TOKEN'),
-      url: 'https://github.com/super-productivity/super-productivity/blob/master/docs/github-access-token-instructions.md',
+      url: 'https://github.com/2TKs2/work-manager/blob/master/docs/github-access-token-instructions.md',
     },
     {
       key: 'apiBaseUrl',

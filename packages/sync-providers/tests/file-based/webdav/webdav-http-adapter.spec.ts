@@ -94,7 +94,7 @@ describe('WebDavHttpAdapter', () => {
         ).headers;
         expect(sentHeaders['Cache-Control']).toBe('no-cache, no-store');
         expect(sentHeaders['Pragma']).toBe('no-cache');
-        expect(sentHeaders['X-SuperProductivity-WebDAV-Upload']).toBeUndefined();
+        expect(sentHeaders['X-WorkManager-WebDAV-Upload']).toBeUndefined();
         // Caller headers are preserved.
         expect(sentHeaders['Authorization']).toBe('Basic abc');
       },
@@ -120,7 +120,7 @@ describe('WebDavHttpAdapter', () => {
         };
         await adapter.request({ url: 'https://dav.example.com/file', method, headers });
         const sent = new Headers((fetchImpl.mock.calls[0][1] as RequestInit).headers);
-        expect(sent.get('X-SuperProductivity-WebDAV-Upload')).toBe(marker);
+        expect(sent.get('X-WorkManager-WebDAV-Upload')).toBe(marker);
         expect(sent.get('Authorization')).toBe('Basic abc');
         expect(sent.get('If-Match')).toBe('"rev"');
         expect(headers).toEqual({

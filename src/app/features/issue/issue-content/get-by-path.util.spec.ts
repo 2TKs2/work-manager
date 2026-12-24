@@ -30,9 +30,9 @@ describe('getIssueFieldValue', () => {
   });
 
   it('invokes the callback when fieldValue is a function', () => {
-    const issue = { key: 'SP-1', summary: 'Fix bug' };
+    const issue = { key: 'WM-1', summary: 'Fix bug' };
     expect(getIssueFieldValue(issue, (i) => `${i.key}: ${i.summary}`)).toBe(
-      'SP-1: Fix bug',
+      'WM-1: Fix bug',
     );
   });
 

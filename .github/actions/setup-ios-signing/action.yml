@@ -14,14 +14,14 @@ inputs:
     description: 'Password for mac_certs'
     required: true
   ios_provision_profile:
-    description: 'base64-encoded .mobileprovision for com.super-productivity.app'
+    description: 'base64-encoded .mobileprovision for com.twotk.workmanager'
     required: true
   ios_share_provision_profile:
     description: 'base64-encoded .mobileprovision for the optional ShareExtension target'
     required: false
     default: ''
   ios_widget_provision_profile:
-    description: 'base64-encoded .mobileprovision for the optional SupWidget WidgetKit target'
+    description: 'base64-encoded .mobileprovision for the optional WorkManagerWidget WidgetKit target'
     required: false
     default: ''
   xcode_path:
@@ -113,7 +113,7 @@ runs:
         echo "App ID: $PROFILE_APP_ID"
         echo "=================================="
         # Verify bundle ID matches
-        EXPECTED_BUNDLE_ID="com.super-productivity.app"
+        EXPECTED_BUNDLE_ID="com.twotk.workmanager"
         if [ "$PROFILE_APP_ID" != "$EXPECTED_BUNDLE_ID" ]; then
           echo "ERROR: Provisioning profile app ID ($PROFILE_APP_ID) does not match expected bundle ID ($EXPECTED_BUNDLE_ID)"
           echo "Please create a new provisioning profile with the correct bundle ID"
@@ -134,7 +134,7 @@ runs:
 
         PROFILE_UUID=$(/usr/libexec/PlistBuddy -c "Print UUID" "$PROFILE_PLIST")
         PROFILE_APP_ID=$(/usr/libexec/PlistBuddy -c "Print Entitlements:application-identifier" "$PROFILE_PLIST" | sed 's/^[A-Z0-9]*\.//')
-        EXPECTED_BUNDLE_ID="com.super-productivity.app.ShareExtension"
+        EXPECTED_BUNDLE_ID="com.twotk.workmanager.ShareExtension"
         if [ "$PROFILE_APP_ID" != "$EXPECTED_BUNDLE_ID" ]; then
           echo "ERROR: Share profile app ID ($PROFILE_APP_ID) does not match expected bundle ID ($EXPECTED_BUNDLE_ID)"
           exit 1
@@ -157,10 +157,10 @@ runs:
 
         PROFILE_UUID=$(/usr/libexec/PlistBuddy -c "Print UUID" "$PROFILE_PLIST")
         PROFILE_APP_ID=$(/usr/libexec/PlistBuddy -c "Print Entitlements:application-identifier" "$PROFILE_PLIST" | sed 's/^[A-Z0-9]*\.//')
-        EXPECTED_BUNDLE_ID="com.super-productivity.app.widget"
+        EXPECTED_BUNDLE_ID="com.twotk.workmanager.widget"
         if [ "$PROFILE_APP_ID" != "$EXPECTED_BUNDLE_ID" ]; then
           echo "ERROR: Widget profile app ID ($PROFILE_APP_ID) does not match expected bundle ID ($EXPECTED_BUNDLE_ID)"
-          echo "See ios/App/SupWidget/README.md for the one-time Apple Developer portal setup."
+          echo "See ios/App/WorkManagerWidget/README.md for the one-time Apple Developer portal setup."
           exit 1
         fi
 

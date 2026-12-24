@@ -6,7 +6,7 @@ import { Log } from '../../core/log';
 
 /**
  * Plainspace's email-code sign-in (`{host}/api/auth/…`, `/api/projects`), the
- * same endpoints its `/connect/super-productivity` page calls, so SP can get a
+ * same endpoints its `/connect/super-productivity` page calls, so WM can get a
  * personal API token without the browser hop. The server sends CORS for all
  * origins, so web, Electron and Android call it directly.
  *

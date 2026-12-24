@@ -9,27 +9,27 @@ export enum OpType {
   Move = 'MOV', // For list reordering
   Batch = 'BATCH', // For bulk operations (import, mass update)
   /**
-   * @deprecated Super Productivity host-specific full-state op string baked
+   * @deprecated Work Manager host-specific full-state op string baked
    * into sync-core for backward compatibility. New host integrations should
    * declare their full-state op strings as plain string literals and
    * register them via {@link createFullStateOpTypeHelpers}. This member
-   * will be removed from `OpType` once the SP migration completes.
+   * will be removed from `OpType` once the WM migration completes.
    */
   SyncImport = 'SYNC_IMPORT',
   /**
-   * @deprecated Super Productivity host-specific full-state op string baked
+   * @deprecated Work Manager host-specific full-state op string baked
    * into sync-core for backward compatibility. New host integrations should
    * declare their full-state op strings as plain string literals and
    * register them via {@link createFullStateOpTypeHelpers}. This member
-   * will be removed from `OpType` once the SP migration completes.
+   * will be removed from `OpType` once the WM migration completes.
    */
   BackupImport = 'BACKUP_IMPORT',
   /**
-   * @deprecated Super Productivity host-specific full-state op string baked
+   * @deprecated Work Manager host-specific full-state op string baked
    * into sync-core for backward compatibility. New host integrations should
    * declare their full-state op strings as plain string literals and
    * register them via {@link createFullStateOpTypeHelpers}. This member
-   * will be removed from `OpType` once the SP migration completes.
+   * will be removed from `OpType` once the WM migration completes.
    */
   Repair = 'REPAIR',
 }

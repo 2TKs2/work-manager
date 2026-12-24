@@ -4,7 +4,7 @@ import type {
   PluginIssueComment,
   PluginSearchResult,
   PluginTimeEntry,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import {
   asConfig,
   canConnect,
@@ -24,7 +24,7 @@ const PER_PAGE = 100;
 // 50 x 100 = 5000 items. Raise it if a project really needs more.
 const MAX_PAGES = 50;
 const TOKEN_HELP_URL =
-  'https://github.com/super-productivity/super-productivity/blob/master/docs/gitlab-access-token-instructions.md';
+  'https://github.com/2TKs2/work-manager/blob/master/docs/gitlab-access-token-instructions.md';
 
 // A GitLab project reference is EITHER a numeric project ID OR a namespace-qualified
 // path (`group/project`, subgroups, or the `%2F`-encoded form) — the REST API has no
@@ -374,8 +374,7 @@ registerIssueProvider({
         {
           duration,
           summary:
-            entry.comment ||
-            `Submitted via Super Productivity on ${new Date().toString()}`,
+            entry.comment || `Submitted via Work Manager on ${new Date().toString()}`,
         },
       );
     },

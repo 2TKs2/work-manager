@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Importar também subtarefas quando uma tarefa for adicionada",
     "POLL_INTERVAL_MINUTES": "Intervalo de verificação (minutos)",
     "DELETE_ON_SERVER": "Excluir a tarefa CalDAV quando a tarefa vinculada for excluída",
-    "DELETE_ON_SERVER_DESC": "Apenas tarefas excluídas no Super Productivity. Uma única tarefa é excluída no servidor quando o período para desfazer termina; várias tarefas selecionadas logo após você confirmar."
+    "DELETE_ON_SERVER_DESC": "Apenas tarefas excluídas no Work Manager. Uma única tarefa é excluída no servidor quando o período para desfazer termina; várias tarefas selecionadas logo após você confirmar."
   },
   "DISPLAY": {
     "SUMMARY": "Resumo",

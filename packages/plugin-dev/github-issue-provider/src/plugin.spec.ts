@@ -1,8 +1,5 @@
 import { describe, it, expect, beforeAll, vi } from 'vitest';
-import type {
-  IssueProviderPluginDefinition,
-  PluginHttp,
-} from '@super-productivity/plugin-api';
+import type { IssueProviderPluginDefinition, PluginHttp } from '@work-manager/plugin-api';
 
 let definition: IssueProviderPluginDefinition;
 

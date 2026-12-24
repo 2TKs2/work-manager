@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Ignorovat",
       "INSTALL": "Nainstalovat",
-      "MSG": "Chcete nainstalovat Super Produktivitu jako PWA?"
+      "MSG": "Chcete nainstalovat Work Manager jako PWA?"
     },
     "B_OFFLINE": "Jste odpojeni od internetu. Synchronizace a požadavky na data poskytovatele problémů nebudou fungovat.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Teď ne",
-      "MSG": "Super Productivity používáte už nějakou dobu. Nastavte synchronizaci, abyste zálohovali svá data a udrželi je v bezpečí na všech zařízeních.",
+      "MSG": "Work Manager používáte už nějakou dobu. Nastavte synchronizaci, abyste zálohovali svá data a udrželi je v bezpečí na všech zařízeních.",
       "SETUP": "Nastavit synchronizaci"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Stahuje se verze {{version}}…",
       "FAILED": "Aktualizace se nezdařila. Můžete ji místo toho nainstalovat ze stránky ke stažení.",
       "LATER": "Později",
-      "MSG": "Je k dispozici nová verze Super Productivity ({{version}}).",
-      "READY": "Verze {{version}} je připravena. Super Productivity se zavře, nainstaluje ji a během minuty či dvou se znovu otevře.",
+      "MSG": "Je k dispozici nová verze Work Manageru ({{version}}).",
+      "READY": "Verze {{version}} je připravena. Work Manager se zavře, nainstaluje ji a během minuty či dvou se znovu otevře.",
       "RESTART": "Restartovat",
       "UPDATE": "Aktualizovat"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Přispět přes GitHub Sponsors",
-    "INTRO_1": "Super Productivity je financována výhradně komunitou. Neexistuje žádné sledování, žádné reklamy a žádný sběr dat – vaše úkoly zůstávají ve vašem zařízení.",
-    "INTRO_2": "Pokud si tohoto přístupu vážíte a chcete projekt udržet zdravý a vyvíjející se, dobrovolný dar velmi oceníme."
+    "INTRO_1": "Work Manager vychází z open-source aplikace Super Productivity. Neexistuje žádné sledování, žádné reklamy a žádný sběr dat – vaše úkoly zůstávají ve vašem zařízení.",
+    "INTRO_2": "Pokud si této aplikace vážíte, můžete dobrovolným darem podpořit původního autora Super Productivity."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Uložit",
       "DESTINATION": "Příchozí",
-      "NEXT_OPEN": "Přidá se při příštím otevření Super Productivity",
+      "NEXT_OPEN": "Přidá se při příštím otevření Work Manageru",
       "SAVE_ERROR": "Nepodařilo se uložit. Zkuste to prosím znovu.",
       "IMPORT_ERROR": "Sdílený obsah se nepodařilo importovat. Zůstal uložen v tomto zařízení; pro nový pokus aplikaci znovu otevřete.",
       "INVALID": "Sdílejte odkaz nebo text (až 100 000 znaků)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Kód, design, překlady a další",
       "FEEDBACK_PRIVATE": "Napsat e-mail správci",
       "FEEDBACK_PRIVATE_DESC": "Poslat soukromou zprávu",
-      "FEEDBACK_PUBLIC": "Napsat na GitHub Discussions",
+      "FEEDBACK_PUBLIC": "Napsat na GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "Ostatní mohou vidět a reagovat",
       "FEEDBACK_TITLE": "Jak chcete pomoci?",
-      "TITLE": "Líbí se vám Super Productivity?",
+      "TITLE": "Líbí se vám Work Manager?",
       "TXT": "Je to bezplatný projekt s otevřeným zdrojovým kódem, který vytvářejí nadšenci – žádné sledování, žádné reklamy. Hodnocení nebo krátká zpráva pomáhá, aby si jej našlo více lidí."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Přístupový token"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Zde můžete nakonfigurovat SuperProductivity tak, aby zobrazoval otevřené problémy Gitea pro konkrétní repozitář v panelu vytváření úkolů v denním plánovacím zobrazení. Budou uvedeny jako návrhy a poskytnou odkaz na problém a další informace o něm.</p> <p>Kromě toho můžete automaticky přidat a importovat všechny otevřené problémy.</p><p>Pro překročení omezení a přístup můžete poskytnout přístupový token."
+        "HELP": "<p>Zde můžete nakonfigurovat Work Manager tak, aby zobrazoval otevřené problémy Gitea pro konkrétní repozitář v panelu vytváření úkolů v denním plánovacím zobrazení. Budou uvedeny jako návrhy a poskytnou odkaz na problém a další informace o něm.</p> <p>Kromě toho můžete automaticky přidat a importovat všechny otevřené problémy.</p><p>Pro překročení omezení a přístup můžete poskytnout přístupový token."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Přiřazený",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Tato integrace pravděpodobně nebude fungovat ve vašem webovém prohlížeči. Stáhněte si prosím verzi Super Productivity pro Desktop nebo Android!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Tato integrace pravděpodobně nebude fungovat ve vašem webovém prohlížeči. Stáhněte si prosím verzi Work Manageru pro Desktop nebo Android!",
       "DEFAULT": {
         "ISSUE_STR": "problém",
         "ISSUES_STR": "problémy"
       },
       "DEFAULT_NOTE_LABEL": "Výchozí poznámka pro importované úkoly",
       "DEFAULT_PROJECT_DESCRIPTION": "Projekt přiřazený k úkolům vytvořeným z issue trackeru.",
-      "DEFAULT_PROJECT_LABEL": "Výchozí projekt Super Productivity",
+      "DEFAULT_PROJECT_LABEL": "Výchozí projekt Work Manager",
       "DEFAULT_TAGS_LABEL": "Výchozí štítky pro importované úkoly",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Automaticky importovat do výchozího projektu (vyžaduje výchozí projekt)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: Aby se předešlo uzamčení API, přístup byl blokován pomocí Super Productivity. Pravděpodobně byste měli zkontrolovat nastavení vaší Jiry!",
+        "BLOCK_ACCESS_MSG": "Jira: Aby se předešlo uzamčení API, přístup byl blokován pomocí Work Manageru. Pravděpodobně byste měli zkontrolovat nastavení vaší Jiry!",
         "BLOCK_ACCESS_UNBLOCK": "Odblokovat"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira: Odeslat pracovní záznam"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL použité pro automatický import úkolů do Super Productivity",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL použité pro automatický import úkolů do Work Manageru",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "Otevřít dialog pro odeslání pracovního záznamu do Jiry, když je podúkol hotov",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "Zkontrolovat, zda je aktuálně pracovaný úkol přiřazen aktuálnímu uživateli",
         "IS_SYNC_DEADLINE_TO_JIRA": "Nastavit termín v Jiře podle termínu úkolu",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Načítání grafu...",
         "CHART_SAVED_TO_DEVICE": "Graf byl uložen do zařízení",
         "CHART_SAVED_TO_PATH": "Graf byl uložen do {{path}}",
-        "CHART_SHARE_TAGLINE": "S aplikací Super Productivity",
+        "CHART_SHARE_TAGLINE": "S aplikací Work Manager",
         "ENABLE_DAILY_SUMMARY": "Zapnout denní souhrn",
         "EVALUATION_OVER_TIME": "Dopad a energie v čase",
         "FOCUS_SESSION_TRENDS": "Relace soustředění v čase",
         "HEATMAP_SHARE_FAILED": "Sdílení mapy aktivity se nezdařilo",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – s aplikací Super Productivity",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – s aplikací Work Manager",
         "HEATMAP_SHARED_TO_DEVICE": "Mapa aktivity uložena do úložiště zařízení",
         "HEATMAP_SHARED_TO_PATH": "Mapa aktivity uložena do {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Zatím nebyla shromážděna žádná další data. Použijte k tomu formulář na panelu „Hodnocení“ denního souhrnu.",
@@ -1248,7 +1248,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Odemknout",
-        "P1": "Toto zařízení nedokázalo dešifrovat vaše synchronizované úkoly. V hesle může být překlep nebo bylo změněno na jiném zařízení, proto nejprve znovu zadejte heslo, které používáte na ostatních zařízeních. Pokud nefunguje ani správné heslo, synchronizovaná data mohou být poškozená: než začnete znovu, napište na contact@super-productivity.com.",
+        "P1": "Toto zařízení nedokázalo dešifrovat vaše synchronizované úkoly. V hesle může být překlep nebo bylo změněno na jiném zařízení, proto nejprve znovu zadejte heslo, které používáte na ostatních zařízeních. Pokud nefunguje ani správné heslo, synchronizovaná data mohou být poškozená: než začnete znovu, nahlaste to na https://github.com/2TKs2/work-manager/issues.",
         "P2_FORGOT_PW": "<strong>Zapomněli jste ho?</strong> Na zařízení, které se stále synchronizuje, otevřete nastavení synchronizace a zvolte „Změnit heslo“. Potom sem zadejte nové heslo.",
         "P3_START_OVER": "Pokud heslo nedokážete obnovit, nechte synchronizační server, jak je — vaše data tam zůstanou nedotčená. Chcete-li je smazat a začít znovu z tohoto zařízení, zavřete toto okno a použijte <strong>Vynutit přepsání</strong> v Nastavení → Synchronizace a zálohování → Synchronizace.",
         "PASSWORD": "Heslo",
@@ -1373,7 +1373,7 @@
         "WAITING_TITLE": "Dokončete přihlášení v prohlížeči"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Chcete-li přidat další zařízení, otevřete na něm Super Productivity, zvolte Synchronizace, poté Přihlásit se a zadejte své šifrovací heslo.",
+        "ADD_DEVICE": "Chcete-li přidat další zařízení, otevřete na něm Work Manager, zvolte Synchronizace, poté Přihlásit se a zadejte své šifrovací heslo.",
         "BACK": "Zpět na mé úkoly",
         "TASK_COUNT": "Úkoly v tomto zařízení: {{count}}",
         "TEXT": "Toto zařízení je synchronizováno. Nové změny se synchronizují automaticky.",
@@ -1554,7 +1554,7 @@
           "CAPTURE_CONNECTIONS": "Připojení asistenti",
           "CAPTURE_A_COPY_CODE": "Kopírovat kód připojení",
           "CAPTURE_INFO": "Umožňuje AI asistentům přidávat úkoly do Příchozích. Nemohou číst vaše úkoly ani synchronizovaná data.",
-          "CAPTURE_SHARE_INFO": "Na Androidu se tímto způsobem odesílá i obsah sdílený do Super Productivity, šifrovaný v telefonu, takže jej vaše ostatní zařízení dostanou, aniž by bylo nutné otevřít aplikaci v telefonu.",
+          "CAPTURE_SHARE_INFO": "Na Androidu se tímto způsobem odesílá i obsah sdílený do Work Manageru, šifrovaný v telefonu, takže jej vaše ostatní zařízení dostanou, aniž by bylo nutné otevřít aplikaci v telefonu.",
           "CAPTURE_L_CLIENT_NAME": "Název asistenta",
           "CAPTURE_L_MCP_URL": "URL serveru pro asistenty (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: spusťte toto v terminálu",
@@ -1617,7 +1617,7 @@
           "PASSWORD_MIN_LENGTH": "Heslo musí mít alespoň 8 znaků",
           "PASSWORDS_DONT_MATCH": "Hesla se neshodují",
           "REMOVE_ENCRYPTION_WARNING": "Odstraněním šifrování smažete všechna data na serveru a znovu nahrajete svá data bez šifrování. Všechna zařízení budou muset být překonfigurována.",
-          "SERVER_URL_DESCRIPTION": "Ponechte tak, jak je pro oficiální server, nebo zadejte vlastní URL serveru",
+          "SERVER_URL_DESCRIPTION": "Ponechte tak, jak je pro server původního projektu Super Productivity, nebo zadejte vlastní URL serveru",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Deaktivovat SuperSync",
           "SETUP_ENCRYPTION_BTN": "Nastavit heslo",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Používejte stejné heslo na všech zařízeních. Zapomenuté heslo lze resetovat přepsáním vzdálených dat.",
@@ -1640,22 +1640,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "ID aplikace (klienta) z registrace vaší aplikace Microsoft Entra",
-          "INFO_TEXT": "Ověřování Microsoft 365 používá OAuth. Nejprve vyplňte klienta a tenanta a poté se ověřte. <strong>Používáte vlastní registraci aplikace Entra?</strong> Na počítači zaregistrujte identifikátor URI pro přesměrování <code>superproductivity://oauth-callback/onedrive</code> v části \"Mobile and desktop applications\", zapněte \"Allow public client flows\" a udělte delegované oprávnění <code>Files.ReadWrite.AppFolder</code>. Viz <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">průvodce nastavením OneDrive</a>.",
+          "INFO_TEXT": "Ověřování Microsoft 365 používá OAuth. Nejprve vyplňte klienta a tenanta a poté se ověřte. <strong>Používáte vlastní registraci aplikace Entra?</strong> Na počítači zaregistrujte identifikátor URI pro přesměrování <code>workmanager://oauth-callback/onedrive</code> v části \"Mobile and desktop applications\", zapněte \"Allow public client flows\" a udělte delegované oprávnění <code>Files.ReadWrite.AppFolder</code>. Viz <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">průvodce nastavením OneDrive</a>.",
           "L_CLIENT_ID": "ID aplikace (klienta)",
           "L_SYNC_FOLDER_PATH": "Cesta k synchronizační složce",
           "L_TENANT_ID": "ID tenanta",
           "L_USE_CUSTOM_APP": "Použít vlastní registraci aplikace Microsoft Entra",
           "OFFICIAL_MODE_INFO": "Používá se integrované přihlášení Microsoft 365 pro tuto aplikaci. Na vlastní režim přepněte pouze v případě, že potřebujete vlastní registraci aplikace Entra.",
           "PLATFORM_INFO": "Synchronizace OneDrive je k dispozici pouze v aplikacích pro počítače a mobilní zařízení, nikoli ve verzi pro prohlížeč.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Uloženo ve vaší složce aplikace OneDrive (např. super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Uloženo ve vaší složce aplikace OneDrive (např. work-manager)",
           "TENANT_ID_DESCRIPTION": "Pro přihlášení k více tenantům použijte 'common'",
           "USE_CUSTOM_APP_DESCRIPTION": "Zapněte, pokud chcete zadat vlastní ID aplikace (klienta)"
         },
         "TITLE": "Synchronizace",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Aby to fungovalo ve webovém prohlížeči:</strong> Musíte aplikaci Super Productivity povolit požadavky CORS na váš server. U Nextcloudu můžete například povolit „https://app.super-productivity.com“ pomocí aplikace <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Více informací najdete v <a href='https://github.com/nextcloud/server/issues/3131'>tomto vlákně na GitHubu</a>.",
-          "D_SYNC_FOLDER_PATH": "Cesta relativní ke kořenu serveru WebDAV, kde budou uloženy synchronizační soubory (např. '/super-productivity' nebo '/'). Toto NENÍ interní adresářová cesta vašeho serveru.",
-          "INFO": "<strong>Varování:</strong> Obecná synchronizace přes WebDAV je <strong>experimentální a poskytovaná tak, jak je, bez podpory</strong>. Implementace WebDAV se mezi servery obrovsky liší a naprostou většinu problémů způsobuje nastavení nebo zvláštnosti vašeho poskytovatele (CORS, ověřování, nestandardní chování, zamykání souborů atd.), <strong>nikoli Super Productivity</strong>. Jednotlivé servery WebDAV ladit nemůžeme, řešte proto tyto potíže se svým poskytovatelem a nehlaste nám je jako chyby. Pokud používáte Nextcloud, zvolte samostatnou možnost Nextcloud. Pro spolehlivou a plně podporovanou synchronizaci zvažte Dropbox nebo SuperSync.",
+          "CORS_INFO": "<strong>Aby to fungovalo ve webovém prohlížeči:</strong> Musíte aplikaci Work Manager povolit požadavky CORS na váš server. U Nextcloudu můžete například povolit adresu, na které Work Manager otevíráte (třeba „https://work-manager.example.com“), pomocí aplikace <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Více informací najdete v <a href='https://github.com/nextcloud/server/issues/3131'>tomto vlákně na GitHubu</a>.",
+          "D_SYNC_FOLDER_PATH": "Cesta relativní ke kořenu serveru WebDAV, kde budou uloženy synchronizační soubory (např. '/work-manager' nebo '/'). Toto NENÍ interní adresářová cesta vašeho serveru.",
+          "INFO": "<strong>Varování:</strong> Obecná synchronizace přes WebDAV je <strong>experimentální a poskytovaná tak, jak je, bez podpory</strong>. Implementace WebDAV se mezi servery obrovsky liší a naprostou většinu problémů způsobuje nastavení nebo zvláštnosti vašeho poskytovatele (CORS, ověřování, nestandardní chování, zamykání souborů atd.), <strong>nikoli Work Manager</strong>. Jednotlivé servery WebDAV ladit nemůžeme, řešte proto tyto potíže se svým poskytovatelem a nehlaste nám je jako chyby. Pokud používáte Nextcloud, zvolte samostatnou možnost Nextcloud. Pro spolehlivou synchronizaci zvažte Dropbox nebo SuperSync.",
           "L_BASE_URL": "Základní adresa URL",
           "L_PASSWORD": "Heslo",
           "L_SYNC_FOLDER_PATH": "Cesta k synchronizační složce",
@@ -1693,16 +1693,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Přijata šifrovaná data, ale není nakonfigurováno žádné šifrovací heslo. Nastavte prosím své šifrovací heslo v nastavení synchronizace.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Šifrování je vyžadováno pro SuperSync. Nastavte prosím šifrovací heslo pro pokračování synchronizace.",
         "ERROR_CORS": "Chyba synchronizace WebDAV: Síťový požadavek selhal.\n\nTo může být způsobeno problémem CORS. Ujistěte se, že:\n• Váš server WebDAV povoluje požadavky Cross-Origin\n• URL serveru je správná a dostupná\n• Máte funkční internetové připojení",
-        "ERROR_PAYLOAD_TOO_LARGE": "Chyba synchronizace: Vaše data jsou příliš velká na nahrání.\n\nSynchronizační server nahrání odmítl, protože je příliš velké nebo složité. Data NEBYLA synchronizována, ale na tomto zařízení stále jsou.\n\nNapište prosím na contact@super-productivity.com, ať vám můžeme pomoci.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Chyba synchronizace: Vaše data jsou příliš velká na nahrání.\n\nSynchronizační server nahrání odmítl, protože je příliš velké nebo složité. Data NEBYLA synchronizována, ale na tomto zařízení stále jsou.\n\nNahlaste to prosím na https://github.com/2TKs2/work-manager/issues, ať vám můžeme pomoci.",
         "ERROR_PERMISSION": "Přístup k souboru odepřen. Zkontrolujte prosím oprávnění souborového systému.",
         "ERROR_PERMISSION_FLATPAK": "Přístup k souboru odepřen. Udělte oprávnění k souborovému systému přes Flatseal nebo použijte cestu uvnitř ~/.var/app/",
-        "ERROR_PERMISSION_SNAP": "Přístup k souboru odepřen. Spusťte 'snap connect superproductivity:home' nebo použijte cestu uvnitř ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Přístup k souboru odepřen. Spusťte 'snap connect workmanager:home' nebo použijte cestu uvnitř ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Vzdálená synchronizační data nelze přečíst (mohou být neúplná nebo poškozená). Vaše lokální data jsou v bezpečí. Vzdálená data můžete přepsat lokálními.",
         "ERROR_REMOTE_FILE_EMPTY": "Vzdálený synchronizační soubor je prázdný. K tomu může dojít po přerušené synchronizaci. Přepsat vzdálená data lokálními?",
         "ERROR_REMOTE_FILE_LOCKED": "Vzdálený synchronizační soubor je uzamčen serverem. Problém se může vyřešit při příštím pokusu o synchronizaci.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Synchronizační server odpověděl webovou stránkou místo tvých synchronizačních dat (např. přihlašovací, proxy nebo chybovou stránkou). Vzdálená data jsou pravděpodobně v pořádku — zkontroluj URL serveru, přihlašovací údaje a síť a zkus to znovu. Pokud problém přetrvává, můžeš vzdálená data přepsat přes Nastavení synchronizace → Vynutit přepsání.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Vzdálená synchronizační data používají nekompatibilní verzi formátu. Ověřte, že všechna zařízení používají stejnou verzi Super Productivity.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synchronizace selhala: certifikát serveru není v tomto zařízení důvěryhodný, vypršela jeho platnost nebo neodpovídá adrese serveru.\n\nU certifikátu podepsaného sebou samým nebo soukromé CA vyhledejte v Nastavení Androidu „certifikát CA“ a nainstalujte jej tam (ne jako „certifikát uživatele VPN a aplikací“). Certifikát musí uvádět adresu serveru jako Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Podrobný návod</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Vzdálená synchronizační data používají nekompatibilní verzi formátu. Ověřte, že všechna zařízení používají stejnou verzi Work Manageru.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synchronizace selhala: certifikát serveru není v tomto zařízení důvěryhodný, vypršela jeho platnost nebo neodpovídá adrese serveru.\n\nU certifikátu podepsaného sebou samým nebo soukromé CA vyhledejte v Nastavení Androidu „certifikát CA“ a nainstalujte jej tam (ne jako „certifikát uživatele VPN a aplikací“). Certifikát musí uvádět adresu serveru jako Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Podrobný návod</a>",
         "WARN_CLIENT_ID_REGENERATED": "ID synchronizačního zařízení bylo neplatné a bylo vygenerováno znovu. Při příští synchronizaci může dojít ke konfliktu.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Chyba při synchronizaci. Nelze číst vzdálená data. Možná jste zapnuli šifrování a vaše lokální heslo neodpovídá heslu použitému k šifrování vzdálených dat?",
         "FINISH_DAY_SYNC_ERROR": "Chyba synchronizace při dokončování dne. Zkuste to prosím znovu.",
@@ -1716,7 +1716,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Stažené změny se nepodařilo zcela použít. Synchronizace je pozastavena, aby ochránila vaše data. Restartujte aplikaci a zkuste to znovu. Pokud se problém opakuje, obnovte zálohu.",
         "INITIAL_SYNC_ERROR": "Počáteční synchronizace selhala",
         "INTEGRITY_CHECK_FAILED": "Zjištěn problém s integritou dat. Pokus o automatickou opravu. Pokud potíže přetrvávají, obnovte prosím aplikaci.",
-        "INTEGRITY_TAMPER_DETECTED": "Synchronizace zastavena: data ze serveru neprošla kontrolou integrity. Vaše místní data jsou v bezpečí. Na aktualizovaném zařízení, u kterého jste ověřili, že má úplná aktuální data, exportujte zálohu a pak v pokročilém nastavení synchronizace použijte „Vynutit přepsání“. Ostatní zařízení nechte do dokončení offline. Jinak nepokračujte a kontaktujte podporu.",
+        "INTEGRITY_TAMPER_DETECTED": "Synchronizace zastavena: data ze serveru neprošla kontrolou integrity. Vaše místní data jsou v bezpečí. Na aktualizovaném zařízení, u kterého jste ověřili, že má úplná aktuální data, exportujte zálohu a pak v pokročilém nastavení synchronizace použijte „Vynutit přepsání“. Ostatní zařízení nechte do dokončení offline. Jinak nepokračujte a nahlaste to na https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Autorizační kód byl odmítnut. Zkuste ověření znovu a ujistěte se, že kód kopírujete přesně.",
         "INVALID_OPERATION_PAYLOAD": "Zjištěna neplatná operace. Změny nemusí být uloženy – obnovte prosím stránku.",
         "LEGACY_FORMAT_DETECTED": "Neshoda formátu synchronizace: do vzdáleného úložiště naposledy zapisovala starší verze aplikace (v16.x nebo starší), která používá jiný formát synchronizace. Aktualizujte všechna zařízení na stejnou verzi aplikace. Volba „Vynutit přepsání“ toto zařízení odblokuje zápisem nového formátu vedle starších souborů; použijte ji pouze v případě, že se s tímto vzdáleným úložištěm již nebude synchronizovat žádné starší zařízení. Jinak se jeho data bez upozornění rozejdou s daty tohoto zařízení.",
@@ -1730,7 +1730,7 @@
         "NETWORK_ERROR": "Požadavek na synchronizaci selhal kvůli dočasnému problému se sítí. Vaše změny zůstávají lokálně a synchronizace se zopakuje.",
         "NEWER_VERSION_AVAILABLE": "Některé změny pocházejí z novější verze aplikace. Zvažte aktualizaci pro plnou kompatibilitu.",
         "OAUTH_STATE_INVALID": "Neshoda OAuth state — adresa URL zpětného volání neodpovídala požadavku z tohoto zařízení. Zkuste ověření znovu.",
-        "ONEDRIVE_AUTH_FAILED": "Přihlášení OneDrive selhalo při získávání tokenu ({{error}}). Obvykle to znamená, že registrace vaší aplikace Microsoft Entra není nastavená jako veřejný klient. Viz <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">průvodce nastavením OneDrive</a>.",
+        "ONEDRIVE_AUTH_FAILED": "Přihlášení OneDrive selhalo při získávání tokenu ({{error}}). Obvykle to znamená, že registrace vaší aplikace Microsoft Entra není nastavená jako veřejný klient. Viz <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">průvodce nastavením OneDrive</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Některé operace synchronizace selhaly a nemohly být použity. Data mohou být neúplná.",
         "OVERWRITE_SERVER_FAILED": "Přepsání dat serveru selhalo: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Některé stažené změny se nepodařilo použít. Synchronizace je kvůli ochraně vašich dat pozastavena. Restartujte aplikaci a zkuste to znovu.",
@@ -1756,7 +1756,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Synchronizace se zastavila, protože některé změny nelze bezpečně sloučit. Zvolte „Vyřešit…“ nebo synchronizujte ručně a vyberte, kterou verzi zachovat. Všechna data na jedné straně se tím nahradí. Nahlaste prosím tento kód: {{details}}",
         "UPLOAD_ERROR": "Neznámá chyba nahrávání (Správné nastavení?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Vaše změny se nepodařilo nahrát při několika synchronizacích po sobě. Zůstávají v tomto zařízení a synchronizace to stále zkouší znovu. Pokud to přetrvává, zkontrolujte svůj synchronizační server nebo nastavení proxy.",
-        "UPLOAD_OPS_REJECTED": "Synchronizační server odmítl změny ({{count}}), takže se nedostanou na vaše ostatní zařízení. Pokud se to opakuje, napište na contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Synchronizační server odmítl změny ({{count}}), takže se nedostanou na vaše ostatní zařízení. Pokud se to opakuje, nahlaste to na https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Synchronizace sledovala {{originalSize}} zařízení/prohlížečů, překročila limit {{maxSize}}. Neaktivní záznamy zařízení byly odstraněny. Zvažte reset synchronizace, pokud máte problémy.",
         "VERSION_TOO_OLD": "Verze vaší aplikace je příliš stará pro synchronizovaná data. Proveďte prosím aktualizaci!",
         "VERSION_UNSUPPORTED": "Nelze synchronizovat: některá data pocházejí z verze aplikace, která už není podporována. Synchronizace se zastavila před nimi; může pomoci aktualizace aplikace na ostatních zařízeních.",
@@ -2544,7 +2544,7 @@
       "KB_ENTER_TXT": "Zadejte název úkolu a stiskněte klávesu <kbd>Enter</kbd>. <strong>Opakujte to, dokud nebudete mít alespoň 4 úkoly s různými názvy</strong>.",
       "KB_FOCUSED_TITLE": "Vybraný úkol",
       "KB_FOCUSED_TXT": "Vidíte <span class=\"shepherd-colored-border\">barevný rámeček</span> kolem prvního úkolu? Znamená, že je úkol vybraný. Výběr zrušíte kliknutím jinam.",
-      "KB_INTRO": "<p>Super Productivity se nejrychleji ovládá klávesovými zkratkami. Nebojte se, důležitých je jen pár :)</p><p>Většinu z nich můžete nastavit v {{path}}, ale začněme něčím praktičtějším.</p>",
+      "KB_INTRO": "<p>Work Manager se nejrychleji ovládá klávesovými zkratkami. Nebojte se, důležitých je jen pár :)</p><p>Většinu z nich můžete nastavit v {{path}}, ale začněme něčím praktičtějším.</p>",
       "KB_LOST_TITLE": "Výběr úkolů",
       "KB_LOST_TXT": "Pokud o výběr přijdete, klávesou {{key}} se vždy dostanete do hlavního seznamu a vyberete první úkol.",
       "KB_MORE_TITLE": "Další zkratky pro úkoly",
@@ -2671,11 +2671,11 @@
     "IMPORT_FROM_MS_TODO": "Importovat z Microsoft To Do",
     "IMPORT_FROM_TODOIST": "Importovat z Todoist",
     "IMPORT_FROM_URL": "Importovat z URL",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Zadejte úplnou URL adresu záložního JSON souboru ze Super Productivity, který chcete importovat.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Zadejte úplnou URL adresu záložního JSON souboru z Work Manageru, který chcete importovat.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Importovat z URL",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Importovat z URL",
     "PRIVACY_EXPORT": "Exportovat data (anonymizovaná)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Exportovat anonymizovaná data (pro odeslání na contact@super-productivity.com pro ladění)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Exportovat anonymizovaná data (pro ladění)",
     "S_BACKUP_DOWNLOADED": "Záloha exportována",
     "S_BACKUP_SAVED_TO": "Záloha uložena do {{path}}",
     "S_ERR_IMPORT_FAILED": "Importování dat selhalo",
@@ -2755,7 +2755,7 @@
       "BOARDS": "Zobrazení",
       "BOARDS_HINT": "Uložená zobrazení v postranní nabídce. Každé zobrazuje úkoly ze všech projektů podle štítku, projektu, termínu nebo stavu dokončení v jednom nebo více sloupcích, jako Kanban nástěnka nebo Eisenhowerova matice.",
       "DONATE_PAGE": "Stránka pro přispění",
-      "DONATE_PAGE_HINT": "Zobrazí položku nabídky se způsoby, jak podpořit vývoj aplikace.",
+      "DONATE_PAGE_HINT": "Zobrazí položku nabídky pro podporu původního autora Super Productivity.",
       "EXTEND_WITH_PLUGINS": "Další funkce najdete v pluginech",
       "FINISH_DAY": "Dokončit den",
       "FINISH_DAY_HINT": "Tlačítko pod dnešními úkoly, které otevře souhrn vašeho dne a přesune hotové úkoly do archivu.",
@@ -2816,7 +2816,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Automaticky importovat události jako úkoly pro aktuální den",
-      "BROWSER_WARNING": "Kvůli omezením cross-origin a WebView <b>to pravděpodobně NEBUDE fungovat ve webové verzi ani v aplikaci Super Productivity pro Android.<br /> Pro použití této funkce si prosím <a href=\"https://super-productivity.com/download/\">stáhněte verzi pro počítač</a>!</b>",
+      "BROWSER_WARNING": "Kvůli omezením cross-origin a WebView <b>to pravděpodobně NEBUDE fungovat ve webové verzi ani v aplikaci Work Manager pro Android.<br /> Pro použití této funkce si prosím <a href=\"https://github.com/2TKs2/work-manager/releases\">stáhněte verzi pro počítač</a>!</b>",
       "CAL_COLOR": "Barva kalendáře",
       "CAL_PATH": "URL zdrojového iCal",
       "CAL_NAME": "Zobrazovaný název (volitelné)",
@@ -2827,7 +2827,7 @@
       "FILTER_INCLUDE_REGEX": "Zahrnout události odpovídající regulárnímu výrazu (volitelné)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Zobrazí se pouze události, jejichž název odpovídá tomuto regulárnímu výrazu. Chcete-li zahrnout všechny události, ponechte pole prázdné. Příklad: meeting|standup",
       "INVALID_REGEX": "Neplatný regulární výraz",
-      "HELP": "Můžete integrovat kalendáře, aby vám připomínaly události, a přidávat je jako úkoly v rámci Super Productivity. Integrace funguje pomocí formátu iCal. Aby to fungovalo, musí být vaše kalendáře přístupné buď přes internet, nebo přes souborový systém.",
+      "HELP": "Můžete integrovat kalendáře, aby vám připomínaly události, a přidávat je jako úkoly v rámci Work Manageru. Integrace funguje pomocí formátu iCal. Aby to fungovalo, musí být vaše kalendáře přístupné buď přes internet, nebo přes souborový systém.",
       "REFERENCE_CALENDAR": "Referenční kalendář (pouze zobrazení, bez vytváření úkolů)",
       "SHOW_BANNER_THRESHOLD": "Zobrazit oznámení X před událostí (ponechte prázdné pro zakázání)"
     },
@@ -2916,7 +2916,7 @@
       "EXPAND_SUB_TASKS": "Rozbalit podúkoly",
       "GLOBAL_ADD_NOTE": "Přidat novou poznámku",
       "GLOBAL_ADD_TASK": "Přidat nový úkol",
-      "GLOBAL_SHOW_HIDE": "Zobrazit/skrýt Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Zobrazit/skrýt Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Přepnout sledování času pro poslední aktivní úkol",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Zobrazit/skrýt widget úkolu",
       "GO_TO_DAILY_AGENDA": "Přejít na program",
@@ -3055,7 +3055,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Umožní místním skriptům ovládat spuštěnou aplikaci přes http://127.0.0.1:3876. Požadavky vyžadují přístupový token zobrazený níže; nikomu ho nesdělujte a při možném vyzrazení vygenerujte nový. Každý program spuštěný pod vaším účtem na tomto počítači může token přečíst a měnit vaše úkoly. Nastavení platí jen pro tento počítač a nesynchronizuje se.",
       "LOCAL_REST_API_TOKEN": "Přístupový token",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Vygenerovat přístupový token znovu",
-      "LOCAL_REST_API_TOKEN_ERROR": "Přístupový token se nepodařilo uložit, takže API neběží. Zkontroluj, zda může Super Productivity zapisovat do svojí datové složky, a pak to zkus znovu přes Vygenerovat znovu.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Přístupový token se nepodařilo uložit, takže API neběží. Zkontroluj, zda může Work Manager zapisovat do svojí datové složky, a pak to zkus znovu přes Vygenerovat znovu.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Nový přístupový token se nepodařilo uložit. Předchozí token je stále platný.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Nastavení místního REST API se nepodařilo uložit.",
       "LOCAL_REST_API_STATUS_LISTENING": "Běží na {{url}}",
@@ -3115,7 +3115,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Výchozí možnost připomenutí vybraná při vytváření úkolů",
       "DISABLE_REMINDERS": "Vypnout všechny připomínky",
       "DUE_DATE_NOTIFICATION_HOUR": "Hodina oznámení o naplánovaných úkolech (0–23)",
-      "HELP": "<p><strong>Důležité:</strong> Připomínky používají <strong>lokální oznámení</strong>, ne push oznámení. To znamená, že aplikace musí být na vašem zařízení alespoň jednou otevřena, aby mohly být připomínky naplánovány. Připomínky nastavené na jiném zařízení se zobrazí až po synchronizaci aplikace na cílovém zařízení.</p><p>Na <strong>iOS</strong> se ujistěte, že jsou povolena oznámení pro Super Productivity v nastavení zařízení v \"Nastavení\" > \"Oznámení\".</p>",
+      "HELP": "<p><strong>Důležité:</strong> Připomínky používají <strong>lokální oznámení</strong>, ne push oznámení. To znamená, že aplikace musí být na vašem zařízení alespoň jednou otevřena, aby mohly být připomínky naplánovány. Připomínky nastavené na jiném zařízení se zobrazí až po synchronizaci aplikace na cílovém zařízení.</p><p>Na <strong>iOS</strong> se ujistěte, že jsou povolena oznámení pro Work Manager v nastavení zařízení v \"Nastavení\" > \"Oznámení\".</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Zobrazit banner s odpočtem před termínem připomenutí",
       "IS_FOCUS_WINDOW": "Zaostřit okno aplikace při spuštění připomínky",
       "NOTIFY_ON_DUE_DATE": "Zobrazovat oznámení o úkolech naplánovaných na dnešek",
@@ -3458,7 +3458,7 @@
     "ADD_UNASSIGNED_TASK": "Přidat nepřiřazený úkol",
     "CLAIM": "Převzít",
     "CLAIM_ALREADY_TAKEN": "Tento úkol už převzal někdo jiný.",
-    "CLAIM_IMPORT_FAILED": "Úkol byl převzat v Plainspace. Super Productivity ho nemohlo přidat do vašeho seznamu.",
+    "CLAIM_IMPORT_FAILED": "Úkol byl převzat v Plainspace. Work Manager ho nemohl přidat do vašeho seznamu.",
     "CLAIM_POOL_TITLE": "K dispozici k převzetí",
     "CLAIM_REQUEST_FAILED": "Úkol se nepodařilo převzít. Zkontrolujte připojení a zkuste to znovu.",
     "CLAIM_SUCCESS": "Úkol byl převzat a přidán do vašeho seznamu.",
@@ -3493,7 +3493,7 @@
       "OTHER_ACCOUNT": "Tento účet není členem Space tohoto projektu. Připojte se účtem, se kterým jste jej sdíleli.",
       "RATE_LIMITED": "Příliš mnoho pokusů. Počkejte prosím {{minutes}} min a zkuste to znovu.",
       "REPLACE": "Nahradit klíč",
-      "REPLACE_WARNING": "Nahrazením odpojíte starý klíč. Super Productivity na vašich ostatních zařízeních dostane nový klíč při synchronizaci (bez synchronizace vás požádají o opětovné připojení); jakákoli jiná aplikace používající starý klíč potřebuje nový.",
+      "REPLACE_WARNING": "Nahrazením odpojíte starý klíč. Work Manager na vašich ostatních zařízeních dostane nový klíč při synchronizaci (bez synchronizace vás požádají o opětovné připojení); jakákoli jiná aplikace používající starý klíč potřebuje nový.",
       "RESEND": "Znovu poslat kód",
       "RESEND_IN": "Znovu poslat za {{seconds}} s",
       "RETRY": "Zkusit znovu",
@@ -3551,7 +3551,7 @@
     "SHARE_SUCCESS": "Projekt byl sdílen v Plainspace. Úkoly, které vám byly přiřazeny, se budou automaticky importovat.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Vytvořit nový prostor",
-      "DATA_NOTICE": "Názvy, stav dokončení a naplánované časy sdílených úkolů se ukládají na {{host}}. Poznámky, podúkoly a sledovaný čas zůstávají v Super Productivity.",
+      "DATA_NOTICE": "Názvy, stav dokončení a naplánované časy sdílených úkolů se ukládají na {{host}}. Poznámky, podúkoly a sledovaný čas zůstávají ve Work Manageru.",
       "DISCONNECT": "Odpojit účet",
       "DISCONNECT_HINT": "Odpojením se uložený účet odstraní z tohoto zařízení. Stávající integrace projektů se dál synchronizují. Chceš-li je zastavit, otevři každou příslušnou integraci Plainspace v panelu poskytovatelů úkolů a zvol ikonu ozubeného kola → Smazat.",
       "ERROR": "Plainspace není dostupný. Zkontrolujte připojení i platnost tokenu a zkuste to znovu.",
@@ -3690,7 +3690,7 @@
       "COPY_PROMPT": "Kopírovat prompt pro vaši AI",
       "COPY_FAILED": "Kopírování do schránky se nezdařilo.",
       "COPY_PROMPT_HINT": "Vložte zkopírovaný prompt do AI chatu, jako je ChatGPT, Claude nebo Gemini. Pak sem vložte jeho odpověď.",
-      "SAFETY_HINT": "Pluginy mohou číst a měnit vaše data. Nové nejprve vyzkoušejte na testovacích datech, např. na test-app.super-productivity.com.",
+      "SAFETY_HINT": "Pluginy mohou číst a měnit vaše data. Nové nejprve vyzkoušejte na testovacích datech.",
       "NEXT": "Další: vložte odpověď",
       "STEP_PASTE": "2. Vložte odpověď AI",
       "ANSWER_LABEL": "Celá odpověď AI",
@@ -3718,7 +3718,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Nepodařilo se připojit k mostu pro spouštění Node.js. Zkuste plugin vypnout a znovu zapnout.",
     "PLUGIN_LOAD_FAILED": "Plugin „{{pluginName}}“ se nepodařilo načíst: {{error}}",
     "COMMUNITY_PLUGINS": "Komunitní pluginy",
-    "COMMUNITY_WARNING": "Komunitní pluginy tým Super Productivity nekontroluje. Instalujete je na vlastní riziko.",
+    "COMMUNITY_WARNING": "Komunitní pluginy nejsou kontrolovány. Instalujete je na vlastní riziko.",
     "COMMUNITY_GET_LISTED": "Jak dostat svůj plugin sem",
     "COMMUNITY_INSTALL": "Nainstalovat v{{version}}",
     "COMMUNITY_UPDATE": "Aktualizovat na v{{version}}",
@@ -3742,7 +3742,7 @@
       "TITLE_CHANGED": "Data, která tento plugin odesílá z vašeho zařízení (v této verzi změněno)",
       "NONE": "Neodesílá z vašeho zařízení žádná data.",
       "NOT_DECLARED": "Tento plugin neuvádí, jaká data odesílá.",
-      "DECLARED_BY_AUTHOR": "Deklarováno autorem pluginu; Super Productivity to nemůže ověřit.",
+      "DECLARED_BY_AUTHOR": "Deklarováno autorem pluginu; Work Manager to nemůže ověřit.",
       "USER_SERVER": "{{recipient}} (server, který zadáte, za podmínek jeho provozovatele)",
       "ONLY_IF_TURNED_ON": "Jen pokud to zapnete: {{data}}",
       "PRIVACY_POLICY": "Zásady ochrany osobních údajů",

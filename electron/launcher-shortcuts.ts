@@ -3,7 +3,7 @@ import { PROTOCOL_PREFIX, processProtocolUrl } from './protocol-handler';
 import { getDistChannel } from './shared-with-frontend/get-dist-channel';
 
 // The desktop counterpart of the iOS quick actions and Android launcher shortcuts
-// (#10971): the same three entries, each opening its `superproductivity://` action.
+// (#10971): the same three entries, each opening its `workmanager://` action.
 // Static English labels, as on mobile.
 const SHORTCUTS = [
   { title: 'New task', url: `${PROTOCOL_PREFIX}add-task` },

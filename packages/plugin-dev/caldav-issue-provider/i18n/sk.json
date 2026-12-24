@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Pri pridaní úlohy importovať aj podúlohy",
     "POLL_INTERVAL_MINUTES": "Interval zisťovania zmien (v minútach)",
     "DELETE_ON_SERVER": "Odstrániť úlohu CalDAV, keď sa odstráni prepojená úloha",
-    "DELETE_ON_SERVER_DESC": "Iba úlohy odstránené v Super Productivity. Jedna úloha sa na serveri odstráni po uplynutí lehoty na vrátenie späť; viacero vybraných úloh hneď po potvrdení."
+    "DELETE_ON_SERVER_DESC": "Iba úlohy odstránené vo Work Manageri. Jedna úloha sa na serveri odstráni po uplynutí lehoty na vrátenie späť; viacero vybraných úloh hneď po potvrdení."
   },
   "DISPLAY": {
     "SUMMARY": "Zhrnutie",

@@ -1,4 +1,4 @@
-import { BatchOperation } from '@super-productivity/plugin-api';
+import { BatchOperation } from '@work-manager/plugin-api';
 import { TickTickImportModel, TickTickTask } from '../parse/normalized-model';
 
 /**
@@ -13,7 +13,7 @@ export const BATCH_CHUNK_SIZE = 50;
  * references with this prefix; anything else orphans (= deletes) sub-tasks. */
 const tempId = (extId: string): string => `temp-${extId}`;
 
-/** TickTick priority (5 = high) → SP tag title. 0 = none is never tagged. */
+/** TickTick priority (5 = high) → WM tag title. 0 = none is never tagged. */
 const PRIORITY_TAG_BY_VALUE: Record<number, string> = {
   5: 'p1',
   3: 'p2',
@@ -22,7 +22,7 @@ const PRIORITY_TAG_BY_VALUE: Record<number, string> = {
 
 /**
  * Opt-in alternative to the p1–p3 tags: map TickTick's single priority axis
- * onto Super Productivity's built-in Eisenhower-matrix tags (reused by title,
+ * onto Work Manager's built-in Eisenhower-matrix tags (reused by title,
  * so tasks land in the existing quadrants). Same split as the Todoist importer.
  */
 const EISENHOWER_TAGS_BY_VALUE: Record<number, readonly string[]> = {
@@ -78,7 +78,7 @@ const taskTagTitles = (
   task: TickTickTask,
   priorityMapping: PriorityMapping,
 ): string[] => {
-  // SP sub-tasks cannot hold tags (host model) — the plugin must enforce this
+  // WM sub-tasks cannot hold tags (host model) — the plugin must enforce this
   if (task.parentExtId) {
     return [];
   }
@@ -105,7 +105,7 @@ const taskTagTitles = (
 /**
  * Lists keep their plain name unless it collides (same list name in two
  * folders), then `Folder / List`; remaining duplicates get a numeric suffix.
- * The TickTick Inbox becomes `Inbox (TickTick)` so it never shadows SP's own
+ * The TickTick Inbox becomes `Inbox (TickTick)` so it never shadows WM's own
  * Inbox.
  *
  * Exported so the preview shows (and collision-checks) exactly the titles the

@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Importer også deloppgaver når en oppgave legges til",
     "POLL_INTERVAL_MINUTES": "Pollingsintervall (minutter)",
     "DELETE_ON_SERVER": "Slett CalDAV-oppgaven når den koblede oppgaven slettes",
-    "DELETE_ON_SERVER_DESC": "Bare oppgaver slettet i Super Productivity. En enkelt oppgave slettes på serveren når angrefristen er over; flere valgte oppgaver rett etter at du bekrefter."
+    "DELETE_ON_SERVER_DESC": "Bare oppgaver slettet i Work Manager. En enkelt oppgave slettes på serveren når angrefristen er over; flere valgte oppgaver rett etter at du bekrefter."
   },
   "DISPLAY": {
     "SUMMARY": "Sammendrag",

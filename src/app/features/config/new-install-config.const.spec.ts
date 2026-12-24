@@ -31,7 +31,7 @@ describe('NEW_INSTALL_CONFIG_SECTIONS', () => {
       isProjectNotesEnabled: true,
       isSearchEnabled: true,
       isSyncIconEnabled: true,
-      isDonatePageEnabled: true,
+      isDonatePageEnabled: false,
       isSchedulerEnabled: false,
       isScheduleDayPanelEnabled: false,
       isBoardsEnabled: false,
@@ -65,7 +65,10 @@ describe('NEW_INSTALL_CONFIG_SECTIONS', () => {
 
   it('keeps the full defaults for filling missing keys of existing data', () => {
     // Existing users must not lose features or reminders they never touched.
-    expect(Object.values(DEFAULT_GLOBAL_CONFIG.appFeatures).every(Boolean)).toBeTrue();
+    const { isDonatePageEnabled, ...appFeatures } = DEFAULT_GLOBAL_CONFIG.appFeatures;
+    expect(Object.values(appFeatures).every(Boolean)).toBeTrue();
+    // Off for everyone: the page asks for donations to the author of the original app.
+    expect(isDonatePageEnabled).toBeFalse();
     expect(DEFAULT_GLOBAL_CONFIG.idle.isOnlyOpenIdleWhenCurrentTask).toBeFalse();
     expect(DEFAULT_GLOBAL_CONFIG.takeABreak.isTakeABreakEnabled).toBeTrue();
     expect(DEFAULT_GLOBAL_CONFIG.focusMode.isManualBreakStart).toBeFalse();

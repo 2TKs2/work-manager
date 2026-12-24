@@ -1,5 +1,5 @@
 /**
- * Rainbow Theme for Super Productivity
+ * Rainbow Theme for Work Manager
  * Colorful, playful theme — now with a full neon glow pass: glowing panel
  * borders, buttons, active nav, current/selected tasks, chips, focus rings
  * and scrollbar over a deep-space nebula background.
@@ -304,7 +304,7 @@ body.isDarkTheme .app-container {
   background-attachment: fixed !important;
 }
 
-/* Neutralize SP's flat body:before tint so the nebula is the only wash. */
+/* Neutralize WM's flat body:before tint so the nebula is the only wash. */
 body.isDarkTheme::before {
   display: none !important;
 }

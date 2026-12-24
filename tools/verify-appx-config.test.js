@@ -1,6 +1,6 @@
 'use strict';
 
-// The Microsoft Store (appx) build must declare the `superproductivity` URI
+// The Microsoft Store (appx) build must declare the `workmanager` URI
 // scheme in its package manifest. Inside an appx, `app.setAsDefaultProtocolClient`
 // returns true but registers nothing other apps can see (Electron docs), so
 // without the manifest entry the browser cannot hand the OneDrive OAuth
@@ -32,25 +32,25 @@ const APPX_CONFIG = 'build/electron-builder.appx.yaml';
 
 const loadAppxConfig = () => getConfig(ROOT, join(ROOT, APPX_CONFIG), null);
 
-test('appx config declares the superproductivity URI scheme', async () => {
+test('appx config declares the workmanager URI scheme', async () => {
   const config = await loadAppxConfig();
   const schemes = [config.protocols, config.win?.protocols]
     .flat()
     .filter(Boolean)
     .flatMap((p) => p.schemes);
   assert.ok(
-    schemes.includes('superproductivity'),
-    `expected scheme "superproductivity", got ${JSON.stringify(schemes)}`,
+    schemes.includes('workmanager'),
+    `expected scheme "workmanager", got ${JSON.stringify(schemes)}`,
   );
 });
 
-test('appx config keeps the published Store identity', async () => {
+test('appx config keeps its Store identity', async () => {
   const { appx } = await loadAppxConfig();
-  // Literals read from the AppxManifest.xml of the shipped v19.3.1 appx; a
-  // changed identity would publish as a different Store app.
-  assert.equal(appx.identityName, '53707johannesjo.SuperProductivity');
-  assert.equal(appx.publisher, 'CN=AC30A249-AFE7-4B23-AE54-A95B4FDF8928');
-  assert.equal(appx.applicationId, 'SuperProductivity');
+  // Placeholders until the app has a Store reservation. The package family name in
+  // electron/backup.ts is derived from them.
+  assert.equal(appx.identityName, '2TKs2.WorkManager');
+  assert.equal(appx.publisher, 'CN=2TKs2');
+  assert.equal(appx.applicationId, 'WorkManager');
 });
 
 test('appx config builds only the appx target', async () => {

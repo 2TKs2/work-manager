@@ -262,7 +262,7 @@ export const createWindow = async ({
     height: mainWindowState.height,
     minHeight: 240,
     minWidth: 300,
-    title: IS_DEV ? 'Super Productivity D' : 'Super Productivity',
+    title: IS_DEV ? 'Work Manager D' : 'Work Manager',
     titleBarStyle,
     titleBarOverlay,
     enableLargerThanScreen: isScreenshotMode,
@@ -312,7 +312,7 @@ export const createWindow = async ({
     // and is pinned to it by electron/webdav-connection.test.cjs — the two
     // build targets cannot import each other.
     const webdavUploadHeader = Object.keys(requestHeaders).find(
-      (key) => key.toLowerCase() === 'x-superproductivity-webdav-upload',
+      (key) => key.toLowerCase() === 'x-workmanager-webdav-upload',
     );
     if (webdavUploadHeader) {
       delete requestHeaders[webdavUploadHeader];
@@ -438,7 +438,7 @@ export const createWindow = async ({
   mainWin.loadURL(url).then(() => {
     // Set window title for dev mode
     if (IS_DEV) {
-      mainWin.setTitle('Super Productivity D');
+      mainWin.setTitle('Work Manager D');
     }
   });
 

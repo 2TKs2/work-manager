@@ -799,7 +799,7 @@ describe('DialogSyncCfgComponent', () => {
         loginName: 'alice@example.com',
         userName: 'alice',
         password: 'app-password',
-        syncFolderPath: 'super-productivity',
+        syncFolderPath: 'work-manager',
       });
 
       expect(testWebDavConnection).toHaveBeenCalledOnceWith(
@@ -807,7 +807,7 @@ describe('DialogSyncCfgComponent', () => {
           baseUrl: 'https://cloud.example.com/remote.php/dav/files/alice/',
           userName: 'alice@example.com',
           password: 'app-password',
-          syncFolderPath: 'super-productivity',
+          syncFolderPath: 'work-manager',
         }),
         // The Nextcloud-specific 404 hint message — surfaced only when the
         // base-root probe 404s (auth ok, wrong DAV user id). See issue #7617.
@@ -820,7 +820,7 @@ describe('DialogSyncCfgComponent', () => {
         baseUrl: 'https://cloud.example.com/remote.php/dav/files/alice/',
         userName: 'alice',
         password: 'app-password',
-        syncFolderPath: 'super-productivity',
+        syncFolderPath: 'work-manager',
       } as any;
 
       // 404: auth succeeded but the DAV path /files/<userName>/ is wrong.
@@ -988,7 +988,7 @@ describe('DialogSyncCfgComponent', () => {
     const storedCfg = {
       clientId: 'cid',
       tenantId: 'common',
-      syncFolderPath: 'Super Productivity',
+      syncFolderPath: 'Work Manager',
       accessToken: 'at',
       refreshToken: 'rt',
       tokenExpiresAt: 1,

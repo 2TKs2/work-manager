@@ -252,7 +252,7 @@ the declaration is shown at that moment.
      the block is headed "Changed in this version". No local record is needed.
    - **For a non-bundled plugin**, a missing declaration reads "This plugin doesn't say
      what data it sends". `[]` reads "Says it sends nothing". Both add "Declared by the
-     author; Super Productivity can't check it".
+     author; Work Manager can't check it".
 3. **Plugin card Details** (`plugin-management.component.html:105-113`), next to
    today's `CAN_REQUEST_HOSTS` line, which stays (`plugin-security.ts:278-283`).
    Replacing it saved one line and needed a branch, so Phase 1 kept both.
@@ -323,7 +323,7 @@ as a gap instead.
 - **Plugin API:** additive. Older apps ignore both fields, so `minSupVersion` does not
   change. An older app would run AI Command without the consent dialog; AI Command sets
   `minSupVersion` to the release that ships it. Release a new
-  `@super-productivity/plugin-api` and document the fields in
+  `@work-manager/plugin-api` and document the fields in
   `docs/plugin-development.md` and the wiki "Develop a Plugin" page.
 
 ### 5. What the host can and cannot promise
@@ -342,9 +342,10 @@ separate design and out of scope.
 - **`README.md:95`** keeps the claim and adds what plugins do: "…does NOT collect any
   data. Integrations and plugins you turn on can send data directly to the service you
   connect; each plugin's details list what it sends."
-- **Website privacy policy** (`https://super-productivity.com/privacy/`, linked from
-  `src/app/pages/config-page/config-page.component.html:367`; its source is not in this
-  repo) gets a section "Integrations and plugins". It says that requests go from the
+- **Website privacy policy** (of the original project,
+  `https://super-productivity.com/privacy/`; its source is not in this repo. Work
+  Manager links the [Privacy](../../README.md#privacy) section of its README instead)
+  gets a section "Integrations and plugins". It says that requests go from the
   device straight to the recipient, that the project receives nothing, and that each
   recipient's terms apply. It links to a table of bundled plugins generated from their
   manifests.

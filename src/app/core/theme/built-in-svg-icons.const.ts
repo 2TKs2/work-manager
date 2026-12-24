@@ -1,6 +1,6 @@
 /** SVG icons registered with `MatIconRegistry` at startup, as `[name, path]`. */
 export const BUILT_IN_SVG_ICONS: readonly (readonly [string, string])[] = [
-  ['sp', 'assets/icons/sp.svg'],
+  ['wm', 'assets/icons/wm.svg'],
   ['github', 'assets/icons/github.svg'],
   ['gitlab', 'assets/icons/gitlab.svg'],
   ['jira', 'assets/icons/jira.svg'],

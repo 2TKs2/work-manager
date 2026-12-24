@@ -1,11 +1,11 @@
 /**
- * Mobile-touch reel — four-beat choreography demonstrating Super Productivity
+ * Mobile-touch reel — four-beat choreography demonstrating Work Manager
  * on a phone. The fixture enables `hasTouch` and `isMobile` for this variant
  * so the context dispatches real touch events; each beat uses
  * `page.touchscreen.tap()` and the fixture's tap-ripple init script spawns a
  * visible ring at each touch point.
  *
- *   Lead-in       Black fades to SP work-view (mobile layout).
+ *   Lead-in       Black fades to WM work-view (mobile layout).
  *   1  "On the go." tagline overlay.
  *   2  Tap "+"   → quick add task, type, confirm.
  *   3  Tap focus → select the captured task and start a focus session.
@@ -110,16 +110,13 @@ test.describe('@video mobile reel', () => {
       page,
       {
         logo: {
-          src: '/assets/icons/sp.svg',
-          alt: 'Super Productivity',
+          src: '/assets/icons/wm.svg',
+          alt: 'Work Manager',
           monochrome: true,
         },
         title: 'Take it anywhere.',
-        subtitle: 'super-productivity.com',
-        stats: [
-          { template: '{n} ★ on Google Play', to: 4.9, decimals: 1 },
-          'iOS · Android · Web · Desktop',
-        ],
+        subtitle: 'github.com/2TKs2/work-manager',
+        stats: ['iOS · Android · Web · Desktop'],
       },
       { fadeMs: 560 },
     );

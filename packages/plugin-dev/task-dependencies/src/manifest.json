@@ -4,8 +4,8 @@
   "name": "Task Dependencies & Gantt (experimental)",
   "version": "0.1.0",
   "description": "Mark tasks as blocked by other tasks and see them on a Gantt timeline with dependency arrows.",
-  "author": "Super Productivity",
-  "homepage": "https://github.com/super-productivity/super-productivity",
+  "author": "Work Manager",
+  "homepage": "https://github.com/2TKs2/work-manager",
   "minSupVersion": "20.2.0",
   "permissions": [
     "getTasks",

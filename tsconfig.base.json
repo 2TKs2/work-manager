@@ -24,7 +24,7 @@
     "lib": ["es2022", "dom"],
     "paths": {
       "src/*": ["./src/*"],
-      "@super-productivity/plugin-api": ["./packages/plugin-api/src/index.ts"],
+      "@work-manager/plugin-api": ["./packages/plugin-api/src/index.ts"],
       "@sp/shared-schema": ["./packages/shared-schema/src/index.ts"],
       "@sp/shared-schema/supersync-http-contract": [
         "./packages/shared-schema/src/supersync-http-contract.ts"

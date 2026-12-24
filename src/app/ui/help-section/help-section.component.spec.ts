@@ -17,7 +17,10 @@ describe('HelpSectionComponent', () => {
   });
 
   it('renders nothing while closed', () => {
-    fixture.componentRef.setInput('docsUrl', 'https://super-productivity.com/docs/x/');
+    fixture.componentRef.setInput(
+      'docsUrl',
+      'https://github.com/2TKs2/work-manager/blob/master/docs/wiki/Home.md',
+    );
     fixture.detectChanges();
     expect(fixture.nativeElement.querySelector('.help-text')).toBeNull();
   });
@@ -26,12 +29,12 @@ describe('HelpSectionComponent', () => {
     fixture.componentRef.setInput('isShowHelp', true);
     fixture.componentRef.setInput(
       'docsUrl',
-      'https://super-productivity.com/docs/reference/keyboard-shortcuts/',
+      'https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.03-Keyboard-Shortcuts.md',
     );
     fixture.detectChanges();
     const link = docsLink();
     expect(link?.href).toBe(
-      'https://super-productivity.com/docs/reference/keyboard-shortcuts/',
+      'https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.03-Keyboard-Shortcuts.md',
     );
     expect(link?.target).toBe('_blank');
     expect(link?.rel).toBe('noopener');

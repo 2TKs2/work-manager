@@ -1,15 +1,15 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
 import { convertTasksToMarkdown } from '../../sync/sp-to-md';
-import { Task, BatchTaskCreate, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskCreate, BatchTaskUpdate } from '@work-manager/plugin-api';
 import { TaskBuilder } from '../test-utils';
 
 /**
  * Tests for issue #6021: Sync.md crashes when adding subtask to markdown file directly.
  *
- * Scenario: User creates a task with subtask in SP, SP syncs to markdown.
+ * Scenario: User creates a task with subtask in WM, WM syncs to markdown.
  * User then adds a new subtask by editing the markdown file directly.
- * The MD→SP sync should create the new subtask without errors or oscillation.
+ * The MD→WM sync should create the new subtask without errors or oscillation.
  */
 describe('Add subtask from markdown file (#6021)', () => {
   const PROJECT_ID = 'test-project';
@@ -168,9 +168,9 @@ describe('Add subtask from markdown file (#6021)', () => {
     });
   });
 
-  describe('round-trip: SP→MD→SP with new subtask', () => {
-    it('should produce stable output after one MD→SP + SP→MD round-trip', () => {
-      // Step 1: Start with SP tasks (parent + 1 subtask)
+  describe('round-trip: WM→MD→WM with new subtask', () => {
+    it('should produce stable output after one MD→WM + WM→MD round-trip', () => {
+      // Step 1: Start with WM tasks (parent + 1 subtask)
       const spTasks: Task[] = [
         new TaskBuilder()
           .withId('parent-1')
@@ -184,7 +184,7 @@ describe('Add subtask from markdown file (#6021)', () => {
           .build(),
       ];
 
-      // Step 2: SP→MD generates the markdown
+      // Step 2: WM→MD generates the markdown
       const markdown = convertTasksToMarkdown(spTasks);
       expect(markdown).toContain('<!--parent-1-->');
       expect(markdown).toContain('<!--sub-1-->');
@@ -192,7 +192,7 @@ describe('Add subtask from markdown file (#6021)', () => {
       // Step 3: User adds a new subtask to the markdown
       const editedMarkdown = markdown + '\n  - [ ] New Subtask By User';
 
-      // Step 4: MD→SP parses and generates operations
+      // Step 4: MD→WM parses and generates operations
       const parsedTasks = parseMarkdown(editedMarkdown);
       expect(parsedTasks).toHaveLength(3);
 
@@ -207,7 +207,7 @@ describe('Add subtask from markdown file (#6021)', () => {
       expect(createOps[0].data.parentId).toBe('parent-1');
 
       // Step 5: Simulate what happens after the batch update -
-      // SP now has 3 tasks, SP→MD generates markdown again
+      // WM now has 3 tasks, WM→MD generates markdown again
       const updatedSpTasks: Task[] = [
         new TaskBuilder()
           .withId('parent-1')

@@ -2,11 +2,11 @@
 #
 # Usage:
 #   1. Copy env.example to .env and configure your settings
-#   2. Run: ./scripts/deploy.sh
+#   2. Run: ./scripts/deploy.sh --build
 #   3. View logs: docker-compose logs -f
 #
-# For local builds (development):
-#   ./scripts/deploy.sh --build
+# Without --build, deploy.sh pulls the image of the original Super Productivity
+# project and stops, because that image was not built from this checkout.
 
 x-logging: &default-logging
   driver: 'json-file'
@@ -24,8 +24,8 @@ x-logging-app: &app-logging
 
 services:
   supersync:
-    # `latest` and `master-<sha>` are built from master; published releases also get
-    # `vX.Y.Z`. Pin SUPERSYNC_IMAGE to the tag you have checked out for a fixed version.
+    # The original Super Productivity project's image. deploy.sh accepts only an image
+    # built from this checkout: use --build, or set SUPERSYNC_IMAGE to one you pushed.
     image: ${SUPERSYNC_IMAGE:-ghcr.io/super-productivity/supersync:latest}
     container_name: supersync-server
     restart: unless-stopped
@@ -82,8 +82,9 @@ services:
     volumes:
       - supersync-data:/app/data
       # To publish your own Terms of Service, uncomment this and put the HTML next to
-      # your compose file. The image ships none on purpose — ours name German law, a
-      # Leipzig venue and our contact address. Without it, /terms.html is simply not
+      # your compose file. The image ships none on purpose — those in legal/ are the
+      # original Super Productivity project's (German law, a Leipzig venue, that
+      # project's contact address). Without it, /terms.html is simply not
       # served and the consent notice links only the privacy policy.
       # Deployments driven by scripts/deploy.sh can instead set
       # SUPERSYNC_INSTALL_REPO_TERMS=true in .env to sync legal/terms.html from the

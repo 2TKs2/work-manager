@@ -229,7 +229,7 @@ test('falls back to the newest tag when published releases are unreadable', asyn
       resolveReleaseBaseTag({
         version: '19.0.1',
         stableOnly: true,
-        env: { GITHUB_REPOSITORY: 'super-productivity/super-productivity' },
+        env: { GITHUB_REPOSITORY: '2TKs2/work-manager' },
         fetchImpl,
         getFallbackTag: () => 'v19.0.0',
       }),

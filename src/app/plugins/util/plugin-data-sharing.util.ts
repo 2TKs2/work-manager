@@ -2,7 +2,7 @@ import type {
   PluginDataDestination,
   PluginManifest,
   PluginSharedData,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { T } from '../../t.const';
 import { escapeHtml } from '../../util/escape-html';
 

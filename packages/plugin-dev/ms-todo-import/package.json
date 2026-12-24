@@ -1,7 +1,7 @@
 {
   "name": "ms-todo-import",
   "version": "1.0.0",
-  "description": "One-time import of open Microsoft To Do lists, tasks, steps and due dates into Super Productivity",
+  "description": "One-time import of open Microsoft To Do lists, tasks, steps and due dates into Work Manager",
   "private": true,
   "scripts": {
     "build": "node ../scripts/build-with-esbuild.js --ui src/ui/main.ts",
@@ -19,6 +19,6 @@
     "typescript": "^5.8.3"
   },
   "dependencies": {
-    "@super-productivity/plugin-api": "file:../../plugin-api"
+    "@work-manager/plugin-api": "file:../../plugin-api"
   }
 }

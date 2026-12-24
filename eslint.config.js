@@ -170,7 +170,7 @@ module.exports = tseslint.config(
             {
               name: '@sp/shared-schema',
               message:
-                '@sp/sync-core must stay domain-agnostic; shared-schema is SP-specific.',
+                '@sp/sync-core must stay domain-agnostic; shared-schema is WM-specific.',
             },
           ],
           patterns: [
@@ -191,7 +191,7 @@ module.exports = tseslint.config(
                 '**/src/app/**',
               ],
               message:
-                '@sp/sync-core must not import Angular, NgRx, app code, or SP-specific schema packages.',
+                '@sp/sync-core must not import Angular, NgRx, app code, or WM-specific schema packages.',
             },
           ],
         },
@@ -215,7 +215,7 @@ module.exports = tseslint.config(
           paths: [
             {
               name: '@sp/shared-schema',
-              message: '@sp/sync-providers must not import SP-specific schema packages.',
+              message: '@sp/sync-providers must not import WM-specific schema packages.',
             },
           ],
           patterns: [
@@ -235,7 +235,7 @@ module.exports = tseslint.config(
                 '**/src/app/**',
               ],
               message:
-                '@sp/sync-providers must use only public @sp/sync-core exports and must not import Angular, NgRx, app code, or SP-specific schema packages.',
+                '@sp/sync-providers must use only public @sp/sync-core exports and must not import Angular, NgRx, app code, or WM-specific schema packages.',
             },
           ],
         },

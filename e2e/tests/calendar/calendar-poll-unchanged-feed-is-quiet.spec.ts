@@ -16,7 +16,7 @@ const allDayEvent = (title: string, day: string, nextDay: string): string =>
   [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//SP E2E//EN',
+    'PRODID:-//WM E2E//EN',
     'BEGIN:VEVENT',
     'UID:all-day-with-time',
     `SUMMARY:${title}`,

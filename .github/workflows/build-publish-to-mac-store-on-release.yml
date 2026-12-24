@@ -173,17 +173,17 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          pkgs=(.tmp/app-builds/mas-universal/super*.pkg)
+          pkgs=(.tmp/app-builds/mas-universal/work*.pkg)
           test "${#pkgs[@]}" -eq 1
           pkgutil --check-signature "${pkgs[0]}"
 
       - name: Verify code signing used in built app
         run: |
           echo "=== Checking code signature of main executable ==="
-          codesign -dv --verbose=4 ".tmp/app-builds/mas-universal/Super Productivity.app" 2>&1 | grep -E "Authority|Identifier|Signature"
+          codesign -dv --verbose=4 ".tmp/app-builds/mas-universal/Work Manager.app" 2>&1 | grep -E "Authority|Identifier|Signature"
           echo ""
           echo "=== Checking provisioning profile embedded in app ==="
-          security cms -D -i ".tmp/app-builds/mas-universal/Super Productivity.app/Contents/embedded.provisionprofile" > /tmp/built-profile.plist
+          security cms -D -i ".tmp/app-builds/mas-universal/Work Manager.app/Contents/embedded.provisionprofile" > /tmp/built-profile.plist
           python3 << 'EOF'
           import plistlib
           import subprocess
@@ -229,7 +229,7 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          pkgs=(.tmp/app-builds/mas-universal/super*.pkg)
+          pkgs=(.tmp/app-builds/mas-universal/work*.pkg)
           if [ ${#pkgs[@]} -ne 1 ]; then
             echo "Expected exactly 1 .pkg, found ${#pkgs[@]}: ${pkgs[*]:-none}"
             exit 1

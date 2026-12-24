@@ -248,51 +248,37 @@ test('accepts multiple document file inputs', () => {
   );
 });
 
-test('checks links to the docs on the website against their source pages', () => {
-  const site = 'https://super-productivity.com/docs';
+test('checks links to the docs on GitHub against the files of the repository', () => {
+  const blob = 'https://github.com/2TKs2/work-manager/blob/master';
   const wiki = (name) => path.join('docs', 'wiki', name);
   withDocs(
     {
       '.git/HEAD': 'ref: refs/heads/master',
       'README.md': [
-        `[Docs](${site}/)`,
-        `[Section](${site}/how-to/)`,
-        `[Wiki page](${site}/explanation/subtasks/#limits)`,
-        `[Lettered wiki page](${site}/explanation/tags-eat-the-frog/)`,
-        `[Contributor guide](${site}/contributing/build-for-android/)`,
-        `[Rewritten page](${site}/how-to/nest-subtasks)`,
-        `[Sidebar label instead of the path](${site}/concepts/subtasks/)`,
-        `[Wrong section](${site}/reference/subtasks/)`,
-        `[Missing anchor](${site}/how-to/nest-subtasks/#unknown)`,
-        '[Another page of the site](https://super-productivity.com/download/)',
+        `[Page](${blob}/docs/wiki/4.11-Subtasks.md)`,
+        `[Section](${blob}/docs/wiki/4.11-Subtasks.md#limits)`,
+        `[Encoded space](${blob}/docs/wiki/2.01-Downloads%20and%20Install.md)`,
+        `[Missing page](${blob}/docs/wiki/4.12-Unknown.md)`,
+        `[Missing anchor](${blob}/docs/wiki/4.11-Subtasks.md#unknown)`,
+        `[Outside the docs](${blob}/LICENSE)`,
+        '[Another project](https://github.com/example/app/blob/master/docs/guide.md)',
       ].join('\n'),
-      [wiki('Home.md')]: '# Home',
-      [wiki('2.00-How_To.md')]: '# How-To',
-      [wiki('2.12-Build-for-Android.md')]: '# Build for Android',
-      [wiki('2.24-Nest-Subtasks.md')]: ['# Nest', '## Unknown'].join('\n'),
-      [wiki('4.07a-Tags_Eat-the-Frog.md')]: '# Eat the Frog',
+      [wiki('2.01-Downloads and Install.md')]: '# Downloads and Install',
       [wiki('4.11-Subtasks.md')]: ['# Subtasks', '## Limits'].join('\n'),
-      'docs/public/how-to/nest-subtasks.md': '# Nest subtasks',
     },
     (root) => {
       assert.deepEqual(findBrokenLinks(root), [
         {
           file: 'README.md',
-          issue: 'no such page on the website',
-          line: 7,
-          target: `${site}/concepts/subtasks/`,
-        },
-        {
-          file: 'README.md',
-          issue: 'no such page on the website',
-          line: 8,
-          target: `${site}/reference/subtasks/`,
+          issue: 'no such page in the repository',
+          line: 4,
+          target: `${blob}/docs/wiki/4.12-Unknown.md`,
         },
         {
           file: 'README.md',
           issue: 'missing anchor',
-          line: 9,
-          target: `${site}/how-to/nest-subtasks/#unknown`,
+          line: 5,
+          target: `${blob}/docs/wiki/4.11-Subtasks.md#unknown`,
         },
       ]);
     },

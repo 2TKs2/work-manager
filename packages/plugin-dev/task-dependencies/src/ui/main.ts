@@ -3,7 +3,7 @@
  * - the task-detail block (the host passes `cfg.taskDetail`)
  * - the full-page Gantt view (side-nav entry)
  */
-import type { PluginAPI } from '@super-productivity/plugin-api';
+import type { PluginAPI } from '@work-manager/plugin-api';
 import { renderDetailBlock } from './detail-block';
 import { GanttState, renderGantt } from './gantt-view';
 import { Texts } from './dom';

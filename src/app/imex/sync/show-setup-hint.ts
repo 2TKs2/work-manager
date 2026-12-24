@@ -38,7 +38,7 @@ export const showSetupHint = (
   if (!isUserTriggered) {
     return true;
   }
-  // The certificate message links the website page built from
+  // The certificate message links this file on GitHub:
   // docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md
   snackService.open({
     msg: isCertError

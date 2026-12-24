@@ -12,7 +12,7 @@ npm run screenshots
 npm run screenshots:capture          # full web matrix → dist/screenshots/_master/
 npm run screenshots:capture:desktop  # desktopMaster only
 npm run screenshots:capture:mobile   # iPhone/iPad/Android viewports only
-npm run screenshots:capture:landing  # super-productivity.com homepage hero + chapters (see Files)
+npm run screenshots:capture:landing  # homepage hero + chapters (see Files)
 npm run screenshots:capture:electron # Electron build → dist/screenshots/_master_electron/
 npm run screenshots:electron         # capture:electron + build (lands in dist/)
 npm run screenshots:build:flathub    # rebuild only dist/screenshots/flathub/
@@ -153,7 +153,7 @@ to copy into the Flathub packaging repo.
 
 ## Electron pipeline (Mac App Store, Flathub)
 
-Web Chromium captures don't look "native" on macOS — wrong fonts, wrong scrollbars, no traffic-lights. Flathub explicitly _requires_ native window chrome. So there's a parallel pipeline that runs the actual SP Electron build via Playwright's `_electron` API. macOS captures use Electron renderer screenshots plus a deterministic hiddenInset traffic-light overlay; Linux captures use OS-level region tools (`grim`/`import`) so Flathub gets real GTK chrome.
+Web Chromium captures don't look "native" on macOS — wrong fonts, wrong scrollbars, no traffic-lights. Flathub explicitly _requires_ native window chrome. So there's a parallel pipeline that runs the actual WM Electron build via Playwright's `_electron` API. macOS captures use Electron renderer screenshots plus a deterministic hiddenInset traffic-light overlay; Linux captures use OS-level region tools (`grim`/`import`) so Flathub gets real GTK chrome.
 
 ```bash
 # Capture only — masters land in dist/screenshots/_master_electron/.

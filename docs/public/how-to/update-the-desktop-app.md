@@ -1,7 +1,7 @@
 ---
 title: Update the desktop app
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Update the desktop app
@@ -12,10 +12,11 @@ domain: super-productivity
 Once a day, the app checks whether a new version exists and shows a notice.
 Nothing is downloaded or installed until you click.
 
-Versions from the Microsoft Store, the Mac App Store, and the Snap Store show no notice.
-Their store updates them.
-
 ## Update from the notice on Windows
+
+> [!NOTE]
+> Not available yet: the app only installs a signed update by itself, and the Work Manager installer is not signed.
+> Until then, the notice has only the **Download** button, so [update by hand](#update-by-hand).
 
 The notice has an **Update** button when you installed the app with the Windows installer for your user only.
 
@@ -33,7 +34,7 @@ The next notice offers the update again without a second download.
 
 This works on every system and for every kind of installation.
 
-1. Click **Download** in the notice, or open the [download page](https://super-productivity.com/download/).
+1. Click **Download** in the notice, or open the [releases page](https://github.com/2TKs2/work-manager/releases).
 2. Download the version for your system and install it over the old one.
 
 Your tasks and settings stay on your computer in both cases.
@@ -53,6 +54,6 @@ The bottom of the settings page shows the installed version.
 
 ## Related
 
-- [Your first week with Super Productivity](../explanation/your-first-week.md) — the basics after the installation
-- [Settings and preferences](https://super-productivity.com/docs/reference/settings-and-preferences/) — turn the daily check off
-- [Web app and desktop app](https://super-productivity.com/docs/reference/web-app-vs-desktop/) — how the versions differ
+- [Your first week with Work Manager](../explanation/your-first-week.md) — the basics after the installation
+- [Settings and preferences](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.02-Settings-and-Preferences.md) — turn the daily check off
+- [Web app and desktop app](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.05-Web-App-vs-Desktop.md) — how the versions differ

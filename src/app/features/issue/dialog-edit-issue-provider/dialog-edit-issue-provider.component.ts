@@ -71,7 +71,7 @@ import { BUNDLED_PLUGIN_IDS } from '../../../plugins/bundled-plugins.const';
 import { renderDataSharingHtml } from '../../../plugins/util/plugin-data-sharing.util';
 import { TranslateService } from '@ngx-translate/core';
 import { PluginHttpService } from '../../../plugins/issue-provider/plugin-http.service';
-import { OAuthFlowConfig, PluginSyncDirection } from '@super-productivity/plugin-api';
+import { OAuthFlowConfig, PluginSyncDirection } from '@work-manager/plugin-api';
 import { applyPluginOAuthOverrides } from './plugin-oauth-config-overrides.util';
 import { IS_NATIVE_PLATFORM } from '../../../util/is-native-platform';
 // Trello is now a plugin — board selection is a dynamic `loadOptions` select field

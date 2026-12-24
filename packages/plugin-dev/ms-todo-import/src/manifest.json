@@ -4,9 +4,9 @@
   "name": "Import from Microsoft To Do",
   "version": "1.0.0",
   "minSupVersion": "18.0.0",
-  "description": "One-time import of your open Microsoft To Do lists, tasks, steps, notes, due dates, reminders and repeats. Additive \u2014 your existing Super Productivity data is never touched.",
-  "author": "SuperProductivity",
-  "homepage": "https://github.com/super-productivity/super-productivity",
+  "description": "One-time import of your open Microsoft To Do lists, tasks, steps, notes, due dates, reminders and repeats. Additive \u2014 your existing Work Manager data is never touched.",
+  "author": "Work Manager",
+  "homepage": "https://github.com/2TKs2/work-manager",
   "hooks": [],
   "permissions": [
     "oauth",

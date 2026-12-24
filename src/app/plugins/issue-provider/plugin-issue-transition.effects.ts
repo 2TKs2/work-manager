@@ -9,7 +9,7 @@ import type {
   PluginHttp,
   PluginIssueTransition,
   PluginIssueTransitions,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { TaskSharedActions } from '../../root-store/meta/task-shared.actions';
 import { LOCAL_ACTIONS } from '../../util/local-actions.token';
 import { setCurrentTask } from '../../features/tasks/store/task.actions';

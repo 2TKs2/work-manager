@@ -418,7 +418,7 @@ describe('taskSharedLifecycleMetaReducer', () => {
     // is NOT listed in the task's own `tagIds`. The archive path used to only
     // visit tags named in `task.tagIds`, so it left this reference dangling —
     // which later tripped cross-model validation and forced a reconciliation
-    // (observed in SP-logs: an archived repeating-task instance still held by a
+    // (observed in WM-logs: an archived repeating-task instance still held by a
     // regular tag). Cleanup must scan ALL tags, like the delete path does.
     it('should remove archived task from a tag that references it even when the task.tagIds omits that tag', () => {
       const testState = createStateWithExistingTasks(

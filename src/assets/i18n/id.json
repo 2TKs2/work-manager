@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Abaikan",
       "INSTALL": "Pasang",
-      "MSG": "Apa kamu ingin memasang Super Productivity sebagai sebuah PWA?"
+      "MSG": "Apa kamu ingin memasang Work Manager sebagai sebuah PWA?"
     },
     "B_OFFLINE": "Jaringanmu terputus dari internet. Sinkronasi dan meminta masalah penyedia data mungkin tidak akan bekerja.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Nanti saja",
-      "MSG": "Kamu sudah menggunakan Super Productivity beberapa waktu. Siapkan sinkronisasi untuk mencadangkan datamu dan menjaganya tetap aman di semua perangkat.",
+      "MSG": "Kamu sudah menggunakan Work Manager beberapa waktu. Siapkan sinkronisasi untuk mencadangkan datamu dan menjaganya tetap aman di semua perangkat.",
       "SETUP": "Siapkan sinkronisasi"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Mengunduh versi {{version}}…",
       "FAILED": "Pembaruan tidak berhasil. Anda dapat memasangnya dari halaman unduhan.",
       "LATER": "Nanti",
-      "MSG": "Versi baru Super Productivity tersedia ({{version}}).",
-      "READY": "Versi {{version}} siap. Super Productivity akan ditutup, memasangnya, lalu terbuka lagi dalam satu atau dua menit.",
+      "MSG": "Versi baru Work Manager tersedia ({{version}}).",
+      "READY": "Versi {{version}} siap. Work Manager akan ditutup, memasangnya, lalu terbuka lagi dalam satu atau dua menit.",
       "RESTART": "Mulai ulang",
       "UPDATE": "Perbarui"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Donasi melalui GitHub Sponsors",
-    "INTRO_1": "Super Productivity sepenuhnya didanai oleh komunitas. Tidak ada pelacakan, iklan, atau pengumpulan data — tugas Anda tetap di perangkat Anda.",
-    "INTRO_2": "Jika Anda menghargai pendekatan ini dan ingin menjaga proyek tetap sehat dan berkembang, donasi sukarela sangat dihargai."
+    "INTRO_1": "Work Manager didasarkan pada aplikasi sumber terbuka Super Productivity. Tidak ada pelacakan, iklan, atau pengumpulan data — tugas Anda tetap di perangkat Anda.",
+    "INTRO_2": "Jika Anda menghargai aplikasi ini, Anda dapat mendukung pembuat asli Super Productivity dengan donasi sukarela."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Simpan",
       "DESTINATION": "Kotak masuk",
-      "NEXT_OPEN": "Ditambahkan saat Anda membuka Super Productivity berikutnya",
+      "NEXT_OPEN": "Ditambahkan saat Anda membuka Work Manager berikutnya",
       "SAVE_ERROR": "Tidak dapat menyimpan. Silakan coba lagi.",
       "IMPORT_ERROR": "Tidak dapat mengimpor konten yang dibagikan. Konten tetap disimpan di perangkat ini; buka ulang aplikasi untuk mencoba lagi.",
       "INVALID": "Bagikan tautan atau teks (hingga 100.000 karakter)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Kode, desain, terjemahan, dan lainnya",
       "FEEDBACK_PRIVATE": "Email ke pengelola",
       "FEEDBACK_PRIVATE_DESC": "Kirim pesan pribadi",
-      "FEEDBACK_PUBLIC": "Posting di GitHub Discussions",
+      "FEEDBACK_PUBLIC": "Posting di GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "Orang lain bisa melihat dan menanggapi",
       "FEEDBACK_TITLE": "Bagaimana Anda ingin membantu?",
-      "TITLE": "Suka Super Productivity?",
+      "TITLE": "Suka Work Manager?",
       "TXT": "Ini adalah proyek gratis dan sumber terbuka yang dibuat oleh para penggemar — tanpa pelacakan, tanpa iklan. Penilaian atau pesan singkat membantu lebih banyak orang menemukannya."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Akses Token"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Di sini Anda dapat mengonfigurasi SuperProductivity untuk membuat daftar open Gitea issues untuk repositori tertentu di panel pembuatan tugas dalam tampilan perencanaan harian. Mereka akan dicantumkan sebagai saran dan akan memberikan tautan ke masalah tersebut serta informasi lebih lanjut tentangnya.</p> <p>Selain itu, Anda dapat secara otomatis menambahkan dan menyinkronkan semua open issues ke backlog tugas Anda.</p><p>Untuk mencapai batas penggunaan dan untuk mengakses, Anda dapat memberikan token akses.</p>"
+        "HELP": "<p>Di sini Anda dapat mengonfigurasi Work Manager untuk membuat daftar open Gitea issues untuk repositori tertentu di panel pembuatan tugas dalam tampilan perencanaan harian. Mereka akan dicantumkan sebagai saran dan akan memberikan tautan ke masalah tersebut serta informasi lebih lanjut tentangnya.</p> <p>Selain itu, Anda dapat secara otomatis menambahkan dan menyinkronkan semua open issues ke backlog tugas Anda.</p><p>Untuk mencapai batas penggunaan dan untuk mengakses, Anda dapat memberikan token akses.</p>"
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Penerima tugas",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Integrasi ini kemungkinan tidak akan berfungsi di browser Anda. Silakan unduh Super Productivity versi Desktop atau Android!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Integrasi ini kemungkinan tidak akan berfungsi di browser Anda. Silakan unduh Work Manager versi Desktop atau Android!",
       "DEFAULT": {
         "ISSUE_STR": "masalah",
         "ISSUES_STR": "masalah"
       },
       "DEFAULT_NOTE_LABEL": "Catatan default untuk tugas yang diimpor",
       "DEFAULT_PROJECT_DESCRIPTION": "Proyek yang ditugaskan untuk tugas yang dibuat dari masalah.",
-      "DEFAULT_PROJECT_LABEL": "Proyek default Super Productivity",
+      "DEFAULT_PROJECT_LABEL": "Proyek default Work Manager",
       "DEFAULT_TAGS_LABEL": "Tag default untuk tugas yang diimpor",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Impor otomatis ke proyek default (memerlukan proyek default)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: Untuk mencegah penutupan dari API, akses telah diblokir oleh Super Productivity. Anda mungkin harus memeriksa pengaturan jira Anda!",
+        "BLOCK_ACCESS_MSG": "Jira: Untuk mencegah penutupan dari API, akses telah diblokir oleh Work Manager. Anda mungkin harus memeriksa pengaturan jira Anda!",
         "BLOCK_ACCESS_UNBLOCK": "Buka blokir"
       },
       "CFG_CMP": {
@@ -728,7 +728,7 @@
       },
       "S": {
         "ADDED_WORKLOG_FOR": "Jira: Menambahkan worklog untuk {{issueKey}}",
-        "EXTENSION_NOT_LOADED": "Ekstensi Produktivitas Super tidak dimuat. Memuat ulang halaman mungkin membantu",
+        "EXTENSION_NOT_LOADED": "Ekstensi Super Productivity tidak dimuat. Memuat ulang halaman mungkin membantu",
         "INSUFFICIENT_SETTINGS": "Pengaturan tidak memadai disediakan untuk Jira",
         "INVALID_RESPONSE": "Jira: Respons berisi data yang tidak valid",
         "NO_AUTO_IMPORT_JQL": "Jira: Tidak ada kueri pencarian yang ditentukan untuk impor otomatis",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Memuat grafik...",
         "CHART_SAVED_TO_DEVICE": "Gambar grafik disimpan di perangkat",
         "CHART_SAVED_TO_PATH": "Gambar grafik disimpan di {{path}}",
-        "CHART_SHARE_TAGLINE": "Dengan aplikasi Super Productivity",
+        "CHART_SHARE_TAGLINE": "Dengan aplikasi Work Manager",
         "ENABLE_DAILY_SUMMARY": "Aktifkan ringkasan harian",
         "EVALUATION_OVER_TIME": "Dampak & energi dari waktu ke waktu",
         "FOCUS_SESSION_TRENDS": "Sesi fokus dari waktu ke waktu",
         "HEATMAP_SHARE_FAILED": "Gagal membagikan peta aktivitas",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Dengan Aplikasi Super Productivity",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Dengan Aplikasi Work Manager",
         "HEATMAP_SHARED_TO_DEVICE": "Peta aktivitas disimpan ke penyimpanan perangkat",
         "HEATMAP_SHARED_TO_PATH": "Peta aktivitas disimpan ke {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Belum ada data tambahan yang dikumpulkan. Gunakan formulir di panel \"Evaluation\" ringkasan harian untuk melakukannya.",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Buka kunci",
-        "P1": "Perangkat ini tidak dapat mendekripsi tugas yang disinkronkan. Kata sandi mungkin salah ketik atau telah diubah di perangkat lain, jadi masukkan dulu kembali kata sandi yang Anda gunakan di perangkat lain. Jika kata sandi yang benar tetap gagal, data sinkronisasi mungkin rusak: tulis ke contact@super-productivity.com sebelum memulai dari awal.",
+        "P1": "Perangkat ini tidak dapat mendekripsi tugas yang disinkronkan. Kata sandi mungkin salah ketik atau telah diubah di perangkat lain, jadi masukkan dulu kembali kata sandi yang Anda gunakan di perangkat lain. Jika kata sandi yang benar tetap gagal, data sinkronisasi mungkin rusak: laporkan di https://github.com/2TKs2/work-manager/issues sebelum memulai dari awal.",
         "P2_FORGOT_PW": "<strong>Lupa?</strong> Di perangkat yang masih bisa sinkron, buka pengaturan sinkronisasi dan pilih \"Ubah Kata Sandi\". Lalu masukkan kata sandi baru di sini.",
         "P3_START_OVER": "Jika Anda tidak dapat memulihkan kata sandi, biarkan server sinkronisasi apa adanya — data Anda di sana tetap utuh. Untuk menghapusnya dan memulai ulang dari perangkat ini, tutup jendela ini dan gunakan <strong>Paksa Timpa</strong> di Pengaturan → Sinkronisasi & Cadangan → Sinkronisasi.",
         "PASSWORD": "Kata sandi",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "Selesaikan proses masuk di browser Anda"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Untuk menambahkan perangkat lain, buka Super Productivity di sana, pilih Sinkronisasi, lalu Masuk, dan masukkan kata sandi enkripsi Anda.",
+        "ADD_DEVICE": "Untuk menambahkan perangkat lain, buka Work Manager di sana, pilih Sinkronisasi, lalu Masuk, dan masukkan kata sandi enkripsi Anda.",
         "BACK": "Kembali ke tugas saya",
         "TASK_COUNT": "Tugas di perangkat ini: {{count}}",
         "TEXT": "Perangkat ini sudah tersinkron. Perubahan baru disinkronkan secara otomatis.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "Asisten yang terhubung",
           "CAPTURE_A_COPY_CODE": "Salin kode koneksi",
           "CAPTURE_INFO": "Memungkinkan asisten AI menambahkan tugas ke Kotak masuk Anda. Asisten tidak dapat membaca tugas atau data sinkronisasi Anda.",
-          "CAPTURE_SHARE_INFO": "Di Android, konten yang dibagikan ke Super Productivity juga dikirim dengan cara ini, terenkripsi di ponsel, sehingga perangkat Anda yang lain menerimanya tanpa perlu membuka aplikasi di ponsel.",
+          "CAPTURE_SHARE_INFO": "Di Android, konten yang dibagikan ke Work Manager juga dikirim dengan cara ini, terenkripsi di ponsel, sehingga perangkat Anda yang lain menerimanya tanpa perlu membuka aplikasi di ponsel.",
           "CAPTURE_L_CLIENT_NAME": "Nama asisten",
           "CAPTURE_L_MCP_URL": "URL server untuk asisten (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: jalankan ini di terminal",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "Kata sandi minimal 8 karakter",
           "PASSWORDS_DONT_MATCH": "Kata sandi tidak cocok",
           "REMOVE_ENCRYPTION_WARNING": "Menghapus enkripsi akan menghapus semua data server dan mengunggah ulang data tanpa enkripsi. Semua perangkat perlu dikonfigurasi ulang.",
-          "SERVER_URL_DESCRIPTION": "Biarkan apa adanya untuk server resmi, atau masukkan URL server kustom",
+          "SERVER_URL_DESCRIPTION": "Biarkan apa adanya untuk server proyek asli Super Productivity, atau masukkan URL server kustom",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Nonaktifkan SuperSync",
           "SETUP_ENCRYPTION_BTN": "Atur kata sandi",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Gunakan kata sandi yang sama di semua perangkat. Kata sandi yang terlupa dapat direset dengan menimpa data remote.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "ID aplikasi (klien) dari pendaftaran aplikasi Microsoft Entra Anda",
-          "INFO_TEXT": "Autentikasi Microsoft 365 menggunakan OAuth. Isi klien dan tenant terlebih dahulu, lalu lakukan autentikasi. <strong>Menggunakan pendaftaran aplikasi Entra Anda sendiri?</strong> Di desktop, daftarkan URI pengalihan <code>superproductivity://oauth-callback/onedrive</code> di bagian \"Mobile and desktop applications\", aktifkan \"Allow public client flows\", dan berikan izin terdelegasi <code>Files.ReadWrite.AppFolder</code>. Lihat <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">panduan penyiapan OneDrive</a>.",
+          "INFO_TEXT": "Autentikasi Microsoft 365 menggunakan OAuth. Isi klien dan tenant terlebih dahulu, lalu lakukan autentikasi. <strong>Menggunakan pendaftaran aplikasi Entra Anda sendiri?</strong> Di desktop, daftarkan URI pengalihan <code>workmanager://oauth-callback/onedrive</code> di bagian \"Mobile and desktop applications\", aktifkan \"Allow public client flows\", dan berikan izin terdelegasi <code>Files.ReadWrite.AppFolder</code>. Lihat <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">panduan penyiapan OneDrive</a>.",
           "L_CLIENT_ID": "ID Aplikasi (Klien)",
           "L_SYNC_FOLDER_PATH": "Jalur Folder Sinkronisasi",
           "L_TENANT_ID": "ID Tenant",
           "L_USE_CUSTOM_APP": "Gunakan pendaftaran aplikasi Microsoft Entra saya sendiri",
           "OFFICIAL_MODE_INFO": "Menggunakan fitur masuk Microsoft 365 bawaan untuk aplikasi ini. Beralihlah ke mode kustom hanya jika Anda memerlukan pendaftaran aplikasi Entra sendiri.",
           "PLATFORM_INFO": "Sinkronisasi OneDrive hanya tersedia di aplikasi desktop dan seluler, bukan di versi browser.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Disimpan di Folder Aplikasi OneDrive Anda (misalnya super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Disimpan di Folder Aplikasi OneDrive Anda (misalnya work-manager)",
           "TENANT_ID_DESCRIPTION": "Gunakan 'common' untuk proses masuk multi-tenant",
           "USE_CUSTOM_APP_DESCRIPTION": "Aktifkan jika Anda ingin memberikan ID Aplikasi (Klien) sendiri"
         },
         "TITLE": "Sinkronisasi",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Agar berfungsi di browser web:</strong> Anda perlu mengizinkan Super Productivity mengirim permintaan CORS ke server Anda. Untuk Nextcloud, salah satu caranya adalah mengizinkan \"https://app.super-productivity.com\" melalui aplikasi <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Lihat <a href='https://github.com/nextcloud/server/issues/3131'>utas GitHub ini</a> untuk informasi lebih lanjut.",
-          "D_SYNC_FOLDER_PATH": "Jalur relatif terhadap root server WebDAV tempat file sinkronisasi akan disimpan (misalnya, ' /super-productivity' atau '/'). Ini BUKAN jalur direktori internal server Anda.",
-          "INFO": "<strong>Peringatan:</strong> Sinkronisasi WebDAV umum bersifat <strong>eksperimental dan disediakan apa adanya, tanpa dukungan</strong>. Implementasi WebDAV sangat berbeda antarserver, dan sebagian besar masalah disebabkan oleh pengaturan atau keunikan penyedia Anda (CORS, autentikasi, perilaku nonstandar, penguncian berkas, dll.), <strong>bukan oleh Super Productivity</strong>. Kami tidak dapat men-debug tiap server WebDAV, jadi selesaikan masalah itu dengan penyedia Anda dan jangan laporkan kepada kami sebagai bug. Jika memakai Nextcloud, gunakan opsi khusus Nextcloud. Untuk sinkronisasi yang andal dan didukung penuh, pertimbangkan Dropbox atau SuperSync.",
+          "CORS_INFO": "<strong>Agar berfungsi di browser web:</strong> Anda perlu mengizinkan Work Manager mengirim permintaan CORS ke server Anda. Untuk Nextcloud, salah satu caranya adalah mengizinkan alamat tempat Anda membuka Work Manager (mis. \"https://work-manager.example.com\") melalui aplikasi <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Lihat <a href='https://github.com/nextcloud/server/issues/3131'>utas GitHub ini</a> untuk informasi lebih lanjut.",
+          "D_SYNC_FOLDER_PATH": "Jalur relatif terhadap root server WebDAV tempat file sinkronisasi akan disimpan (misalnya, ' /work-manager' atau '/'). Ini BUKAN jalur direktori internal server Anda.",
+          "INFO": "<strong>Peringatan:</strong> Sinkronisasi WebDAV umum bersifat <strong>eksperimental dan disediakan apa adanya, tanpa dukungan</strong>. Implementasi WebDAV sangat berbeda antarserver, dan sebagian besar masalah disebabkan oleh pengaturan atau keunikan penyedia Anda (CORS, autentikasi, perilaku nonstandar, penguncian berkas, dll.), <strong>bukan oleh Work Manager</strong>. Kami tidak dapat men-debug tiap server WebDAV, jadi selesaikan masalah itu dengan penyedia Anda dan jangan laporkan kepada kami sebagai bug. Jika memakai Nextcloud, gunakan opsi khusus Nextcloud. Untuk sinkronisasi yang andal, pertimbangkan Dropbox atau SuperSync.",
           "L_BASE_URL": "URL Dasar",
           "L_PASSWORD": "Kata Sandi",
           "L_SYNC_FOLDER_PATH": "Jalur folder sinkronisasi",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Data terenkripsi diterima tetapi tidak ada kata sandi enkripsi yang dikonfigurasi. Harap setel kata sandi enkripsi di pengaturan sinkronisasi.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Enkripsi diperlukan untuk SuperSync. Harap setel kata sandi enkripsi untuk melanjutkan sinkronisasi.",
         "ERROR_CORS": "Kesalahan Sinkronisasi WebDAV: Permintaan jaringan gagal.\n\nIni mungkin masalah CORS. Harap pastikan:\n- Server WebDAV Anda mengizinkan permintaan Cross-Origin\n- URL server benar dan dapat diakses\n- Anda memiliki koneksi internet yang berfungsi",
-        "ERROR_PAYLOAD_TOO_LARGE": "Kesalahan sinkronisasi: Data Anda terlalu besar untuk diunggah.\n\nServer sinkronisasi menolak unggahan karena terlalu besar atau terlalu kompleks. Data TIDAK disinkronkan, tetapi masih ada di perangkat ini.\n\nSilakan tulis ke contact@super-productivity.com agar kami dapat membantu.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Kesalahan sinkronisasi: Data Anda terlalu besar untuk diunggah.\n\nServer sinkronisasi menolak unggahan karena terlalu besar atau terlalu kompleks. Data TIDAK disinkronkan, tetapi masih ada di perangkat ini.\n\nSilakan laporkan di https://github.com/2TKs2/work-manager/issues agar kami dapat membantu.",
         "ERROR_PERMISSION": "Akses file ditolak. Harap periksa izin sistem file Anda.",
         "ERROR_PERMISSION_FLATPAK": "Akses file ditolak. Berikan izin sistem file melalui Flatseal atau gunakan jalur di dalam ~/ .var/app/",
-        "ERROR_PERMISSION_SNAP": "Akses file ditolak. Jalankan 'snap connect superproductivity:home' atau gunakan jalur di dalam ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Akses file ditolak. Jalankan 'snap connect workmanager:home' atau gunakan jalur di dalam ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Data sinkronisasi jarak jauh tidak dapat dibaca (mungkin terpotong atau rusak). Data lokal Anda aman. Anda dapat menimpa data jarak jauh dengan data lokal Anda.",
         "ERROR_REMOTE_FILE_EMPTY": "File sinkronisasi jarak jauh kosong. Ini dapat terjadi setelah sinkronisasi terputus. Timpa data jarak jauh dengan data lokal Anda?",
         "ERROR_REMOTE_FILE_LOCKED": "File sinkronisasi jarak jauh dikunci oleh server. Ini mungkin terselesaikan pada percobaan sinkronisasi berikutnya.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Server sinkronisasi membalas dengan halaman web alih-alih data sinkronisasimu (misalnya halaman masuk, proksi, atau galat). Data jarak jauhmu kemungkinan besar utuh — periksa URL server, kredensial, dan jaringan, lalu coba lagi. Jika masalah berlanjut, kamu bisa menimpa data jarak jauh lewat Pengaturan Sinkronisasi → Paksa Timpa.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Data sinkronisasi jarak jauh menggunakan versi format yang tidak kompatibel. Pastikan semua perangkat menjalankan versi Super Productivity yang sama.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Sinkronisasi gagal: sertifikat server tidak tepercaya di perangkat ini, sudah kedaluwarsa, atau tidak cocok dengan alamat server.\n\nUntuk sertifikat self-signed atau CA pribadi, cari \"CA certificate\" di Pengaturan Android dan pasang di sana (bukan sebagai \"VPN & app user certificate\"). Sertifikat harus mencantumkan alamat server sebagai Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Panduan langkah demi langkah</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Data sinkronisasi jarak jauh menggunakan versi format yang tidak kompatibel. Pastikan semua perangkat menjalankan versi Work Manager yang sama.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Sinkronisasi gagal: sertifikat server tidak tepercaya di perangkat ini, sudah kedaluwarsa, atau tidak cocok dengan alamat server.\n\nUntuk sertifikat self-signed atau CA pribadi, cari \"CA certificate\" di Pengaturan Android dan pasang di sana (bukan sebagai \"VPN & app user certificate\"). Sertifikat harus mencantumkan alamat server sebagai Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Panduan langkah demi langkah</a>",
         "WARN_CLIENT_ID_REGENERATED": "ID perangkat sinkronisasi tidak valid dan telah dibuat ulang. Konflik sinkronisasi dapat terjadi pada sinkronisasi berikutnya.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Error saat sinkronisasi. Tidak dapat membaca data remote. Mungkin Anda mengaktifkan enkripsi dan kata sandi lokal tidak cocok dengan yang digunakan untuk mengenkripsi data remote?",
         "FINISH_DAY_SYNC_ERROR": "Error sinkronisasi saat menyelesaikan hari. Silakan coba lagi.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Perubahan yang diunduh tidak dapat diterapkan sepenuhnya. Sinkronisasi dijeda untuk melindungi data Anda. Mulai ulang aplikasi untuk mencoba kembali. Jika masalah ini terus terjadi, pulihkan cadangan.",
         "INITIAL_SYNC_ERROR": "Sinkronisasi awal gagal",
         "INTEGRITY_CHECK_FAILED": "Masalah integritas data terdeteksi. Perbaikan otomatis dicoba. Jika Anda mengalami masalah, harap muat ulang aplikasi.",
-        "INTEGRITY_TAMPER_DETECTED": "Sinkronisasi dihentikan: data dari server gagal dalam pemeriksaan integritas. Data lokal Anda aman. Di perangkat yang sudah diperbarui dan sudah Anda pastikan berisi data terkini yang lengkap, ekspor cadangan, lalu gunakan \"Paksa Timpa\" di pengaturan sinkronisasi lanjutan. Biarkan perangkat lain luring sampai selesai. Jika tidak, berhenti dan hubungi dukungan.",
+        "INTEGRITY_TAMPER_DETECTED": "Sinkronisasi dihentikan: data dari server gagal dalam pemeriksaan integritas. Data lokal Anda aman. Di perangkat yang sudah diperbarui dan sudah Anda pastikan berisi data terkini yang lengkap, ekspor cadangan, lalu gunakan \"Paksa Timpa\" di pengaturan sinkronisasi lanjutan. Biarkan perangkat lain luring sampai selesai. Jika tidak, berhenti dan laporkan di https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Kode otorisasi ditolak. Silakan coba autentikasi lagi dan pastikan untuk menyalin kode dengan tepat.",
         "INVALID_OPERATION_PAYLOAD": "Operasi tidak valid terdeteksi. Perubahan mungkin tidak tersimpan - harap muat ulang.",
         "LEGACY_FORMAT_DETECTED": "Format sinkronisasi tidak cocok: penyimpanan jarak jauh terakhir ditulis oleh versi aplikasi lama (v16.x atau sebelumnya) yang menggunakan format sinkronisasi berbeda. Perbarui semua perangkat Anda ke versi aplikasi yang sama. \"Paksa timpa\" membuka blokir perangkat ini dengan menulis format baru di samping file lama; gunakan hanya jika tidak ada perangkat lama yang akan menyinkronkan ke remote ini lagi, jika tidak perangkat tersebut akan diam-diam berbeda dari perangkat ini.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "Permintaan sinkronisasi gagal karena masalah jaringan sementara. Perubahan Anda tetap tersimpan secara lokal dan sinkronisasi akan mencoba kembali.",
         "NEWER_VERSION_AVAILABLE": "Beberapa perubahan berasal dari versi aplikasi yang lebih baru. Pertimbangkan untuk memperbarui agar kompatibel sepenuhnya.",
         "OAUTH_STATE_INVALID": "Nilai state OAuth tidak cocok — URL callback tidak cocok dengan permintaan perangkat ini. Silakan coba autentikasi lagi.",
-        "ONEDRIVE_AUTH_FAILED": "Proses masuk OneDrive gagal pada langkah token ({{error}}). Hal ini biasanya berarti pendaftaran aplikasi Microsoft Entra Anda belum disiapkan sebagai klien publik. Lihat <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">panduan penyiapan OneDrive</a>.",
+        "ONEDRIVE_AUTH_FAILED": "Proses masuk OneDrive gagal pada langkah token ({{error}}). Hal ini biasanya berarti pendaftaran aplikasi Microsoft Entra Anda belum disiapkan sebagai klien publik. Lihat <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">panduan penyiapan OneDrive</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Beberapa operasi sinkronisasi gagal dan tidak dapat diterapkan. Data mungkin tidak lengkap.",
         "OVERWRITE_SERVER_FAILED": "Gagal menimpa data server: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Beberapa perubahan yang diunduh tidak dapat diterapkan. Sinkronisasi dijeda untuk melindungi data Anda. Mulai ulang aplikasi untuk mencoba lagi.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Sinkronisasi berhenti karena beberapa perubahan tidak dapat digabungkan dengan aman. Pilih \"Selesaikan…\" atau sinkronkan manual untuk menentukan versi yang disimpan. Semua data di satu sisi akan diganti. Harap laporkan kode ini: {{details}}",
         "UPLOAD_ERROR": "Error Unggah Tidak Dikenal (Pengaturan benar?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Perubahan Anda tidak dapat diunggah selama beberapa sinkronisasi berturut-turut. Perubahan tetap ada di perangkat ini dan sinkronisasi terus mencoba lagi. Jika ini berlanjut, periksa server sinkronisasi atau pengaturan proxy Anda.",
-        "UPLOAD_OPS_REJECTED": "Server menolak {{count}} perubahan, sehingga tidak akan sampai ke perangkat Anda yang lain. Jika terus terjadi, tulis ke contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Server menolak {{count}} perubahan, sehingga tidak akan sampai ke perangkat Anda yang lain. Jika terus terjadi, laporkan di https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Sinkronisasi telah melacak {{originalSize}} perangkat/browser, melebihi batas {{maxSize}}. Entri perangkat tidak aktif telah dipangkas. Pertimbangkan reset sinkronisasi jika Anda mengalami masalah.",
         "VERSION_TOO_OLD": "Versi aplikasi Anda terlalu lama untuk data yang disinkronkan. Harap perbarui!",
         "VERSION_UNSUPPORTED": "Tidak dapat menyinkronkan: sebagian data berasal dari versi aplikasi yang tidak lagi didukung. Sinkronisasi berhenti sebelum data itu; memperbarui aplikasi di perangkat lain mungkin membantu.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "Masukkan judul untuk tugas Anda dan tekan tombol <kbd>Enter</kbd>. <strong>Ulangi beberapa kali sampai Anda punya minimal 4 tugas dengan judul berbeda</strong>.",
       "KB_FOCUSED_TITLE": "Tugas yang terfokus",
       "KB_FOCUSED_TXT": "Apakah Anda melihat <span class=\"shepherd-colored-border\">garis tepi berwarna</span> di sekeliling tugas pertama? Artinya tugas itu sedang terfokus. Untuk melepas fokus, klik di tempat lain.",
-      "KB_INTRO": "<p>Cara paling efisien memakai Super Productivity adalah dengan pintasan keyboard. Tenang, hanya ada segelintir yang penting :)</p><p>Sebagian besar dapat Anda atur di {{path}}, tetapi mari mulai dengan sesuatu yang lebih praktis.</p>",
+      "KB_INTRO": "<p>Cara paling efisien memakai Work Manager adalah dengan pintasan keyboard. Tenang, hanya ada segelintir yang penting :)</p><p>Sebagian besar dapat Anda atur di {{path}}, tetapi mari mulai dengan sesuatu yang lebih praktis.</p>",
       "KB_LOST_TITLE": "Memfokuskan tugas",
       "KB_LOST_TXT": "Jika fokus hilang, Anda selalu dapat memakai tombol {{key}} untuk menuju daftar utama dan memfokuskan tugas pertama.",
       "KB_MORE_TITLE": "Pintasan tugas lainnya",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Impor dari Microsoft To Do",
     "IMPORT_FROM_TODOIST": "Impor dari Todoist",
     "IMPORT_FROM_URL": "Impor dari URL",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Silakan masukkan URL lengkap file cadangan JSON Super Productivity yang ingin Anda impor.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Silakan masukkan URL lengkap file cadangan JSON Work Manager yang ingin Anda impor.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Impor dari URL",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Impor dari URL",
     "PRIVACY_EXPORT": "Ekspor data (anonim)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Ekspor data anonim (untuk dikirim ke contact@super-productivity.com untuk debugging)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Ekspor data anonim (untuk debugging)",
     "S_BACKUP_DOWNLOADED": "Cadangan diekspor",
     "S_BACKUP_SAVED_TO": "Cadangan disimpan di {{path}}",
     "S_ERR_IMPORT_FAILED": "Impor data gagal",
@@ -2754,7 +2754,7 @@
       "BOARDS": "Tampilan",
       "BOARDS_HINT": "Tampilan tersimpan di menu samping. Masing-masing menampilkan tugas dari semua proyek berdasarkan tag, proyek, tanggal jatuh tempo, atau status selesai, dalam satu kolom atau lebih, seperti papan Kanban atau matriks Eisenhower.",
       "DONATE_PAGE": "Halaman Donasi",
-      "DONATE_PAGE_HINT": "Menampilkan entri menu dengan cara-cara untuk mendukung pengembangan aplikasi.",
+      "DONATE_PAGE_HINT": "Menampilkan entri menu untuk mendukung pembuat asli Super Productivity.",
       "EXTEND_WITH_PLUGINS": "Temukan lebih banyak fitur di Plugin",
       "FINISH_DAY": "Akhiri hari",
       "FINISH_DAY_HINT": "Tombol di bawah tugas hari ini yang membuka ringkasan hari Anda dan memindahkan tugas yang selesai ke arsip.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Impor otomatis acara sebagai tugas untuk hari ini",
-      "BROWSER_WARNING": "Karena batasan cross-origin dan WebView, <b>fitur ini kemungkinan TIDAK akan berfungsi di versi browser web atau aplikasi Android Super Productivity.<br /> Silakan <a href=\"https://super-productivity.com/download/\">unduh versi desktop</a> untuk menggunakan fitur ini!</b>",
+      "BROWSER_WARNING": "Karena batasan cross-origin dan WebView, <b>fitur ini kemungkinan TIDAK akan berfungsi di versi browser web atau aplikasi Android Work Manager.<br /> Silakan <a href=\"https://github.com/2TKs2/work-manager/releases\">unduh versi desktop</a> untuk menggunakan fitur ini!</b>",
       "CAL_COLOR": "Warna kalender",
       "CAL_PATH": "URL sumber iCal",
       "CAL_NAME": "Nama yang ditampilkan (opsional)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "Sertakan acara yang cocok dengan regex (opsional)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Hanya acara dengan judul yang cocok dengan ekspresi reguler ini yang akan ditampilkan. Biarkan kosong untuk menyertakan semua acara. Contoh: meeting|standup",
       "INVALID_REGEX": "Ekspresi reguler tidak valid",
-      "HELP": "Anda dapat mengintegrasikan kalender untuk diingatkan dan menambahkannya sebagai tugas dalam Super Productivity. Integrasi ini bekerja dengan menggunakan format iCal. Agar dapat berfungsi, kalender Anda harus dapat diakses melalui internet atau sistem file.",
+      "HELP": "Anda dapat mengintegrasikan kalender untuk diingatkan dan menambahkannya sebagai tugas dalam Work Manager. Integrasi ini bekerja dengan menggunakan format iCal. Agar dapat berfungsi, kalender Anda harus dapat diakses melalui internet atau sistem file.",
       "REFERENCE_CALENDAR": "Kalender referensi (hanya tampilan, tanpa pembuatan tugas)",
       "SHOW_BANNER_THRESHOLD": "Tampilkan pemberitahuan X sebelum acara (kosong untuk dinonaktifkan)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "Perluas subtugas",
       "GLOBAL_ADD_NOTE": "Tambah catatan baru",
       "GLOBAL_ADD_TASK": "Tambah tugas baru",
-      "GLOBAL_SHOW_HIDE": "Tampilkan/sembunyikan Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Tampilkan/sembunyikan Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Alihkan pelacakan waktu untuk tugas aktif terakhir",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Tampilkan/sembunyikan widget tugas",
       "GO_TO_DAILY_AGENDA": "Buka Agenda",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Mengizinkan skrip lokal mengendalikan aplikasi melalui http://127.0.0.1:3876. Permintaan memerlukan token akses di bawah; jaga kerahasiaannya dan buat ulang jika mungkin bocor. Aplikasi apa pun yang berjalan sebagai pengguna Anda di komputer ini dapat membaca token dan mengubah tugas Anda. Pengaturan ini hanya berlaku untuk komputer ini dan tidak disinkronkan.",
       "LOCAL_REST_API_TOKEN": "Token Akses",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Buat Ulang Token Akses",
-      "LOCAL_REST_API_TOKEN_ERROR": "Token akses tidak dapat disimpan, sehingga API tidak berjalan. Periksa apakah Super Productivity dapat menulis ke folder datanya, lalu gunakan Buat Ulang untuk mencoba lagi.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Token akses tidak dapat disimpan, sehingga API tidak berjalan. Periksa apakah Work Manager dapat menulis ke folder datanya, lalu gunakan Buat Ulang untuk mencoba lagi.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Token akses baru tidak dapat disimpan. Token sebelumnya masih berlaku.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Tidak dapat menyimpan pengaturan REST API lokal.",
       "LOCAL_REST_API_STATUS_LISTENING": "Berjalan di {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Opsi pengingat default dipilih saat membuat tugas",
       "DISABLE_REMINDERS": "Nonaktifkan semua pengingat",
       "DUE_DATE_NOTIFICATION_HOUR": "Jam notifikasi tugas yang direncanakan (0-23)",
-      "HELP": "<p><strong>Penting:</strong> Pengingat menggunakan <strong>notifikasi lokal</strong>, bukan notifikasi push. Ini berarti aplikasi perlu dibuka setidaknya sekali di perangkat Anda agar pengingat dijadwalkan. Pengingat yang disetel di perangkat lain hanya akan muncul setelah aplikasi disinkronkan di perangkat target.</p><p>Di <strong>iOS</strong>, pastikan notifikasi diaktifkan untuk Super Productivity di pengaturan perangkat Anda di 'Pengaturan' > 'Notifikasi'.</p>",
+      "HELP": "<p><strong>Penting:</strong> Pengingat menggunakan <strong>notifikasi lokal</strong>, bukan notifikasi push. Ini berarti aplikasi perlu dibuka setidaknya sekali di perangkat Anda agar pengingat dijadwalkan. Pengingat yang disetel di perangkat lain hanya akan muncul setelah aplikasi disinkronkan di perangkat target.</p><p>Di <strong>iOS</strong>, pastikan notifikasi diaktifkan untuk Work Manager di pengaturan perangkat Anda di 'Pengaturan' > 'Notifikasi'.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Tampilkan spanduk hitung mundur sebelum pengingat jatuh tempo",
       "IS_FOCUS_WINDOW": "Fokuskan jendela aplikasi saat pengingat dipicu",
       "NOTIFY_ON_DUE_DATE": "Tampilkan notifikasi untuk tugas yang direncanakan hari ini",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "Tambahkan tugas tanpa penanggung jawab",
     "CLAIM": "Klaim",
     "CLAIM_ALREADY_TAKEN": "Orang lain sudah mengambil tugas ini.",
-    "CLAIM_IMPORT_FAILED": "Tugas diambil di Plainspace. Super Productivity tidak dapat menambahkannya ke daftar Anda.",
+    "CLAIM_IMPORT_FAILED": "Tugas diambil di Plainspace. Work Manager tidak dapat menambahkannya ke daftar Anda.",
     "CLAIM_POOL_TITLE": "Tersedia untuk diklaim",
     "CLAIM_REQUEST_FAILED": "Tidak dapat mengambil tugas ini. Periksa koneksi Anda dan coba lagi.",
     "CLAIM_SUCCESS": "Tugas diklaim dan ditambahkan ke daftar Anda.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "Akun itu bukan anggota Space proyek ini. Hubungkan dengan akun yang Anda gunakan untuk membagikannya.",
       "RATE_LIMITED": "Terlalu banyak percobaan. Tunggu {{minutes}} menit, lalu coba lagi.",
       "REPLACE": "Ganti kunci",
-      "REPLACE_WARNING": "Menggantinya akan memutus kunci lama. Super Productivity di perangkat Anda yang lain mendapatkan kunci baru saat sinkronisasi (tanpa sinkronisasi, perangkat akan meminta Anda menghubungkan ulang); aplikasi lain yang menggunakan kunci lama memerlukan kunci baru.",
+      "REPLACE_WARNING": "Menggantinya akan memutus kunci lama. Work Manager di perangkat Anda yang lain mendapatkan kunci baru saat sinkronisasi (tanpa sinkronisasi, perangkat akan meminta Anda menghubungkan ulang); aplikasi lain yang menggunakan kunci lama memerlukan kunci baru.",
       "RESEND": "Kirim ulang kode",
       "RESEND_IN": "Kirim ulang dalam {{seconds}} dtk",
       "RETRY": "Coba lagi",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "Proyek dibagikan di Plainspace. Tugas yang ditetapkan kepada Anda akan diimpor secara otomatis.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Buat space baru",
-      "DATA_NOTICE": "Judul tugas, status selesai, dan waktu terjadwal dari tugas yang dibagikan disimpan di {{host}}. Catatan, subtugas, dan waktu yang dilacak tetap berada di Super Productivity.",
+      "DATA_NOTICE": "Judul tugas, status selesai, dan waktu terjadwal dari tugas yang dibagikan disimpan di {{host}}. Catatan, subtugas, dan waktu yang dilacak tetap berada di Work Manager.",
       "DISCONNECT": "Putuskan akun",
       "DISCONNECT_HINT": "Memutuskan akan menghapus akun tersimpan dari perangkat ini. Integrasi proyek yang ada tetap bersinkronisasi. Untuk menghentikannya, buka setiap integrasi Plainspace terkait di panel penyedia isu dan pilih ikon rodanya → Hapus.",
       "ERROR": "Tidak dapat menjangkau Plainspace. Periksa koneksi Anda dan pastikan token masih valid, lalu coba lagi.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "Salin prompt untuk AI Anda",
       "COPY_FAILED": "Gagal menyalin ke clipboard.",
       "COPY_PROMPT_HINT": "Tempelkan prompt yang disalin ke chat AI seperti ChatGPT, Claude, atau Gemini. Lalu tempelkan jawabannya di sini.",
-      "SAFETY_HINT": "Plugin dapat membaca dan mengubah data Anda. Coba plugin baru pada data uji terlebih dahulu, mis. di test-app.super-productivity.com.",
+      "SAFETY_HINT": "Plugin dapat membaca dan mengubah data Anda. Coba plugin baru pada data uji terlebih dahulu.",
       "NEXT": "Berikutnya: tempelkan jawaban",
       "STEP_PASTE": "2. Tempelkan jawaban AI",
       "ANSWER_LABEL": "Jawaban lengkap AI",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Tidak dapat terhubung ke bridge eksekusi Node.js. Coba nonaktifkan lalu aktifkan kembali plugin.",
     "PLUGIN_LOAD_FAILED": "Plugin \"{{pluginName}}\" gagal dimuat: {{error}}",
     "COMMUNITY_PLUGINS": "Plugin Komunitas",
-    "COMMUNITY_WARNING": "Plugin komunitas tidak ditinjau oleh tim Super Productivity. Pasang dengan risiko Anda sendiri.",
+    "COMMUNITY_WARNING": "Plugin komunitas tidak ditinjau. Pasang dengan risiko Anda sendiri.",
     "COMMUNITY_GET_LISTED": "Tampilkan plugin Anda di sini",
     "COMMUNITY_INSTALL": "Pasang v{{version}}",
     "COMMUNITY_UPDATE": "Perbarui ke v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "Data yang dikirim plugin ini keluar dari perangkat Anda (berubah di versi ini)",
       "NONE": "Tidak mengirim data keluar dari perangkat Anda.",
       "NOT_DECLARED": "Plugin ini tidak menyebutkan data apa yang dikirimnya.",
-      "DECLARED_BY_AUTHOR": "Dinyatakan oleh pembuat plugin; Super Productivity tidak dapat memeriksanya.",
+      "DECLARED_BY_AUTHOR": "Dinyatakan oleh pembuat plugin; Work Manager tidak dapat memeriksanya.",
       "USER_SERVER": "{{recipient}} (server yang Anda masukkan, sesuai ketentuan operatornya)",
       "ONLY_IF_TURNED_ON": "Hanya jika Anda mengaktifkannya: {{data}}",
       "PRIVACY_POLICY": "Kebijakan privasi",

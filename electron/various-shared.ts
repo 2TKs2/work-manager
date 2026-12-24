@@ -11,6 +11,10 @@ import { getIsMinimizeToTray, setIsQuiting } from './shared-state';
 import { ensureIndicator } from './indicator';
 import { IS_MAC } from './common.const';
 
+// Work Manager has no code signing yet, and the self-update accepts only a signed
+// installer. Set this to true once the releases are signed.
+export const IS_SETUP_SIGNED: boolean = false;
+
 // eslint-disable-next-line prefer-arrow/prefer-arrow-functions
 export function quitApp(): void {
   setIsQuiting(true);
@@ -73,7 +77,7 @@ function _hideTaskWidgetUnlessPinned(): void {
 /**
  * Bring the window to the front for a reminder when the user enabled
  * "focus window on reminder", without taking keyboard focus so typing in another
- * app doesn't land in SP. Windows' focus-stealing prevention ignores a plain
+ * app doesn't land here. Windows' focus-stealing prevention ignores a plain
  * raise from a background app (#10410); a brief always-on-top toggle lifts the
  * window above others, and the taskbar button flashes until the user switches in.
  * macOS/Linux keep the regular showOrFocus behavior.
@@ -111,7 +115,7 @@ export function raiseForReminder(passedWin: BrowserWindow): void {
 
 // One physical key press can fire this action several times in a row: Electron's
 // globalShortcut auto-repeats while the key is held (X11 XGrabKey), and a held compositor
-// key bound to `xdg-open superproductivity://toggle-visibility` spawns repeated launches.
+// key bound to `xdg-open workmanager://toggle-visibility` spawns repeated launches.
 // Without a guard the burst hides the window and immediately re-shows it — the #7114
 // flicker. We debounce in BOTH directions (a repeat must never undo the first event's
 // toggle) with a sliding quiet-gap: every event — even a swallowed one — extends the
@@ -124,7 +128,7 @@ let lastToggleVisibilityEvent = 0;
 
 /**
  * Show the window if it is hidden/unfocused, otherwise hide it. Shared by the
- * `globalShowHide` global shortcut and the `superproductivity://toggle-visibility`
+ * `globalShowHide` global shortcut and the `workmanager://toggle-visibility`
  * protocol action so both entry points behave identically.
  */
 // eslint-disable-next-line prefer-arrow/prefer-arrow-functions

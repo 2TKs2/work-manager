@@ -7,7 +7,7 @@ import * as path from 'path';
  * not-yet-existing) tail. This collapses symlinks AND filesystem-level aliases
  * — case-insensitive names on macOS APFS / NTFS and Windows 8.3 short names —
  * so a renderer cannot slip a check with e.g. a case-variant of the protected
- * dir (`…/SUPERPRODUCTIVITY/simpleSettings`), which a purely lexical compare
+ * dir (`…/WORKMANAGER/simpleSettings`), which a purely lexical compare
  * treats as a different, "outside" path.
  *
  * The leaf often does not exist yet (a `FILE_SYNC_SAVE` target), hence the

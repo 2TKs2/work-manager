@@ -2,7 +2,7 @@
  * Read-only Gantt view: a label column of focusable task buttons (Enter opens
  * the task) next to a hand-rolled SVG day grid with bars and dependency arrows.
  */
-import type { PluginAPI, Project, Task } from '@super-productivity/plugin-api';
+import type { PluginAPI, Project, Task } from '@work-manager/plugin-api';
 import { buildGantt, dateFromDayIndex, GanttModel, GanttRow } from '../gantt-layout';
 import { loadAllDeps } from '../store';
 import { fill, h, renderIfChanged, s, Texts } from './dom';

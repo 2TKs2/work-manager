@@ -5,7 +5,7 @@ import {
   BatchTaskReorder,
   BatchTaskUpdate,
   Task,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { ParsedTask } from './markdown-parser';
 
 interface ValidationResult {
@@ -80,7 +80,7 @@ const validateOperations = (
 };
 
 /**
- * Generate batch operations to sync markdown tasks to Super Productivity
+ * Generate batch operations to sync markdown tasks to Work Manager
  */
 export const generateTaskOperations = (
   parsedTasks: ParsedTask[],
@@ -95,7 +95,7 @@ export const generateTaskOperations = (
   const spByTitle = new Map<string, Task>();
   const mdByTitle = new Map<string, ParsedTask>();
 
-  // Build SP maps
+  // Build WM maps
   spTasks.forEach((task) => {
     spById.set(task.id!, task);
     // Only map by title if no duplicate titles
@@ -136,7 +136,7 @@ export const generateTaskOperations = (
     }
   });
 
-  // Track which SP tasks we've seen
+  // Track which WM tasks we've seen
   const processedSpIds = new Set<string>();
 
   // Track tasks that have changed parents for cleanup
@@ -161,7 +161,7 @@ export const generateTaskOperations = (
       }
     });
 
-  // Add all root-level SP tasks as valid parents
+  // Add all root-level WM tasks as valid parents
   spTasks.forEach((t) => {
     if (!t.parentId && t.id) validParentIds.add(t.id);
   });
@@ -355,7 +355,7 @@ export const generateTaskOperations = (
     }
   });
 
-  // Second pass: delete tasks that exist in SP but not in MD
+  // Second pass: delete tasks that exist in WM but not in MD
   const tasksToDelete: string[] = [];
   spTasks.forEach((spTask) => {
     if (!processedSpIds.has(spTask.id!) && spTask.projectId === projectId) {

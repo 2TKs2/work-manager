@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Ignorieren",
       "INSTALL": "Installieren",
-      "MSG": "Möchtest du Super Productivity als PWA installieren?"
+      "MSG": "Möchtest du Work Manager als PWA installieren?"
     },
     "B_OFFLINE": "Du bist vom Internet getrennt. Das Synchronisieren und Anfordern von Daten des Issue-Providers funktioniert nicht.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Jetzt nicht",
-      "MSG": "Du nutzt Super Productivity schon eine Weile. Richte die Synchronisierung ein, um deine Daten zu sichern und geräteübergreifend zu schützen.",
+      "MSG": "Du nutzt Work Manager schon eine Weile. Richte die Synchronisierung ein, um deine Daten zu sichern und geräteübergreifend zu schützen.",
       "SETUP": "Synchronisierung einrichten"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Version {{version}} wird heruntergeladen …",
       "FAILED": "Das Update hat nicht funktioniert. Du kannst es stattdessen über die Download-Seite installieren.",
       "LATER": "Später",
-      "MSG": "Eine neue Version von Super Productivity ist verfügbar ({{version}}).",
-      "READY": "Version {{version}} ist bereit. Super Productivity wird geschlossen, installiert sie und öffnet sich in ein bis zwei Minuten wieder.",
+      "MSG": "Eine neue Version von Work Manager ist verfügbar ({{version}}).",
+      "READY": "Version {{version}} ist bereit. Work Manager wird geschlossen, installiert sie und öffnet sich in ein bis zwei Minuten wieder.",
       "RESTART": "Jetzt neu starten",
       "UPDATE": "Aktualisieren"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Über GitHub Sponsors spenden",
-    "INTRO_1": "Super Productivity wird vollständig von der Community finanziert. Es gibt kein Tracking, keine Werbung und keine Datenerfassung – deine Aufgaben bleiben auf deinem Gerät.",
-    "INTRO_2": "Wenn du diesen Ansatz schätzt und das Projekt gesund und weiterentwickelt halten möchtest, wird eine freiwillige Spende sehr geschätzt."
+    "INTRO_1": "Work Manager basiert auf der Open-Source-App Super Productivity. Es gibt kein Tracking, keine Werbung und keine Datenerfassung – deine Aufgaben bleiben auf deinem Gerät.",
+    "INTRO_2": "Wenn du diese App schätzt, kannst du den ursprünglichen Autor von Super Productivity mit einer freiwilligen Spende unterstützen."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Speichern",
       "DESTINATION": "Eingang",
-      "NEXT_OPEN": "Wird beim nächsten Öffnen von Super Productivity hinzugefügt",
+      "NEXT_OPEN": "Wird beim nächsten Öffnen von Work Manager hinzugefügt",
       "SAVE_ERROR": "Speichern fehlgeschlagen. Bitte versuche es erneut.",
       "IMPORT_ERROR": "Geteilte Inhalte konnten nicht importiert werden. Sie bleiben auf diesem Gerät erhalten; öffne die App erneut, um es noch einmal zu versuchen.",
       "INVALID": "Teile einen Link oder Text (bis zu 100.000 Zeichen)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Code, Design, Übersetzungen und mehr",
       "FEEDBACK_PRIVATE": "Maintainer anschreiben",
       "FEEDBACK_PRIVATE_DESC": "Eine private Nachricht senden",
-      "FEEDBACK_PUBLIC": "In GitHub Discussions posten",
+      "FEEDBACK_PUBLIC": "In GitHub Issues posten",
       "FEEDBACK_PUBLIC_DESC": "Andere können sehen und antworten",
       "FEEDBACK_TITLE": "Wie möchtest du helfen?",
-      "TITLE": "Gefällt dir Super Productivity?",
+      "TITLE": "Gefällt dir Work Manager?",
       "TXT": "Es ist ein kostenloses Open-Source-Projekt, gebaut von Enthusiasten – kein Tracking, keine Werbung. Eine Bewertung oder kurze Nachricht hilft, dass es mehr Leute finden."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Zugangstoken"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Hier kannst du SuperProductivity so konfigurieren, dass offene Gitea-Issues für ein bestimmtes Repository im Aufgabenerstellungsfenster in der Tagesplanungsansicht aufgelistet werden. Sie werden als Vorschläge angezeigt und enthalten einen Link zum Issue sowie weitere Informationen dazu.</p><p> Darüber hinaus kannst du alle offenen Issues automatisch hinzufügen und importieren.</p><p> Um Nutzungsbeschränkungen zu umgehen und Zugriff zu erhalten, kannst du ein Zugriffstoken bereitstellen."
+        "HELP": "<p>Hier kannst du Work Manager so konfigurieren, dass offene Gitea-Issues für ein bestimmtes Repository im Aufgabenerstellungsfenster in der Tagesplanungsansicht aufgelistet werden. Sie werden als Vorschläge angezeigt und enthalten einen Link zum Issue sowie weitere Informationen dazu.</p><p> Darüber hinaus kannst du alle offenen Issues automatisch hinzufügen und importieren.</p><p> Um Nutzungsbeschränkungen zu umgehen und Zugriff zu erhalten, kannst du ein Zugriffstoken bereitstellen."
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Bearbeiter",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Diese Integration wird in deinem Browser wahrscheinlich nicht funktionieren. Bitte lade die Desktop- oder Android-Version von Super Productivity herunter!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Diese Integration wird in deinem Browser wahrscheinlich nicht funktionieren. Bitte lade die Desktop- oder Android-Version von Work Manager herunter!",
       "DEFAULT": {
         "ISSUE_STR": "Issue",
         "ISSUES_STR": "Issues"
       },
       "DEFAULT_NOTE_LABEL": "Standardnotiz für importierte Aufgaben",
       "DEFAULT_PROJECT_DESCRIPTION": "Projekt, dem Aufgaben zugewiesen werden, die aus Issues erstellt wurden.",
-      "DEFAULT_PROJECT_LABEL": "Super-Productivity-Standardprojekt",
+      "DEFAULT_PROJECT_LABEL": "Work-Manager-Standardprojekt",
       "DEFAULT_TAGS_LABEL": "Standard-Tags für importierte Aufgaben",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Automatisch in Standardprojekt importieren (erfordert Standardprojekt)",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: Um zu verhindern, dass das API geschlossen wird, wurde der Zugriff von Super Productivity blockiert. du solltest wahrscheinlich deine Jira-Einstellungen überprüfen!",
+        "BLOCK_ACCESS_MSG": "Jira: Um zu verhindern, dass das API geschlossen wird, wurde der Zugriff von Work Manager blockiert. du solltest wahrscheinlich deine Jira-Einstellungen überprüfen!",
         "BLOCK_ACCESS_UNBLOCK": "Entsperren"
       },
       "CFG_CMP": {
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Diagramm wird geladen...",
         "CHART_SAVED_TO_DEVICE": "Diagramm auf dem Gerät gespeichert",
         "CHART_SAVED_TO_PATH": "Diagramm gespeichert unter {{path}}",
-        "CHART_SHARE_TAGLINE": "Mit der Super Productivity App",
+        "CHART_SHARE_TAGLINE": "Mit der Work Manager App",
         "ENABLE_DAILY_SUMMARY": "Tageszusammenfassung aktivieren",
         "EVALUATION_OVER_TIME": "Wirkung & Energie im Zeitverlauf",
         "FOCUS_SESSION_TRENDS": "Fokussitzungen im Zeitverlauf",
         "HEATMAP_SHARE_FAILED": "Heatmap konnte nicht geteilt werden",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Mit der Super Productivity App",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Mit der Work Manager App",
         "HEATMAP_SHARED_TO_DEVICE": "Heatmap im Gerätespeicher gespeichert",
         "HEATMAP_SHARED_TO_PATH": "Heatmap unter {{path}} gespeichert",
         "NO_ADDITIONAL_DATA_YET": "Es wurden noch keine zusätzlichen Daten gesammelt. Verwende dazu das Formular in der täglichen Zusammenfassung \"Bewertung\".",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Entsperren",
-        "P1": "Dieses Gerät konnte deine synchronisierten Aufgaben nicht entschlüsseln. Vielleicht ist das Passwort vertippt oder wurde auf einem anderen Gerät geändert. Gib deshalb zuerst noch einmal das Passwort ein, das du auf deinen anderen Geräten verwendest. Wenn auch das richtige Passwort nicht funktioniert, sind die synchronisierten Daten möglicherweise beschädigt: Schreib an contact@super-productivity.com, bevor du neu beginnst.",
+        "P1": "Dieses Gerät konnte deine synchronisierten Aufgaben nicht entschlüsseln. Vielleicht ist das Passwort vertippt oder wurde auf einem anderen Gerät geändert. Gib deshalb zuerst noch einmal das Passwort ein, das du auf deinen anderen Geräten verwendest. Wenn auch das richtige Passwort nicht funktioniert, sind die synchronisierten Daten möglicherweise beschädigt: Melde es unter https://github.com/2TKs2/work-manager/issues, bevor du neu beginnst.",
         "P2_FORGOT_PW": "<strong>Vergessen?</strong> Öffne auf einem Gerät, das noch synchronisiert, die Sync-Einstellungen und wähle „Passwort ändern“. Gib das neue Passwort dann hier ein.",
         "P3_START_OVER": "Wenn du das Passwort nicht wiederherstellen kannst, lass den Sync-Server, wie er ist – deine Daten dort bleiben erhalten. Um sie zu löschen und von diesem Gerät aus neu zu beginnen, schließe dieses Fenster und verwende <strong>Überschreiben erzwingen</strong> unter Einstellungen → Sync & Backup → Sync.",
         "PASSWORD": "Passwort",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "Schließe die Anmeldung in deinem Browser ab"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Um ein weiteres Gerät hinzuzufügen, öffne dort Super Productivity, wähle Sync, dann Anmelden, und gib dein Verschlüsselungspasswort ein.",
+        "ADD_DEVICE": "Um ein weiteres Gerät hinzuzufügen, öffne dort Work Manager, wähle Sync, dann Anmelden, und gib dein Verschlüsselungspasswort ein.",
         "BACK": "Zurück zu meinen Aufgaben",
         "TASK_COUNT": "Aufgaben auf diesem Gerät: {{count}}",
         "TEXT": "Dieses Gerät ist synchronisiert. Neue Änderungen werden automatisch synchronisiert.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "Verbundene Assistenten",
           "CAPTURE_A_COPY_CODE": "Verbindungscode kopieren",
           "CAPTURE_INFO": "Lässt KI-Assistenten Aufgaben zu deinem Eingang hinzufügen. Sie können weder deine Aufgaben noch deine Sync-Daten lesen.",
-          "CAPTURE_SHARE_INFO": "Unter Android werden Inhalte, die du mit Super Productivity teilst, ebenfalls auf diesem Weg gesendet – verschlüsselt auf dem Telefon –, sodass deine anderen Geräte sie erhalten, ohne dass die App auf dem Telefon geöffnet werden muss.",
+          "CAPTURE_SHARE_INFO": "Unter Android werden Inhalte, die du mit Work Manager teilst, ebenfalls auf diesem Weg gesendet – verschlüsselt auf dem Telefon –, sodass deine anderen Geräte sie erhalten, ohne dass die App auf dem Telefon geöffnet werden muss.",
           "CAPTURE_L_CLIENT_NAME": "Name des Assistenten",
           "CAPTURE_L_MCP_URL": "Server-URL für Assistenten (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: Führe dies in einem Terminal aus",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "Das Passwort muss mindestens 8 Zeichen lang sein",
           "PASSWORDS_DONT_MATCH": "Die Passwörter stimmen nicht überein",
           "REMOVE_ENCRYPTION_WARNING": "Das Entfernen der Verschlüsselung löscht alle Serverdaten und lädt deine Daten ohne Verschlüsselung erneut hoch. Alle Geräte müssen neu konfiguriert werden.",
-          "SERVER_URL_DESCRIPTION": "Lass es für den offiziellen Server unverändert oder gib eine benutzerdefinierte Server-URL ein",
+          "SERVER_URL_DESCRIPTION": "Lass es für den Server des ursprünglichen Projekts Super Productivity unverändert oder gib eine benutzerdefinierte Server-URL ein",
           "SETUP_DISABLE_SUPERSYNC_BTN": "SuperSync deaktivieren",
           "SETUP_ENCRYPTION_BTN": "Passwort festlegen",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Verwende dasselbe Passwort auf allen Geräten. Ein vergessenes Passwort kann durch Überschreiben der Remote-Daten zurückgesetzt werden.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Anwendungs-ID (Client) aus deiner Microsoft-Entra-App-Registrierung",
-          "INFO_TEXT": "Die Microsoft-365-Anmeldung verwendet OAuth. Fülle zuerst Client und Mandant aus und melde dich dann an. <strong>Verwendest du eine eigene Entra-App-Registrierung?</strong> Registriere auf dem Desktop die Umleitungs-URI <code>superproductivity://oauth-callback/onedrive</code> unter „Mobile and desktop applications“, aktiviere „Allow public client flows“ und erteile die delegierte Berechtigung <code>Files.ReadWrite.AppFolder</code>. Siehe <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-Einrichtungsanleitung</a>.",
+          "INFO_TEXT": "Die Microsoft-365-Anmeldung verwendet OAuth. Fülle zuerst Client und Mandant aus und melde dich dann an. <strong>Verwendest du eine eigene Entra-App-Registrierung?</strong> Registriere auf dem Desktop die Umleitungs-URI <code>workmanager://oauth-callback/onedrive</code> unter „Mobile and desktop applications“, aktiviere „Allow public client flows“ und erteile die delegierte Berechtigung <code>Files.ReadWrite.AppFolder</code>. Siehe <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-Einrichtungsanleitung</a>.",
           "L_CLIENT_ID": "Anwendungs-ID (Client)",
           "L_SYNC_FOLDER_PATH": "Pfad des Synchronisierungsordners",
           "L_TENANT_ID": "Tenant ID",
           "L_USE_CUSTOM_APP": "Eigene Microsoft-Entra-App-Registrierung verwenden",
           "OFFICIAL_MODE_INFO": "Die App verwendet ihre eingebaute Microsoft-365-Anmeldung. Wechsle nur dann in den benutzerdefinierten Modus, wenn du eine eigene Entra-App-Registrierung brauchst.",
           "PLATFORM_INFO": "Die OneDrive-Synchronisierung gibt es nur in der Desktop- und der mobilen App, nicht in der Browser-Version.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Liegt in deinem OneDrive-App-Ordner (z. B. super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Liegt in deinem OneDrive-App-Ordner (z. B. work-manager)",
           "TENANT_ID_DESCRIPTION": "Verwende 'common' für die mandantenübergreifende Anmeldung",
           "USE_CUSTOM_APP_DESCRIPTION": "Aktiviere dies, wenn du eine eigene Anwendungs-ID (Client) angeben möchtest"
         },
         "TITLE": "Sync",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Damit es im Webbrowser funktioniert:</strong> Du musst Super Productivity CORS-Anfragen an deinen Server erlauben. Bei Nextcloud kannst du zum Beispiel „https://app.super-productivity.com“ über die App <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> freigeben. Mehr dazu steht in <a href='https://github.com/nextcloud/server/issues/3131'>diesem GitHub-Thread</a>.",
-          "D_SYNC_FOLDER_PATH": "Pfad relativ zum WebDAV-Server-Stamm, in dem die Synchronisationsdateien gespeichert werden (z.B. '/super-productivity' oder '/'). Dies ist NICHT der interne Verzeichnispfad deines Servers.",
-          "INFO": "<strong>Warnung:</strong> Die allgemeine WebDAV-Synchronisierung ist <strong>experimentell und wird ohne Support bereitgestellt</strong>. WebDAV unterscheidet sich von Server zu Server stark, und die allermeisten Sync-Probleme entstehen durch die Einrichtung oder Eigenheiten deines Anbieters (CORS, Anmeldung, Abweichungen vom Standard, Dateisperren usw.), <strong>nicht durch Super Productivity</strong>. Wir können einzelne WebDAV-Server nicht untersuchen. Kläre solche Probleme bitte mit deinem Anbieter und melde sie uns nicht als Fehler. Für Nextcloud nutze die eigene Nextcloud-Option. Für zuverlässige, voll unterstützte Synchronisierung empfehlen wir Dropbox oder SuperSync.",
+          "CORS_INFO": "<strong>Damit es im Webbrowser funktioniert:</strong> Du musst Work Manager CORS-Anfragen an deinen Server erlauben. Bei Nextcloud kannst du zum Beispiel die Adresse, unter der du Work Manager öffnest (etwa „https://work-manager.example.com“), über die App <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> freigeben. Mehr dazu steht in <a href='https://github.com/nextcloud/server/issues/3131'>diesem GitHub-Thread</a>.",
+          "D_SYNC_FOLDER_PATH": "Pfad relativ zum WebDAV-Server-Stamm, in dem die Synchronisationsdateien gespeichert werden (z.B. '/work-manager' oder '/'). Dies ist NICHT der interne Verzeichnispfad deines Servers.",
+          "INFO": "<strong>Warnung:</strong> Die allgemeine WebDAV-Synchronisierung ist <strong>experimentell und wird ohne Support bereitgestellt</strong>. WebDAV unterscheidet sich von Server zu Server stark, und die allermeisten Sync-Probleme entstehen durch die Einrichtung oder Eigenheiten deines Anbieters (CORS, Anmeldung, Abweichungen vom Standard, Dateisperren usw.), <strong>nicht durch Work Manager</strong>. Wir können einzelne WebDAV-Server nicht untersuchen. Kläre solche Probleme bitte mit deinem Anbieter und melde sie uns nicht als Fehler. Für Nextcloud nutze die eigene Nextcloud-Option. Für zuverlässige Synchronisierung empfehlen wir Dropbox oder SuperSync.",
           "L_BASE_URL": "Basis-URL",
           "L_PASSWORD": "Passwort",
           "L_SYNC_FOLDER_PATH": "Sync-Ordnerpfad",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Verschlüsselte Daten empfangen, aber kein Verschlüsselungspasswort konfiguriert. Bitte setze dein Verschlüsselungspasswort in den Synchronisierungseinstellungen.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Für SuperSync ist Verschlüsselung erforderlich. Bitte lege ein Verschlüsselungspasswort fest, um die Synchronisierung fortzusetzen.",
         "ERROR_CORS": "WebDAV-Synchronisierungsfehler: Netzwerkanforderung fehlgeschlagen.\n\nDies könnte ein CORS-Problem sein. Bitte stelle sicher:\n• dein WebDAV-Server erlaubt Cross-Origin-Anfragen\n• Die Server-URL ist korrekt und zugänglich\n• du hast eine funktionierende Internetverbindung",
-        "ERROR_PAYLOAD_TOO_LARGE": "Synchronisierungsfehler: Deine Daten sind zu groß zum Hochladen.\n\nDer Synchronisierungsserver hat den Upload abgelehnt, weil er zu groß oder zu komplex ist. Die Daten wurden NICHT synchronisiert, sind aber weiterhin auf diesem Gerät.\n\nBitte schreibe an contact@super-productivity.com, damit wir dir helfen können.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Synchronisierungsfehler: Deine Daten sind zu groß zum Hochladen.\n\nDer Synchronisierungsserver hat den Upload abgelehnt, weil er zu groß oder zu komplex ist. Die Daten wurden NICHT synchronisiert, sind aber weiterhin auf diesem Gerät.\n\nBitte melde es unter https://github.com/2TKs2/work-manager/issues, damit wir dir helfen können.",
         "ERROR_PERMISSION": "Dateizugriff verweigert. Bitte überprüfe deine Dateisystemberechtigungen.",
         "ERROR_PERMISSION_FLATPAK": "Dateizugriff verweigert. Gewähre Dateisystemberechtigungen über Flatseal oder verwende einen Pfad innerhalb von ~/var/app/",
-        "ERROR_PERMISSION_SNAP": "Dateizugriff verweigert. Führe 'snap connect superproductivity:home' aus oder verwende einen Pfad innerhalb von ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Dateizugriff verweigert. Führe 'snap connect workmanager:home' aus oder verwende einen Pfad innerhalb von ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Remote-Synchronisationsdaten sind nicht lesbar (möglicherweise abgeschnitten oder beschädigt). Deine lokalen Daten sind sicher. Du kannst die Remote-Daten mit deinen lokalen Daten überschreiben.",
         "ERROR_REMOTE_FILE_EMPTY": "Remote-Synchronisationsdatei ist leer. Das kann nach einer unterbrochenen Synchronisation passieren. Remote-Daten mit deinen lokalen Daten überschreiben?",
         "ERROR_REMOTE_FILE_LOCKED": "Remote-Synchronisationsdatei ist vom Server gesperrt. Das kann sich beim nächsten Synchronisationsversuch lösen.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Der Sync-Server hat mit einer Webseite statt mit deinen Sync-Daten geantwortet (z. B. einer Login-, Proxy- oder Fehlerseite). Deine entfernten Daten sind wahrscheinlich unversehrt – prüfe Server-URL, Zugangsdaten und Netzwerk und versuche es erneut. Falls das Problem bestehen bleibt, kannst du die entfernten Daten über Sync-Einstellungen → Überschreiben erzwingen überschreiben.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Remote-Synchronisationsdaten verwenden eine inkompatible Formatversion. Stelle sicher, dass auf allen Geräten dieselbe Version von Super Productivity läuft.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synchronisierung fehlgeschlagen: Das Zertifikat des Servers wird auf diesem Gerät nicht als vertrauenswürdig eingestuft, ist abgelaufen oder passt nicht zur Serveradresse.\n\nSuche bei einem selbstsignierten Zertifikat oder einer privaten CA in den Android-Einstellungen nach „CA-Zertifikat“ und installiere es dort (nicht als „VPN- & App-Nutzerzertifikat“). Das Zertifikat muss die Adresse des Servers als Subject Alternative Name enthalten. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Schritt-für-Schritt-Anleitung</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Remote-Synchronisationsdaten verwenden eine inkompatible Formatversion. Stelle sicher, dass auf allen Geräten dieselbe Version von Work Manager läuft.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Synchronisierung fehlgeschlagen: Das Zertifikat des Servers wird auf diesem Gerät nicht als vertrauenswürdig eingestuft, ist abgelaufen oder passt nicht zur Serveradresse.\n\nSuche bei einem selbstsignierten Zertifikat oder einer privaten CA in den Android-Einstellungen nach „CA-Zertifikat“ und installiere es dort (nicht als „VPN- & App-Nutzerzertifikat“). Das Zertifikat muss die Adresse des Servers als Subject Alternative Name enthalten. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Schritt-für-Schritt-Anleitung</a>",
         "WARN_CLIENT_ID_REGENERATED": "Synchronisations-Geräte-ID war ungültig und wurde neu erstellt. Bei der nächsten Synchronisation kann ein Konflikt auftreten.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Fehler bei der Synchronisierung. Remote-Daten konnten nicht gelesen werden. Hast du vielleicht die Verschlüsselung aktiviert und dein lokales Passwort stimmt nicht mit dem überein, das zum Verschlüsseln der Remote-Daten verwendet wurde?",
         "FINISH_DAY_SYNC_ERROR": "Synchronisierungsfehler beim Tagesabschluss. Bitte versuche es erneut.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Heruntergeladene Änderungen konnten nicht vollständig angewendet werden. Die Synchronisierung wurde zum Schutz deiner Daten pausiert. Starte die App neu, um es erneut zu versuchen. Wenn das Problem weiterhin auftritt, stelle ein Backup wieder her.",
         "INITIAL_SYNC_ERROR": "Erste Synchronisierung fehlgeschlagen",
         "INTEGRITY_CHECK_FAILED": "Datenintegritätsproblem erkannt. Automatische Reparatur wurde versucht. Wenn Probleme auftreten, lade bitte die App neu.",
-        "INTEGRITY_TAMPER_DETECTED": "Synchronisierung angehalten: Die vom Server gelieferten Daten haben eine Sicherheitsprüfung nicht bestanden. Deine lokalen Daten sind sicher. Exportiere auf einem aktualisierten Gerät, das nachweislich alle aktuellen Daten enthält, eine Sicherung und nutze dann „Überschreiben erzwingen“ in den erweiterten Sync-Einstellungen. Lass andere Geräte offline, bis das abgeschlossen ist. Andernfalls brich ab und wende dich an den Support.",
+        "INTEGRITY_TAMPER_DETECTED": "Synchronisierung angehalten: Die vom Server gelieferten Daten haben eine Sicherheitsprüfung nicht bestanden. Deine lokalen Daten sind sicher. Exportiere auf einem aktualisierten Gerät, das nachweislich alle aktuellen Daten enthält, eine Sicherung und nutze dann „Überschreiben erzwingen“ in den erweiterten Sync-Einstellungen. Lass andere Geräte offline, bis das abgeschlossen ist. Andernfalls brich ab und melde es unter https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Der Autorisierungscode wurde abgelehnt. Bitte versuche dich erneut zu authentifizieren und stelle sicher, dass du den Code genau kopierst.",
         "INVALID_OPERATION_PAYLOAD": "Ungültige Operation erkannt. Änderungen werden möglicherweise nicht gespeichert – bitte lade die Seite neu.",
         "LEGACY_FORMAT_DETECTED": "Synchronisationsformat stimmt nicht überein: Der Remote-Speicher wurde zuletzt von einer älteren App-Version (v16.x oder früher) beschrieben, die ein anderes Synchronisationsformat verwendet. Bitte aktualisiere alle Geräte auf dieselbe App-Version. \"Erzwingen überschreiben\" entsperrt dieses Gerät, indem das neue Format neben die alten Dateien geschrieben wird; nutze dies nur, wenn kein älteres Gerät mehr mit diesem Remote-Speicher synchronisiert, sonst weichen diese Geräte still von diesem Gerät ab.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "Die Synchronisierung ist wegen eines vorübergehenden Netzwerkproblems fehlgeschlagen. Deine Änderungen bleiben lokal gespeichert und die Synchronisierung wird erneut versucht.",
         "NEWER_VERSION_AVAILABLE": "Einige Änderungen stammen von einer neueren App-Version. Erwäge ein Update für volle Kompatibilität.",
         "OAUTH_STATE_INVALID": "OAuth-Status stimmt nicht überein: Die Callback-URL passt nicht zur Anfrage dieses Geräts. Bitte melde dich erneut an.",
-        "ONEDRIVE_AUTH_FAILED": "Die OneDrive-Anmeldung ist beim Token-Schritt fehlgeschlagen ({{error}}). Dies bedeutet normalerweise, dass deine Microsoft-Entra-App-Registrierung nicht als öffentlicher Client eingerichtet ist. Weitere Informationen findest du in der <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-Einrichtungsanleitung</a>.",
+        "ONEDRIVE_AUTH_FAILED": "Die OneDrive-Anmeldung ist beim Token-Schritt fehlgeschlagen ({{error}}). Dies bedeutet normalerweise, dass deine Microsoft-Entra-App-Registrierung nicht als öffentlicher Client eingerichtet ist. Weitere Informationen findest du in der <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive-Einrichtungsanleitung</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Einige Synchronisierungsoperationen sind fehlgeschlagen und konnten nicht angewendet werden. Daten können unvollständig sein.",
         "OVERWRITE_SERVER_FAILED": "Überschreiben der Serverdaten fehlgeschlagen: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Einige heruntergeladene Änderungen konnten nicht übernommen werden. Die Synchronisierung ist zum Schutz deiner Daten angehalten. Starte die App neu, um es erneut zu versuchen.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Die Synchronisierung wurde angehalten, weil sich einige Änderungen nicht sicher zusammenführen lassen. Wähle „Lösen…“ oder synchronisiere von Hand, um die Version auszuwählen, die du behalten willst. Dabei werden alle Daten auf einer Seite ersetzt. Bitte melde diesen Code: {{details}}",
         "UPLOAD_ERROR": "Unbekannter Upload-Fehler (Einstellungen korrekt?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Deine Änderungen konnten mehrere Synchronisierungen in Folge nicht hochgeladen werden. Sie bleiben auf diesem Gerät, und die Synchronisierung versucht es weiter. Wenn das anhält, prüfe deinen Sync-Server oder deine Proxy-Einstellungen.",
-        "UPLOAD_OPS_REJECTED": "Der Sync-Server hat {{count}} Änderung(en) abgelehnt, sie erreichen deine anderen Geräte also nicht. Wenn das öfter passiert, schreib an contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Der Sync-Server hat {{count}} Änderung(en) abgelehnt, sie erreichen deine anderen Geräte also nicht. Wenn das öfter passiert, melde es unter https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Die Synchronisierung verfolgt {{originalSize}} Geräte/Browser, was das Limit von {{maxSize}} überschreitet. Inaktive Geräteeinträge wurden bereinigt. Erwäge bei Problemen einen Synchronisierungs-Reset.",
         "VERSION_TOO_OLD": "Deine App-Version ist zu alt für die synchronisierten Daten. Bitte aktualisiere!",
         "VERSION_UNSUPPORTED": "Synchronisierung nicht möglich: Einige synchronisierte Daten stammen von einer nicht mehr unterstützten App-Version. Die Synchronisierung hält davor an. Ein Update der App auf deinen anderen Geräten kann helfen.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "Gib den gewünschten Titel der Aufgabe ein und drücke <kbd>Enter</kbd>. <strong>Wiederhole das, bis du mindestens 4 Aufgaben mit verschiedenen Titeln hast</strong>.",
       "KB_FOCUSED_TITLE": "Eine fokussierte Aufgabe",
       "KB_FOCUSED_TXT": "Siehst du den <span class=\"shepherd-colored-border\">farbigen Rahmen</span> um die erste Aufgabe? Das heißt, die Aufgabe ist fokussiert. Klicke woanders hin, um den Fokus aufzuheben.",
-      "KB_INTRO": "<p>Am schnellsten bedienst du Super Productivity mit Tastenkürzeln. Keine Sorge, nur eine Handvoll davon ist wichtig :)</p><p>Die meisten kannst du unter {{path}} anpassen, aber fangen wir mit etwas Praktischem an.</p>",
+      "KB_INTRO": "<p>Am schnellsten bedienst du Work Manager mit Tastenkürzeln. Keine Sorge, nur eine Handvoll davon ist wichtig :)</p><p>Die meisten kannst du unter {{path}} anpassen, aber fangen wir mit etwas Praktischem an.</p>",
       "KB_LOST_TITLE": "Aufgaben fokussieren",
       "KB_LOST_TXT": "Wenn du den Fokus verlierst, kommst du mit der Taste {{key}} jederzeit zur Hauptliste und fokussierst die erste Aufgabe.",
       "KB_MORE_TITLE": "Weitere Tastenkürzel für Aufgaben",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Aus Microsoft To Do importieren",
     "IMPORT_FROM_TODOIST": "Aus Todoist importieren",
     "IMPORT_FROM_URL": "Aus URL importieren",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Bitte gib die vollständige URL der Super Productivity-Backup-JSON-Datei ein, die du importieren möchtest.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Bitte gib die vollständige URL der Work-Manager-Backup-JSON-Datei ein, die du importieren möchtest.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Aus URL importieren",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Aus URL importieren",
     "PRIVACY_EXPORT": "Daten exportieren (anonymisiert)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Exportiere anonymisierte Daten (zum Senden an contact@super-productivity.com zur Fehlersuche)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Exportiere anonymisierte Daten (zur Fehlersuche)",
     "S_BACKUP_DOWNLOADED": "Sicherung exportiert",
     "S_BACKUP_SAVED_TO": "Sicherung gespeichert unter {{path}}",
     "S_ERR_IMPORT_FAILED": "Datenimport fehlgeschlagen",
@@ -2754,7 +2754,7 @@
       "BOARDS": "Ansichten",
       "BOARDS_HINT": "Gespeicherte Ansichten im Seitenmenü. Jede zeigt Aufgaben aus allen Projekten nach Tag, Projekt, Fälligkeitsdatum oder Erledigt-Status, in einer oder mehreren Spalten, wie ein Kanban-Board oder eine Eisenhower-Matrix.",
       "DONATE_PAGE": "Spendenseite",
-      "DONATE_PAGE_HINT": "Zeigt einen Menüeintrag mit Möglichkeiten, die Entwicklung der App zu unterstützen.",
+      "DONATE_PAGE_HINT": "Zeigt einen Menüeintrag, über den du den ursprünglichen Autor von Super Productivity unterstützen kannst.",
       "EXTEND_WITH_PLUGINS": "Weitere Funktionen findest du unter Plugins",
       "FINISH_DAY": "Tag abschließen",
       "FINISH_DAY_HINT": "Eine Schaltfläche unter den heutigen Aufgaben, die eine Zusammenfassung deines Tages öffnet und erledigte Aufgaben ins Archiv verschiebt.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Ereignisse für den aktuellen Tag automatisch als Aufgaben importieren",
-      "BROWSER_WARNING": "Wegen Cross-Origin- und WebView-Beschränkungen <b>funktioniert dies wahrscheinlich NICHT in der Browser- oder der Android-Version von Super Productivity.<br /> Bitte <a href=\"https://super-productivity.com/download/\">lade die Desktop-Version herunter</a>, um diese Funktion zu nutzen!</b>",
+      "BROWSER_WARNING": "Wegen Cross-Origin- und WebView-Beschränkungen <b>funktioniert dies wahrscheinlich NICHT in der Browser- oder der Android-Version von Work Manager.<br /> Bitte <a href=\"https://github.com/2TKs2/work-manager/releases\">lade die Desktop-Version herunter</a>, um diese Funktion zu nutzen!</b>",
       "CAL_COLOR": "Kalenderfarbe",
       "CAL_PATH": "URL der iCal-Quelle",
       "CAL_NAME": "Angezeigter Name (optional)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "Ereignisse einschließen, die mit dem regulären Ausdruck übereinstimmen (optional)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Nur Ereignisse, deren Titel mit diesem regulären Ausdruck übereinstimmt, werden angezeigt. Leer lassen, um alle Ereignisse einzuschließen. Beispiel: Meeting|Standup",
       "INVALID_REGEX": "Ungültiger regulärer Ausdruck",
-      "HELP": "Du kannst Kalender zur Erinnerung integrieren und diese als Aufgaben in Super Productivity hinzufügen. Die Integration funktioniert über das iCal-Format. Damit dies funktioniert, müssen deine Kalender entweder über das Internet oder über ein Dateisystem zugänglich sein.",
+      "HELP": "Du kannst Kalender zur Erinnerung integrieren und diese als Aufgaben in Work Manager hinzufügen. Die Integration funktioniert über das iCal-Format. Damit dies funktioniert, müssen deine Kalender entweder über das Internet oder über ein Dateisystem zugänglich sein.",
       "REFERENCE_CALENDAR": "Referenzkalender (nur Anzeige, keine Aufgabenerstellung)",
       "SHOW_BANNER_THRESHOLD": "Vor dem Ereignis eine Benachrichtigung anzeigen (leer für deaktiviert)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "Unteraufgaben ausklappen",
       "GLOBAL_ADD_NOTE": "Neue Notiz hinzufügen",
       "GLOBAL_ADD_TASK": "Neue Aufgabe hinzufügen",
-      "GLOBAL_SHOW_HIDE": "Super Productivity ein-/ausblenden",
+      "GLOBAL_SHOW_HIDE": "Work Manager ein-/ausblenden",
       "GLOBAL_TOGGLE_TASK_START": "Schaltet die Zeiterfassung für die zuletzt aktive Aufgabe um",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Aufgaben-Widget ein-/ausblenden",
       "GO_TO_DAILY_AGENDA": "Gehe zur Agenda",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Ermöglicht lokalen Skripten, die laufende App über http://127.0.0.1:3876 zu steuern. Anfragen brauchen das unten gezeigte Zugriffstoken. Halte es geheim und erzeuge ein neues, falls es bekannt geworden sein könnte. Jede Anwendung, die unter deinem Benutzer auf diesem Computer läuft, kann das Token lesen und deine Aufgaben ändern. Diese Einstellung gilt nur für diesen Computer und wird nicht synchronisiert.",
       "LOCAL_REST_API_TOKEN": "Zugriffstoken",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Zugriffstoken neu generieren",
-      "LOCAL_REST_API_TOKEN_ERROR": "Das Zugriffstoken konnte nicht gespeichert werden, daher läuft die API nicht. Prüfe, ob Super Productivity in seinen Datenordner schreiben darf, und versuche es dann über „Neu generieren“ erneut.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Das Zugriffstoken konnte nicht gespeichert werden, daher läuft die API nicht. Prüfe, ob Work Manager in seinen Datenordner schreiben darf, und versuche es dann über „Neu generieren“ erneut.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Das neue Zugriffstoken konnte nicht gespeichert werden. Das bisherige Token ist weiterhin gültig.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Die Einstellung für die lokale REST-API konnte nicht gespeichert werden.",
       "LOCAL_REST_API_STATUS_LISTENING": "Läuft unter {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Standardmäßig ausgewählte Erinnerungsoption beim Erstellen von Aufgaben",
       "DISABLE_REMINDERS": "Alle Erinnerungen deaktivieren",
       "DUE_DATE_NOTIFICATION_HOUR": "Stunde für Benachrichtigungen zu geplanten Aufgaben (0-23)",
-      "HELP": "<p><strong>Wichtig:</strong> Erinnerungen verwenden <strong>lokale Benachrichtigungen</strong>, keine Push-Benachrichtigungen. Das bedeutet, dass die App mindestens einmal auf deinem Gerät geöffnet worden sein muss, damit Erinnerungen geplant werden können. Erinnerungen, die auf einem anderen Gerät gesetzt werden, erscheinen erst nach der Synchronisierung der App auf dem Zielgerät.</p><p>Auf <strong>iOS</strong> stelle sicher, dass Benachrichtigungen für Super Productivity in deinen Geräteeinstellungen unter 'Einstellungen' > 'Mitteilungen' aktiviert sind.</p>",
+      "HELP": "<p><strong>Wichtig:</strong> Erinnerungen verwenden <strong>lokale Benachrichtigungen</strong>, keine Push-Benachrichtigungen. Das bedeutet, dass die App mindestens einmal auf deinem Gerät geöffnet worden sein muss, damit Erinnerungen geplant werden können. Erinnerungen, die auf einem anderen Gerät gesetzt werden, erscheinen erst nach der Synchronisierung der App auf dem Zielgerät.</p><p>Auf <strong>iOS</strong> stelle sicher, dass Benachrichtigungen für Work Manager in deinen Geräteeinstellungen unter 'Einstellungen' > 'Mitteilungen' aktiviert sind.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Countdown-Banner anzeigen, bevor Erinnerungen fällig werden",
       "IS_FOCUS_WINDOW": "Anwendungsfenster fokussieren, wenn eine Erinnerung ausgelöst wird",
       "NOTIFY_ON_DUE_DATE": "Benachrichtigungen für heute geplante Aufgaben anzeigen",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "Nicht zugewiesene Aufgabe hinzufügen",
     "CLAIM": "Übernehmen",
     "CLAIM_ALREADY_TAKEN": "Jemand anderes hat diese Aufgabe bereits übernommen.",
-    "CLAIM_IMPORT_FAILED": "Aufgabe in Plainspace übernommen. Super Productivity konnte sie nicht zu deiner Liste hinzufügen.",
+    "CLAIM_IMPORT_FAILED": "Aufgabe in Plainspace übernommen. Work Manager konnte sie nicht zu deiner Liste hinzufügen.",
     "CLAIM_POOL_TITLE": "Zur Übernahme verfügbar",
     "CLAIM_REQUEST_FAILED": "Die Aufgabe konnte nicht übernommen werden. Prüfe deine Verbindung und versuche es erneut.",
     "CLAIM_SUCCESS": "Aufgabe übernommen und deiner Liste hinzugefügt.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "Dieses Konto ist kein Mitglied des Space dieses Projekts. Verbinde dich mit dem Konto, mit dem du es geteilt hast.",
       "RATE_LIMITED": "Zu viele Versuche. Bitte warte {{minutes}} Minuten und versuche es dann erneut.",
       "REPLACE": "Schlüssel ersetzen",
-      "REPLACE_WARNING": "Beim Ersetzen wird der alte Schlüssel getrennt. Super Productivity auf deinen anderen Geräten erhält den neuen Schlüssel bei der Synchronisierung (ohne Sync wirst du dort aufgefordert, dich neu zu verbinden); jede andere App, die den alten Schlüssel verwendet, braucht den neuen.",
+      "REPLACE_WARNING": "Beim Ersetzen wird der alte Schlüssel getrennt. Work Manager auf deinen anderen Geräten erhält den neuen Schlüssel bei der Synchronisierung (ohne Sync wirst du dort aufgefordert, dich neu zu verbinden); jede andere App, die den alten Schlüssel verwendet, braucht den neuen.",
       "RESEND": "Code erneut senden",
       "RESEND_IN": "Erneut senden in {{seconds}} s",
       "RETRY": "Erneut versuchen",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "Projekt auf Plainspace geteilt. Dir zugewiesene Aufgaben werden automatisch importiert.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Neuen Space erstellen",
-      "DATA_NOTICE": "Aufgabentitel, Erledigt-Status und geplante Zeiten geteilter Aufgaben werden auf {{host}} gespeichert. Notizen, Unteraufgaben und erfasste Zeit bleiben in Super Productivity.",
+      "DATA_NOTICE": "Aufgabentitel, Erledigt-Status und geplante Zeiten geteilter Aufgaben werden auf {{host}} gespeichert. Notizen, Unteraufgaben und erfasste Zeit bleiben in Work Manager.",
       "DISCONNECT": "Konto trennen",
       "DISCONNECT_HINT": "Beim Trennen wird das gespeicherte Konto von diesem Gerät entfernt. Bestehende Projekt-Integrationen synchronisieren weiter. Um sie zu beenden, öffne jede betroffene Plainspace-Integration im Vorgangsanbieter-Panel und wähle dort das Zahnrad-Symbol → Löschen.",
       "ERROR": "Plainspace konnte nicht erreicht werden. Überprüfe deine Verbindung und ob dein Token noch gültig ist, und versuche es erneut.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "Prompt für deine KI kopieren",
       "COPY_FAILED": "Kopieren in die Zwischenablage fehlgeschlagen.",
       "COPY_PROMPT_HINT": "Füge den kopierten Prompt in einen KI-Chat wie ChatGPT, Claude oder Gemini ein. Füge dann dessen Antwort hier ein.",
-      "SAFETY_HINT": "Plugins können deine Daten lesen und ändern. Probiere neue zuerst mit Testdaten aus, z. B. auf test-app.super-productivity.com.",
+      "SAFETY_HINT": "Plugins können deine Daten lesen und ändern. Probiere neue zuerst mit Testdaten aus.",
       "NEXT": "Weiter: Antwort einfügen",
       "STEP_PASTE": "2. Antwort der KI einfügen",
       "ANSWER_LABEL": "Die vollständige Antwort der KI",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Verbindung zur Node.js-Ausführungsbrücke fehlgeschlagen. Bitte versuche das Deaktivieren und erneute Aktivieren des Plugins.",
     "PLUGIN_LOAD_FAILED": "Plugin \"{{pluginName}}\" konnte nicht geladen werden: {{error}}",
     "COMMUNITY_PLUGINS": "Community-Plugins",
-    "COMMUNITY_WARNING": "Community-Plugins werden nicht vom Super-Productivity-Team geprüft. Die Installation erfolgt auf eigene Gefahr.",
+    "COMMUNITY_WARNING": "Community-Plugins werden nicht geprüft. Die Installation erfolgt auf eigene Gefahr.",
     "COMMUNITY_GET_LISTED": "So erscheint dein Plugin hier",
     "COMMUNITY_INSTALL": "v{{version}} installieren",
     "COMMUNITY_UPDATE": "Auf v{{version}} aktualisieren",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "Daten, die dieses Plugin von deinem Gerät sendet (in dieser Version geändert)",
       "NONE": "Sendet keine Daten von deinem Gerät.",
       "NOT_DECLARED": "Dieses Plugin gibt nicht an, welche Daten es sendet.",
-      "DECLARED_BY_AUTHOR": "Angegeben vom Autor des Plugins; Super Productivity kann das nicht überprüfen.",
+      "DECLARED_BY_AUTHOR": "Angegeben vom Autor des Plugins; Work Manager kann das nicht überprüfen.",
       "USER_SERVER": "{{recipient}} (der Server, den du eingibst, gemäß den Bedingungen seines Betreibers)",
       "ONLY_IF_TURNED_ON": "Nur wenn du es einschaltest: {{data}}",
       "PRIVACY_POLICY": "Datenschutzerklärung",

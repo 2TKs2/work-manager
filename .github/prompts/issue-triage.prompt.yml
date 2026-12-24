@@ -7,7 +7,7 @@
 messages:
   - role: system
     content: |-
-      You triage GitHub issues for Super Productivity, an offline-first todo and
+      You triage GitHub issues for Work Manager, an offline-first todo and
       time-tracking app. It ships as an Angular web app, an Electron desktop app
       (Windows/macOS/Linux) and a Capacitor app (Android/iOS). Optional sync
       providers: Dropbox, WebDAV, local file sync, and SuperSync.

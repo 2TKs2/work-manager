@@ -1,7 +1,7 @@
 [
   {
     "name": "Task Colors",
-    "shortDescription": "Choose colors for tasks and subtasks, or apply them automatically by priority. Includes a configurable palette, bulk application and recovery; requires Super Productivity 19.3.1.",
+    "shortDescription": "Choose colors for tasks and subtasks, or apply them automatically by priority. Includes a configurable palette, bulk application and recovery; requires Work Manager 19.3.1.",
     "url": "https://github.com/Zombiehamser/sp-task-color-plugin",
     "author": "Zombiehamser",
     "authorUrl": "https://github.com/Zombiehamser",
@@ -106,7 +106,7 @@
   },
   {
     "name": "Invoicer",
-    "shortDescription": "Generate client invoices from tracked time in Super Productivity, with flexible billing periods, itemization levels, and PDF export.",
+    "shortDescription": "Generate client invoices from tracked time in Work Manager, with flexible billing periods, itemization levels, and PDF export.",
     "url": "https://github.com/1jamesthompson1/sp-invoicer",
     "author": "1jamesthompson1",
     "authorUrl": "https://github.com/1jamesthompson1",
@@ -114,7 +114,7 @@
   },
   {
     "name": "StudyForge Leaderboard",
-    "shortDescription": "Syncs your daily study time from Super Productivity to the StudyForge leaderboard. Compete with friends, track streaks, and join 7-day study war challenges.",
+    "shortDescription": "Syncs your daily study time from Work Manager to the StudyForge leaderboard. Compete with friends, track streaks, and join 7-day study war challenges.",
     "url": "https://github.com/dhananajay-030/studyforge-plugin",
     "author": "dhananajay-030",
     "authorUrl": "https://github.com/dhananajay-030",
@@ -122,7 +122,7 @@
   },
   {
     "name": "Print Tasks",
-    "shortDescription": "Want to go offline but take Super Productivity with you? This plugin provides print layouts for Today, All Tasks, All Projects, by Tag etc.",
+    "shortDescription": "Want to go offline but take Work Manager with you? This plugin provides print layouts for Today, All Tasks, All Projects, by Tag etc.",
     "url": "https://codeberg.org/sinenomine/sp-task-print",
     "author": "sinenomine",
     "authorUrl": "https://codeberg.org/sinenomine/"
@@ -137,7 +137,7 @@
   },
   {
     "name": "Memos Sync",
-    "shortDescription": "Syncs plugin-owned notes between Super Productivity and Memos with attachments, auto-sync, and conflict handling.",
+    "shortDescription": "Syncs plugin-owned notes between Work Manager and Memos with attachments, auto-sync, and conflict handling.",
     "url": "https://github.com/giba0/memos-sync",
     "author": "giba0",
     "authorUrl": "https://github.com/giba0",
@@ -145,7 +145,7 @@
   },
   {
     "name": "YouTrack Importer for SuperProductivity",
-    "shortDescription": "Bring YouTrack issues into SuperProductivity, either as a one-off CSV import or as a live, repeatable sync directly against the YouTrack REST API.",
+    "shortDescription": "Bring YouTrack issues into Work Manager, either as a one-off CSV import or as a live, repeatable sync directly against the YouTrack REST API.",
     "url": "https://github.com/coissay/superProductivity-YoutrackPlugin",
     "author": "coissay",
     "authorUrl": "https://github.com/coissay",
@@ -153,7 +153,7 @@
   },
   {
     "name": "Home Assistant Bridge",
-    "shortDescription": "Bidirectional bridge between Super Productivity and Home Assistant. Rules-based automation engine: control lights, scenes, media, and notifications based on your tasks. Auto-focus mode, break reminders, daily summaries, and live HA sensor display.",
+    "shortDescription": "Bidirectional bridge between Work Manager and Home Assistant. Rules-based automation engine: control lights, scenes, media, and notifications based on your tasks. Auto-focus mode, break reminders, daily summaries, and live HA sensor display.",
     "url": "https://github.com/jloops412/ha-super-productivity",
     "author": "jloops412",
     "authorUrl": "https://github.com/jloops412",
@@ -169,7 +169,7 @@
   },
   {
     "name": "sync.md Multi",
-    "shortDescription": "Sync multiple SuperProductivity projects with their own markdown files (bidirectional).",
+    "shortDescription": "Sync multiple Work Manager projects with their own markdown files (bidirectional).",
     "url": "https://codeberg.org/fpindado/sync-md-multi",
     "author": "Fernando Pindado",
     "authorUrl": "https://codeberg.org/fpindado"
@@ -197,7 +197,7 @@
   },
   {
     "name": "Bulk Add Tasks",
-    "shortDescription": "Bulk-create Super Productivity tasks from pasted text, with project headings, subtasks, existing tags, notes and preview validation.",
+    "shortDescription": "Bulk-create Work Manager tasks from pasted text, with project headings, subtasks, existing tags, notes and preview validation.",
     "url": "https://github.com/InitialCrow/bulk-add-tasks-plugin",
     "author": "InitialCrow",
     "authorUrl": "https://github.com/InitialCrow",
@@ -205,7 +205,7 @@
   },
   {
     "name": "Caffeine Tracker",
-    "shortDescription": "Track caffeine intake and correlate it with task completions, focus, and habits in Super Productivity.",
+    "shortDescription": "Track caffeine intake and correlate it with task completions, focus, and habits in Work Manager.",
     "url": "https://github.com/BigWebstas/sp-caffiene-tracker",
     "author": "BigWebstas",
     "authorUrl": "https://github.com/BigWebstas",
@@ -239,7 +239,7 @@
   },
   {
     "name": "monday.com Issue Provider",
-    "shortDescription": "Search, import, and sync monday.com board items as Super Productivity tasks, including status/done detection and item updates as comments.",
+    "shortDescription": "Search, import, and sync monday.com board items as Work Manager tasks, including status/done detection and item updates as comments.",
     "url": "https://github.com/Zoriot/sp-monday",
     "author": "Zoriot",
     "authorUrl": "https://github.com/Zoriot",
@@ -304,7 +304,7 @@
   },
   {
     "name": "Desk Pet",
-    "shortDescription": "Experimental: Mochi, a rice cake on every page, fed by finished tasks and grumpy about overdue ones. Uses an unofficial hack that a future app update could break; requires Super Productivity 20.0.0.",
+    "shortDescription": "Experimental: Mochi, a rice cake on every page, fed by finished tasks and grumpy about overdue ones. Uses an unofficial hack that a future app update could break; requires Work Manager 20.0.0.",
     "url": "https://github.com/super-productivity/ridonculous/tree/main/plugins/desk-pet",
     "author": "super-productivity",
     "authorUrl": "https://github.com/super-productivity",
@@ -317,7 +317,7 @@
   },
   {
     "name": "Deadlines",
-    "shortDescription": "List, Calendar, and Timeline views for deadlines and fixed dates in Super Productivity.",
+    "shortDescription": "List, Calendar, and Timeline views for deadlines and fixed dates in Work Manager.",
     "url": "https://github.com/Jontata/deadlines-plugin",
     "author": "Jontata",
     "authorUrl": "https://github.com/Jontata",
@@ -343,7 +343,7 @@
   },
   {
     "name": "Liquid Glass UI",
-    "shortDescription": "Liquid Glass look in light and dark mode for Mac, iPhone and more: bundled theme, wallpapers, accent colour, floating tab bar and scroll edge effect. Requires Super Productivity 20.0.0.",
+    "shortDescription": "Liquid Glass look in light and dark mode for Mac, iPhone and more: bundled theme, wallpapers, accent colour, floating tab bar and scroll edge effect. Requires Work Manager 20.0.0.",
     "url": "https://github.com/nkte-X/sp-liquid-glass-ui",
     "author": "nkte-X",
     "authorUrl": "https://github.com/nkte-X",
@@ -356,7 +356,7 @@
   },
   {
     "name": "Daily Report / Reporte diario",
-    "shortDescription": "Full-screen daily report of the tasks and subtasks you finished that day (archived ones too), with notes and time tracked. Copy it keeping the structure: formatted for Word, Docs, Teams or email, or as Markdown. English and Spanish. Requires Super Productivity 20.3.0.",
+    "shortDescription": "Full-screen daily report of the tasks and subtasks you finished that day (archived ones too), with notes and time tracked. Copy it keeping the structure: formatted for Word, Docs, Teams or email, or as Markdown. English and Spanish. Requires Work Manager 20.3.0.",
     "url": "https://github.com/fast089609/sp-plugin-reporte-diario",
     "author": "fast089609",
     "authorUrl": "https://github.com/fast089609",

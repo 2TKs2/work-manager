@@ -128,7 +128,7 @@ export class SuperSyncRestoreService {
     // Package class implements `RestoreCapable<string>`; the app narrows
     // to `RestoreCapable<RestorePointType>` via the consensus
     // "narrow at the app shim" decision. Server payloads are validated
-    // against the SP-side schemas before reaching here.
+    // against the WM-side schemas before reaching here.
     return provider as SuperSyncProvider & RestoreCapable;
   }
 }

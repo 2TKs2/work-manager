@@ -14,7 +14,7 @@
  * - file: BOTH host AND pathname must match the app's loaded html file.
  *   `file://` URLs may carry a host (UNC paths / remote shares), and Chromium
  *   resolves the pathname relative to that host — so a target like
- *   `file://192.168.1.100/Applications/SP.app/Contents/Resources/index.html`
+ *   `file://192.168.1.100/Applications/WorkManager.app/Contents/Resources/index.html`
  *   has the same `.pathname` as the local app start URL. A pathname-only
  *   check would let an attacker-controlled UNC host load in the privileged
  *   window. The app's loaded file:// URL is always local (empty host), so we

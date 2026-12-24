@@ -1,5 +1,5 @@
-appId: com.super-productivity.app
-productName: Super Productivity
+appId: com.twotk.workmanager
+productName: Work Manager
 artifactName: ${name}-${arch}.${ext}
 files:
   - electron/**/*
@@ -7,6 +7,8 @@ files:
   - '!electron/**/*.test.cjs'
   - '!electron/**/*.js.map'
   - .tmp/angular-dist/**/*
+  # The MIT license asks for its notice in every copy of the app
+  - LICENSE
   - 'embedded.provisionprofile'
   # Exclude Nx binaries - they're build tools, not runtime dependencies
   - '!**/@nx/nx-darwin-*/**'
@@ -47,7 +49,7 @@ mac:
 
 mas:
   type: distribution
-  appId: com.super-productivity.app
+  appId: com.twotk.workmanager
   category: public.app-category.productivity
   gatekeeperAssess: false
   darkModeSupport: true

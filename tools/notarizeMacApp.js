@@ -36,7 +36,7 @@ async function myNotarize(params) {
   }
 
   // Same appId in electron-builder.
-  const appId = 'superProductivity';
+  const appId = 'com.twotk.workmanager';
 
   const appPath = join(
     params.appOutDir,
@@ -75,8 +75,7 @@ async function myNotarize(params) {
       // xcrun altool --list-providers -u APPLE_ID -p APPLE_ID_PASSWORD
       // ascProvider: process.env.APPLE_ASC_PROVIDER,
 
-      // In our case, the team ID is the same as the legacy ASC_PROVIDER
-      teamId: '363FAFK383',
+      teamId: process.env.APPLE_TEAM_ID,
 
       // eslint-disable-next-line @typescript-eslint/no-explicit-any -- Old code before rule was applied
       tool: 'notarytool',

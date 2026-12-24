@@ -90,10 +90,10 @@ describe('handleMcpMessage', () => {
       params: { protocolVersion: '2025-11-25' },
     });
     expect(reply.body && 'result' in reply.body && reply.body.result.serverInfo).toEqual({
-      name: 'super-productivity',
-      title: 'Super Productivity',
+      name: 'work-manager',
+      title: 'Work Manager',
       version: '1.0.0',
-      websiteUrl: 'https://super-productivity.com',
+      websiteUrl: 'https://github.com/2TKs2/work-manager',
     });
   });
 

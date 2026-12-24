@@ -19,15 +19,15 @@ take the pure helpers below as its inputs.
 
 ## 1. Question
 
-Should SP show a few deterministic, on-device "planning facts" where people
+Should WM show a few deterministic, on-device "planning facts" where people
 already plan (Planner, Schedule, Finish day → Plan tomorrow), and which ones?
 No new surface, no persona, no alerts. Daily planning is a must-be-best
-dimension ([market target](../market/README.md#target)), and SP is the only app
+dimension ([market target](../market/README.md#target)), and WM is the only app
 in the set with both estimates and real tracked time.
 
 ## 2. Verdict (short)
 
-**Build almost nothing new. Fix the one fact SP already shows.**
+**Build almost nothing new. Fix the one fact WM already shows.**
 
 - **Planned vs available** already exists in every Planner day header and in
   Plan tomorrow. Parents are counted on the wrong day (#10894, a reported
@@ -57,7 +57,7 @@ in the set with both estimates and real tracked time.
 | Task row / detail              | Estimate progress per task; banner and notification when the estimate is exceeded (default on) with "+30 min".                                                                                                                                                                                                            | `task-ui.effects.ts:157-310`, `default-global-config.const.ts:217`                                               |
 
 The market scorecard already lists "a day-by-day capacity view in the planner"
-as an SP strength over Sunsama, Akiflow and Motion
+as a WM strength over Sunsama, Akiflow and Motion
 ([scorecard](../market/scorecard.md)). So candidate fact 1 is not new.
 
 ### Where the Planner capacity fact falls short
@@ -108,7 +108,7 @@ marked).
 | Amazing Marvin | Capacity meter and section totals; can learn your averages (opt-in strategy) ([docs][am1])                                                  | Estimated vs actual, end-of-day graph (opt-in) ([docs][am1])                    | Opt-in "procrastination count" "!" marks, count on hover ([help][am2])     |
 
 **Take:** a passive total next to the day you are planning, against work
-hours the user set. SP already has this; make it correct.
+hours the user set. WM already has this; make it correct.
 **Deliberately don't:** Motion-style red risk states and resolve dialogs
 (alerts), Marvin-style procrastination marks and "most procrastinated" lists
 (shame loop, and a new synced counter), learned averages (complexity, and our

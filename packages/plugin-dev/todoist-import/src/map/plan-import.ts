@@ -1,4 +1,4 @@
-import { BatchOperation } from '@super-productivity/plugin-api';
+import { BatchOperation } from '@work-manager/plugin-api';
 import { TodoistImportModel, TodoistTask } from '../parse/normalized-model';
 
 /**
@@ -13,7 +13,7 @@ export const BATCH_CHUNK_SIZE = 50;
  * references with this prefix; anything else orphans (= deletes) sub-tasks. */
 const tempId = (extId: string): string => `temp-${extId}`;
 
-/** Todoist API priority (4 = highest) → SP tag title. API 1 = the default on
+/** Todoist API priority (4 = highest) → WM tag title. API 1 = the default on
  * every task and is deliberately never tagged. */
 const PRIORITY_TAG_BY_API_VALUE: Record<number, string> = {
   4: 'p1',
@@ -23,7 +23,7 @@ const PRIORITY_TAG_BY_API_VALUE: Record<number, string> = {
 
 /**
  * Opt-in alternative to the p1–p3 tags: map Todoist's single priority axis onto
- * Super Productivity's built-in Eisenhower-matrix tags. The two tags are reused
+ * Work Manager's built-in Eisenhower-matrix tags. The two tags are reused
  * by title (`ensureTags` matches case-insensitively), so imported tasks land in
  * the existing `EM_URGENT`/`EM_IMPORTANT` quadrants instead of spawning new
  * tags. Collapsing one axis onto the 2-D matrix is inherently opinionated; this
@@ -64,7 +64,7 @@ export interface ImportPlan {
 /**
  * How Todoist task priority is carried over — mutually exclusive (one UI
  * control): `none` leaves priority off, `priorityTags` adds the p1–p3 tags,
- * `eisenhower` adds SP's built-in urgent/important tags.
+ * `eisenhower` adds WM's built-in urgent/important tags.
  */
 export type PriorityMapping = 'none' | 'priorityTags' | 'eisenhower';
 
@@ -87,7 +87,7 @@ export const groupTasksByProject = (
 };
 
 const taskTagTitles = (task: TodoistTask, priorityMapping: PriorityMapping): string[] => {
-  // SP sub-tasks cannot hold tags (host model) — the plugin must enforce this
+  // WM sub-tasks cannot hold tags (host model) — the plugin must enforce this
   if (task.parentExtId) {
     return [];
   }
@@ -118,7 +118,7 @@ const taskTagTitles = (task: TodoistTask, priorityMapping: PriorityMapping): str
  * Flattened project titles must stay unique enough to review: nested projects
  * keep their plain name unless it collides, then `Parent / Child`; remaining
  * duplicates get a numeric suffix. The Todoist Inbox becomes `Inbox (Todoist)`
- * so it never shadows SP's own Inbox.
+ * so it never shadows WM's own Inbox.
  *
  * Exported so the preview shows (and collision-checks) exactly the titles the
  * import will create.

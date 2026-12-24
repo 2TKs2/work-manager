@@ -4,7 +4,7 @@ Oct 24, 2026 · status: shipped on `master` in #11119 (`ca07c826cc`, verified 20
 fresh-context adversarial review of the plan, then a second review of the
 implementation (both: § Review)
 
-Sharing a link or text to Super Productivity on Android saves it in
+Sharing a link or text to Work Manager on Android saves it in
 milliseconds and leaves the user in the app they shared from (M1). With
 SuperSync capture switched on, the phone also seals the share and uploads it
 in the background, so other devices get it on their next sync without the
@@ -13,7 +13,7 @@ phone app opening (M2).
 ## Problem
 
 The `SEND text/*` filter sits on `CapacitorMainActivity` (`singleTask`). Every
-share pulls the user out of the browser into Super Productivity and, on a cold
+share pulls the user out of the browser into Work Manager and, on a cold
 start, waits for the WebView, the Angular bundle and hydration before
 `AndroidEffects.createTaskFromShare` dispatches `add` + `addAttachment` (two
 ops). Nothing in the share code is slow; the cost is booting the app.
@@ -32,7 +32,7 @@ Checked Oct 2026 from vendor docs, not hands-on.
 | ---------------------------------------------------------------- | --------------------------------------- | ------------------------ | -------------------------- |
 | Todoist ([help](https://todoist.com/help/articles/360022131079)) | No, a sheet over the source app         | Name the task, then save | Queued by the app          |
 | Raindrop.io ([help](https://help.raindrop.io/mobile-app))        | No, a picker over the source app        | Collection and tags      | Not documented             |
-| Super Productivity iOS (`ios-share.service.ts`)                  | No, share extension writes `ShareInbox` | Review, then Save        | Imported on next app start |
+| Work Manager iOS (`ios-share.service.ts`)                        | No, share extension writes `ShareInbox` | Review, then Save        | Imported on next app start |
 
 Take: never launch the full app for a share; a durable local queue first.
 Deliberately don't: an edit sheet. It adds a tap to every share and a second
@@ -40,7 +40,7 @@ UI to maintain; the task can be edited in the app.
 
 ## Behaviour changes
 
-- A share no longer opens the app. Toast: "Saved to Super Productivity"; a
+- A share no longer opens the app. Toast: "Saved to Work Manager"; a
   blank share toasts "Nothing to save"; a failed write toasts an error.
 - Shared tasks go to the **Inbox**, short syntax kept literal, as on iOS and
   for agent captures (was: the last open view). Both paths must produce the

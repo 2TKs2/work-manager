@@ -2,7 +2,7 @@
  * Task-detail block: shows what blocks the selected task and what it blocks,
  * lets the user jump to either, remove a blocker or add one.
  */
-import type { PluginAPI, Task } from '@super-productivity/plugin-api';
+import type { PluginAPI, Task } from '@work-manager/plugin-api';
 import { getBlockerCandidates, getBlocking } from '../graph';
 import { groupByProject } from '../labels';
 import { addBlocker, loadAllDeps, removeBlocker } from '../store';

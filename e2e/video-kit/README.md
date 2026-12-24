@@ -5,7 +5,7 @@ captions, cursor, camera moves and cards on top as DOM, record with `startRecord
 encode with ffmpeg. Videos become code: copy changes are diffs, and a UI change is a re-run.
 
 **Rule:** nothing in this folder imports app code. Project specifics (seed data, selectors,
-copy, brand logos, variants) live in the consumer; Super Productivity's is
+copy, brand logos, variants) live in the consumer; Work Manager's is
 [`e2e/store-video/`](../store-video/README.md). That keeps the kit liftable into another
 project or a workspace package once a second consumer exists.
 

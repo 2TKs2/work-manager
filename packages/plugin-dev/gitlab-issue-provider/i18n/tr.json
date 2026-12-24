@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "Proje ID veya kullanıcı adı/projesi",
-    "PROJECT_HINT": "örn. johannesjo/süper-üretkenlik",
+    "PROJECT_HINT": "örn. my-group/my-project",
     "TOKEN": "Erişim Jetonu",
     "HOW_TO_GET_TOKEN": "Bir token nasıl alınır?",
     "SCOPE": "Kapsam",
@@ -23,5 +23,5 @@
     "LABELS": "Etiketler",
     "DESCRIPTION": "Açıklama"
   },
-  "FORM_HELP": "<p> Burada SuperProductivity'yi günlük planlama görünümünde görev oluşturma panelinde belirli bir proje için açık GitLab (çevrimiçi sürümü veya kendi kendine barındırılan bir örnek) sorunlarını listeleyecek şekilde yapılandırabilirsiniz. Bunlar öneri olarak listelenecek ve sorunla ilgili bir bağlantı ve bununla ilgili daha fazla bilgi sağlayacaktır. </p> <p> Buna ek olarak, tüm açık sorunları otomatik olarak görev biriktirme listesine ekleyebilir ve senkronize edebilirsiniz. </p>"
+  "FORM_HELP": "<p> Burada Work Manager'ı günlük planlama görünümünde görev oluşturma panelinde belirli bir proje için açık GitLab (çevrimiçi sürümü veya kendi kendine barındırılan bir örnek) sorunlarını listeleyecek şekilde yapılandırabilirsiniz. Bunlar öneri olarak listelenecek ve sorunla ilgili bir bağlantı ve bununla ilgili daha fazla bilgi sağlayacaktır. </p> <p> Buna ek olarak, tüm açık sorunları otomatik olarak görev biriktirme listesine ekleyebilir ve senkronize edebilirsiniz. </p>"
 }

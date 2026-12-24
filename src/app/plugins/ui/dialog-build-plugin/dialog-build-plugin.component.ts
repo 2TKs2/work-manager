@@ -160,11 +160,7 @@ export class DialogBuildPluginComponent {
     const installed = this.installed();
     const error = installed?.error ?? this.installError();
     if (error) {
-      const report = buildPluginErrorReport(
-        error,
-        environment.version,
-        installed?.id ?? null,
-      );
+      const report = buildPluginErrorReport(error, installed?.id ?? null);
       await this._copy(report);
     }
   }

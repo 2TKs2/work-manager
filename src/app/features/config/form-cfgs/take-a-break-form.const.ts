@@ -7,7 +7,7 @@ export const TAKE_A_BREAK_FORM_CFG: ConfigFormSection<TakeABreakConfig> = {
   title: T.GCF.TAKE_A_BREAK.TITLE,
   key: 'takeABreak',
   help: T.GCF.TAKE_A_BREAK.HELP,
-  docsUrl: `${DOCS_URL}explanation/break-reminders/`,
+  docsUrl: `${DOCS_URL}4.16-Break-Reminders.md`,
   items: [
     {
       key: 'isTakeABreakEnabled',

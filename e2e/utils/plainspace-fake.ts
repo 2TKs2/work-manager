@@ -134,7 +134,7 @@ const nextUpdatedAt = (): string => {
 
 /**
  * `shared`: route this page to an existing fake instead of a new one, so two
- * clients (two SP devices) talk to the same Plainspace space.
+ * clients (two WM devices) talk to the same Plainspace space.
  */
 export const installFakePlainspace = async (
   page: Page,

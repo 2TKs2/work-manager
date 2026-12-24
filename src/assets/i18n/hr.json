@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "Zanemari",
       "INSTALL": "Instaliraj",
-      "MSG": "Želiš instalirati Super Productivity kao PWA (Progressive Web App)?"
+      "MSG": "Želiš instalirati Work Manager kao PWA (Progressive Web App)?"
     },
     "B_OFFLINE": "Nemaš vezu s internetom. Sinkronizacija i dohvaćanje podataka od usluge za praćenje problema neće raditi.",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "Ne sada",
-      "MSG": "Već neko vrijeme koristiš Super Productivity. Postavi sinkronizaciju kako bi sigurnosno kopirao svoje podatke i čuvao ih sigurnima na svim uređajima.",
+      "MSG": "Već neko vrijeme koristiš Work Manager. Postavi sinkronizaciju kako bi sigurnosno kopirao svoje podatke i čuvao ih sigurnima na svim uređajima.",
       "SETUP": "Postavi sinkronizaciju"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "Preuzima se verzija {{version}}…",
       "FAILED": "Ažuriranje nije uspjelo. Možeš ga instalirati sa stranice za preuzimanje.",
       "LATER": "Kasnije",
-      "MSG": "Dostupna je nova verzija aplikacije Super Productivity ({{version}}).",
-      "READY": "Verzija {{version}} je spremna. Super Productivity će se zatvoriti, instalirati je i ponovno otvoriti za minutu ili dvije.",
+      "MSG": "Dostupna je nova verzija aplikacije Work Manager ({{version}}).",
+      "READY": "Verzija {{version}} je spremna. Work Manager će se zatvoriti, instalirati je i ponovno otvoriti za minutu ili dvije.",
       "RESTART": "Ponovno pokreni",
       "UPDATE": "Ažuriraj"
     },
@@ -63,7 +63,7 @@
   },
   "CONFIRM": {
     "DELETE_SECTION": "Stvarno želiš izbrisati ovaj odjeljak? Zadaci u njemu će se premjestiti u popis zadataka.",
-    "RELOAD_AFTER_IDB_ERROR": "Greška baze podataka – aplikacija će se ponovo pokrenuti\n\nSuper Productivity ne može spremiti podatke! Uobičajeni razlozi su:\n• Nedovoljno memorije na disku (najčešće)\n• Aplikacija se aktualizira u pozadini\n• Linux Snap korisnici: pokreni 'snap set core experimental.refresh-app-awareness=true'\n\nNedavne promjene možda nisu spremljene. Oslobodi memoriju ako je nema dovoljno. Aplikacija će se ponovo pokrenuti nakon što zatvoriš ovaj prozor.",
+    "RELOAD_AFTER_IDB_ERROR": "Greška baze podataka – aplikacija će se ponovo pokrenuti\n\nWork Manager ne može spremiti podatke! Uobičajeni razlozi su:\n• Nedovoljno memorije na disku (najčešće)\n• Aplikacija se aktualizira u pozadini\n• Linux Snap korisnici: pokreni 'snap set core experimental.refresh-app-awareness=true'\n\nNedavne promjene možda nisu spremljene. Oslobodi memoriju ako je nema dovoljno. Aplikacija će se ponovo pokrenuti nakon što zatvoriš ovaj prozor.",
     "RESTORE_FILE_BACKUP": "Izgleda da NEMA PODATAKA, ali postoji sigurnosna kopija na \"{{dir}}\". Želiš li obnoviti sa zadnjom sigurnosnom kopijom od {{from}}?",
     "RESTORE_FILE_BACKUP_ANDROID": "Izgleda da NEMA PODATAKA, ali postoji sigurnosna kopija. Želiš li je učitati?",
     "RESTORE_FILE_BACKUP_MOBILE": "Na ovom uređaju nisu pronađeni podaci, ali dostupna je sigurnosna kopija za obnavljanje (zadaci: {{tasks}}, projekti: {{projects}}). Želiš li je obnoviti?",
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "Doniraj putem GitHub Sponsors",
-    "INTRO_1": "Super Productivity financira isključivo zajednica. Bez praćenja, bez oglasa i bez prikupljanja podataka – tvoji zadaci ostaju na tvom uređaju.",
-    "INTRO_2": "Ako ti se sviđa ovaj pristup i želiš da projekt ostane živ i razvija se, dobrovoljna donacija je itekako dobrodošla."
+    "INTRO_1": "Work Manager se temelji na aplikaciji otvorenog koda Super Productivity. Bez praćenja, bez oglasa i bez prikupljanja podataka – tvoji zadaci ostaju na tvom uređaju.",
+    "INTRO_2": "Ako ti se sviđa ova aplikacija, dobrovoljnom donacijom možeš podržati izvornog autora aplikacije Super Productivity."
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "Spremi",
       "DESTINATION": "Ulazni pretinac",
-      "NEXT_OPEN": "Dodaje se kad sljedeći put otvoriš Super Productivity",
+      "NEXT_OPEN": "Dodaje se kad sljedeći put otvoriš Work Manager",
       "SAVE_ERROR": "Spremanje nije uspjelo. Pokušaj ponovo.",
       "IMPORT_ERROR": "Dijeljeni sadržaj nije bilo moguće uvesti. Sačuvan je na ovom uređaju; ponovo otvori aplikaciju za novi pokušaj.",
       "INVALID": "Podijeli poveznicu ili tekst (do 100.000 znakova)."
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "Kod, dizajn, prijevodi i više",
       "FEEDBACK_PRIVATE": "Pošalji e-mail održavatelju",
       "FEEDBACK_PRIVATE_DESC": "Pošalji privatnu poruku",
-      "FEEDBACK_PUBLIC": "Objavi na GitHub Discussions",
+      "FEEDBACK_PUBLIC": "Objavi na GitHub Issues",
       "FEEDBACK_PUBLIC_DESC": "Drugi mogu vidjeti i odgovoriti",
       "FEEDBACK_TITLE": "Kako želiš pomoći?",
-      "TITLE": "Sviđa ti se Super Productivity?",
+      "TITLE": "Sviđa ti se Work Manager?",
       "TXT": "To je besplatan projekt otvorenog koda koji rade entuzijasti — bez praćenja, bez oglasa. Ocjena ili kratka poruka pomaže da ga otkrije više ljudi."
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "Token za pristup"
       },
       "FORM_SECTION": {
-        "HELP": "<p>Ovdje možeš podesiti Super Productivity da prikazuje otvorene Gitea probleme za određeni repozitorij u ploči za stvaranje zadataka u dnevnom planiranju. Prikazat će se kao prijedlozi i imat će poveznicu na problem kao i dodatne informacije.</p> <p>Također možeš automatski dodati i uvesti sve otvorene probleme.</p><p>Za izbjegavanja ograničenja i dobivanja pristupa, unesi token za pristup.</p>"
+        "HELP": "<p>Ovdje možeš podesiti Work Manager da prikazuje otvorene Gitea probleme za određeni repozitorij u ploči za stvaranje zadataka u dnevnom planiranju. Prikazat će se kao prijedlozi i imat će poveznicu na problem kao i dodatne informacije.</p> <p>Također možeš automatski dodati i uvesti sve otvorene probleme.</p><p>Za izbjegavanja ograničenja i dobivanja pristupa, unesi token za pristup.</p>"
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "Dodijeljeno",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "Ova integracija vjerojatno neće raditi u tvom pregledniku. Preuzmi desktop ili Android verziju Super Productivity!",
+      "CROSS_ORIGIN_BROWSER_WARNING": "Ova integracija vjerojatno neće raditi u tvom pregledniku. Preuzmi desktop ili Android verziju Work Managera!",
       "DEFAULT": {
         "ISSUE_STR": "problem",
         "ISSUES_STR": "problemi"
       },
       "DEFAULT_NOTE_LABEL": "Zadana bilješka za uvezene zadatke",
       "DEFAULT_PROJECT_DESCRIPTION": "Projekt dodijeljen zadacima stvorenim iz problema.",
-      "DEFAULT_PROJECT_LABEL": "Zadani Super Productivity projekt",
+      "DEFAULT_PROJECT_LABEL": "Zadani Work Manager projekt",
       "DEFAULT_TAGS_LABEL": "Zadane oznake za uvezene zadatke",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "Automatski uvezi u zadani projekt (treba postavljen projekt)",
@@ -681,7 +681,7 @@
         "TITLE": "Jira: Pošalji dnevnik rada"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL za automatski uvoz problema u Super Productivity",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "JQL za automatski uvoz problema u Work Manager",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "Otvori dijalog za dnevnik rada kada završiš podzadatak",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "Provjeri je li zadatak dodijeljen tebi kad ga pokreneš",
         "IS_SYNC_DEADLINE_TO_JIRA": "Postavi rok u Jiri prema roku zadatka",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "Učitavanje grafikona...",
         "CHART_SAVED_TO_DEVICE": "Grafikon je spremljen na uređaj",
         "CHART_SAVED_TO_PATH": "Grafikon je spremljen u {{path}}",
-        "CHART_SHARE_TAGLINE": "S aplikacijom Super Productivity",
+        "CHART_SHARE_TAGLINE": "S aplikacijom Work Manager",
         "ENABLE_DAILY_SUMMARY": "Uključi dnevni sažetak",
         "EVALUATION_OVER_TIME": "Učinak i energija kroz vrijeme",
         "FOCUS_SESSION_TRENDS": "Trend fokus sesija",
         "HEATMAP_SHARE_FAILED": "Dijeljenje toplinske karte nije uspjelo",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – uz aplikaciju Super Productivity",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – uz aplikaciju Work Manager",
         "HEATMAP_SHARED_TO_DEVICE": "Toplinska karta spremljena je u pohranu uređaja",
         "HEATMAP_SHARED_TO_PATH": "Toplinska karta spremljena je u {{path}}",
         "NO_ADDITIONAL_DATA_YET": "Još nema dodatnih podataka. Iskoristi obrazac u dnevnom sažetku u ploči \"Evaluacija\".",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "Otključaj",
-        "P1": "Ovaj uređaj nije uspio dešifrirati tvoje sinkronizirane zadatke. Lozinka je možda pogrešno upisana ili promijenjena na drugom uređaju, zato najprije ponovo upiši lozinku koju koristiš na drugim uređajima. Ako ni ispravna lozinka ne radi, sinkronizirani podaci možda su oštećeni: piši na contact@super-productivity.com prije nego što kreneš ispočetka.",
+        "P1": "Ovaj uređaj nije uspio dešifrirati tvoje sinkronizirane zadatke. Lozinka je možda pogrešno upisana ili promijenjena na drugom uređaju, zato najprije ponovo upiši lozinku koju koristiš na drugim uređajima. Ako ni ispravna lozinka ne radi, sinkronizirani podaci možda su oštećeni: prijavi to na https://github.com/2TKs2/work-manager/issues prije nego što kreneš ispočetka.",
         "P2_FORGOT_PW": "<strong>Zaboravljena lozinka?</strong> Na uređaju koji se još sinkronizira otvori postavke sinkronizacije i odaberi „Promijeni lozinku”. Zatim ovdje upiši novu lozinku.",
         "P3_START_OVER": "Ako ne možeš vratiti lozinku, ostavi server za sinkronizaciju kakav jest — tvoji podaci na njemu ostaju netaknuti. Da ih izbrišeš i kreneš ispočetka s ovog uređaja, zatvori ovaj prozor i upotrijebi <strong>Prisilno prepiši</strong> u Postavke → Sinkronizacija i sigurnosne kopije → Sinkronizacija.",
         "PASSWORD": "Lozinka",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "Dovrši prijavu u pregledniku"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "Za dodavanje drugog uređaja otvori na njemu Super Productivity, odaberi Sinkronizacija, zatim Prijava, i unesi svoju lozinku za šifriranje.",
+        "ADD_DEVICE": "Za dodavanje drugog uređaja otvori na njemu Work Manager, odaberi Sinkronizacija, zatim Prijava, i unesi svoju lozinku za šifriranje.",
         "BACK": "Natrag na moje zadatke",
         "TASK_COUNT": "Zadaci na ovom uređaju: {{count}}",
         "TEXT": "Ovaj uređaj je sinkroniziran. Nove promjene sinkroniziraju se automatski.",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "Povezani asistenti",
           "CAPTURE_A_COPY_CODE": "Kopiraj kôd za povezivanje",
           "CAPTURE_INFO": "Omogućuje AI asistentima dodavanje zadataka u tvoj Ulazni pretinac. Ne mogu čitati tvoje zadatke ni sinkronizirane podatke.",
-          "CAPTURE_SHARE_INFO": "Na Androidu se sadržaj podijeljen u Super Productivity također šalje na ovaj način, šifriran na telefonu, pa ga tvoji drugi uređaji dobivaju bez otvaranja aplikacije na telefonu.",
+          "CAPTURE_SHARE_INFO": "Na Androidu se sadržaj podijeljen u Work Manager također šalje na ovaj način, šifriran na telefonu, pa ga tvoji drugi uređaji dobivaju bez otvaranja aplikacije na telefonu.",
           "CAPTURE_L_CLIENT_NAME": "Naziv asistenta",
           "CAPTURE_L_MCP_URL": "URL servera za asistente (MCP)",
           "CAPTURE_L_SETUP": "Claude Code: pokreni ovo u terminalu",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "Lozinka mora sadržati barem 8 znakova",
           "PASSWORDS_DONT_MATCH": "Lozinke se ne poklapaju",
           "REMOVE_ENCRYPTION_WARNING": "Uklonit će šifriranje i prenijet će podatke bez zaštite.",
-          "SERVER_URL_DESCRIPTION": "Ostavi kako je za javni server ili postavi URL prilagođenog servera",
+          "SERVER_URL_DESCRIPTION": "Ostavi kako je za server izvornog projekta Super Productivity ili postavi URL prilagođenog servera",
           "SETUP_DISABLE_SUPERSYNC_BTN": "Isključi SuperSync",
           "SETUP_ENCRYPTION_BTN": "Postavi lozinku",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "Koristi istu lozinku svugdje.",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "ID aplikacije (klijenta) iz tvoje registracije aplikacije Microsoft Entra",
-          "INFO_TEXT": "Microsoft 365 autentifikacija koristi OAuth. Najprije ispuni klijenta i tenanta, a zatim se autentificiraj. <strong>Koristiš vlastitu registraciju aplikacije Entra?</strong> U aplikaciji za računala registriraj URI za preusmjeravanje <code>superproductivity://oauth-callback/onedrive</code> pod „Mobile and desktop applications“, uključi „Allow public client flows“ i dodijeli delegirano dopuštenje <code>Files.ReadWrite.AppFolder</code>. Pogledaj <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">upute za postavljanje OneDrivea</a>.",
+          "INFO_TEXT": "Microsoft 365 autentifikacija koristi OAuth. Najprije ispuni klijenta i tenanta, a zatim se autentificiraj. <strong>Koristiš vlastitu registraciju aplikacije Entra?</strong> U aplikaciji za računala registriraj URI za preusmjeravanje <code>workmanager://oauth-callback/onedrive</code> pod „Mobile and desktop applications“, uključi „Allow public client flows“ i dodijeli delegirano dopuštenje <code>Files.ReadWrite.AppFolder</code>. Pogledaj <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">upute za postavljanje OneDrivea</a>.",
           "L_CLIENT_ID": "ID aplikacije (klijenta)",
           "L_SYNC_FOLDER_PATH": "Putanja mape za sinkronizaciju",
           "L_TENANT_ID": "ID tenanta",
           "L_USE_CUSTOM_APP": "Koristi moju registraciju aplikacije Microsoft Entra",
           "OFFICIAL_MODE_INFO": "Koristi se ugrađena Microsoft 365 prijava za ovu aplikaciju. Prebaci se na prilagođeni modus samo ako trebaš vlastitu registraciju aplikacije Entra.",
           "PLATFORM_INFO": "OneDrive sinkronizacija dostupna je samo u aplikacijama za računala i mobilne uređaje, a ne u verziji za preglednik.",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "Spremljeno u tvojoj OneDrive mapi aplikacije (npr. super-productivity)",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "Spremljeno u tvojoj OneDrive mapi aplikacije (npr. work-manager)",
           "TENANT_ID_DESCRIPTION": "Koristi 'common' za prijavu s više tenanata",
           "USE_CUSTOM_APP_DESCRIPTION": "Uključi ovo ako želiš unijeti vlastiti ID aplikacije (klijenta)"
         },
         "TITLE": "Sinkronizacija",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>Kako omogućiti rad u web pregledniku:</strong> Aplikaciji Super Productivity moraš dozvoliti slanje CORS zahtjeva prema tvom serveru. Za Nextcloud, jedan od načina je dozvoliti \"https://app.super-productivity.com\" putem aplikacije <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Za više informacija pogledaj <a href='https://github.com/nextcloud/server/issues/3131'>ovu GitHub raspravu</a>.",
-          "D_SYNC_FOLDER_PATH": "Relativna putanja WebDAV servera gdje će se spremati datoteke za sinkronizaciju (npr. '/super-productivity' ili '/'). Ovo NIJE interna putanja direktorija na tvom serveru.",
-          "INFO": "<strong>Upozorenje:</strong> Opća WebDAV sinkronizacija je <strong>eksperimentalna i nudi se takva kakva jest, bez podrške</strong>. WebDAV se uvelike razlikuje od poslužitelja do poslužitelja, a golema većina problema dolazi od postavki ili posebnosti tvog pružatelja usluge (CORS, autentifikacija, nestandardno ponašanje, zaključavanje datoteka itd.), <strong>a ne od Super Productivityja</strong>. Ne možemo otklanjati probleme pojedinih WebDAV poslužitelja, zato ih riješi s pružateljem usluge i ne prijavljuj ih nama kao greške. Ako koristiš Nextcloud, odaberi zasebnu opciju Nextcloud. Za pouzdanu i potpuno podržanu sinkronizaciju razmotri Dropbox ili SuperSync.",
+          "CORS_INFO": "<strong>Kako omogućiti rad u web pregledniku:</strong> Aplikaciji Work Manager moraš dozvoliti slanje CORS zahtjeva prema tvom serveru. Za Nextcloud, jedan od načina je dozvoliti adresu na kojoj otvaraš Work Manager (npr. \"https://work-manager.example.com\") putem aplikacije <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a>. Za više informacija pogledaj <a href='https://github.com/nextcloud/server/issues/3131'>ovu GitHub raspravu</a>.",
+          "D_SYNC_FOLDER_PATH": "Relativna putanja WebDAV servera gdje će se spremati datoteke za sinkronizaciju (npr. '/work-manager' ili '/'). Ovo NIJE interna putanja direktorija na tvom serveru.",
+          "INFO": "<strong>Upozorenje:</strong> Opća WebDAV sinkronizacija je <strong>eksperimentalna i nudi se takva kakva jest, bez podrške</strong>. WebDAV se uvelike razlikuje od poslužitelja do poslužitelja, a golema većina problema dolazi od postavki ili posebnosti tvog pružatelja usluge (CORS, autentifikacija, nestandardno ponašanje, zaključavanje datoteka itd.), <strong>a ne od Work Managera</strong>. Ne možemo otklanjati probleme pojedinih WebDAV poslužitelja, zato ih riješi s pružateljem usluge i ne prijavljuj ih nama kao greške. Ako koristiš Nextcloud, odaberi zasebnu opciju Nextcloud. Za pouzdanu sinkronizaciju razmotri Dropbox ili SuperSync.",
           "L_BASE_URL": "Osnovni URL",
           "L_PASSWORD": "Lozinka",
           "L_SYNC_FOLDER_PATH": "Mapa za sinkronizaciju",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "Primljeni su šifrirani podaci, ali lozinka za šifriranje nije postavljena. Postavi lozinku u postavkama sinkronizacije.",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "Šifriranje je potrebno za SuperSync. Postavi lozinku za šifriranje za nastavak sinkronizacije.",
         "ERROR_CORS": "WebDAV greška sinkronizacije: mrežni zahtjev nije uspio.\n\nMožda se radi o problemu s CORS-om. Provjeri:\n• da tvoj WebDAV server dopušta cross-origin zahtjeve\n• da je URL servera točan i dostupan\n• da imaš aktivnu internetsku vezu",
-        "ERROR_PAYLOAD_TOO_LARGE": "Greška sinkronizacije: podaci su preveliki za prijenos.\n\nPoslužitelj je odbio prijenos jer je prevelik ili presložen. Podaci NISU sinkronizirani, ali su i dalje na ovom uređaju.\n\nPiši nam na contact@super-productivity.com kako bismo ti mogli pomoći.",
+        "ERROR_PAYLOAD_TOO_LARGE": "Greška sinkronizacije: podaci su preveliki za prijenos.\n\nPoslužitelj je odbio prijenos jer je prevelik ili presložen. Podaci NISU sinkronizirani, ali su i dalje na ovom uređaju.\n\nPrijavi to na https://github.com/2TKs2/work-manager/issues kako bismo ti mogli pomoći.",
         "ERROR_PERMISSION": "Pristup datoteci odbijen. Provjeri dozvole datotečnog sustava.",
         "ERROR_PERMISSION_FLATPAK": "Pristup datotekama je odbijen. Dodijeli dozvole putem Flatseal-a ili koristi putanju unutar ~/.var/app/",
-        "ERROR_PERMISSION_SNAP": "Pristup datotekama je odbijen. Pokreni 'snap connect superproductivity:home' ili koristi putanju unutar ~/snap/superproductivity/common/",
+        "ERROR_PERMISSION_SNAP": "Pristup datotekama je odbijen. Pokreni 'snap connect workmanager:home' ili koristi putanju unutar ~/snap/workmanager/common/",
         "ERROR_REMOTE_FILE_CORRUPTED": "Udaljeni podaci sinkronizacije nisu čitljivi (možda su skraćeni ili oštećeni). Tvoji lokalni podaci su sigurni. Udaljene podatke možeš prepisati sa svojim lokalnim podacima.",
         "ERROR_REMOTE_FILE_EMPTY": "Udaljena datoteka sinkronizacije je prazna. To se može dogoditi nakon prekinute sinkronizacije. Želiš li prepisati udaljene podatke s lokalnim podacima?",
         "ERROR_REMOTE_FILE_LOCKED": "Udaljena datoteka sinkronizacije je zaključana od strane servera. To se može riješiti pri sljedećem pokušaju sinkronizacije.",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "Poslužitelj za sinkronizaciju odgovorio je web-stranicom umjesto tvojim podacima za sinkronizaciju (npr. stranicom za prijavu, proxyja ili pogreške). Udaljeni podaci vjerojatno su netaknuti — provjeri URL poslužitelja, vjerodajnice i mrežu pa pokušaj ponovno. Ako se problem nastavi, udaljene podatke možeš prepisati preko Postavke sinkronizacije → Prisilno prepisivanje.",
-        "ERROR_SYNC_VERSION_MISMATCH": "Udaljeni podaci sinkronizacije koriste nekompatibilnu verziju formata. Provjeri da svi uređaji koriste istu Super Productivity verziju.",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Sinkronizacija nije uspjela: certifikat servera nije pouzdan na ovom uređaju, istekao je ili ne odgovara adresi servera.\n\nZa samopotpisani certifikat ili privatni CA potraži \"CA certifikat\" u postavkama Androida i instaliraj ga ondje (ne kao \"VPN i korisnički certifikat aplikacije\"). Certifikat mora navoditi adresu servera kao Subject Alternative Name. <a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">Vodič korak po korak</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "Udaljeni podaci sinkronizacije koriste nekompatibilnu verziju formata. Provjeri da svi uređaji koriste istu Work Manager verziju.",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "Sinkronizacija nije uspjela: certifikat servera nije pouzdan na ovom uređaju, istekao je ili ne odgovara adresi servera.\n\nZa samopotpisani certifikat ili privatni CA potraži \"CA certifikat\" u postavkama Androida i instaliraj ga ondje (ne kao \"VPN i korisnički certifikat aplikacije\"). Certifikat mora navoditi adresu servera kao Subject Alternative Name. <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">Vodič korak po korak</a>",
         "WARN_CLIENT_ID_REGENERATED": "ID uređaja za sinkronizaciju nije bio valjan i ponovo je generiran. Pri sljedećoj sinkronizaciji može doći do konflikta.",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "Greška tijekom sinkronizacije. Nije moguće pročitati udaljene podatke. Možda si uključio/la šifriranje, a lokalna lozinka se ne podudara?",
         "FINISH_DAY_SYNC_ERROR": "Greška sinkronizacije pri završetku dana. Pokušaj ponovo.",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "Preuzete promjene nisu se mogle primijeniti do kraja. Sinkronizacija je pauzirana radi zaštite tvojih podataka. Ponovno pokreni aplikaciju i pokušaj opet. Ako se to nastavi događati, obnovi sigurnosnu kopiju.",
         "INITIAL_SYNC_ERROR": "Početna sinkronizacija nije uspjela",
         "INTEGRITY_CHECK_FAILED": "Otkriven je problem s integritetom podataka. Pokušan je automatski popravak. Ako se problemi nastave, ponovo učitaj aplikaciju.",
-        "INTEGRITY_TAMPER_DETECTED": "Sinkronizacija zaustavljena: podaci s poslužitelja nisu prošli provjeru integriteta. Tvoji lokalni podaci su sigurni. Na ažuriranom uređaju za koji je provjereno da ima sve trenutačne podatke izvezi sigurnosnu kopiju, a zatim upotrijebi „Prisilno prepiši” u naprednim postavkama sinkronizacije. Ostale uređaje drži izvan mreže dok ne završi. U suprotnom stani i obrati se podršci.",
+        "INTEGRITY_TAMPER_DETECTED": "Sinkronizacija zaustavljena: podaci s poslužitelja nisu prošli provjeru integriteta. Tvoji lokalni podaci su sigurni. Na ažuriranom uređaju za koji je provjereno da ima sve trenutačne podatke izvezi sigurnosnu kopiju, a zatim upotrijebi „Prisilno prepiši” u naprednim postavkama sinkronizacije. Ostale uređaje drži izvan mreže dok ne završi. U suprotnom stani i prijavi to na https://github.com/2TKs2/work-manager/issues.",
         "INVALID_AUTH_CODE": "Autorizacijski kod je odbijen. Pokušaj ponovo i provjeri jesi li ga točno kopiralo/la.",
         "INVALID_OPERATION_PAYLOAD": "Otkrivena je nevažeća operacija. Promjene možda nisu spremljene – ponovno učitajte aplikaciju.",
         "LEGACY_FORMAT_DETECTED": "Nesklad u formatu sinkronizacije: udaljeno spremište je zadnji put zapisano starijom verzijom aplikacije (v16.x ili ranija) koja koristi drugačiji format sinkronizacije. Aktualiziraj sve uređaje na istu verziju aplikacije. \"Prisilno prepisivanje\" deblokira ovaj uređaj zapisivanjem novog formata uz postojeće stare datoteke; koristi samo ako se nijedan stariji uređaj više ne da sinkronizirati s ovom udaljenim spremištem, inače će se ti uređaji odstupati u odnosu na ovaj uređaj.",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "Zahtjev za sinkronizaciju nije uspio zbog privremenog problema s mrežom. Tvoje promjene ostaju lokalne i sinkronizacija će pokušati ponovo.",
         "NEWER_VERSION_AVAILABLE": "Neke promjene dolaze iz novije verzije aplikacije. Razmisli o aktualiziranju radi potpune kompatibilnosti.",
         "OAUTH_STATE_INVALID": "OAuth state se ne podudara — callback URL nije odgovarao zahtjevu ovog uređaja. Pokušaj se ponovno autentificirati.",
-        "ONEDRIVE_AUTH_FAILED": "OneDrive prijava nije uspjela u koraku tokena ({{error}}). To obično znači da tvoja registracija aplikacije Microsoft Entra nije postavljena kao javni klijent. Pogledaj <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">upute za postavljanje OneDrivea</a>.",
+        "ONEDRIVE_AUTH_FAILED": "OneDrive prijava nije uspjela u koraku tokena ({{error}}). To obično znači da tvoja registracija aplikacije Microsoft Entra nije postavljena kao javni klijent. Pogledaj <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">upute za postavljanje OneDrivea</a>.",
         "OPERATION_PERMANENTLY_FAILED": "Neke sinkronizacijske operacije nisu uspjele i ne mogu se primijeniti. Podaci mogu biti nepotpuni.",
         "OVERWRITE_SERVER_FAILED": "Prepisivanje podataka na serveru nije uspjelo: {{message}}",
         "PARTIAL_APPLY_FAILURE": "Neke preuzete promjene nisu se mogle primijeniti. Sinkronizacija je pauzirana radi zaštite tvojih podataka. Ponovo pokreni aplikaciju i pokušaj opet.",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "Sinkronizacija je stala jer se neke promjene ne mogu sigurno spojiti. Odaberi „Riješi…” ili sinkroniziraj ručno i odluči koju verziju zadržati. Time se zamjenjuju svi podaci na jednoj strani. Prijavi nam ovaj kod: {{details}}",
         "UPLOAD_ERROR": "Nepoznata greška pri prijenosu (postavke ispravne?): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "Tvoje promjene nije bilo moguće prenijeti nekoliko sinkronizacija zaredom. Ostaju na ovom uređaju, a sinkronizacija nastavlja pokušavati. Ako se ovo nastavi, provjeri svoj server za sinkronizaciju ili postavke proxyja.",
-        "UPLOAD_OPS_REJECTED": "Poslužitelj je odbio promjene ({{count}}), pa neće stići na tvoje druge uređaje. Ako se to ponavlja, piši na contact@super-productivity.com.",
+        "UPLOAD_OPS_REJECTED": "Poslužitelj je odbio promjene ({{count}}), pa neće stići na tvoje druge uređaje. Ako se to ponavlja, prijavi to na https://github.com/2TKs2/work-manager/issues.",
         "VECTOR_CLOCK_LIMIT_REACHED": "Sinkronizacija je pratila {{originalSize}} uređaja/preglednika, što premašuje ograničenje od {{maxSize}}. Neaktivni zapisi su uklonjeni. Razmisli o resetiranju sinkronizacije ako imaš problema.",
         "VERSION_TOO_OLD": "Tvoja verzija aplikacije je prestara za ove podatke. Aktualiziraj aplikaciju!",
         "VERSION_UNSUPPORTED": "Sinkronizacija nije moguća: neki su podaci iz verzije aplikacije koja više nije podržana. Sinkronizacija staje prije njih; ažuriranje aplikacije na drugim uređajima može pomoći.",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "Upiši naslov zadatka i pritisni tipku <kbd>Enter</kbd>. <strong>Ponovi to dok ne budeš imati barem 4 zadatka s različitim naslovima</strong>.",
       "KB_FOCUSED_TITLE": "Zadatak u fokusu",
       "KB_FOCUSED_TXT": "Vidiš li <span class=\"shepherd-colored-border\">obojeni obrub</span> oko prvog zadatka? To znači da je zadatak u fokusu. Za uklanjanje fokusa klikni negdje drugdje.",
-      "KB_INTRO": "<p>Super Productivity se najučinkovitije koristi pomoću tipkovnih prečaca. Bez brige, važna je samo šačica njih :)</p><p>Većinu možeš podesiti pod {{path}}, ali počnimo s nečim praktičnijim.</p>",
+      "KB_INTRO": "<p>Work Manager se najučinkovitije koristi pomoću tipkovnih prečaca. Bez brige, važna je samo šačica njih :)</p><p>Većinu možeš podesiti pod {{path}}, ali počnimo s nečim praktičnijim.</p>",
       "KB_LOST_TITLE": "Fokusiranje zadataka",
       "KB_LOST_TXT": "Ako izgubiš fokus, tipkom {{key}} uvijek možeš otići na glavni popis i fokusirati prvi zadatak.",
       "KB_MORE_TITLE": "Više prečaca za zadatke",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Uvezi iz Microsoft To Do",
     "IMPORT_FROM_TODOIST": "Uvezi iz Todoista",
     "IMPORT_FROM_URL": "Uvezi s URL-a",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Unesi puni URL JSON datoteke Super Productivity sigurnosne kopije za uvoz.",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "Unesi puni URL JSON datoteke Work Manager sigurnosne kopije za uvoz.",
     "IMPORT_FROM_URL_DIALOG_TITLE": "Uvezi s URL-a",
     "OPEN_IMPORT_FROM_URL_DIALOG": "Uvezi s URL-a",
     "PRIVACY_EXPORT": "Izvezi podatke (anonimizirane)",
-    "PRIVACY_EXPORT_DESCRIPTION": "Izvezi anonimizirane podatke (za slanje na adresu contact@super-productivity.com za ispravljanje grešaka)",
+    "PRIVACY_EXPORT_DESCRIPTION": "Izvezi anonimizirane podatke (za ispravljanje grešaka)",
     "S_BACKUP_DOWNLOADED": "Sigurnosna kopija izvezena",
     "S_BACKUP_SAVED_TO": "Sigurnosna kopija spremljena je u {{path}}",
     "S_ERR_IMPORT_FAILED": "Uvoz podataka nije uspio",
@@ -2754,7 +2754,7 @@
       "BOARDS": "Prikazi",
       "BOARDS_HINT": "Spremljeni prikazi u bočnom izborniku. Svaki prikazuje zadatke iz svih projekata po oznaci, projektu, roku ili statusu završenosti, u jednom ili više stupaca, poput Kanban ploče ili Eisenhowerove matrice.",
       "DONATE_PAGE": "Stranica za donacije",
-      "DONATE_PAGE_HINT": "Prikazuje stavku izbornika s načinima podrške razvoju aplikacije.",
+      "DONATE_PAGE_HINT": "Prikazuje stavku izbornika za podršku izvornom autoru aplikacije Super Productivity.",
       "EXTEND_WITH_PLUGINS": "Pronađi više funkcija u Dodacima",
       "FINISH_DAY": "Završi dan",
       "FINISH_DAY_HINT": "Gumb ispod današnjih zadataka koji otvara sažetak tvog dana i premješta završene zadatke u arhivu.",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "Automatski uvezi događaje kao zadatke za tekući dan",
-      "BROWSER_WARNING": "Zbog ograničenja cross-origin i WebView <b>ovo vjerojatno NEĆE raditi u web-pregledniku ni u Android aplikaciji Super Productivity.<br /> <a href=\"https://super-productivity.com/download/\">Preuzmi verziju za računalo</a> za korištenje ove značajke!</b>",
+      "BROWSER_WARNING": "Zbog ograničenja cross-origin i WebView <b>ovo vjerojatno NEĆE raditi u web-pregledniku ni u Android aplikaciji Work Manager.<br /> <a href=\"https://github.com/2TKs2/work-manager/releases\">Preuzmi verziju za računalo</a> za korištenje ove značajke!</b>",
       "CAL_COLOR": "Boja kalendara",
       "CAL_PATH": "URL iCal izvora",
       "CAL_NAME": "Prikazano ime (neobavezno)",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "Uključi događaje koji odgovaraju regularnom izrazu (opcionalno)",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "Prikazat će se samo događaji čiji naslov odgovara ovom regularnom izrazu. Ostavi prazno za uključivanje svih događaja. Primjer: meeting|standup",
       "INVALID_REGEX": "Neispravan regularni izraz",
-      "HELP": "Možeš integrirati kalendare kako bi bio podsjećen i dodao ih kao zadatke u Super Productivity. Integracija koristi iCal format. Za rad, tvoji kalendari moraju biti dostupni putem interneta ili datotečnog sustava.",
+      "HELP": "Možeš integrirati kalendare kako bi bio podsjećen i dodao ih kao zadatke u Work Manager. Integracija koristi iCal format. Za rad, tvoji kalendari moraju biti dostupni putem interneta ili datotečnog sustava.",
       "REFERENCE_CALENDAR": "Referentni kalendar (samo prikaz, bez stvaranja zadataka)",
       "SHOW_BANNER_THRESHOLD": "Prikaži obavijest X prije događaja (ostavi prazno za deaktivirano)"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "Proširi podzadatke",
       "GLOBAL_ADD_NOTE": "Dodaj novu bilješku",
       "GLOBAL_ADD_TASK": "Dodaj novi zadatak",
-      "GLOBAL_SHOW_HIDE": "Prikaži/sakrij Super Productivity",
+      "GLOBAL_SHOW_HIDE": "Prikaži/sakrij Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "Pokreni/pauziraj praćenje zadatka za posljednji aktivni zadatak",
       "GLOBAL_TOGGLE_TASK_WIDGET": "Prikaži/sakrij widget zadataka",
       "GO_TO_DAILY_AGENDA": "Idi na dnevni plan",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "Omogućuje lokalnim skriptama da upravljaju aplikacijom putem http://127.0.0.1:3876. Zahtjevi trebaju pristupni token prikazan u nastavku; čuvaj ga u tajnosti i izradi novi ako je možda otkriven. Svaki program pokrenut pod tvojim korisnikom na ovom računalu može pročitati token i mijenjati tvoje zadatke. Postavka vrijedi samo za ovo računalo i ne sinkronizira se.",
       "LOCAL_REST_API_TOKEN": "Pristupni token",
       "LOCAL_REST_API_TOKEN_REGENERATE": "Generiraj pristupni token ponovno",
-      "LOCAL_REST_API_TOKEN_ERROR": "Pristupni token nije bilo moguće spremiti, pa API nije pokrenut. Provjeri može li Super Productivity pisati u svoju mapu s podacima, a zatim pokušaj ponovno preko Generiraj ponovno.",
+      "LOCAL_REST_API_TOKEN_ERROR": "Pristupni token nije bilo moguće spremiti, pa API nije pokrenut. Provjeri može li Work Manager pisati u svoju mapu s podacima, a zatim pokušaj ponovno preko Generiraj ponovno.",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "Novi pristupni token nije bilo moguće spremiti. Prethodni token i dalje vrijedi.",
       "LOCAL_REST_API_TOGGLE_ERROR": "Nije moguće spremiti postavku lokalnog REST API-ja.",
       "LOCAL_REST_API_STATUS_LISTENING": "Radi na {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "Zadana opcija podsjetnika pri stvaranju zadatka",
       "DISABLE_REMINDERS": "Deaktiviraj sve podsjetnike",
       "DUE_DATE_NOTIFICATION_HOUR": "Sat za obavijesti o planiranim zadacima (0-23)",
-      "HELP": "<p><strong>Važno:</strong> Podsjetnici koriste <strong>lokalne obavijesti</strong>, a ne push obavijesti. To znači da aplikacija mora biti barem jednom otvorena na vašem uređaju kako bi se podsjetnici mogli planirati. Podsjetnici postavljeni na drugom uređaju pojavit će se tek nakon što se aplikacija sinkronizira na ciljanom uređaju.</p><p>Na <strong>iOS</strong>-u, provjer jesu li obavijesti omogućene za Super Productivity u postavkama uređaja pod 'Postavke' > 'Obavijesti'.</p>",
+      "HELP": "<p><strong>Važno:</strong> Podsjetnici koriste <strong>lokalne obavijesti</strong>, a ne push obavijesti. To znači da aplikacija mora biti barem jednom otvorena na vašem uređaju kako bi se podsjetnici mogli planirati. Podsjetnici postavljeni na drugom uređaju pojavit će se tek nakon što se aplikacija sinkronizira na ciljanom uređaju.</p><p>Na <strong>iOS</strong>-u, provjer jesu li obavijesti omogućene za Work Manager u postavkama uređaja pod 'Postavke' > 'Obavijesti'.</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "Prikaži odbrojavanje prije nego što podsjetnik bude aktivan",
       "IS_FOCUS_WINDOW": "Fokusiraj prozor aplikacije kada se podsjetnik aktivira",
       "NOTIFY_ON_DUE_DATE": "Prikaži obavijesti za zadatke planirane za danas",
@@ -3286,7 +3286,7 @@
     "DELETE_PROJECT": "Izbriši projekt",
     "DELETE_TAG": "Izbriši oznaku",
     "DISABLE_FEATURE": "Deaktiviraj funkciju",
-    "DONATE": "Podrži nas",
+    "DONATE": "Doniraj",
     "DUPLICATE_PROJECT": "Dupliciraj",
     "EML_EMPTY": "Ispuštena poruka e-pošte nema pošiljatelja ni predmet",
     "EML_PARSE_ERROR": "Nažalost, nismo mogli pročitati tu datoteku e-pošte. Možda je oštećena ili nije podržana.",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "Dodaj nedodijeljen zadatak",
     "CLAIM": "Preuzmi",
     "CLAIM_ALREADY_TAKEN": "Netko drugi već je preuzeo ovaj zadatak.",
-    "CLAIM_IMPORT_FAILED": "Zadatak je preuzet u Plainspaceu. Super Productivity ga nije uspio dodati na tvoj popis.",
+    "CLAIM_IMPORT_FAILED": "Zadatak je preuzet u Plainspaceu. Work Manager ga nije uspio dodati na tvoj popis.",
     "CLAIM_POOL_TITLE": "Dostupno za preuzimanje",
     "CLAIM_REQUEST_FAILED": "Zadatak nije moguće preuzeti. Provjeri vezu i pokušaj ponovo.",
     "CLAIM_SUCCESS": "Zadatak je preuzet i dodan na tvoj popis.",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "Taj račun nije član Spacea ovog projekta. Poveži se računom s kojim si ga podijelio.",
       "RATE_LIMITED": "Previše pokušaja. Pričekaj {{minutes}} min, zatim pokušaj ponovo.",
       "REPLACE": "Zamijeni ključ",
-      "REPLACE_WARNING": "Zamjenom se stari ključ odspaja. Super Productivity na tvojim drugim uređajima dobiva novi ključ pri sinkronizaciji (bez sinkronizacije traže ponovno povezivanje); svaka druga aplikacija koja koristi stari ključ treba novi.",
+      "REPLACE_WARNING": "Zamjenom se stari ključ odspaja. Work Manager na tvojim drugim uređajima dobiva novi ključ pri sinkronizaciji (bez sinkronizacije traže ponovno povezivanje); svaka druga aplikacija koja koristi stari ključ treba novi.",
       "RESEND": "Ponovo pošalji kôd",
       "RESEND_IN": "Ponovo pošalji za {{seconds}} s",
       "RETRY": "Pokušaj ponovo",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "Projekt je podijeljen na Plainspaceu. Zadaci koji su ti dodijeljeni automatski će se uvesti.",
     "SPACE_PICKER": {
       "CREATE_NEW": "Stvori novi prostor",
-      "DATA_NOTICE": "Naslovi zadataka, status završenosti i zakazana vremena dijeljenih zadataka pohranjuju se na {{host}}. Bilješke, podzadaci i praćeno vrijeme ostaju u Super Productivityju.",
+      "DATA_NOTICE": "Naslovi zadataka, status završenosti i zakazana vremena dijeljenih zadataka pohranjuju se na {{host}}. Bilješke, podzadaci i praćeno vrijeme ostaju u Work Manageru.",
       "DISCONNECT": "Odspoji račun",
       "DISCONNECT_HINT": "Odspajanjem se spremljeni račun uklanja s ovog uređaja. Postojeće integracije projekata nastavljaju se sinkronizirati. Da bi ih zaustavio, otvori svaku odgovarajuću Plainspace integraciju u ploči davatelja zadataka i odaberi ikonu zupčanika → Izbriši.",
       "ERROR": "Plainspace nije dostupan. Provjeri vezu i je li token još valjan, a zatim pokušaj ponovo.",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "Kopiraj upit za svoj AI",
       "COPY_FAILED": "Kopiranje u međuspremnik nije uspjelo.",
       "COPY_PROMPT_HINT": "Zalijepi kopirani upit u AI chat poput ChatGPT-a, Claudea ili Geminija. Zatim ovdje zalijepi njegov odgovor.",
-      "SAFETY_HINT": "Dodaci mogu čitati i mijenjati tvoje podatke. Nove najprije isprobaj na testnim podacima, npr. na test-app.super-productivity.com.",
+      "SAFETY_HINT": "Dodaci mogu čitati i mijenjati tvoje podatke. Nove najprije isprobaj na testnim podacima.",
       "NEXT": "Dalje: zalijepi odgovor",
       "STEP_PASTE": "2. Zalijepi odgovor AI-ja",
       "ANSWER_LABEL": "Potpuni odgovor AI-ja",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Nije se moguće povezati s mostom za izvršavanje Node.js koda. Pokušaj isključiti i ponovo uključiti dodatak.",
     "PLUGIN_LOAD_FAILED": "Dodatak „{{pluginName}}“ nije se mogao učitati: {{error}}",
     "COMMUNITY_PLUGINS": "Dodaci zajednice",
-    "COMMUNITY_WARNING": "Dodatke zajednice ne pregledava tim Super Productivityja. Instaliraj ih na vlastitu odgovornost.",
+    "COMMUNITY_WARNING": "Dodaci zajednice se ne pregledavaju. Instaliraj ih na vlastitu odgovornost.",
     "COMMUNITY_GET_LISTED": "Neka se tvoj dodatak prikaže ovdje",
     "COMMUNITY_INSTALL": "Instaliraj v{{version}}",
     "COMMUNITY_UPDATE": "Ažuriraj na v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "Podaci koje ovaj dodatak šalje s tvog uređaja (promijenjeno u ovoj verziji)",
       "NONE": "Ne šalje nikakve podatke s tvog uređaja.",
       "NOT_DECLARED": "Ovaj dodatak ne navodi koje podatke šalje.",
-      "DECLARED_BY_AUTHOR": "Deklarirao autor dodatka; Super Productivity to ne može provjeriti.",
+      "DECLARED_BY_AUTHOR": "Deklarirao autor dodatka; Work Manager to ne može provjeriti.",
       "USER_SERVER": "{{recipient}} (server koji uneseš, prema uvjetima njegova operatera)",
       "ONLY_IF_TURNED_ON": "Samo ako to uključiš: {{data}}",
       "PRIVACY_POLICY": "Pravila privatnosti",

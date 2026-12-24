@@ -1,16 +1,13 @@
-# Super Productivity Plugin Development Guide
+# Work Manager Plugin Development Guide
 
-Plugins add buttons, panels, shortcuts and integrations to Super Productivity.
+Plugins add buttons, panels, shortcuts and integrations to Work Manager.
 A plugin is a ZIP with a `manifest.json` and JavaScript (`plugin.js`) and/or an
 HTML page (`index.html`); no build step is required.
 
 **Source of truth.** This guide explains concepts and the most used methods.
 The complete API — every `PluginAPI` method with its signature and comments — is
-[`packages/plugin-api/src/types.ts`](../packages/plugin-api/src/types.ts),
-published on npm as
-[`@super-productivity/plugin-api`](https://www.npmjs.com/package/@super-productivity/plugin-api).
-The npm package is versioned like the app: version X.Y.Z describes the API of
-Super Productivity X.Y.Z. Set a plugin's `minSupVersion` to the oldest app
+[`packages/plugin-api/src/types.ts`](../packages/plugin-api/src/types.ts)
+(package `@work-manager/plugin-api`, not published on npm). Set a plugin's `minSupVersion` to the oldest app
 version that has every method it uses — not simply the newest, since people on
 slower release channels run older versions.
 
@@ -38,10 +35,10 @@ repository of your own. It is plain JavaScript with no dependencies: a header
 button and a hook. With git:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/super-productivity/super-productivity.git sp-source
-git -C sp-source sparse-checkout set packages/plugin-starter
-cp -r sp-source/packages/plugin-starter my-plugin
-rm -rf sp-source
+git clone --depth 1 --filter=blob:none --sparse https://github.com/2TKs2/work-manager.git wm-source
+git -C wm-source sparse-checkout set packages/plugin-starter
+cp -r wm-source/packages/plugin-starter my-plugin
+rm -rf wm-source
 ```
 
 ### 2. Make it yours
@@ -67,8 +64,8 @@ node scripts/pack.mjs   # writes plugin.zip and prints its SHA-256
 ```
 
 In the app: **Settings → Plugins → Community → Install from file** → `plugin.zip`. Use a
-test instance, not your real data — for example
-[test-app.super-productivity.com](https://test-app.super-productivity.com).
+test instance, not your real data — for example the web app on your own computer
+(`npm run startFrontend`).
 
 ### 4. Iterate
 
@@ -77,21 +74,21 @@ the developer tools (F12 or Ctrl+Shift+I) for errors and `console.log` output.
 
 ### Editor autocomplete
 
-Run `npm install --save-dev @super-productivity/plugin-api` in your plugin
-folder. The starter's `jsconfig.json` points editors such as VS Code at the
+[Build the package](../packages/plugin-api/README.md#installation) and install it in
+your plugin folder. The starter's `jsconfig.json` points editors such as VS Code at the
 installed types, so they autocomplete every `PluginAPI` method; add
 `// @ts-check` as the first line of `plugin.js` to have mistakes flagged too.
 
 Outside the starter, reference the global types at the top of a file:
 
 ```javascript
-/// <reference types="@super-productivity/plugin-api/global" />
+/// <reference types="@work-manager/plugin-api/global" />
 ```
 
 In TypeScript you can instead declare the global yourself:
 
 ```typescript
-import type { PluginAPI as PluginAPIType } from '@super-productivity/plugin-api';
+import type { PluginAPI as PluginAPIType } from '@work-manager/plugin-api';
 declare const PluginAPI: PluginAPIType;
 ```
 
@@ -239,7 +236,7 @@ boundary from the host app.
 - You want to display charts, forms, or complex interfaces
 
 Iframe-only plugins do not need a `plugin.js` file if all plugin behavior lives inside
-`index.html`. Super Productivity automatically adds the default menu or side-panel entry
+`index.html`. Work Manager automatically adds the default menu or side-panel entry
 from the manifest when the plugin is loaded.
 
 **Important:** Iframe plugins are served through `srcdoc` and receive a filtered
@@ -887,7 +884,7 @@ registered via `registerConfigHandler`, or a side panel) and store it with
 
 - **Lazy load resources**: Don't load everything on plugin initialization
 - **Be responsive with using resources**: Avoid heavy operations and don't save excessive amounts of data.
-- **Keep it lightweight**: Super Productivity is not the only app on the users system and your plugin is not the only plugin.
+- **Keep it lightweight**: Work Manager is not the only app on the users system and your plugin is not the only plugin.
 
 ### 2. User Experience
 
@@ -908,7 +905,7 @@ desktop app after the user allows the desktop permission prompt.
 Both built-in and uploaded (community) plugins may request `nodeExecution`. The grant is
 issued by the Electron **main** process after a native consent dialog and is bound to the
 plugin id. For uploaded plugins the app cannot verify the manifest, so the dialog flags
-the plugin as unverified third-party code with full machine access that Super Productivity
+the plugin as unverified third-party code with full machine access that Work Manager
 cannot sandbox, and defaults to **Deny** — only allow plugins whose source you trust. If
 the user denies, the plugin returns to a disabled state; enabling it again reopens the
 prompt.
@@ -1144,7 +1141,7 @@ async function testAPI() {
 
 ## Resources
 
-- **Plugin API Types**: [@super-productivity/plugin-api](https://www.npmjs.com/package/@super-productivity/plugin-api) ([source](../packages/plugin-api/src/types.ts))
+- **Plugin API Types**: [@work-manager/plugin-api](../packages/plugin-api/README.md) ([source](../packages/plugin-api/src/types.ts))
 - **Plugin Starter**: [plugin-starter](../packages/plugin-starter)
 - **Plugin Boilerplate**: [boilerplate-solid-js](../packages/plugin-dev/boilerplate-solid-js)
 - **Example Plugins**: [plugin-dev](../packages/plugin-dev)
@@ -1154,7 +1151,7 @@ async function testAPI() {
 
 If you create a useful plugin, consider:
 
-1. Posting on reddit or GitHub discussions about it
+1. Telling others about it in the [issues](https://github.com/2TKs2/work-manager/issues)
 2. [Getting it listed in the app](#get-listed-in-the-app)
 
 ### Get Listed in the App
@@ -1211,7 +1208,7 @@ version, so the AI needs no web access; when you change a rule, update both
 
 ### Tips
 
-- Don't test on your real world data! Use a test instance! (you can use https://test-app.super-productivity.com/ if you don't know how get one)
+- Don't test on your real world data! Use a test instance, for example the web app on your own computer (`npm run startFrontend`).
 - Be as specific as possible
 - Outline what APIs your plugin should use
 - Give the assistant [`types.ts`](../packages/plugin-api/src/types.ts): it is the complete, current API, while this guide only covers the most used parts. If the assistant can't open links, paste the file into the chat
@@ -1224,11 +1221,11 @@ The rules in the prompt are the mistakes assistants make most often. Keep them
 even for a small plugin.
 
 ```md
-Write me a plugin for Super Productivity that plays a beep sound every time I click on a header button.
+Write me a plugin for Work Manager that plays a beep sound every time I click on a header button.
 
-The API (the global PluginAPI object): https://raw.githubusercontent.com/super-productivity/super-productivity/master/packages/plugin-api/src/types.ts
+The API (the global PluginAPI object): https://raw.githubusercontent.com/2TKs2/work-manager/master/packages/plugin-api/src/types.ts
 If you can't open that link, ask me to paste the file instead of guessing.
-A working starter: https://github.com/super-productivity/super-productivity/tree/master/packages/plugin-starter
+A working starter: https://github.com/2TKs2/work-manager/tree/master/packages/plugin-starter
 
 Rules:
 

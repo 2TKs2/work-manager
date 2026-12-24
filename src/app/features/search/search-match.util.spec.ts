@@ -144,9 +144,9 @@ describe('search-match.util', () => {
     });
 
     it('keeps the URL of a link, where a word may have matched', () => {
-      const notes = '- See the [brief](https://x.org/SP-123).';
-      expect(marked(getMatchSnippet(notes, ['brief', 'sp-123']))).toBe(
-        'See the [[brief]](https://x.org/[SP-123]).',
+      const notes = '- See the [brief](https://x.org/WM-123).';
+      expect(marked(getMatchSnippet(notes, ['brief', 'wm-123']))).toBe(
+        'See the [[brief]](https://x.org/[WM-123]).',
       );
     });
   });

@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "Percorso completo o nome utente / progetto",
-    "PROJECT_HINT": "es. super-productivity/super-productivity",
+    "PROJECT_HINT": "es. my-group/my-project",
     "TOKEN": "Token di accesso",
     "HOW_TO_GET_TOKEN": "Come ottenere un token?",
     "SCOPE": "Scopo",
@@ -23,5 +23,5 @@
     "LABELS": "Etichette",
     "DESCRIPTION": "Descrizione"
   },
-  "FORM_HELP": "<p> Qui puoi configurare SuperProductivity per elencare i problemi di GitLab aperti (sia la versione online o un'istanza ospitata autonomamente) per un progetto specifico nel pannello di creazione dell'attività nella vista di pianificazione giornaliera. Saranno elencati come suggerimenti e forniranno un collegamento al problema, nonché ulteriori informazioni al riguardo. </p> <p> Inoltre puoi aggiungere e sincronizzare automaticamente tutti i problemi aperti nelle attività arretrate. </p>"
+  "FORM_HELP": "<p> Qui puoi configurare Work Manager per elencare i problemi di GitLab aperti (sia la versione online o un'istanza ospitata autonomamente) per un progetto specifico nel pannello di creazione dell'attività nella vista di pianificazione giornaliera. Saranno elencati come suggerimenti e forniranno un collegamento al problema, nonché ulteriori informazioni al riguardo. </p> <p> Inoltre puoi aggiungere e sincronizzare automaticamente tutti i problemi aperti nelle attività arretrate. </p>"
 }

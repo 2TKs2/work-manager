@@ -1,8 +1,8 @@
-import { PluginTaskRepeatCfgSchedule } from '@super-productivity/plugin-api';
+import { PluginTaskRepeatCfgSchedule } from '@work-manager/plugin-api';
 
 /**
  * Normalized intermediate shape between the Microsoft Graph To Do payload and
- * the Super Productivity import plan. Everything lossy is flagged per task so
+ * the Work Manager import plan. Everything lossy is flagged per task so
  * the preview/summary UI can honestly report what will be / was dropped.
  */
 
@@ -46,8 +46,8 @@ export interface MsTodoTask {
   hasReminder: boolean;
   /**
    * The reminder as a timestamp (ms), when it can be imported: in the future,
-   * on a task that does not repeat, and on the due day (or without one). Super
-   * Productivity schedules the task at this time and reminds then.
+   * on a task that does not repeat, and on the due day (or without one). Work
+   * Manager schedules the task at this time and reminds then.
    */
   remindAt: number | null;
   hasAttachments: boolean;

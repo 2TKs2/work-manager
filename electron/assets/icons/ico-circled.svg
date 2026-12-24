@@ -1,18 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg version="1.1"
-     viewBox="0 0 64 64"
-     xmlns="http://www.w3.org/2000/svg"
->
-  <g>
-    <path d="m61.6 32.119a29.578 29.707 0 0 1 -29.578 29.707 29.578 29.707 0 0 1 -29.578 -29.707 29.578 29.707 0 0 1 29.578 -29.707 29.578 29.707 0 0 1 29.578 29.707z"
-          fill="#0b77d2"
-          stroke="#0b77d2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-miterlimit="13.8"
-          stroke-width="4.1943" />
-    <path d="m8.8372 32.373 25.726 21.665 25.356-46.561-27.159 34.621z"
-          fill="#fff"
-          fill-rule="evenodd" />
-  </g>
+<svg viewBox="0 0 64 64"
+     xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brand"
+                    x1="0"
+                    x2="1"
+                    y1="0"
+                    y2="1">
+      <stop offset="0"
+            stop-color="#14B8A6" />
+      <stop offset="1"
+            stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+  <circle cx="32"
+          cy="32"
+          fill="url(#brand)"
+          r="31.7" />
+  <path d="M9.29 18.37L17.41 38.69L24.85 23.56A4.4 4.4 0 0 1 32.81 23.69L39.85 39.32L54.68 10.2A4.4 4.4 0 0 1 62.52 14.2L43.52 51.5A4.4 4.4 0 0 1 35.59 51.31L28.62 35.83L20.95 51.44A4.4 4.4 0 0 1 12.91 51.13L1.11 21.63A4.4 4.4 0 0 1 9.29 18.37Z"
+        fill="#fff"
+        transform="translate(10.5787 11.1176) scale(0.6736)" />
 </svg>

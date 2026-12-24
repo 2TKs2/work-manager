@@ -1,5 +1,5 @@
 /**
- * Velvet — soft dark theme for Super Productivity.
+ * Velvet — soft dark theme for Work Manager.
  * Warm near-black surfaces, frosted-glass vibrancy, generous radii, and a
  * subtle gradient tinted by the user's primary color. Inspired by Raycast's
  * native-feeling aesthetic — gentle shadows, smooth transitions, no flash.
@@ -206,7 +206,7 @@ body.isDarkTheme {
   --schedule-event-bg-in-side-panel: var(--velvet-fill-3);
 
   /* Tighter vertical rhythm — Raycast list rows sit closer together than
-     SP's defaults. Cuts ~3px between every task row. */
+     WM's defaults. Cuts ~3px between every task row. */
   --task-inner-padding-top-bottom: 1px;
 }
 
@@ -484,7 +484,7 @@ body.isDarkTheme .app-container {
   background-attachment: fixed !important;
 }
 
-/* Neutralize SP's body:before flat tint. That layer paints a brightness(0.1)
+/* Neutralize WM's body:before flat tint. That layer paints a brightness(0.1)
    primary-900 wash over the body whenever the user has bg-tint ENABLED, and
    it shows through the transparent regions of the gradient — making the
    tint-enabled and tint-disabled states look noticeably different. With

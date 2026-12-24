@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "(výchozí) ID projektu nebo jméno uživatele/projektu",
-    "PROJECT_HINT": "např. super-productivity/super-productivity",
+    "PROJECT_HINT": "např. my-group/my-project",
     "TOKEN": "Přístupový token",
     "HOW_TO_GET_TOKEN": "Jak získat token?",
     "SCOPE": "Rozsah",
@@ -23,5 +23,5 @@
     "LABELS": "Štítky",
     "DESCRIPTION": "Popis"
   },
-  "FORM_HELP": "<p>Zde můžete konfigurovat SuperProductivity pro zobrazení otevřených úkolů GitLabu (buď online verze nebo self-hosted instance) pro konkrétní projekt v panelu vytváření úkolů v denním plánovacím zobrazení. Budou uvedeny jako návrhy a poskytnou odkaz na úkol a další informace o něm.</p> <p>Kromě toho můžete automaticky importovat všechny otevřené úkoly.</p>"
+  "FORM_HELP": "<p>Zde můžete konfigurovat Work Manager pro zobrazení otevřených úkolů GitLabu (buď online verze nebo self-hosted instance) pro konkrétní projekt v panelu vytváření úkolů v denním plánovacím zobrazení. Budou uvedeny jako návrhy a poskytnou odkaz na úkol a další informace o něm.</p> <p>Kromě toho můžete automaticky importovat všechny otevřené úkoly.</p>"
 }

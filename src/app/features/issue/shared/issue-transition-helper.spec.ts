@@ -114,7 +114,7 @@ describe('issue-transition-helper', () => {
     getCfgOnce$.and.callFake(() => of(cfg));
     taskService.getByIdOnce$.and.returnValue(of(task));
     fetchIssue$.and.returnValue(
-      of<MockIssue>({ id: 'issue-1', key: 'SP-1', statusName: 'Open' }),
+      of<MockIssue>({ id: 'issue-1', key: 'WM-1', statusName: 'Open' }),
     );
 
     TestBed.configureTestingModule({
@@ -140,7 +140,7 @@ describe('issue-transition-helper', () => {
       expect(getCfgOnce$).toHaveBeenCalledWith('provider-1');
       expect(fetchIssue$).toHaveBeenCalledWith('issue-1', cfg);
       expect(transitionIssue$).toHaveBeenCalledWith(
-        { id: 'issue-1', key: 'SP-1', statusName: 'Open' },
+        { id: 'issue-1', key: 'WM-1', statusName: 'Open' },
         targetTransition,
         cfg,
       );
@@ -148,7 +148,7 @@ describe('issue-transition-helper', () => {
         type: 'SUCCESS',
         msg: T.F.JIRA.S.TRANSITION_SUCCESS,
         translateParams: {
-          issueKey: 'SP-1',
+          issueKey: 'WM-1',
           chosenTransition: 'In Progress',
         },
       });
@@ -270,7 +270,7 @@ describe('issue-transition-helper', () => {
 
       expect(fetchIssue$).toHaveBeenCalledWith('issue-1', cfg);
       expect(openTransitionDialog$).toHaveBeenCalledWith(
-        { id: 'issue-1', key: 'SP-1', statusName: 'Open' },
+        { id: 'issue-1', key: 'WM-1', statusName: 'Open' },
         IssueLocalState.DONE,
         task,
       );
@@ -296,7 +296,7 @@ describe('issue-transition-helper', () => {
       tick(1);
       expect(fetchIssue$).toHaveBeenCalledWith('issue-1', cfg);
       expect(openTransitionDialog$).toHaveBeenCalledWith(
-        { id: 'issue-1', key: 'SP-1', statusName: 'Open' },
+        { id: 'issue-1', key: 'WM-1', statusName: 'Open' },
         IssueLocalState.DONE,
         task,
       );
@@ -305,7 +305,7 @@ describe('issue-transition-helper', () => {
 
     it('acts as a no-op when issue is already in target status', fakeAsync(() => {
       fetchIssue$.and.returnValue(
-        of<MockIssue>({ id: 'issue-1', key: 'SP-1', statusName: 'In Progress' }),
+        of<MockIssue>({ id: 'issue-1', key: 'WM-1', statusName: 'In Progress' }),
       );
 
       executeIssueTransition$(

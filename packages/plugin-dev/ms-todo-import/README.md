@@ -1,7 +1,7 @@
 # Microsoft To Do import plugin
 
-This bundled, one-time importer adds open Microsoft To Do data to Super
-Productivity. It is additive: it never replaces existing app data and is not a
+This bundled, one-time importer adds open Microsoft To Do data to Work
+Manager. It is additive: it never replaces existing app data and is not a
 live Microsoft To Do integration.
 
 ## Data and privacy boundary
@@ -20,11 +20,12 @@ live Microsoft To Do integration.
 - The token is cleared right after loading. The manifest therefore declares
   `http` and exactly `allowedHosts: ["graph.microsoft.com"]`; the token
   exchange with `login.microsoftonline.com` is done by the host.
-- The client ID in `src/ui/oauth-config.ts` belongs to the Super Productivity
-  Entra app registration (personal + work accounts, public client flows on,
+- The client ID in `src/ui/oauth-config.ts` still belongs to the Entra app
+  registration of the original Super Productivity project. On Android, iOS and the web the
+  import needs a registration of its own, set up the same way (personal + work accounts, public client flows on,
   delegated `Tasks.Read`). Its redirect URIs: under "Mobile and desktop",
   `http://127.0.0.1` (Electron loopback; Microsoft ignores the port) and
-  `com.super-productivity.app://plugin-oauth-callback` (Android and iOS); under
+  `com.twotk.workmanager://plugin-oauth-callback` (Android and iOS); under
   "Single-page application", one `<web origin>/assets/oauth-callback.html` per
   deployed web origin.
 - Microsoft rejects a token request with an `Origin` header for the "Mobile and
@@ -33,7 +34,7 @@ live Microsoft To Do integration.
 - Microsoft's API terms want a public privacy statement (with consent
   revocation links) and a Microsoft no-warranty notice reachable in the app.
   Both live in the `#privacy` section of `docs/wiki/2.27-Import-from-Microsoft-To-Do.md`,
-  published at <https://super-productivity.com/docs/how-to/import-from-microsoft-to-do/#privacy>,
+  published at <https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.27-Import-from-Microsoft-To-Do.md#privacy>,
   which the sign-in screen links. The Entra registration's privacy statement
   URL should point there too (set in the Azure portal).
 - The import is list-by-list and is not transactional. A failure can leave the
@@ -48,8 +49,8 @@ become tasks; steps become sub-tasks, checked steps done. Notes (HTML reduced
 to text), due days, categories (as tags) and, on opt-in, an `important` tag for
 starred tasks carry over. The flagged-email list is unselected by default.
 
-Repeats (`src/parse/map-recurrence.ts`) map to repeat configs when Super
-Productivity can express them: daily/weekly/monthly/yearly intervals, weekday
+Repeats (`src/parse/map-recurrence.ts`) map to repeat configs when Work
+Manager can express them: daily/weekly/monthly/yearly intervals, weekday
 sets, monthly on the due day, yearly on the due date, first–fourth weekday of
 the month, and an end date. Anything else — a monthly day other than the due
 day, "last weekday", a fixed number of occurrences, or a repeat the app rejects
@@ -57,7 +58,7 @@ day, "last weekday", a fixed number of occurrences, or a repeat the app rejects
 
 A reminder (`src/parse/from-graph.ts` `parseReminder`) schedules the task at
 the reminder time and sets the reminder to fire then, like "remind at start"
-in the schedule dialog. Super Productivity keeps one scheduled time per task,
+in the schedule dialog. Work Manager keeps one scheduled time per task,
 so a reminder is only imported when it is still ahead, the task does not
 repeat (a plugin-created repeat carries no time), and it falls on the due day
 or the task has none; otherwise the task keeps its due day and the preview

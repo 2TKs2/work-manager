@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "tên người dùng/dự án",
-    "PROJECT_HINT": "ví dụ: super-productivity/super-productivity",
+    "PROJECT_HINT": "ví dụ: my-group/my-project",
     "TOKEN": "Token truy cập",
     "HOW_TO_GET_TOKEN": "Cách lấy token?",
     "SCOPE": "Phạm vi",
@@ -23,5 +23,5 @@
     "LABELS": "Nhãn",
     "DESCRIPTION": "Mô tả"
   },
-  "FORM_HELP": "<p>Tại đây bạn có thể cấu hình Super Productivity để liệt kê các sự cố GitLab mở cho một dự án cụ thể trong bảng tạo công việc ở chế độ xem lên kế hoạch hàng ngày. Chúng sẽ được liệt kê làm gợi ý và cung cấp liên kết đến sự cố cũng như thêm thông tin về nó.</p><p>Ngoài ra, bạn có thể tự động nhập tất cả sự cố mở.</p>"
+  "FORM_HELP": "<p>Tại đây bạn có thể cấu hình Work Manager để liệt kê các sự cố GitLab mở cho một dự án cụ thể trong bảng tạo công việc ở chế độ xem lên kế hoạch hàng ngày. Chúng sẽ được liệt kê làm gợi ý và cung cấp liên kết đến sự cố cũng như thêm thông tin về nó.</p><p>Ngoài ra, bạn có thể tự động nhập tất cả sự cố mở.</p>"
 }

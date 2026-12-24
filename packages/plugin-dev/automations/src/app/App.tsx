@@ -1,5 +1,5 @@
 import { createSignal, onMount } from 'solid-js';
-import type { PluginAPI as PluginAPIType } from '@super-productivity/plugin-api';
+import type { PluginAPI as PluginAPIType } from '@work-manager/plugin-api';
 import './App.css';
 import { RuleList } from './components/RuleList';
 import { RuleEditor } from './components/RuleEditor';

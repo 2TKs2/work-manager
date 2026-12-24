@@ -6,7 +6,7 @@ import { of, ReplaySubject, Subject } from 'rxjs';
 import type {
   PluginIssueTransition,
   PluginIssueTransitions,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { LOCAL_ACTIONS } from '../../util/local-actions.token';
 import { TaskSharedActions } from '../../root-store/meta/task-shared.actions';
 import { setCurrentTask } from '../../features/tasks/store/task.actions';

@@ -28,7 +28,7 @@ export interface PluginSearchResult {
   /** Id of the parent issue. On add, the task becomes a subtask of the task linked
    *  to that issue, when one exists (see also `getSubTasks`). */
   parentId?: string;
-  /** Set when Super Productivity created this issue for a task (`createIssue`'s
+  /** Set when Work Manager created this issue for a task (`createIssue`'s
    *  `ctx.taskId`). Auto-import skips it while that task exists, and always when
    *  sync is enabled, since sync delivers the task already linked. */
   createdForTaskId?: string;
@@ -95,7 +95,7 @@ export type PluginSyncDirection = 'off' | 'pullOnly' | 'pushOnly' | 'both';
 
 export interface PluginFieldMapping {
   /**
-   * `tagIds` maps Super Productivity tags by title/label, not by internal tag id:
+   * `tagIds` maps Work Manager tags by title/label, not by internal tag id:
    * - `toIssueValue` receives a sorted string[] of local tag titles.
    * - `toTaskValue` must return a string[] of tag titles/labels to match or create locally.
    */
@@ -279,7 +279,7 @@ export interface IssueProviderPluginDefinition {
    *  Defaults to 'closed', 'done', 'completed' and 'resolved' on add; an empty list means no state counts as done.
    *  Only a non-empty list makes a refresh update the task's done state; leave it unset (or map `isDone`) otherwise. */
   doneStates?: string[];
-  /** Optional time-block integration. Plugins that implement this allow SP tasks
+  /** Optional time-block integration. Plugins that implement this allow WM tasks
    *  to automatically create/update/delete calendar events when scheduled to a specific time. */
   timeBlock?: {
     /** Create or update a time-block event for the given task. */

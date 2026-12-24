@@ -256,7 +256,7 @@ const installConcurrentTabSupport = async (context: BrowserContext): Promise<voi
 
       constructor(name: string) {
         super(name);
-        this._isSingleInstanceChannel = name === 'superProductivityTab';
+        this._isSingleInstanceChannel = name === 'workManagerTab';
       }
 
       override postMessage(message: unknown): void {

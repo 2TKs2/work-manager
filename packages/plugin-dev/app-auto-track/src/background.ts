@@ -12,7 +12,7 @@ import {
   type PluginAPI,
   type PluginNodeScriptResult,
   type Task,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import {
   INITIAL_DWELL_STATE,
   isRecentCandidate,
@@ -42,9 +42,9 @@ const PROBE_TIMEOUT_MS = 30_000;
 // spawning two processes every 10s, but keep retrying so a later grant is picked up.
 const MAX_BACKOFF_MS = 5 * 60_000;
 // Samples are POLL_MS plus the probe's run time apart: 4x tolerates two missed polls
-// (a glance at chat or at SP itself) even with slow probes.
+// (a glance at chat or at WM itself) even with slow probes.
 const DWELL_TIMING = { dwellMs: DWELL_MS, maxGapMs: 4 * POLL_MS };
-// A suggestion waits until SP is focused; after this long without the window it
+// A suggestion waits until WM is focused; after this long without the window it
 // points at, it is no longer what the user is working on.
 const SUGGESTION_MAX_AGE_MS = 10 * 60_000;
 const LOG_PREFIX = '[app-auto-track]';
@@ -74,7 +74,7 @@ const getErrorName = (error: unknown): string =>
 const getErrorCode = (error: PluginNodeScriptResult['error']): string =>
   typeof error === 'object' ? error.code : 'EXEC_FAILED';
 
-// Re-read after SP loses focus, where config is edited, instead of every 10s poll
+// Re-read after WM loses focus, where config is edited, instead of every 10s poll
 // (getConfig logs each call). A change synced from another device waits for that.
 const getConfig = (): Promise<AutoTrackConfig> =>
   (configPromise ??= PluginAPI.getConfig<AutoTrackConfig>().then(
@@ -91,7 +91,7 @@ const startTask = (taskId: string): void => {
 };
 
 const suggest = async (matchId: string): Promise<void> => {
-  // Polls only run while SP is in the background, where a snack would go unseen; SP
+  // Polls only run while WM is in the background, where a snack would go unseen; WM
   // may have gained focus during this poll's probe, though.
   pendingSuggestionId = matchId;
   if (PluginAPI.isWindowFocused()) await showPendingSuggestion();
@@ -122,8 +122,8 @@ const showPendingNotice = (): void => {
   PluginAPI.showSnack({ msg: t(key), type: 'WARNING' });
 };
 
-// Once per session. Like suggestions, it waits until SP is focused: the failing
-// polls run while SP is in the background, where a short snack goes unseen.
+// Once per session. Like suggestions, it waits until WM is focused: the failing
+// polls run while WM is in the background, where a short snack goes unseen.
 const queueNotice = (key: 'PROBE_ERROR' | 'UNSUPPORTED'): void => {
   if (hasQueuedNotice || isUnloaded) return;
   hasQueuedNotice = true;
@@ -160,7 +160,7 @@ const findMatch = async (sample: WindowSample): Promise<Task | null> => {
 type TickResult = 'ok' | 'failed' | 'skipped' | 'unsupported';
 
 const tick = async (): Promise<TickResult> => {
-  // Super Productivity itself in front is never a match (and needs no probe).
+  // Work Manager itself in front is never a match (and needs no probe).
   if (PluginAPI.isWindowFocused()) return 'skipped';
 
   const probe = await runProbe();
@@ -199,7 +199,7 @@ const schedule = (): void => {
     // A later successful probe (e.g. after granting the macOS prompt) makes a
     // not-yet-shown error hint stale.
     if (result === 'ok' && pendingNoticeKey === 'PROBE_ERROR') pendingNoticeKey = null;
-    // A focused SP says nothing about the probe, so it keeps the current backoff.
+    // A focused WM says nothing about the probe, so it keeps the current backoff.
     if (result !== 'skipped') {
       failureCount = result === 'failed' ? Math.min(failureCount + 1, 10) : 0;
     }

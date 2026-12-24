@@ -4,7 +4,7 @@ import type {
   PluginHttp,
   PluginIssue,
   PluginSearchResult,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import ICAL from 'ical.js';
 import {
   asConfig,
@@ -57,6 +57,7 @@ export const getPollIntervalMs = (cfg: CaldavConfig): number => {
 // both can write to one Nextcloud calendar, where the same UID or resource
 // name would let a time block overwrite or delete the task's VTODO.
 const UID_PREFIX = 'sp-todo-';
+// An id that calendars already hold, not a product name: keep it.
 const UID_SUFFIX = '@super-productivity';
 
 export const taskIdToCaldavUid = (taskId: string): string =>
@@ -943,7 +944,7 @@ export const createTodo = async (
   const now = ICAL.Time.fromJSDate(new Date(), true);
   const vcalendar = new ICAL.Component(['vcalendar', [], []]);
   vcalendar.updatePropertyWithValue('version', '2.0');
-  vcalendar.updatePropertyWithValue('prodid', '-//Super Productivity//EN');
+  vcalendar.updatePropertyWithValue('prodid', '-//Work Manager//EN');
   const todo = new ICAL.Component('vtodo');
   todo.updatePropertyWithValue('uid', uid);
   todo.updatePropertyWithValue('dtstamp', now);
@@ -1096,7 +1097,7 @@ const definition: IssueProviderPluginDefinition = {
       key: 'setupHelp',
       type: 'link',
       label: t('CFG.HOW_TO_SET_UP'),
-      url: 'https://super-productivity.com/docs/how-to/set-up-caldav/',
+      url: 'https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.24-Set-Up-CalDAV.md',
     },
     {
       key: 'categoryFilter',
@@ -1133,7 +1134,7 @@ const definition: IssueProviderPluginDefinition = {
     }
     return {
       Authorization: basicAuth(cfg.username, cfg.password),
-      'X-Requested-With': 'SuperProductivity',
+      'X-Requested-With': 'WorkManager',
     };
   },
 

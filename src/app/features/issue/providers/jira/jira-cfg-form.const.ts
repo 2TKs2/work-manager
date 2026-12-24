@@ -54,7 +54,7 @@ export const JIRA_CONFIG_FORM_SECTION: ConfigFormSection<IssueProviderJira> = {
   key: 'JIRA',
   customSection: 'JIRA_CFG',
   help: T.F.JIRA.FORM_SECTION.HELP,
-  docsUrl: `${DOCS_URL}how-to/manage-task-integrations/`,
+  docsUrl: `${DOCS_URL}2.07-Manage-Task-Integrations.md`,
   items: [
     {
       key: 'host',

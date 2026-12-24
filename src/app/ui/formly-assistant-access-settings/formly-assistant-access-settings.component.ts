@@ -29,7 +29,7 @@ const KEY_PLACEHOLDER = '<ACCESS_KEY>';
 
 /** Release asset uploaded by the tag build (tools/mcpb/README.md). */
 export const CLAUDE_DESKTOP_EXTENSION_URL =
-  'https://github.com/super-productivity/super-productivity/releases/latest/download/super-productivity.mcpb';
+  'https://github.com/2TKs2/work-manager/releases/latest/download/work-manager.mcpb';
 
 /**
  * Claude Desktop runs on Windows and macOS only, and a Mac App Store build
@@ -81,7 +81,7 @@ export class FormlyAssistantAccessSettingsComponent
 
   readonly claudeCodeSnippet = computed(
     () =>
-      `claude mcp add --scope user --transport http super-productivity ${this.url} ` +
+      `claude mcp add --scope user --transport http work-manager ${this.url} ` +
       `--header "Authorization: Bearer ${this.newKey() ?? KEY_PLACEHOLDER}"`,
   );
   readonly jsonSnippet = computed(() =>
@@ -89,7 +89,7 @@ export class FormlyAssistantAccessSettingsComponent
       {
         mcpServers: {
           // eslint-disable-next-line @typescript-eslint/naming-convention
-          'super-productivity': {
+          'work-manager': {
             type: 'http',
             url: this.url,
             headers: { Authorization: `Bearer ${this.newKey() ?? KEY_PLACEHOLDER}` },

@@ -112,7 +112,7 @@ export const ipcCompleteTaskFromAppUri$: Observable<CompleteTaskFromAppUriPayloa
       )
     : EMPTY;
 
-/** The task id of a `superproductivity://open-task?id=` link (desktop only). */
+/** The task id of a `workmanager://open-task?id=` link (desktop only). */
 export const parseOpenTaskFromAppUriPayload = (data: unknown): string | null =>
   data && typeof data === 'object'
     ? normalizeOpenTaskId((data as { taskId?: unknown }).taskId)

@@ -2,11 +2,5 @@ blank_issues_enabled: false
 
 contact_links:
   - name: Read the docs
-    url: https://super-productivity.com/docs/
+    url: https://github.com/2TKs2/work-manager/blob/master/docs/wiki/Home.md
     about: Guides and reference for setup, sync, integrations and shortcuts. Most how-to questions are answered here.
-  - name: Ask a question
-    url: https://github.com/super-productivity/super-productivity/discussions/categories/q-a
-    about: Please ask and answer questions here.
-  - name: Submit an idea
-    url: https://github.com/super-productivity/super-productivity/discussions/categories/ideas
-    about: A rough idea you want to discuss first. Open a feature request only for a concrete, well-defined change.

@@ -1,6 +1,6 @@
 # Security Hardening Setup Guide
 
-This document provides step-by-step instructions for completing the security hardening of the Super Productivity repository. These steps require GitHub repository admin access and must be completed via the GitHub web UI.
+This document provides step-by-step instructions for completing the security hardening of the Work Manager repository. These steps require GitHub repository admin access and must be completed via the GitHub web UI.
 
 ## ✅ Already Completed (Automated)
 
@@ -40,7 +40,7 @@ This document provides step-by-step instructions for completing the security har
       (Forces YOU to follow the same rules - prevents accidental bypass)
 
    ✅ Restrict who can push to matching branches
-      → Add: johannesjo
+      → Add: 2TKs2
       (Only you and trusted maintainers can push)
 
    ⚠️ Allow force pushes: DISABLED (default)
@@ -77,7 +77,7 @@ For **production-google-play**:
 
    ```
    ✅ Required reviewers
-      → Add: johannesjo (and optional: trusted co-maintainer)
+      → Add: 2TKs2 (and optional: trusted co-maintainer)
 
    ✅ Wait timer: 5 minutes
       (Allows time to cancel accidental deployments)
@@ -139,7 +139,7 @@ jobs:
 
 1. Trigger a release workflow (e.g., create a tag)
 2. Workflow should pause with "Waiting for approval" status
-3. Only you (johannesjo) can approve via GitHub Actions UI
+3. Only you (2TKs2) can approve via GitHub Actions UI
 
 ---
 
@@ -301,7 +301,7 @@ If you suspect a security compromise:
 
 4. **Export audit logs**:
    ```bash
-   gh api /repos/super-productivity/super-productivity/actions/runs --paginate > audit-$(date +%Y%m%d).json
+   gh api /repos/2TKs2/work-manager/actions/runs --paginate > audit-$(date +%Y%m%d).json
    ```
 
 ### Investigation (4 hours)

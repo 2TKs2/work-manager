@@ -1,4 +1,4 @@
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { convertTasksToMarkdown } from '../../sync/sp-to-md';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
@@ -47,7 +47,7 @@ describe('Integration Tests - Full Sync Workflows', () => {
   };
 
   describe('Round-trip Conversion', () => {
-    it('should maintain task data integrity through MD → SP → MD conversion', () => {
+    it('should maintain task data integrity through MD → WM → MD conversion', () => {
       const originalMarkdown = `- [ ] <!--parent1--> Parent Task 1
   - [ ] <!--child1--> Child Task 1
   - [x] <!--child2--> Child Task 2
@@ -60,7 +60,7 @@ describe('Integration Tests - Full Sync Workflows', () => {
       // Step 1: Parse markdown to internal format
       const parsedTasks = parseMarkdown(originalMarkdown);
 
-      // Step 2: Convert to SP Task format
+      // Step 2: Convert to WM Task format
       const spTasks: Task[] = parsedTasks.map(
         (task) =>
           ({

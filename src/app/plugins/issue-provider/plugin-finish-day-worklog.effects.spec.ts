@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { MatDialog } from '@angular/material/dialog';
 import { MockStore, provideMockStore } from '@ngrx/store/testing';
 import { of } from 'rxjs';
-import type { PluginTimeTracking } from '@super-productivity/plugin-api';
+import type { PluginTimeTracking } from '@work-manager/plugin-api';
 import { createTask } from '../../features/tasks/task.test-helper';
 import { selectAllTasksInActiveProjects } from '../../features/tasks/store/task.selectors';
 import { selectIssueProviderState } from '../../features/issue/store/issue-provider.selectors';

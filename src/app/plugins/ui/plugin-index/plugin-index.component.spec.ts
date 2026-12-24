@@ -4,7 +4,7 @@ import { provideTranslateService } from '@ngx-translate/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { EMPTY } from 'rxjs';
 import { signal } from '@angular/core';
-import { PluginIframeMessageType } from '@super-productivity/plugin-api';
+import { PluginIframeMessageType } from '@work-manager/plugin-api';
 import { PluginIndexComponent } from './plugin-index.component';
 import { PLUGIN_IFRAME_SANDBOX } from '../../util/plugin-iframe.util';
 import { PluginService } from '../../plugin.service';

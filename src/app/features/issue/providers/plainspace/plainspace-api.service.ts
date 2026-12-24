@@ -131,7 +131,7 @@ export class PlainspaceApiService {
   }
 
   /**
-   * Tasks assigned to me in this provider's space — imported as SP tasks. Errors
+   * Tasks assigned to me in this provider's space — imported as WM tasks. Errors
    * propagate: an empty list must only ever mean "nothing is assigned to me".
    */
   getMyTasks$(cfg: PlainspaceCfg): Observable<PlainspaceIssue[]> {

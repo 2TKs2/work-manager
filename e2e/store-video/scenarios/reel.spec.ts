@@ -1,7 +1,7 @@
 /**
  * Marketing reel — five (tight) or six (full) beats.
  *
- *   Lead-in       Black fades to SP UI with schedule panel open.
+ *   Lead-in       Black fades to WM UI with schedule panel open.
  *   1  Capture in seconds.        type a task with short syntax
  *                                 (`A task 1h`).
  *   1.5 [full only]               No account. No tracking.
@@ -344,17 +344,13 @@ test.describe('@video reel', () => {
       page,
       {
         logo: {
-          src: '/assets/icons/sp.svg',
-          alt: 'Super Productivity',
+          src: '/assets/icons/wm.svg',
+          alt: 'Work Manager',
           monochrome: true,
         },
         title: 'Free and open source.',
-        subtitle: 'super-productivity.com',
-        stats: [
-          { template: '★ {n}K on GitHub', to: 24 },
-          { template: '{n} ★ on Google Play', to: 4.9, decimals: 1 },
-          'Web · iOS · Android · macOS · Linux · Windows & many more',
-        ],
+        subtitle: 'github.com/2TKs2/work-manager',
+        stats: ['Web · iOS · Android · macOS · Linux · Windows & many more'],
       },
       { fadeMs: 560, noWait: true },
     );
@@ -366,7 +362,7 @@ test.describe('@video reel', () => {
     // Don't hide the end card — let it stay live. The loop boundary
     // (z-index 2147483647) fades black over the still-visible card so
     // the gif loop seam is end-card → black → black-fading-to-app-ui,
-    // with no brief flash of the underlying SP view between end-card
+    // with no brief flash of the underlying WM view between end-card
     // hide and the boundary fade-in.
     await loopBoundary(page, 'out', isFull ? 500 : 450);
   });

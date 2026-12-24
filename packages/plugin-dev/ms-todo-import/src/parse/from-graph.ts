@@ -115,7 +115,7 @@ export const parseDueDay = (due: RawTask['dueDateTime']): string | null => {
 };
 
 /**
- * The reminder as a timestamp, or null when Super Productivity cannot carry
+ * The reminder as a timestamp, or null when Work Manager cannot carry
  * it. A task reminder there is a scheduled time on one day, so:
  * - a reminder on another day than the due date would move the task off its
  *   due day — it is left out (and reported) instead;

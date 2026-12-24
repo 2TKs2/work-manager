@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "käyttäjänimi/projekti",
-    "PROJECT_HINT": "esim. super-productivity/super-productivity",
+    "PROJECT_HINT": "esim. my-group/my-project",
     "TOKEN": "Käyttöoikeustunnus",
     "HOW_TO_GET_TOKEN": "Miten saan tunnuksen?",
     "SCOPE": "Laajuus",
@@ -23,5 +23,5 @@
     "LABELS": "Tunnisteet",
     "DESCRIPTION": "Kuvaus"
   },
-  "FORM_HELP": "<p>Tässä voit määrittää SuperProductivityn listamaan avoimet GitLab-ongelmat (joko verkkoversio tai itse isännöity instanssi) tietystä projektista tehtävänluontipaneelissa päivittäisessä suunnittelinäkymässä. Ne listataan ehdotuksina ja tarjoavat linkin ongelmaan sekä lisätietoja siitä.</p> <p>Lisäksi voit automaattisesti tuoda kaikki avoimet ongelmat.</p>"
+  "FORM_HELP": "<p>Tässä voit määrittää Work Managerin listamaan avoimet GitLab-ongelmat (joko verkkoversio tai itse isännöity instanssi) tietystä projektista tehtävänluontipaneelissa päivittäisessä suunnittelinäkymässä. Ne listataan ehdotuksina ja tarjoavat linkin ongelmaan sekä lisätietoja siitä.</p> <p>Lisäksi voit automaattisesti tuoda kaikki avoimet ongelmat.</p>"
 }

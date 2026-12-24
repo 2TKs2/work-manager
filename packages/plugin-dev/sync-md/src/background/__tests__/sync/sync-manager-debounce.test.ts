@@ -2,7 +2,7 @@ import { initSyncManager } from '../../sync/sync-manager';
 import { LocalUserCfg } from '../../local-config';
 import * as fileWatcher from '../../sync/file-watcher';
 import { SYNC_DEBOUNCE_MS_MD_TO_SP, SYNC_DEBOUNCE_MS } from '../../config.const';
-import { PluginHooks } from '@super-productivity/plugin-api';
+import { PluginHooks } from '@work-manager/plugin-api';
 
 // Mock dependencies
 jest.mock('../../sync/file-watcher');
@@ -118,7 +118,7 @@ describe('Sync Manager Debounce Behavior', () => {
     jest.useRealTimers();
   });
 
-  describe('MD to SP sync debouncing', () => {
+  describe('MD to WM sync debouncing', () => {
     it('should sync immediately when window is focused', async () => {
       // Initialize sync manager - it will create file since getFileStats returns null
       initSyncManager(mockConfig);
@@ -140,7 +140,7 @@ describe('Sync Manager Debounce Behavior', () => {
       expect(mdToSp).toHaveBeenCalledWith('- [ ] Test task', mockConfig.projectId);
     });
 
-    it('should debounce MD to SP sync for 10 seconds when window is not focused', async () => {
+    it('should debounce MD to WM sync for 10 seconds when window is not focused', async () => {
       // Initialize sync manager
       initSyncManager(mockConfig);
 
@@ -332,13 +332,13 @@ describe('Sync Manager Debounce Behavior', () => {
     });
   });
 
-  describe('SP to MD sync behavior', () => {
-    it('should use short debounce for SP to MD sync', async () => {
+  describe('WM to MD sync behavior', () => {
+    it('should use short debounce for WM to MD sync', async () => {
       initSyncManager(mockConfig);
       await jest.runAllTimersAsync();
       jest.clearAllMocks();
 
-      // Trigger SP change through hook
+      // Trigger WM change through hook
       const spChangeHandler = mockSpHooks.get(PluginHooks.ANY_TASK_UPDATE);
       expect(spChangeHandler).toBeDefined();
 
@@ -352,7 +352,7 @@ describe('Sync Manager Debounce Behavior', () => {
       // Run all timers and wait for async operations
       await jest.runAllTimersAsync();
 
-      // SP to MD sync should be called
+      // WM to MD sync should be called
       expect(spToMd).toHaveBeenCalledTimes(1);
       expect(spToMd).toHaveBeenCalledWith(mockConfig);
     });

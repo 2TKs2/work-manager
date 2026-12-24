@@ -241,11 +241,11 @@ describe('RenderLinksPipe', () => {
       expect((result.match(/<a /g) || []).length).toBe(2);
     });
 
-    it('should link a markdown task link but no other superproductivity:// action (#12606)', () => {
-      const uri = 'superproductivity://open-task?id=Xh7mR2kq9VbN4tYc1LpZs';
+    it('should link a markdown task link but no other workmanager:// action (#12606)', () => {
+      const uri = 'workmanager://open-task?id=Xh7mR2kq9VbN4tYc1LpZs';
       expect(html(pipe.transform(`[Task](${uri})`))).toContain(`href="${uri}"`);
       expect(
-        html(pipe.transform('[Task](superproductivity://create-task?title=x)')),
+        html(pipe.transform('[Task](workmanager://create-task?title=x)')),
       ).not.toContain('<a ');
     });
 

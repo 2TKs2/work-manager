@@ -3,7 +3,7 @@ import type {
   IssueProviderPluginDefinition,
   PluginHttp,
   PluginHttpOptions,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 let definition: IssueProviderPluginDefinition;
 

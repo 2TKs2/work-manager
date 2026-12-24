@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "忽略",
       "INSTALL": "安装",
-      "MSG": "您想要将 Super Productivity 安装为 PWA 吗？"
+      "MSG": "您想要将 Work Manager 安装为 PWA 吗？"
     },
     "B_OFFLINE": "您已断开互联网连接。同步和请求问题提供者数据将无法工作。",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "暂不",
-      "MSG": "您已经使用 Super Productivity 一段时间了。设置同步以备份您的数据，并在所有设备上保持安全。",
+      "MSG": "您已经使用 Work Manager 一段时间了。设置同步以备份您的数据，并在所有设备上保持安全。",
       "SETUP": "设置同步"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "正在下载版本 {{version}}…",
       "FAILED": "更新未成功。您可以改从下载页面安装。",
       "LATER": "稍后",
-      "MSG": "Super Productivity 有新版本可用（{{version}}）。",
-      "READY": "版本 {{version}} 已准备就绪。Super Productivity 会关闭、安装新版本，并在一两分钟内重新打开。",
+      "MSG": "Work Manager 有新版本可用（{{version}}）。",
+      "READY": "版本 {{version}} 已准备就绪。Work Manager 会关闭、安装新版本，并在一两分钟内重新打开。",
       "RESTART": "立即重启",
       "UPDATE": "更新"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "通过 GitHub Sponsors 捐赠",
-    "INTRO_1": "Super Productivity 完全由社区资助。没有追踪、没有广告、也没有数据收集——您的任务数据仅存于本地设备。",
-    "INTRO_2": "如果您认同这种方式，并希望项目持续健康地发展，您的自愿性捐赠我们将非常感激。"
+    "INTRO_1": "Work Manager 基于开源应用 Super Productivity 开发。没有追踪、没有广告、也没有数据收集——您的任务数据仅存于本地设备。",
+    "INTRO_2": "如果您认可这款应用，可以通过自愿捐赠支持 Super Productivity 的原作者。"
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "保存",
       "DESTINATION": "收件箱",
-      "NEXT_OPEN": "下次打开 Super Productivity 时添加",
+      "NEXT_OPEN": "下次打开 Work Manager 时添加",
       "SAVE_ERROR": "无法保存，请重试。",
       "IMPORT_ERROR": "无法导入分享的内容。内容已保留在此设备上；重新打开应用即可重试。",
       "INVALID": "请分享链接或文本（最多 100,000 个字符）。"
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "代码、设计、翻译等",
       "FEEDBACK_PRIVATE": "向维护者发邮件",
       "FEEDBACK_PRIVATE_DESC": "发送一条私信",
-      "FEEDBACK_PUBLIC": "在 GitHub Discussions 发帖",
+      "FEEDBACK_PUBLIC": "在 GitHub Issues 发帖",
       "FEEDBACK_PUBLIC_DESC": "他人可以看到并回复",
       "FEEDBACK_TITLE": "您想如何帮助？",
-      "TITLE": "喜欢 Super Productivity 吗？",
+      "TITLE": "喜欢 Work Manager 吗？",
       "TXT": "这是一个由爱好者打造的免费开源项目 —— 没有追踪，没有广告。一条评分或简短留言能帮助更多人发现它。"
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "访问令牌"
       },
       "FORM_SECTION": {
-        "HELP": "<p>在这里，您可以将 SuperProductivity 配置为在每日规划视图的任务创建面板中列出特定存储库的未结 Gitea 问题。它们将列为建议，并提供指向问题的链接以及有关它的更多信息。</p> <p>此外，您还可以自动添加和导入所有未结问题。</p><p>为了通过使用限制并访问，您可以提供一个访问令牌。"
+        "HELP": "<p>在这里，您可以将 Work Manager 配置为在每日规划视图的任务创建面板中列出特定存储库的未结 Gitea 问题。它们将列为建议，并提供指向问题的链接以及有关它的更多信息。</p> <p>此外，您还可以自动添加和导入所有未结问题。</p><p>为了通过使用限制并访问，您可以提供一个访问令牌。"
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "负责人",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "此集成很可能无法在您的浏览器中工作。请下载 Super Productivity 的桌面版或安卓版！",
+      "CROSS_ORIGIN_BROWSER_WARNING": "此集成很可能无法在您的浏览器中工作。请下载 Work Manager 的桌面版或安卓版！",
       "DEFAULT": {
         "ISSUE_STR": "问题",
         "ISSUES_STR": "问题"
       },
       "DEFAULT_NOTE_LABEL": "导入任务的默认备注",
       "DEFAULT_PROJECT_DESCRIPTION": "分配给从问题创建的任务的项目。",
-      "DEFAULT_PROJECT_LABEL": "默认 Super Productivity 项目",
+      "DEFAULT_PROJECT_LABEL": "默认 Work Manager 项目",
       "DEFAULT_TAGS_LABEL": "导入任务的默认标签",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "自动导入到默认项目（需要默认项目）",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira: 为了防止被 API 封锁，Super Productivity 已阻止访问。您可能应该检查您的 jira 设置！",
+        "BLOCK_ACCESS_MSG": "Jira: 为了防止被 API 封锁，Work Manager 已阻止访问。您可能应该检查您的 jira 设置！",
         "BLOCK_ACCESS_UNBLOCK": "解除封锁"
       },
       "CFG_CMP": {
@@ -681,7 +681,7 @@
         "TITLE": "Jira: 提交工作日志"
       },
       "FORM_ADV": {
-        "AUTO_ADD_BACKLOG_JQL_QUERY": "用于自动将问题导入 Super Productivity 的 JQL",
+        "AUTO_ADD_BACKLOG_JQL_QUERY": "用于自动将问题导入 Work Manager 的 JQL",
         "IS_ADD_WORKLOG_ON_SUB_TASK_DONE": "在子任务完成时打开对话框以向 Jira 提交工作日志",
         "IS_CHECK_TO_RE_ASSIGN_TICKET_ON_TASK_START": "检查当前处理的问题是否分配给当前用户",
         "IS_SYNC_DEADLINE_TO_JIRA": "根据任务截止日期设置 Jira 到期日",
@@ -765,12 +765,12 @@
         "CHART_LOADING": "正在加载图表...",
         "CHART_SAVED_TO_DEVICE": "图表图片已保存到设备",
         "CHART_SAVED_TO_PATH": "图表图片已保存到 {{path}}",
-        "CHART_SHARE_TAGLINE": "来自 Super Productivity 应用",
+        "CHART_SHARE_TAGLINE": "来自 Work Manager 应用",
         "ENABLE_DAILY_SUMMARY": "开启每日摘要",
         "EVALUATION_OVER_TIME": "影响与精力随时间的变化",
         "FOCUS_SESSION_TRENDS": "专注会话随时间的变化",
         "HEATMAP_SHARE_FAILED": "分享热力图失败",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – 使用 Super Productivity 应用",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – 使用 Work Manager 应用",
         "HEATMAP_SHARED_TO_DEVICE": "热力图已保存到设备存储",
         "HEATMAP_SHARED_TO_PATH": "热力图已保存到 {{path}}",
         "NO_ADDITIONAL_DATA_YET": "尚未收集额外数据。使用每日摘要 \"评估\" 面板上的表单进行操作。",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "解锁",
-        "P1": "此设备无法解密您同步的任务。密码可能输入有误，或已在其他设备上更改，因此请先重新输入您在其他设备上使用的密码。如果正确的密码仍然无效，同步数据可能已损坏：请在重新开始之前写信至 contact@super-productivity.com。",
+        "P1": "此设备无法解密您同步的任务。密码可能输入有误，或已在其他设备上更改，因此请先重新输入您在其他设备上使用的密码。如果正确的密码仍然无效，同步数据可能已损坏：请在重新开始之前到 https://github.com/2TKs2/work-manager/issues 反馈。",
         "P2_FORGOT_PW": "<strong>忘记了？</strong>在仍能同步的设备上打开同步设置，选择“修改密码”，然后在此输入新密码。",
         "P3_START_OVER": "如果无法找回密码，请保持同步服务器不变——那里的数据会完好保留。要清除它并从本设备重新开始，请关闭此窗口，然后使用设置 → 同步与备份 → 同步中的<strong>强制覆盖</strong>。",
         "PASSWORD": "密码",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "请在浏览器中完成登录"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "要添加其他设备，请在那里打开 Super Productivity，选择同步，再选择登录，并输入您的加密密码。",
+        "ADD_DEVICE": "要添加其他设备，请在那里打开 Work Manager，选择同步，再选择登录，并输入您的加密密码。",
         "BACK": "返回我的任务",
         "TASK_COUNT": "此设备上的任务：{{count}}",
         "TEXT": "此设备已同步。新的更改会自动同步。",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "已连接的助手",
           "CAPTURE_A_COPY_CODE": "复制连接码",
           "CAPTURE_INFO": "让 AI 助手把任务添加到您的收件箱。它们无法读取您的任务或同步数据。",
-          "CAPTURE_SHARE_INFO": "在 Android 上，分享给 Super Productivity 的内容也会以这种方式发送，并在手机上加密，因此无需在手机上打开应用，您的其他设备也能收到。",
+          "CAPTURE_SHARE_INFO": "在 Android 上，分享给 Work Manager 的内容也会以这种方式发送，并在手机上加密，因此无需在手机上打开应用，您的其他设备也能收到。",
           "CAPTURE_L_CLIENT_NAME": "助手名称",
           "CAPTURE_L_MCP_URL": "助手使用的服务器 URL（MCP）",
           "CAPTURE_L_SETUP": "Claude Code：在终端中运行此命令",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "密码长度至少为 8 个字符",
           "PASSWORDS_DONT_MATCH": "密码不匹配",
           "REMOVE_ENCRYPTION_WARNING": "移除加密将删除所有服务器数据，并重新上传您的数据（无加密）。所有设备都需要重新配置。",
-          "SERVER_URL_DESCRIPTION": "使用官方服务器请保持默认，或输入自定义服务器 URL",
+          "SERVER_URL_DESCRIPTION": "使用原项目 Super Productivity 的服务器请保持默认，或输入自定义服务器 URL",
           "SETUP_DISABLE_SUPERSYNC_BTN": "禁用 SuperSync",
           "SETUP_ENCRYPTION_BTN": "设置密码",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "在所有设备上使用相同的密码。忘记的密码可以通过覆盖远程数据来重置。",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Microsoft Entra 应用注册中的应用程序（客户端）ID",
-          "INFO_TEXT": "Microsoft 365 使用 OAuth 进行认证。请先填写客户端和租户信息，然后进行认证。<strong>要使用自己的 Entra 应用注册？</strong>在桌面版中，请在“移动和桌面应用程序”下注册重定向 URI <code>superproductivity://oauth-callback/onedrive</code>，启用“允许公共客户端流”，并授予 <code>Files.ReadWrite.AppFolder</code> 委托权限。请参阅 <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 设置指南</a>。",
+          "INFO_TEXT": "Microsoft 365 使用 OAuth 进行认证。请先填写客户端和租户信息，然后进行认证。<strong>要使用自己的 Entra 应用注册？</strong>在桌面版中，请在“移动和桌面应用程序”下注册重定向 URI <code>workmanager://oauth-callback/onedrive</code>，启用“允许公共客户端流”，并授予 <code>Files.ReadWrite.AppFolder</code> 委托权限。请参阅 <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 设置指南</a>。",
           "L_CLIENT_ID": "应用程序（客户端）ID",
           "L_SYNC_FOLDER_PATH": "同步文件夹路径",
           "L_TENANT_ID": "租户 ID",
           "L_USE_CUSTOM_APP": "使用我自己的 Microsoft Entra 应用注册",
           "OFFICIAL_MODE_INFO": "当前使用此应用内置的 Microsoft 365 登录。只有需要使用自己的 Entra 应用注册时，才切换到自定义模式。",
           "PLATFORM_INFO": "OneDrive 同步仅适用于桌面版和移动版，不适用于浏览器版。",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "存储在您的 OneDrive 应用文件夹下（例如 super-productivity）",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "存储在您的 OneDrive 应用文件夹下（例如 work-manager）",
           "TENANT_ID_DESCRIPTION": "多租户登录请使用 'common'",
           "USE_CUSTOM_APP_DESCRIPTION": "如果要提供自己的应用程序（客户端）ID，请启用此选项"
         },
         "TITLE": "同步",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>在浏览器中使其工作：</strong> 要使此功能在浏览器中工作，您需要将 Super Productivity 添加到您的 WebDAV 服务器的 CORS 请求白名单中。这可能会带来安全风险！对于 Nextcloud，请<a href='https://github.com/nextcloud/server/issues/3131'>参考此线程获取更多信息</a>。一种在移动设备上实现的方法是，通过 Nextcloud 应用 <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> 将 \"https://app.super-productivity.com\" 加入白名单。风险自负！",
-          "D_SYNC_FOLDER_PATH": "同步文件将存储在 WebDAV 服务器根目录下的相对路径（例如 '/super-productivity' 或 '/'）。这不是您服务器的内部目录路径。",
-          "INFO": "<strong>警告：</strong>通用 WebDAV 同步是<strong>实验性功能，按现状提供，不含支持</strong>。不同服务器的 WebDAV 实现差异极大，绝大多数同步问题都源于服务商的设置或特性（CORS、身份验证、非标准行为、文件锁定等），<strong>而不是 Super Productivity</strong>。我们无法调试各个 WebDAV 服务器，请与您的服务商一起排查，不要将其作为错误报告给我们。如果您使用 Nextcloud，请改用专门的 Nextcloud 选项。如需可靠且完全受支持的同步，请考虑 Dropbox 或 SuperSync。",
+          "CORS_INFO": "<strong>在浏览器中使其工作：</strong> 要使此功能在浏览器中工作，您需要将 Work Manager 添加到您的 WebDAV 服务器的 CORS 请求白名单中。这可能会带来安全风险！对于 Nextcloud，请<a href='https://github.com/nextcloud/server/issues/3131'>参考此线程获取更多信息</a>。一种在移动设备上实现的方法是，通过 Nextcloud 应用 <a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> 将您打开 Work Manager 的地址（例如 \"https://work-manager.example.com\"）加入白名单。风险自负！",
+          "D_SYNC_FOLDER_PATH": "同步文件将存储在 WebDAV 服务器根目录下的相对路径（例如 '/work-manager' 或 '/'）。这不是您服务器的内部目录路径。",
+          "INFO": "<strong>警告：</strong>通用 WebDAV 同步是<strong>实验性功能，按现状提供，不含支持</strong>。不同服务器的 WebDAV 实现差异极大，绝大多数同步问题都源于服务商的设置或特性（CORS、身份验证、非标准行为、文件锁定等），<strong>而不是 Work Manager</strong>。我们无法调试各个 WebDAV 服务器，请与您的服务商一起排查，不要将其作为错误报告给我们。如果您使用 Nextcloud，请改用专门的 Nextcloud 选项。如需可靠的同步，请考虑 Dropbox 或 SuperSync。",
           "L_BASE_URL": "基础 URL",
           "L_PASSWORD": "密码",
           "L_SYNC_FOLDER_PATH": "同步文件夹路径",
@@ -1692,15 +1692,15 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "收到加密数据，但未配置加密密码。请在同步设置中设置您的加密密码。",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "SuperSync 需要加密。请设置加密密码以继续同步。",
         "ERROR_CORS": "WebDAV 同步错误：网络请求失败。\n\n这可能是一个跨域资源共享（CORS）问题。请确保：\n• 您的 WebDAV 服务器允许跨源请求\n• 服务器 URL 正确且可访问\n• 您有有效的互联网连接",
-        "ERROR_PAYLOAD_TOO_LARGE": "同步错误：您的数据太大，无法上传。\n\n同步服务器因上传内容过大或过于复杂而拒绝接收。数据尚未同步，但仍保存在此设备上。\n\n请写信至 contact@super-productivity.com，以便我们提供帮助。",
+        "ERROR_PAYLOAD_TOO_LARGE": "同步错误：您的数据太大，无法上传。\n\n同步服务器因上传内容过大或过于复杂而拒绝接收。数据尚未同步，但仍保存在此设备上。\n\n请到 https://github.com/2TKs2/work-manager/issues 反馈，以便我们提供帮助。",
         "ERROR_PERMISSION": "文件访问被拒绝。如果正在使用 Flatpak/Snap，请通过 Flatseal 授予文件系统权限，或者使用 ~/.var/app/ 目录内的路径。",
         "ERROR_PERMISSION_FLATPAK": "文件访问被拒绝。请通过 Flatseal 授予文件系统权限，或使用路径 ~/.var/app/ 内的目录。",
-        "ERROR_PERMISSION_SNAP": "文件访问被拒绝。请运行命令 'snap connect superproductivity:home'，或使用路径 ~/snap/superproductivity/common/ 内的目录。",
+        "ERROR_PERMISSION_SNAP": "文件访问被拒绝。请运行命令 'snap connect workmanager:home'，或使用路径 ~/snap/workmanager/common/ 内的目录。",
         "ERROR_REMOTE_FILE_CORRUPTED": "远程同步数据不可读（可能被截断或损坏）。您的本地数据是安全的。您可以用本地数据覆盖远程数据。",
         "ERROR_REMOTE_FILE_EMPTY": "远程同步文件为空。这可能发生在同步中断之后。要用本地数据覆盖远程数据吗？",
         "ERROR_REMOTE_FILE_LOCKED": "远程同步文件被服务器锁定。下次尝试同步时可能会解决。",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "同步服务器返回的是一个网页而不是您的同步数据（例如登录页、代理页或错误页）。您的远程数据很可能完好——请检查服务器地址、凭据和网络，然后重试。如果问题持续，可以通过 同步设置 → 强制覆盖 覆盖远程数据。",
-        "ERROR_SYNC_VERSION_MISMATCH": "远程同步数据使用不兼容的格式版本。请确保所有设备运行相同版本的 Super Productivity。",
+        "ERROR_SYNC_VERSION_MISMATCH": "远程同步数据使用不兼容的格式版本。请确保所有设备运行相同版本的 Work Manager。",
         "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "同步失败：服务器证书在本设备上不受信任、已过期，或与服务器地址不匹配。\n\n如果使用的是自签名证书或私有 CA，请在 Android 设置中搜索“CA 证书”并在那里安装（不要安装为“VPN 和应用用户证书”）。证书必须把服务器地址列为主体备用名称（Subject Alternative Name）。",
         "WARN_CLIENT_ID_REGENERATED": "同步设备 ID 无效，已重新生成。下次同步时可能会发生同步冲突。",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "同步时出错。无法读取远程数据。可能是您启用了加密，而您的本地密码与用于加密远程数据的密码不匹配？",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "由于临时网络问题，同步请求失败。您的更改仍保留在本地，稍后会重试同步。",
         "NEWER_VERSION_AVAILABLE": "部分更改来自较新的应用版本。请考虑更新以获得完全兼容性。",
         "OAUTH_STATE_INVALID": "OAuth 状态不匹配——回调 URL 与此设备发出的请求不一致。请重新认证。",
-        "ONEDRIVE_AUTH_FAILED": "OneDrive 登录在获取令牌时失败（{{error}}）。这通常表示您的 Microsoft Entra 应用注册未配置为公共客户端。请参阅 <a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 设置指南</a>。",
+        "ONEDRIVE_AUTH_FAILED": "OneDrive 登录在获取令牌时失败（{{error}}）。这通常表示您的 Microsoft Entra 应用注册未配置为公共客户端。请参阅 <a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive 设置指南</a>。",
         "OPERATION_PERMANENTLY_FAILED": "部分同步操作失败且无法应用。数据可能不完整。",
         "OVERWRITE_SERVER_FAILED": "覆盖服务器数据失败：{{message}}",
         "PARTIAL_APPLY_FAILURE": "部分已下载的更改无法应用。为保护您的数据，同步已暂停。请重启应用后重试。",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "同步已停止，因为有些更改无法安全合并。选择“解决…”或手动同步，决定保留哪个版本。这会替换其中一方的全部数据。请报告此代码：{{details}}",
         "UPLOAD_ERROR": "未知上传错误（设置是否正确？）：{{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "您的更改已连续多次未能上传。它们仍保留在本设备上，同步会继续重试。如果持续出现，请检查同步服务器或代理设置。",
-        "UPLOAD_OPS_REJECTED": "同步服务器拒绝了 {{count}} 项更改，因此它们不会同步到您的其他设备。如果持续出现，请写信至 contact@super-productivity.com。",
+        "UPLOAD_OPS_REJECTED": "同步服务器拒绝了 {{count}} 项更改，因此它们不会同步到您的其他设备。如果持续出现，请到 https://github.com/2TKs2/work-manager/issues 反馈。",
         "VECTOR_CLOCK_LIMIT_REACHED": "同步已追踪 {{originalSize}} 个设备/浏览器，超过 {{maxSize}} 的限制。非活跃设备的记录已被清除。如果您遇到问题，请考虑重置同步。",
         "VERSION_TOO_OLD": "您的应用版本对于同步数据来说太旧。请更新！",
         "VERSION_UNSUPPORTED": "无法同步：部分同步数据来自不再受支持的应用版本。同步在此之前停下；更新其他设备上的应用可能会有帮助。",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "输入任务标题，然后按 <kbd>Enter</kbd> 键。<strong>重复几次，直到至少有 4 个标题不同的任务</strong>。",
       "KB_FOCUSED_TITLE": "获得焦点的任务",
       "KB_FOCUSED_TXT": "看到第一个任务周围的<span class=\"shepherd-colored-border\">彩色边框</span>了吗？这表示该任务已获得焦点。要取消焦点，请点击其他位置。",
-      "KB_INTRO": "<p>使用 Super Productivity 最高效的方式是键盘快捷键。别担心，重要的只有几个 :)</p><p>大多数快捷键可以在{{path}}中设置，不过我们先从更实用的内容开始。</p>",
+      "KB_INTRO": "<p>使用 Work Manager 最高效的方式是键盘快捷键。别担心，重要的只有几个 :)</p><p>大多数快捷键可以在{{path}}中设置，不过我们先从更实用的内容开始。</p>",
       "KB_LOST_TITLE": "让任务获得焦点",
       "KB_LOST_TXT": "如果失去焦点，随时可以按 {{key}} 键转到主列表并让第一个任务获得焦点。",
       "KB_MORE_TITLE": "更多任务快捷键",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "从 Microsoft To Do 导入",
     "IMPORT_FROM_TODOIST": "从 Todoist 导入",
     "IMPORT_FROM_URL": "从 URL 导入",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "请输入您要导入的 Super Productivity 备份 JSON 文件的完整 URL。",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "请输入您要导入的 Work Manager 备份 JSON 文件的完整 URL。",
     "IMPORT_FROM_URL_DIALOG_TITLE": "从 URL 导入",
     "OPEN_IMPORT_FROM_URL_DIALOG": "从 URL 导入",
     "PRIVACY_EXPORT": "导出数据（匿名化）",
-    "PRIVACY_EXPORT_DESCRIPTION": "导出匿名化数据（发送至 contact@super-productivity.com 进行调试）",
+    "PRIVACY_EXPORT_DESCRIPTION": "导出匿名化数据（用于调试）",
     "S_BACKUP_DOWNLOADED": "备份已导出",
     "S_BACKUP_SAVED_TO": "备份已保存到 {{path}}",
     "S_ERR_IMPORT_FAILED": "导入数据失败",
@@ -2754,7 +2754,7 @@
       "BOARDS": "视图",
       "BOARDS_HINT": "侧边菜单中的已保存视图。每个视图按标签、项目、计划日期或完成状态展示所有项目中的任务，可用一列或多列，类似看板或艾森豪威尔矩阵。",
       "DONATE_PAGE": "捐赠页面",
-      "DONATE_PAGE_HINT": "在菜单中显示一个入口，提供支持应用开发的方式。",
+      "DONATE_PAGE_HINT": "在菜单中显示一个入口，用于支持 Super Productivity 的原作者。",
       "EXTEND_WITH_PLUGINS": "在插件中查找更多功能",
       "FINISH_DAY": "结束一天",
       "FINISH_DAY_HINT": "今天任务下方的一个按钮，打开当天摘要，并把已完成任务移入归档。",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "自动将当天事件导入为任务",
-      "BROWSER_WARNING": "由于跨源和 WebView 限制，<b>此功能很可能无法在 Super Productivity 的浏览器版本或 Android 应用中使用。<br /> 请<a href=\"https://super-productivity.com/download/\">下载桌面版本</a>以使用此功能！</b>",
+      "BROWSER_WARNING": "由于跨源和 WebView 限制，<b>此功能很可能无法在 Work Manager 的浏览器版本或 Android 应用中使用。<br /> 请<a href=\"https://github.com/2TKs2/work-manager/releases\">下载桌面版本</a>以使用此功能！</b>",
       "CAL_COLOR": "日历颜色",
       "CAL_PATH": "iCal 源的 URL",
       "CAL_NAME": "显示名称（可选）",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "包含与正则表达式匹配的事件（可选）",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "只显示标题与此正则表达式匹配的事件。留空则包含所有事件。例如：会议|站会",
       "INVALID_REGEX": "正则表达式无效",
-      "HELP": "您可以集成日历，以便在 Super Productivity 中收到提醒并添加它们作为任务。集成通过使用 iCal 格式工作。为此，您的日历需要通过互联网或文件系统访问。",
+      "HELP": "您可以集成日历，以便在 Work Manager 中收到提醒并添加它们作为任务。集成通过使用 iCal 格式工作。为此，您的日历需要通过互联网或文件系统访问。",
       "REFERENCE_CALENDAR": "参考日历（仅显示，不创建任务）",
       "SHOW_BANNER_THRESHOLD": "在事件前 X 显示通知（留空以禁用）"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "展开子任务",
       "GLOBAL_ADD_NOTE": "添加新备注",
       "GLOBAL_ADD_TASK": "添加新任务",
-      "GLOBAL_SHOW_HIDE": "显示/隐藏 Super Productivity",
+      "GLOBAL_SHOW_HIDE": "显示/隐藏 Work Manager",
       "GLOBAL_TOGGLE_TASK_START": "切换最后活动任务的时间追踪",
       "GLOBAL_TOGGLE_TASK_WIDGET": "显示/隐藏任务小部件",
       "GO_TO_DAILY_AGENDA": "转到每日议程",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "允许本地脚本通过 http://127.0.0.1:3876 控制正在运行的应用。此计算机上运行的任何应用都将能够读取和修改您的任务。",
       "LOCAL_REST_API_TOKEN": "访问令牌",
       "LOCAL_REST_API_TOKEN_REGENERATE": "重新生成访问令牌",
-      "LOCAL_REST_API_TOKEN_ERROR": "无法保存访问令牌，因此 API 未运行。请检查 Super Productivity 是否能写入其数据文件夹，然后使用“重新生成”重试。",
+      "LOCAL_REST_API_TOKEN_ERROR": "无法保存访问令牌，因此 API 未运行。请检查 Work Manager 是否能写入其数据文件夹，然后使用“重新生成”重试。",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "无法保存新的访问令牌。之前的令牌仍然有效。",
       "LOCAL_REST_API_TOGGLE_ERROR": "无法保存本地 REST API 设置。",
       "LOCAL_REST_API_STATUS_LISTENING": "运行于 {{url}}",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "创建任务时默认选中的提醒方式",
       "DISABLE_REMINDERS": "禁用所有提醒",
       "DUE_DATE_NOTIFICATION_HOUR": "显示计划任务通知的小时（0-23）",
-      "HELP": "<p><strong>重要：</strong>提醒使用<strong>本地通知</strong>，而非推送通知。这意味着应用需要在您的设备上至少打开过一次才能安排提醒。在另一台设备上设置的提醒只有在应用在目标设备上同步后才会显示。</p><p>在 <strong>iOS</strong> 上，请确保在设备设置的\"设置\">\"通知\"中为 Super Productivity 启用通知。</p>",
+      "HELP": "<p><strong>重要：</strong>提醒使用<strong>本地通知</strong>，而非推送通知。这意味着应用需要在您的设备上至少打开过一次才能安排提醒。在另一台设备上设置的提醒只有在应用在目标设备上同步后才会显示。</p><p>在 <strong>iOS</strong> 上，请确保在设备设置的\"设置\">\"通知\"中为 Work Manager 启用通知。</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "提醒到期前显示倒计时横幅",
       "IS_FOCUS_WINDOW": "提醒触发时，将应用程序窗口设为焦点",
       "NOTIFY_ON_DUE_DATE": "为计划在今天的任务显示通知",
@@ -3286,7 +3286,7 @@
     "DELETE_PROJECT": "删除项目",
     "DELETE_TAG": "删除标签",
     "DISABLE_FEATURE": "禁用功能",
-    "DONATE": "支持我们",
+    "DONATE": "捐赠",
     "DUPLICATE_PROJECT": "复制",
     "EML_EMPTY": "拖放的邮件没有发件人或主题",
     "EML_PARSE_ERROR": "抱歉，无法读取该邮件文件。文件可能已损坏或格式不受支持。",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "添加未分配的任务",
     "CLAIM": "认领",
     "CLAIM_ALREADY_TAKEN": "其他人已经认领了此任务。",
-    "CLAIM_IMPORT_FAILED": "已在 Plainspace 中认领任务。Super Productivity 无法将其添加到您的列表。",
+    "CLAIM_IMPORT_FAILED": "已在 Plainspace 中认领任务。Work Manager 无法将其添加到您的列表。",
     "CLAIM_POOL_TITLE": "可认领任务",
     "CLAIM_REQUEST_FAILED": "无法认领此任务。请检查网络连接后重试。",
     "CLAIM_SUCCESS": "任务已认领并添加到您的列表。",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "该账户不是此项目所在空间的成员。请改用您共享此项目时使用的账户连接。",
       "RATE_LIMITED": "尝试次数过多。请等待 {{minutes}} 分钟后再试。",
       "REPLACE": "更换密钥",
-      "REPLACE_WARNING": "更换会断开旧密钥。其他设备上的 Super Productivity 会在同步时获得新密钥（未同步的设备会提示您重新连接）；使用旧密钥的其他应用需要换成新密钥。",
+      "REPLACE_WARNING": "更换会断开旧密钥。其他设备上的 Work Manager 会在同步时获得新密钥（未同步的设备会提示您重新连接）；使用旧密钥的其他应用需要换成新密钥。",
       "RESEND": "重新发送验证码",
       "RESEND_IN": "{{seconds}} 秒后重新发送",
       "RETRY": "重试",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "项目已在 Plainspace 上共享。分配给您的任务会自动导入。",
     "SPACE_PICKER": {
       "CREATE_NEW": "创建新空间",
-      "DATA_NOTICE": "共享任务的任务标题、完成状态和计划时间会存储在 {{host}} 上。备注、子任务和追踪的时间仍保留在 Super Productivity 中。",
+      "DATA_NOTICE": "共享任务的任务标题、完成状态和计划时间会存储在 {{host}} 上。备注、子任务和追踪的时间仍保留在 Work Manager 中。",
       "DISCONNECT": "断开账户连接",
       "DISCONNECT_HINT": "断开连接会从本设备移除已保存的账户。现有的项目集成仍会继续同步。要停止它们，请在问题提供方面板中打开每个相关的 Plainspace 集成，并选择其齿轮图标 → 删除。",
       "ERROR": "无法连接 Plainspace。请检查网络连接，并确认令牌仍然有效，然后重试。",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "复制提示词给您的 AI",
       "COPY_FAILED": "复制到剪贴板失败。",
       "COPY_PROMPT_HINT": "把复制的提示词粘贴到 ChatGPT、Claude 或 Gemini 等 AI 对话中，再把它的回答粘贴到这里。",
-      "SAFETY_HINT": "插件可以读取和更改您的数据。请先在测试数据上试用新插件，例如 test-app.super-productivity.com。",
+      "SAFETY_HINT": "插件可以读取和更改您的数据。请先在测试数据上试用新插件。",
       "NEXT": "下一步：粘贴回答",
       "STEP_PASTE": "2. 粘贴 AI 的回答",
       "ANSWER_LABEL": "AI 的完整回答",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "无法连接到 Node.js 执行桥。请尝试先禁用再重新启用此插件。",
     "PLUGIN_LOAD_FAILED": "插件“{{pluginName}}”加载失败：{{error}}",
     "COMMUNITY_PLUGINS": "社区插件",
-    "COMMUNITY_WARNING": "社区插件未经 Super Productivity 团队审核。安装风险自负。",
+    "COMMUNITY_WARNING": "社区插件未经审核。安装风险自负。",
     "COMMUNITY_GET_LISTED": "让您的插件出现在这里",
     "COMMUNITY_INSTALL": "安装 v{{version}}",
     "COMMUNITY_UPDATE": "更新到 v{{version}}",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "此插件发送到设备外的数据（此版本有变更）",
       "NONE": "不会将任何数据发送到设备外。",
       "NOT_DECLARED": "此插件未说明会发送哪些数据。",
-      "DECLARED_BY_AUTHOR": "由插件作者声明；Super Productivity 无法核实。",
+      "DECLARED_BY_AUTHOR": "由插件作者声明；Work Manager 无法核实。",
       "USER_SERVER": "{{recipient}}（您填写的服务器，遵循其运营方的条款）",
       "ONLY_IF_TURNED_ON": "仅在您开启时：{{data}}",
       "PRIVACY_POLICY": "隐私政策",

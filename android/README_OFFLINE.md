@@ -1,6 +1,6 @@
 # Connectivity-Free Mode Configuration
 
-**Connectivity-Free Mode** allows you to use the Super Productivity Android app without an internet connection. This mode is recommended for users who prefer local usage.
+**Connectivity-Free Mode** allows you to use the Work Manager Android app without an internet connection. This mode is recommended for users who prefer local usage.
 
 ## Setting Launch Mode to Connectivity-Free
 
@@ -10,20 +10,20 @@ For users performing a **new installation**, setting `LAUNCH_MODE` to `2` ensure
 
 **Important**: If you set `LAUNCH_MODE` to `0`, the app will use the default behavior, which may attempt to read from SharedPreferences and connect to online services if available. To maintain a purely offline experience, always set `LAUNCH_MODE` to `2` for new installations.
 
-## Building and Running super-productivity-android Locally
+## Building and Running the Android App Locally
 
 ### 1. Clone the Repository
 
-The Android project lives in the `android/` folder of the `super-productivity` repository, so clone that repository:
+The Android project lives in the `android/` folder of the `work-manager` repository, so clone that repository:
 
 ```bash
-git clone https://github.com/super-productivity/super-productivity.git
-cd super-productivity
+git clone https://github.com/2TKs2/work-manager.git
+cd work-manager
 ```
 
 ### 2. Compile the Node.js Project
 
-Ensure you have Node.js and npm installed. Navigate to the root directory of the `super-productivity` project and install the necessary dependencies.
+Ensure you have Node.js and npm installed. Navigate to the root directory of the `work-manager` project and install the necessary dependencies.
 
 ```bash
 npm install
@@ -50,14 +50,12 @@ From the root directory, compile the Android project using the following command
 You can install the compiled Android application using either Android Studio or npm scripts.
 
 - **Using Android Studio:**
-
   1. Open Android Studio.
   2. Select `Open an existing project`.
   3. Navigate to the `android` directory within the cloned repository.
   4. Follow the prompts to build and run the application on your device or emulator.
 
 - **Using NPM Scripts:**
-
   - **For Testing Installation:**
 
     ```bash

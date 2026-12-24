@@ -1,4 +1,4 @@
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 
 export interface ParsedTask {
   line: number;
@@ -370,7 +370,7 @@ export const generateTaskId = (): string => {
 };
 
 /**
- * Convert markdown parsed tasks to SP format for comparison
+ * Convert markdown parsed tasks to WM format for comparison
  */
 export const convertParsedTasksToSP = (
   parsedTasks: ParsedTask[],

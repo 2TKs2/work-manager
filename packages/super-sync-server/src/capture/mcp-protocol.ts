@@ -188,10 +188,10 @@ export const handleMcpMessage = async (
             // `title` and `websiteUrl` are 2025-11-25 fields; older clients
             // ignore them.
             serverInfo: {
-              name: 'super-productivity',
-              title: 'Super Productivity',
+              name: 'work-manager',
+              title: 'Work Manager',
               version: ctx.serverVersion,
-              websiteUrl: 'https://super-productivity.com',
+              websiteUrl: 'https://github.com/2TKs2/work-manager',
             },
           },
         },

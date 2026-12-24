@@ -61,7 +61,7 @@ test.describe('CalDAV VTODO create/delete on server (#10098, #10096)', () => {
     const title = `${testPrefix}-VTODO create`;
     await workViewPage.addTask(title);
 
-    // --- One VTODO, named after its SP-derived UID, never overwriting ---
+    // --- One VTODO, named after its UID, never overwriting ---
     await expect.poll(() => stub.todos.length, { timeout: 20000 }).toBe(1);
     await expect
       .poll(async () => (await tasksTitled(page, title)).map((t) => t.issueType))

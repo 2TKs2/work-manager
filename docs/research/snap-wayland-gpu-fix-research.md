@@ -35,7 +35,7 @@ therefore silently avoiding the mismatch — were moved onto the failing path.
 ## The shipped fix: argv injection via an afterPack wrapper
 
 `tools/afterPack.js` renames the main Electron binary to
-`superproductivity-bin` at build time and installs `build/linux/snap-wrapper.sh`
+`workmanager-bin` at build time and installs `build/linux/snap-wrapper.sh`
 under the original name. The wrapper decides at launch whether to inject
 `--ozone-platform=x11` into argv:
 
@@ -51,7 +51,7 @@ Four properties matter:
 1. **Argv-level.** The flag is in `process.argv[1]` before Electron or Chromium
    starts — no ambiguity about when Ozone reads the command line.
 2. **Gated on _our_ Snap plus Wayland.** The gate requires
-   `$SNAP_NAME = "superproductivity"`, not merely `$SNAP` being set, so a
+   `$SNAP_NAME = "workmanager"`, not merely `$SNAP` being set, so a
    `.deb`/`.rpm` install launched via `xdg-open` from a sibling snap (where
    `$SNAP` leaks into the child env) is untouched. X11 sessions and non-Snap
    Linux targets pass through unchanged.
@@ -136,7 +136,7 @@ only asserts that static strings agree (`BIN_NAME` matches `executableName`, the
 wrapper references `RENAMED`); it never inspects a real build output.
 
 The fix proposed in 2026-04 and **still unbuilt**: after `npm run dist -- -l`,
-fail the build if `superproductivity-bin` is absent from the Linux `appOutDir`.
+fail the build if `workmanager-bin` is absent from the Linux `appOutDir`.
 
 ## Removal conditions
 

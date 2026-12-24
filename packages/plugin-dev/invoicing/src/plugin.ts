@@ -1,6 +1,6 @@
 // Invoicing plugin: the UI lives in index.html. plugin.js only relays CSV
 // downloads, because the sandboxed iframe cannot download files itself.
-import type { PluginAPI } from '@super-productivity/plugin-api';
+import type { PluginAPI } from '@work-manager/plugin-api';
 
 declare const plugin: PluginAPI;
 

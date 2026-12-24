@@ -29,5 +29,5 @@
     "TIME_SPENT": "Käytetty aika",
     "DESCRIPTION": "Kuvaus"
   },
-  "FORM_HELP": "<p>Tässä voit määrittää SuperProductivityn listamaan avoimet Redmine-ongelmat (joko verkkoversio tai itse isännöity instanssi) tietystä projektista tehtävänluontipaneelissa päivittäisessä suunnittelinäkymässä. Ne listataan ehdotuksina ja tarjoavat linkin ongelmaan sekä lisätietoja siitä.</p><p>Lisäksi voit automaattisesti tuoda kaikki avoimet ongelmat.</p>"
+  "FORM_HELP": "<p>Tässä voit määrittää Work Managerin listamaan avoimet Redmine-ongelmat (joko verkkoversio tai itse isännöity instanssi) tietystä projektista tehtävänluontipaneelissa päivittäisessä suunnittelinäkymässä. Ne listataan ehdotuksina ja tarjoavat linkin ongelmaan sekä lisätietoja siitä.</p><p>Lisäksi voit automaattisesti tuoda kaikki avoimet ongelmat.</p>"
 }

@@ -680,7 +680,7 @@ export class RemoteOpsProcessingService {
           msg: T.F.SYNC.S.VERSION_TOO_OLD,
           actionStr: T.PS.UPDATE_APP,
           actionFn: () =>
-            window.open('https://super-productivity.com/download', '_blank'),
+            window.open('https://github.com/2TKs2/work-manager/releases', '_blank'),
         });
       }
     }
@@ -892,7 +892,7 @@ export class RemoteOpsProcessingService {
 
   /**
    * Logs receiver state before full-state remote ops land. This diagnostic is
-   * app-side because it reads SP's operation store and uses exportable app logs.
+   * app-side because it reads WM's operation store and uses exportable app logs.
    */
   private async _logFullStateApplyDiagnostics(ops: Operation[]): Promise<void> {
     const fullStateOps = ops.filter(this._isFullStateOperation);

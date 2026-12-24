@@ -4,11 +4,7 @@
  * and reacts to task completion (calm notices) and deletion (link cleanup).
  * The Gantt view and the detail block UI live in the iframe (src/ui/).
  */
-import type {
-  PluginAPI,
-  Task,
-  TaskCompletePayload,
-} from '@super-productivity/plugin-api';
+import type { PluginAPI, Task, TaskCompletePayload } from '@work-manager/plugin-api';
 import { buildDialogHtml, readDialogForm } from './dialog';
 import {
   getBlockerCandidates,

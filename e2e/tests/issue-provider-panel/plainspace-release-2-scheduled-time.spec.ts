@@ -101,7 +101,7 @@ const restart = async (page: Page, server: FakePlainspace): Promise<void> => {
 test.describe('Plainspace Release 2: scheduled time', () => {
   test.setTimeout(180000);
 
-  test('a time set in SP is sent; a time changed in Plainspace is pulled', async ({
+  test('a time set in WM is sent; a time changed in Plainspace is pulled', async ({
     page,
     workViewPage,
     projectPage,

@@ -25,7 +25,12 @@ const readRoot = (...p) => readFileSync(join(ROOT, ...p), 'utf8').replace(/\r\n/
 const INFO_PLIST = readRoot('ios', 'App', 'App', 'Info.plist');
 const SCENE_DELEGATE = readRoot('ios', 'App', 'App', 'SceneDelegate.swift');
 const PBXPROJ = readRoot('ios', 'App', 'App.xcodeproj', 'project.pbxproj');
-const WIDGET_LINKS = readRoot('ios', 'App', 'SupWidget', 'WidgetPresentation.swift');
+const WIDGET_LINKS = readRoot(
+  'ios',
+  'App',
+  'WorkManagerWidget',
+  'WidgetPresentation.swift',
+);
 const PARSER = readRoot(
   'src',
   'app',

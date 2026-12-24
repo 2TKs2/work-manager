@@ -7,7 +7,7 @@ import {
   SYNC_DEBOUNCE_MS,
   SYNC_DEBOUNCE_MS_MD_TO_SP,
 } from '../config.const';
-import { PluginHooks } from '@super-productivity/plugin-api';
+import { PluginHooks } from '@work-manager/plugin-api';
 import { LocalUserCfg } from '../local-config';
 import { logSyncVerification, verifySyncState } from './verify-sync';
 import { log } from '../../shared/logger';
@@ -51,7 +51,7 @@ export const initSyncManager = (config: LocalUserCfg): void => {
     handleFileChange(config);
   });
 
-  // Set up hooks for SP changes
+  // Set up hooks for WM changes
   setupSpHooks(config);
 };
 
@@ -102,7 +102,7 @@ const performInitialSync = async (config: LocalUserCfg): Promise<void> => {
 
 const handleFileChange = (config: LocalUserCfg): void => {
   if (mdToSpDebounceTimer) {
-    console.log('[sync-md] Clearing existing MD to SP debounce timer');
+    console.log('[sync-md] Clearing existing MD to WM debounce timer');
     clearTimeout(mdToSpDebounceTimer);
   }
 
@@ -113,43 +113,43 @@ const handleFileChange = (config: LocalUserCfg): void => {
     return;
   }
 
-  // Mark that we have a pending MD to SP sync
+  // Mark that we have a pending MD to WM sync
   pendingMdToSpSync = config;
 
-  // Use 10 second debounce for MD to SP sync when window is not focused
+  // Use 10 second debounce for MD to WM sync when window is not focused
   console.log(
     `[sync-md] file change & window:unfocused => debouncing for ${SYNC_DEBOUNCE_MS_MD_TO_SP}ms (10 seconds)`,
   );
 
   mdToSpDebounceTimer = setTimeout(() => {
-    console.log('[sync-md] MD to SP debounce timer fired, executing sync');
+    console.log('[sync-md] MD to WM debounce timer fired, executing sync');
     handleMdToSpSync(config);
   }, SYNC_DEBOUNCE_MS_MD_TO_SP);
 };
 
 const handleMdToSpSync = async (config: LocalUserCfg): Promise<void> => {
   if (syncInProgress) {
-    console.log('[sync-md] MD to SP sync skipped - sync already in progress');
+    console.log('[sync-md] MD to WM sync skipped - sync already in progress');
     return;
   }
 
-  console.log('[sync-md] Starting MD to SP sync');
+  console.log('[sync-md] Starting MD to WM sync');
   syncInProgress = true;
   pendingMdToSpSync = null;
   mdToSpDebounceTimer = null;
 
-  // Cancel any pending SP→MD debounce to prevent it from firing during/after this sync
+  // Cancel any pending WM→MD debounce to prevent it from firing during/after this sync
   if (spToMdDebounceTimer) {
     clearTimeout(spToMdDebounceTimer);
     spToMdDebounceTimer = null;
-    console.log('[sync-md] Cancelled pending SP→MD debounce timer');
+    console.log('[sync-md] Cancelled pending WM→MD debounce timer');
   }
 
-  // Stop file watcher during the entire MD→SP sync to prevent re-triggering
-  // when SP→MD writes the file back (for verification/ID assignment)
+  // Stop file watcher during the entire MD→WM sync to prevent re-triggering
+  // when WM→MD writes the file back (for verification/ID assignment)
   stopFileWatcher();
 
-  // Mark the time early so SP hooks triggered by the batch update are suppressed,
+  // Mark the time early so WM hooks triggered by the batch update are suppressed,
   // even if the sync fails partway through
   lastMdToSpSyncTimestamp = Date.now();
 
@@ -170,18 +170,18 @@ const handleMdToSpSync = async (config: LocalUserCfg): Promise<void> => {
 
         // Verify sync state after file change sync
         const verificationResult = await verifySyncState(config);
-        logSyncVerification(verificationResult, 'MD to SP sync (file change)');
+        logSyncVerification(verificationResult, 'MD to WM sync (file change)');
 
-        // If there are still differences, trigger SP→MD sync to assign IDs
+        // If there are still differences, trigger WM→MD sync to assign IDs
         if (!verificationResult.isInSync) {
           console.log(
-            '[sync-md] MD to SP sync incomplete, triggering SP to MD sync to resolve remaining differences',
+            '[sync-md] MD to WM sync incomplete, triggering WM to MD sync to resolve remaining differences',
           );
 
           await spToMd(config);
 
           const finalVerification = await verifySyncState(config);
-          logSyncVerification(finalVerification, 'SP to MD sync (resolving differences)');
+          logSyncVerification(finalVerification, 'WM to MD sync (resolving differences)');
         }
       } catch (syncError) {
         console.error('[sync-md] Sync failed:', syncError);
@@ -203,7 +203,7 @@ const handleMdToSpSync = async (config: LocalUserCfg): Promise<void> => {
       type: 'ERROR',
     });
   } finally {
-    // Refresh the cooldown so SP hooks from the batch update are still
+    // Refresh the cooldown so WM hooks from the batch update are still
     // suppressed even if the sync itself took longer than SP_HOOK_COOLDOWN_MS
     lastMdToSpSyncTimestamp = Date.now();
 
@@ -226,12 +226,12 @@ const setupSpHooks = (config: LocalUserCfg): void => {
 };
 
 const handleSpChange = (config: LocalUserCfg): void => {
-  // Suppress SP hooks that fire as a side-effect of a recent MD→SP sync.
-  // Without this, the batch update from MD→SP triggers ANY_TASK_UPDATE,
-  // which would start an SP→MD sync, write the file, and the file watcher
+  // Suppress WM hooks that fire as a side-effect of a recent MD→WM sync.
+  // Without this, the batch update from MD→WM triggers ANY_TASK_UPDATE,
+  // which would start a WM→MD sync, write the file, and the file watcher
   // would detect the change, creating a sync oscillation loop.
   if (Date.now() - lastMdToSpSyncTimestamp < SP_HOOK_COOLDOWN_MS) {
-    console.log('[sync-md] SP change suppressed - within cooldown after MD→SP sync');
+    console.log('[sync-md] WM change suppressed - within cooldown after MD→WM sync');
     return;
   }
 
@@ -240,35 +240,35 @@ const handleSpChange = (config: LocalUserCfg): void => {
   }
 
   console.log(
-    `[sync-md] SP change detected, debouncing for ${SYNC_DEBOUNCE_MS}ms (0.5 seconds)`,
+    `[sync-md] WM change detected, debouncing for ${SYNC_DEBOUNCE_MS}ms (0.5 seconds)`,
   );
 
-  // For SP changes, we always use the short debounce since the user is actively using SP
+  // For WM changes, we always use the short debounce since the user is actively using WM
   spToMdDebounceTimer = setTimeout(async () => {
     if (syncInProgress) return;
     // Re-check cooldown at timer fire time — the timer may have been set before
-    // an MD→SP sync started, and the cooldown prevents the resulting SP hook
-    // from triggering a redundant SP→MD sync
+    // an MD→WM sync started, and the cooldown prevents the resulting WM hook
+    // from triggering a redundant WM→MD sync
     if (Date.now() - lastMdToSpSyncTimestamp < SP_HOOK_COOLDOWN_MS) {
-      console.log('[sync-md] SP→MD debounce fired but within cooldown — skipping');
+      console.log('[sync-md] WM→MD debounce fired but within cooldown — skipping');
       return;
     }
     syncInProgress = true;
 
-    console.log('[sync-md] Starting SP to MD sync (disabling file watcher)');
+    console.log('[sync-md] Starting WM to MD sync (disabling file watcher)');
 
-    // Temporarily disable file watcher to prevent triggering another MD→SP sync
+    // Temporarily disable file watcher to prevent triggering another MD→WM sync
     stopFileWatcher();
 
     try {
       await spToMd(config);
 
-      // Verify sync state after SP change sync
+      // Verify sync state after WM change sync
       const verificationResult = await verifySyncState(config);
-      logSyncVerification(verificationResult, 'SP to MD sync (SP change)');
+      logSyncVerification(verificationResult, 'WM to MD sync (WM change)');
     } finally {
       // Re-enable file watcher
-      console.log('[sync-md] SP to MD sync complete, re-enabling file watcher');
+      console.log('[sync-md] WM to MD sync complete, re-enabling file watcher');
       startFileWatcher(config.filePath, () => {
         handleFileChange(config);
       });
@@ -290,10 +290,10 @@ const setupWindowFocusTracking = (): void => {
     isWindowFocused = isFocused;
     console.log(`[sync-md] Window focus changed: ${isFocused ? 'focused' : 'unfocused'}`);
 
-    // If window gains focus and we have a pending MD to SP sync, trigger it immediately
+    // If window gains focus and we have a pending MD to WM sync, trigger it immediately
     if (isFocused && !wasFocused && pendingMdToSpSync && mdToSpDebounceTimer) {
       console.log(
-        '[sync-md] Window gained focus, triggering pending MD to SP sync immediately',
+        '[sync-md] Window gained focus, triggering pending MD to WM sync immediately',
       );
       clearTimeout(mdToSpDebounceTimer);
       mdToSpDebounceTimer = null;

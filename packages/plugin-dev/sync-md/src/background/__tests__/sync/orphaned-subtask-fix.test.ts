@@ -6,7 +6,7 @@
 
 import { generateTaskOperations } from '../../sync/generate-task-operations';
 import { ParsedTask } from '../../sync/markdown-parser';
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 
 describe('Orphaned Subtask Fix - Issue #6021', () => {
   const projectId = 'test-project';
@@ -304,13 +304,13 @@ describe('Orphaned Subtask Fix - Issue #6021', () => {
     });
   });
 
-  describe('SP Task Parent Validation', () => {
-    it('should validate parent exists in SP tasks', () => {
+  describe('WM Task Parent Validation', () => {
+    it('should validate parent exists in WM tasks', () => {
       const mdTasks: ParsedTask[] = [
         {
           id: 'child',
           title: 'Child Task',
-          parentId: 'sp-parent', // References SP task
+          parentId: 'sp-parent', // References WM task
           completed: false,
           isSubtask: true,
           depth: 1,
@@ -323,7 +323,7 @@ describe('Orphaned Subtask Fix - Issue #6021', () => {
       const spTasks: Task[] = [
         {
           id: 'sp-parent',
-          title: 'SP Parent Task',
+          title: 'WM Parent Task',
           isDone: false,
           parentId: null,
           projectId,
@@ -335,11 +335,11 @@ describe('Orphaned Subtask Fix - Issue #6021', () => {
       const createOps = operations.filter((op) => op.type === 'create');
       const childOp = createOps.find((op) => op.data.title === 'Child Task');
 
-      // Should keep parent reference since it exists in SP
+      // Should keep parent reference since it exists in WM
       expect(childOp!.data.parentId).toBe('sp-parent');
     });
 
-    it('should reject parent ID that exists in SP but is itself a subtask', () => {
+    it('should reject parent ID that exists in WM but is itself a subtask', () => {
       const mdTasks: ParsedTask[] = [
         {
           id: 'child',
@@ -357,14 +357,14 @@ describe('Orphaned Subtask Fix - Issue #6021', () => {
       const spTasks: Task[] = [
         {
           id: 'sp-parent',
-          title: 'SP Parent',
+          title: 'WM Parent',
           isDone: false,
           parentId: null,
           projectId,
         } as Task,
         {
           id: 'sp-subtask',
-          title: 'SP Subtask',
+          title: 'WM Subtask',
           isDone: false,
           parentId: 'sp-parent', // This is a subtask, not a root task
           projectId,

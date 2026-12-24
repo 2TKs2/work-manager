@@ -1,4 +1,3 @@
 <!-- pyml disable md041 -->
-If you have further questions, please refer to the [discussions page](https://github.com/super-productivity/super-productivity/discussions).
 
-Most of these pages are also published at [super-productivity.com/docs](https://super-productivity.com/docs/).
+If you have further questions, please open an [issue](https://github.com/2TKs2/work-manager/issues).

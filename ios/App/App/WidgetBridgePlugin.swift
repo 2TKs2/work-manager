@@ -2,7 +2,7 @@ import Foundation
 import Capacitor
 import WidgetKit
 
-/// Bridges the Angular widget layer to the SupWidget WidgetKit extension.
+/// Bridges the Angular widget layer to the WorkManagerWidget WidgetKit extension.
 ///
 /// The web side (`src/app/features/widget/widget-bridge.ts`) is the ONLY
 /// writer of the `widget_data` blob; done-taps from the widget flow back the

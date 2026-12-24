@@ -93,35 +93,28 @@ describe('buildIdbOpenErrorMessage', () => {
       });
     });
 
-    // These two commands are the only channel-specific instructions left, so
-    // they carry the whole risk of being wrong. Asserted in FULL: a partial
-    // match (e.g. just 'flatpak update') passes with a wrong id, and a wrong id
-    // makes the single command we hand a locked-out user fail. Sources of truth
-    // are the store links in README.md; they differ from the mac/Capacitor
-    // appId `com.super-productivity.app`, which is what a careless grep finds.
-    //
-    // The sudo asymmetry is deliberate and verified against polkit policy:
-    // snapd's io.snapcraft.snapd.manage is `auth_admin_keep` (bare command dies
-    // with "access denied"), while org.freedesktop.Flatpak.app-update is
-    // `allow_active=yes` — adding sudo there would break --user installs.
-    it('points Snap users at their own update channel, with sudo', () => {
+    // The app is in no Linux store, so a store command (`snap refresh`,
+    // `flatpak update`) would find nothing or somebody else's package.
+    it('sends Snap users to a newer snap on the releases page', () => {
       const msg = buildIdbOpenErrorMessage(
         versionError(),
         ctx({ channel: 'linux-snap' }),
       );
 
-      expect(msg).toContain('sudo snap refresh superproductivity');
+      expect(msg).toContain('newest snap over this one');
+      expect(msg).toContain('https://github.com/2TKs2/work-manager/releases');
+      expect(msg).not.toContain('snap refresh');
     });
 
-    it('points Flatpak users at flatpak update with the real Flathub id', () => {
+    it('sends Flatpak users to a newer Flatpak on the releases page', () => {
       const msg = buildIdbOpenErrorMessage(
         versionError(),
         ctx({ channel: 'linux-flatpak' }),
       );
 
-      expect(msg).toContain('flatpak update com.super_productivity.SuperProductivity');
-      expect(msg).not.toContain('com.super-productivity.app');
-      expect(msg).not.toContain('sudo flatpak');
+      expect(msg).toContain('newest Flatpak over this one');
+      expect(msg).toContain('https://github.com/2TKs2/work-manager/releases');
+      expect(msg).not.toContain('flatpak update');
     });
 
     // The line that actually resolved #9187 (a stale desktop shortcut). It now
@@ -171,7 +164,7 @@ describe('buildIdbOpenErrorMessage', () => {
       expect(msg).not.toContain('may need to be cleared');
       // Claims only what the app did: it never opened the database, so it
       // cannot vouch for the stored data itself.
-      expect(msg).toContain('Super Productivity did not change or delete anything');
+      expect(msg).toContain('Work Manager did not change or delete anything');
     });
   });
 
@@ -190,7 +183,7 @@ describe('buildIdbOpenErrorMessage', () => {
 
       expect(msg).toBe(
         'Database Error - Cannot Load Data\n\n' +
-          'Super Productivity cannot open its database. This may be caused by:\n\n' +
+          'Work Manager cannot open its database. This may be caused by:\n\n' +
           '- Low disk space\n' +
           '- Temporary file lock (try closing other tabs)\n' +
           '- Storage corruption\n\n' +

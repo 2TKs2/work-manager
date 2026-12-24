@@ -1,4 +1,4 @@
-import type { Project } from '@super-productivity/plugin-api';
+import type { Project } from '@work-manager/plugin-api';
 import {
   autoNumber,
   buildLines,

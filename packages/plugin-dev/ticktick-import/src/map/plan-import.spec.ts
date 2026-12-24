@@ -1,4 +1,4 @@
-import { BatchTaskCreate } from '@super-productivity/plugin-api';
+import { BatchTaskCreate } from '@work-manager/plugin-api';
 import { TickTickImportModel, TickTickTask } from '../parse/normalized-model';
 import { buildProjectTitles, planImport } from './plan-import';
 

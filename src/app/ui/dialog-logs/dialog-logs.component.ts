@@ -55,7 +55,7 @@ export class DialogLogsComponent {
 
   async shareFile(): Promise<void> {
     try {
-      await download('SP-logs.json', this.data.logs);
+      await download('work-manager-logs.json', this.data.logs);
     } catch (e) {
       Log.err('Log file share failed', e);
       this._snackService.open(T.DIALOG_LOGS.S_SHARE_FAILED);

@@ -3,7 +3,7 @@
     "B_INSTALL": {
       "IGNORE": "無視する",
       "INSTALL": "インストール",
-      "MSG": "Super ProductivityをPWAとしてインストールしますか？"
+      "MSG": "Work ManagerをPWAとしてインストールしますか？"
     },
     "B_OFFLINE": "インターネットに接続していません。課題プロバイダーデータの同期と要求は機能しません。",
     "B_SUPER_SYNC_ENCRYPTION": {
@@ -19,7 +19,7 @@
     },
     "B_SYNC_SAFETY": {
       "DISMISS": "今はしない",
-      "MSG": "Super Productivity をしばらくご利用いただいています。同期を設定して、データをバックアップし、すべてのデバイスで安全に保ちましょう。",
+      "MSG": "Work Manager をしばらくご利用いただいています。同期を設定して、データをバックアップし、すべてのデバイスで安全に保ちましょう。",
       "SETUP": "同期を設定"
     },
     "B_UPDATE_AVAILABLE": {
@@ -27,8 +27,8 @@
       "DOWNLOADING": "バージョン {{version}} をダウンロード中…",
       "FAILED": "アップデートできませんでした。代わりにダウンロードページからインストールできます。",
       "LATER": "後で",
-      "MSG": "Super Productivity の新しいバージョンがあります（{{version}}）。",
-      "READY": "バージョン {{version}} の準備ができました。Super Productivity は終了してインストールを行い、1～2分で再び開きます。",
+      "MSG": "Work Manager の新しいバージョンがあります（{{version}}）。",
+      "READY": "バージョン {{version}} の準備ができました。Work Manager は終了してインストールを行い、1～2分で再び開きます。",
       "RESTART": "今すぐ再起動",
       "UPDATE": "アップデート"
     },
@@ -106,8 +106,8 @@
   },
   "DONATE_PAGE": {
     "BUTTON_TEXT": "GitHub Sponsorsで寄付する",
-    "INTRO_1": "Super Productivityはコミュニティによって完全に支えられています。トラッキング、広告、データ収集は一切ありません。タスクはお使いのデバイスに保存されます。",
-    "INTRO_2": "このアプローチに価値を感じ、プロジェクトの健全な発展を支援したい場合、任意の寄付をいただけると大変ありがたいです。"
+    "INTRO_1": "Work Managerはオープンソースアプリ Super Productivity をベースにしています。トラッキング、広告、データ収集は一切ありません。タスクはお使いのデバイスに保存されます。",
+    "INTRO_2": "このアプリに価値を感じていただけたら、任意の寄付で Super Productivity の原作者を支援できます。"
   },
   "EXAMPLE_TASKS": {
     "GETTING_STARTED": {
@@ -119,7 +119,7 @@
     "IOS_SHARE": {
       "SAVE": "保存",
       "DESTINATION": "受信トレイ",
-      "NEXT_OPEN": "次回 Super Productivity を開いたときに追加されます",
+      "NEXT_OPEN": "次回 Work Manager を開いたときに追加されます",
       "SAVE_ERROR": "保存できませんでした。もう一度お試しください。",
       "IMPORT_ERROR": "共有されたコンテンツをインポートできませんでした。このデバイスに保持されています。アプリを開き直すと再試行します。",
       "INVALID": "リンクまたはテキスト（最大 100,000 文字）を共有してください。"
@@ -339,10 +339,10 @@
       "FEEDBACK_CONTRIBUTE_DESC": "コード、デザイン、翻訳など",
       "FEEDBACK_PRIVATE": "メンテナーにメール",
       "FEEDBACK_PRIVATE_DESC": "非公開のメッセージを送る",
-      "FEEDBACK_PUBLIC": "GitHub Discussions に投稿",
+      "FEEDBACK_PUBLIC": "GitHub Issues に投稿",
       "FEEDBACK_PUBLIC_DESC": "他の人が見て返信できます",
       "FEEDBACK_TITLE": "どのように協力しますか？",
-      "TITLE": "Super Productivity は気に入りましたか？",
+      "TITLE": "Work Manager は気に入りましたか？",
       "TXT": "これは有志による無料のオープンソースプロジェクトです — トラッキングも広告もありません。評価や短いメッセージが、より多くの人に届けるのに役立ちます。"
     },
     "DROPBOX": {
@@ -461,7 +461,7 @@
         "TOKEN": "アクセストークン"
       },
       "FORM_SECTION": {
-        "HELP": "<p>ここで SuperProductivity を設定し、日次計画ビューのタスク作成パネルで特定のリポジトリに対して未解決の Gitea 課題を一覧表示させることができます。それらは提案としてリストされ、課題へのリンクとそれに関する詳細情報が提供されます。</p> <p>さらに、すべてのオープン課題を自動的に追加してインポートすることもできます。</p><p>利用制限を通過してアクセスするには、アクセストークンを提供することができます。"
+        "HELP": "<p>ここで Work Manager を設定し、日次計画ビューのタスク作成パネルで特定のリポジトリに対して未解決の Gitea 課題を一覧表示させることができます。それらは提案としてリストされ、課題へのリンクとそれに関する詳細情報が提供されます。</p> <p>さらに、すべてのオープン課題を自動的に追加してインポートすることもできます。</p><p>利用制限を通過してアクセスするには、アクセストークンを提供することができます。"
       },
       "ISSUE_CONTENT": {
         "ASSIGNEE": "譲受人",
@@ -475,14 +475,14 @@
       }
     },
     "ISSUE": {
-      "CROSS_ORIGIN_BROWSER_WARNING": "この統合は、お使いのブラウザでは動作しない可能性があります。デスクトップ版またはAndroid版のSuper Productivityをダウンロードしてください！",
+      "CROSS_ORIGIN_BROWSER_WARNING": "この統合は、お使いのブラウザでは動作しない可能性があります。デスクトップ版またはAndroid版のWork Managerをダウンロードしてください！",
       "DEFAULT": {
         "ISSUE_STR": "課題",
         "ISSUES_STR": "課題"
       },
       "DEFAULT_NOTE_LABEL": "インポートしたタスクの既定メモ",
       "DEFAULT_PROJECT_DESCRIPTION": "課題から作成されたタスクに割り当てられたプロジェクト",
-      "DEFAULT_PROJECT_LABEL": "既定のSuper Productivityプロジェクト",
+      "DEFAULT_PROJECT_LABEL": "既定のWork Managerプロジェクト",
       "DEFAULT_TAGS_LABEL": "インポートしたタスクの既定タグ",
       "FORM": {
         "AUTO_ADD_TO_BACKLOG": "既定プロジェクトに自動インポート（既定プロジェクトが必要）",
@@ -632,7 +632,7 @@
     },
     "JIRA": {
       "BANNER": {
-        "BLOCK_ACCESS_MSG": "Jira：APIからの締め出しを防ぐために、アクセスはSuper Productivityによってブロックされています。あなたはおそらくあなたのJira設定をチェックするべきです！",
+        "BLOCK_ACCESS_MSG": "Jira：APIからの締め出しを防ぐために、アクセスはWork Managerによってブロックされています。あなたはおそらくあなたのJira設定をチェックするべきです！",
         "BLOCK_ACCESS_UNBLOCK": "ブロック解除"
       },
       "CFG_CMP": {
@@ -765,12 +765,12 @@
         "CHART_LOADING": "グラフを読み込み中...",
         "CHART_SAVED_TO_DEVICE": "グラフ画像をデバイスに保存しました",
         "CHART_SAVED_TO_PATH": "グラフ画像を{{path}}に保存しました",
-        "CHART_SHARE_TAGLINE": "Super Productivityアプリで作成",
+        "CHART_SHARE_TAGLINE": "Work Managerアプリで作成",
         "ENABLE_DAILY_SUMMARY": "日次サマリーを有効にする",
         "EVALUATION_OVER_TIME": "インパクトとエネルギーの推移",
         "FOCUS_SESSION_TRENDS": "フォーカスセッションの推移",
         "HEATMAP_SHARE_FAILED": "ヒートマップを共有できませんでした",
-        "HEATMAP_SHARE_TAGLINE": "{{title}} – Super Productivity アプリで",
+        "HEATMAP_SHARE_TAGLINE": "{{title}} – Work Manager アプリで",
         "HEATMAP_SHARED_TO_DEVICE": "ヒートマップをデバイスのストレージに保存しました",
         "HEATMAP_SHARED_TO_PATH": "ヒートマップを {{path}} に保存しました",
         "NO_ADDITIONAL_DATA_YET": "追加データはまだ収集されていません。そのためには、日次要約の「評価」パネルのフォームを使用してください。",
@@ -1247,7 +1247,7 @@
       },
       "D_DECRYPT_ERROR": {
         "CHANGE_PW_AND_DECRYPT": "ロックを解除",
-        "P1": "このデバイスでは同期されたタスクを復号できませんでした。パスワードの入力ミスか、別のデバイスで変更された可能性があります。まず、他のデバイスで使っているパスワードをもう一度入力してください。正しいパスワードでも失敗する場合は、同期データが破損している可能性があります。やり直す前に contact@super-productivity.com までご連絡ください。",
+        "P1": "このデバイスでは同期されたタスクを復号できませんでした。パスワードの入力ミスか、別のデバイスで変更された可能性があります。まず、他のデバイスで使っているパスワードをもう一度入力してください。正しいパスワードでも失敗する場合は、同期データが破損している可能性があります。やり直す前に https://github.com/2TKs2/work-manager/issues でご報告ください。",
         "P2_FORGOT_PW": "<strong>忘れた場合：</strong>まだ同期できるデバイスで同期設定を開き、「パスワードを変更」を選びます。その後、ここに新しいパスワードを入力してください。",
         "P3_START_OVER": "パスワードを復元できない場合は、同期サーバーをそのままにしておいてください。サーバー上のデータはそのまま保持されます。データを消去してこのデバイスからやり直すには、このウィンドウを閉じて、設定 → 同期とバックアップ → 同期 で<strong>強制上書き</strong>を使用してください。",
         "PASSWORD": "パスワード",
@@ -1372,7 +1372,7 @@
         "WAITING_TITLE": "ブラウザでサインインを完了してください"
       },
       "D_SYNC_FINISHED": {
-        "ADD_DEVICE": "別のデバイスを追加するには、そのデバイスで Super Productivity を開き、「同期」、「サインイン」の順に選択して、暗号化パスワードを入力してください。",
+        "ADD_DEVICE": "別のデバイスを追加するには、そのデバイスで Work Manager を開き、「同期」、「サインイン」の順に選択して、暗号化パスワードを入力してください。",
         "BACK": "タスクに戻る",
         "TASK_COUNT": "このデバイスのタスク: {{count}}",
         "TEXT": "このデバイスは同期済みです。新しい変更は自動的に同期されます。",
@@ -1553,7 +1553,7 @@
           "CAPTURE_CONNECTIONS": "接続済みのアシスタント",
           "CAPTURE_A_COPY_CODE": "接続コードをコピー",
           "CAPTURE_INFO": "AI アシスタントが受信トレイにタスクを追加できるようにします。アシスタントはタスクや同期データを読み取ることはできません。",
-          "CAPTURE_SHARE_INFO": "Android では、Super Productivity への共有もこの方法でスマートフォン上で暗号化して送信されるため、スマートフォンでアプリを開かなくても他のデバイスに届きます。",
+          "CAPTURE_SHARE_INFO": "Android では、Work Manager への共有もこの方法でスマートフォン上で暗号化して送信されるため、スマートフォンでアプリを開かなくても他のデバイスに届きます。",
           "CAPTURE_L_CLIENT_NAME": "アシスタント名",
           "CAPTURE_L_MCP_URL": "アシスタント用サーバー URL（MCP）",
           "CAPTURE_L_SETUP": "Claude Code: ターミナルでこれを実行",
@@ -1616,7 +1616,7 @@
           "PASSWORD_MIN_LENGTH": "パスワードは8文字以上である必要があります",
           "PASSWORDS_DONT_MATCH": "パスワードが一致しません",
           "REMOVE_ENCRYPTION_WARNING": "暗号化を解除すると、サーバー上のすべてのデータが削除され、暗号化なしでデータが再アップロードされます。すべてのデバイスで再設定が必要です。",
-          "SERVER_URL_DESCRIPTION": "公式サーバーを使用する場合はそのままにするか、カスタムサーバーURLを入力してください",
+          "SERVER_URL_DESCRIPTION": "元のプロジェクト Super Productivity のサーバーを使用する場合はそのままにするか、カスタムサーバーURLを入力してください",
           "SETUP_DISABLE_SUPERSYNC_BTN": "SuperSyncを無効にする",
           "SETUP_ENCRYPTION_BTN": "パスワードを設定",
           "SETUP_ENCRYPTION_PASSWORD_WARNING": "すべてのデバイスで同じパスワードを使用してください。忘れたパスワードはリモートデータの上書きでリセットできます。",
@@ -1639,22 +1639,22 @@
         },
         "ONEDRIVE": {
           "CLIENT_ID_DESCRIPTION": "Microsoft Entra アプリ登録のアプリケーション（クライアント）ID",
-          "INFO_TEXT": "Microsoft 365 の認証には OAuth を使用します。まずクライアントとテナントを入力してから認証してください。<strong>独自の Entra アプリ登録を使用しますか？</strong> デスクトップでは、「モバイルとデスクトップ アプリケーション」にリダイレクト URI <code>superproductivity://oauth-callback/onedrive</code> を登録し、「パブリック クライアント フローを許可する」を有効にして、委任された <code>Files.ReadWrite.AppFolder</code> 権限を付与してください。<a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive セットアップガイド</a>を参照してください。",
+          "INFO_TEXT": "Microsoft 365 の認証には OAuth を使用します。まずクライアントとテナントを入力してから認証してください。<strong>独自の Entra アプリ登録を使用しますか？</strong> デスクトップでは、「モバイルとデスクトップ アプリケーション」にリダイレクト URI <code>workmanager://oauth-callback/onedrive</code> を登録し、「パブリック クライアント フローを許可する」を有効にして、委任された <code>Files.ReadWrite.AppFolder</code> 権限を付与してください。<a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive セットアップガイド</a>を参照してください。",
           "L_CLIENT_ID": "アプリケーション（クライアント）ID",
           "L_SYNC_FOLDER_PATH": "同期フォルダーのパス",
           "L_TENANT_ID": "テナント ID",
           "L_USE_CUSTOM_APP": "独自の Microsoft Entra アプリ登録を使用",
           "OFFICIAL_MODE_INFO": "このアプリに組み込まれた Microsoft 365 サインインを使用します。独自の Entra アプリ登録が必要な場合にのみカスタムモードへ切り替えてください。",
           "PLATFORM_INFO": "OneDrive 同期はデスクトップ版とモバイル版のアプリでのみ利用でき、ブラウザ版では利用できません。",
-          "SYNC_FOLDER_PATH_DESCRIPTION": "OneDrive のアプリフォルダー内に保存されます（例: super-productivity）",
+          "SYNC_FOLDER_PATH_DESCRIPTION": "OneDrive のアプリフォルダー内に保存されます（例: work-manager）",
           "TENANT_ID_DESCRIPTION": "マルチテナント サインインには 'common' を使用してください",
           "USE_CUSTOM_APP_DESCRIPTION": "独自のアプリケーション（クライアント）ID を指定する場合に有効にしてください"
         },
         "TITLE": "同期",
         "WEB_DAV": {
-          "CORS_INFO": "<strong>ウェブブラウザーで使うには:</strong> Super Productivity からサーバーへの CORS リクエストを許可する必要があります。Nextcloud では、<a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> アプリで「https://app.super-productivity.com」を許可する方法があります。詳しくは<a href='https://github.com/nextcloud/server/issues/3131'>こちらの GitHub スレッド</a>をご覧ください。",
-          "D_SYNC_FOLDER_PATH": "同期ファイルが保存されるWebDAVサーバールートからの相対パス (例: '/super-productivity' または '/')。サーバーの内部ディレクトリパスではありません。",
-          "INFO": "<strong>警告：</strong>汎用のWebDAV同期は<strong>実験的な機能で、サポートなしの現状提供</strong>です。WebDAVの実装はサーバーごとに大きく異なり、同期の問題のほとんどはプロバイダー側の設定や仕様（CORS、認証、標準外の動作、ファイルロックなど）が原因で、<strong>Super Productivityが原因ではありません</strong>。個々のWebDAVサーバーの調査はできないため、プロバイダーに確認し、バグとして報告しないようお願いします。Nextcloudをお使いの場合は、専用のNextcloudオプションを使ってください。確実でサポートのある同期には、DropboxまたはSuperSyncをご検討ください。",
+          "CORS_INFO": "<strong>ウェブブラウザーで使うには:</strong> Work Manager からサーバーへの CORS リクエストを許可する必要があります。Nextcloud では、<a href='https://apps.nextcloud.com/apps/webapppassword'>webapppassword</a> アプリで Work Manager を開くアドレス（例：「https://work-manager.example.com」）を許可する方法があります。詳しくは<a href='https://github.com/nextcloud/server/issues/3131'>こちらの GitHub スレッド</a>をご覧ください。",
+          "D_SYNC_FOLDER_PATH": "同期ファイルが保存されるWebDAVサーバールートからの相対パス (例: '/work-manager' または '/')。サーバーの内部ディレクトリパスではありません。",
+          "INFO": "<strong>警告：</strong>汎用のWebDAV同期は<strong>実験的な機能で、サポートなしの現状提供</strong>です。WebDAVの実装はサーバーごとに大きく異なり、同期の問題のほとんどはプロバイダー側の設定や仕様（CORS、認証、標準外の動作、ファイルロックなど）が原因で、<strong>Work Managerが原因ではありません</strong>。個々のWebDAVサーバーの調査はできないため、プロバイダーに確認し、バグとして報告しないようお願いします。Nextcloudをお使いの場合は、専用のNextcloudオプションを使ってください。確実な同期には、DropboxまたはSuperSyncをご検討ください。",
           "L_BASE_URL": "ベースURL",
           "L_PASSWORD": "パスワード",
           "L_SYNC_FOLDER_PATH": "同期フォルダパス",
@@ -1692,16 +1692,16 @@
         "ENCRYPTION_PASSWORD_REQUIRED": "暗号化されたデータを受信しましたが、暗号化パスワードが設定されていません。同期設定で暗号化パスワードを設定してください。",
         "ENCRYPTION_REQUIRED_FOR_SUPERSYNC": "SuperSyncには暗号化が必要です。同期を続けるには暗号化パスワードを設定してください。",
         "ERROR_CORS": "WebDAV同期エラー:ネットワークリクエストが失敗しました。\n\nこれはCORSの問題かもしれません。以下を必ず確認してください:\n・WebDAVサーバーはクロスオリジンリクエストを許可しています\n• サーバーURLが正確かつアクセス可能です\n・インターネット接続が正常に動作しています",
-        "ERROR_PAYLOAD_TOO_LARGE": "同期エラー: データが大きすぎてアップロードできません。\n\nサイズまたは複雑さの上限を超えているため、同期サーバーがアップロードを拒否しました。データは同期されていませんが、このデバイスには残っています。\n\nサポートしますので、contact@super-productivity.com までご連絡ください。",
+        "ERROR_PAYLOAD_TOO_LARGE": "同期エラー: データが大きすぎてアップロードできません。\n\nサイズまたは複雑さの上限を超えているため、同期サーバーがアップロードを拒否しました。データは同期されていませんが、このデバイスには残っています。\n\nサポートしますので、https://github.com/2TKs2/work-manager/issues でご報告ください。",
         "ERROR_PERMISSION": "ファイルアクセスが拒否されました。ファイルシステムの権限を確認してください。",
         "ERROR_PERMISSION_FLATPAK": "ファイルアクセスが拒否されました。Flatsealでファイルシステム権限を付与するか、~/.var/app/内のパスを使用してください。",
-        "ERROR_PERMISSION_SNAP": "ファイルアクセスが拒否されました。'snap connect superproductivity:home'を実行するか、~/snap/superproductivity/common/内のパスを使用してください。",
+        "ERROR_PERMISSION_SNAP": "ファイルアクセスが拒否されました。'snap connect workmanager:home'を実行するか、~/snap/workmanager/common/内のパスを使用してください。",
         "ERROR_REMOTE_FILE_CORRUPTED": "リモート同期データを読み取れません（切り詰められているか破損している可能性があります）。ローカルデータは安全です。ローカルデータでリモートを上書きできます。",
         "ERROR_REMOTE_FILE_EMPTY": "リモート同期ファイルが空です。同期が中断された後に発生することがあります。ローカルデータでリモートを上書きしますか？",
         "ERROR_REMOTE_FILE_LOCKED": "リモート同期ファイルはサーバーによってロックされています。次回の同期試行で解決する可能性があります。",
         "ERROR_REMOTE_RESPONSE_NOT_SYNC_DATA": "同期サーバーが同期データではなく Web ページを返しました（ログイン、プロキシ、エラーページなど）。リモートのデータはおそらく無事です。サーバー URL、認証情報、ネットワークを確認してから再試行してください。問題が続く場合は、同期設定 →「強制上書き」でリモートを上書きできます。",
-        "ERROR_SYNC_VERSION_MISMATCH": "リモート同期データは互換性のない形式バージョンを使用しています。すべてのデバイスで同じバージョンのSuper Productivityを実行してください。",
-        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "同期に失敗しました: サーバーの証明書がこのデバイスで信頼されていないか、有効期限が切れているか、サーバーアドレスと一致しません。\n\n自己署名証明書またはプライベート CA の場合は、Android の設定で「CA 証明書」を検索し、そこでインストールしてください（「VPN とアプリのユーザー証明書」としてではありません）。証明書には、サーバーのアドレスがサブジェクト代替名（Subject Alternative Name）として記載されている必要があります。<a href=\"https://super-productivity.com/docs/how-to/sync-webdav-with-a-private-certificate-on-android/\" target=\"_blank\" rel=\"noopener\">手順ガイド</a>",
+        "ERROR_SYNC_VERSION_MISMATCH": "リモート同期データは互換性のない形式バージョンを使用しています。すべてのデバイスで同じバージョンのWork Managerを実行してください。",
+        "ERROR_UNTRUSTED_CERTIFICATE_ANDROID": "同期に失敗しました: サーバーの証明書がこのデバイスで信頼されていないか、有効期限が切れているか、サーバーアドレスと一致しません。\n\n自己署名証明書またはプライベート CA の場合は、Android の設定で「CA 証明書」を検索し、そこでインストールしてください（「VPN とアプリのユーザー証明書」としてではありません）。証明書には、サーバーのアドレスがサブジェクト代替名（Subject Alternative Name）として記載されている必要があります。<a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.25-Sync-WebDAV-with-a-Private-Certificate-on-Android.md\" target=\"_blank\" rel=\"noopener\">手順ガイド</a>",
         "WARN_CLIENT_ID_REGENERATED": "同期デバイスIDが無効だったため再生成されました。次回の同期で競合が発生する可能性があります。",
         "ERROR_UNABLE_TO_READ_REMOTE_DATA": "同期中にエラーが発生しました。リモートデータを読み取れません。暗号化を有効にしていて、ローカルパスワードがリモートデータの暗号化に使用されたパスワードと一致しない可能性があります。",
         "FINISH_DAY_SYNC_ERROR": "一日の終了処理中に同期エラーが発生しました。再度お試しください。",
@@ -1715,7 +1715,7 @@
         "INCOMPLETE_REMOTE_OPERATIONS": "ダウンロードした変更を最後まで適用できませんでした。データを保護するため、同期を一時停止しました。アプリを再起動して再試行してください。問題が続く場合は、バックアップを復元してください。",
         "INITIAL_SYNC_ERROR": "初回同期に失敗しました",
         "INTEGRITY_CHECK_FAILED": "データ整合性の問題が検出されました。自動修復を試みました。問題が発生した場合は、アプリを再読み込みしてください。",
-        "INTEGRITY_TAMPER_DETECTED": "同期を停止しました：サーバーから届いたデータが整合性チェックに失敗しました。ローカルデータは安全です。最新のデータがすべて揃っていると確認できた、更新済みのデバイスでバックアップをエクスポートし、同期の詳細設定で「強制上書き」を実行してください。完了するまで他のデバイスはオフラインにしてください。確認できない場合は操作を中止し、サポートにご連絡ください。",
+        "INTEGRITY_TAMPER_DETECTED": "同期を停止しました：サーバーから届いたデータが整合性チェックに失敗しました。ローカルデータは安全です。最新のデータがすべて揃っていると確認できた、更新済みのデバイスでバックアップをエクスポートし、同期の詳細設定で「強制上書き」を実行してください。完了するまで他のデバイスはオフラインにしてください。確認できない場合は操作を中止し、https://github.com/2TKs2/work-manager/issues でご報告ください。",
         "INVALID_AUTH_CODE": "認証コードが拒否されました。再度認証を行い、コードを正確にコピーしてください。",
         "INVALID_OPERATION_PAYLOAD": "無効な操作が検出されました。変更が保存されない可能性があります。再読み込みしてください。",
         "LEGACY_FORMAT_DETECTED": "同期形式が一致しません: リモートストレージは、異なる同期形式を使用する古いアプリバージョン（v16.x以前）によって最後に書き込まれました。すべてのデバイスを同じアプリバージョンに更新してください。「強制上書き」は、レガシーファイルの横に新しい形式を書き込むことでこのデバイスのブロックを解除します。古いデバイスがこのリモートに今後同期しない場合にのみ使用してください。そうしないと、それらのデバイスはこのデバイスと静かに分岐します。",
@@ -1729,7 +1729,7 @@
         "NETWORK_ERROR": "一時的なネットワークの問題により同期リクエストに失敗しました。変更はローカルに保持され、同期は再試行されます。",
         "NEWER_VERSION_AVAILABLE": "一部の変更はより新しいアプリバージョンからのものです。完全な互換性のためにアップデートを検討してください。",
         "OAUTH_STATE_INVALID": "OAuth state が一致しません。コールバック URL がこのデバイスのリクエストと一致しませんでした。もう一度認証してください。",
-        "ONEDRIVE_AUTH_FAILED": "OneDrive のサインインがトークン取得の段階で失敗しました（{{error}}）。通常は、Microsoft Entra アプリ登録がパブリック クライアントとして設定されていないことが原因です。<a href=\"https://super-productivity.com/docs/how-to/configure-sync-backend/#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive セットアップガイド</a>を参照してください。",
+        "ONEDRIVE_AUTH_FAILED": "OneDrive のサインインがトークン取得の段階で失敗しました（{{error}}）。通常は、Microsoft Entra アプリ登録がパブリック クライアントとして設定されていないことが原因です。<a href=\"https://github.com/2TKs2/work-manager/blob/master/docs/wiki/2.09-Configure-Sync-Backend.md#onedrive\" target=\"_blank\" rel=\"noopener\">OneDrive セットアップガイド</a>を参照してください。",
         "OPERATION_PERMANENTLY_FAILED": "一部の同期操作が失敗し、適用できませんでした。データが不完全な可能性があります。",
         "OVERWRITE_SERVER_FAILED": "サーバーデータの上書きに失敗しました: {{message}}",
         "PARTIAL_APPLY_FAILURE": "ダウンロードした変更の一部を適用できませんでした。データを守るため同期を一時停止しています。アプリを再起動してもう一度お試しください。",
@@ -1755,7 +1755,7 @@
         "UNSUPPORTED_MULTI_ENTITY_CONFLICT": "安全に統合できない変更があるため、同期を停止しました。「解決…」を選ぶか手動で同期して、残すバージョンを選んでください。片方のデータはすべて置き換えられます。次のコードをご報告ください：{{details}}",
         "UPLOAD_ERROR": "不明なアップロードエラー (設定は正しいですか？): {{err}}",
         "UPLOAD_REJECTED_REPEATEDLY": "変更を何回か続けてアップロードできませんでした。変更はこのデバイスに残り、同期は再試行を続けます。この状態が続く場合は、同期サーバーまたはプロキシの設定を確認してください。",
-        "UPLOAD_OPS_REJECTED": "同期サーバーが{{count}}件の変更を拒否したため、他のデバイスには反映されません。繰り返し起こる場合は contact@super-productivity.com までご連絡ください。",
+        "UPLOAD_OPS_REJECTED": "同期サーバーが{{count}}件の変更を拒否したため、他のデバイスには反映されません。繰り返し起こる場合は https://github.com/2TKs2/work-manager/issues でご報告ください。",
         "VECTOR_CLOCK_LIMIT_REACHED": "同期が{{originalSize}}台のデバイス/ブラウザーを追跡しており、{{maxSize}}の制限を超えています。非アクティブなデバイスエントリーが削除されました。問題が発生した場合は同期のリセットを検討してください。",
         "VERSION_TOO_OLD": "アプリのバージョンが同期データに対して古すぎます。アップデートしてください！",
         "VERSION_UNSUPPORTED": "同期できません：サポートが終了したバージョンのアプリのデータが含まれています。その手前で同期を停止しています。他のデバイスのアプリを更新すると解決する場合があります。",
@@ -2543,7 +2543,7 @@
       "KB_ENTER_TXT": "タスクのタイトルを入力して<kbd>Enter</kbd>キーを押します。<strong>違うタイトルのタスクが4つ以上になるまで繰り返してください</strong>。",
       "KB_FOCUSED_TITLE": "フォーカスされたタスク",
       "KB_FOCUSED_TXT": "最初のタスクの周りに<span class=\"shepherd-colored-border\">色付きの枠</span>が見えますか？タスクにフォーカスがあるという意味です。フォーカスを外すには、別の場所をクリックします。",
-      "KB_INTRO": "<p>Super Productivityを最も効率よく使う方法はキーボードショートカットです。大切なものはほんの少しなので、ご安心ください :)</p><p>ほとんどは{{path}}で設定できますが、まずは実際に使ってみましょう。</p>",
+      "KB_INTRO": "<p>Work Managerを最も効率よく使う方法はキーボードショートカットです。大切なものはほんの少しなので、ご安心ください :)</p><p>ほとんどは{{path}}で設定できますが、まずは実際に使ってみましょう。</p>",
       "KB_LOST_TITLE": "タスクにフォーカスする",
       "KB_LOST_TXT": "フォーカスがなくなったときは、{{key}}キーでいつでもメインのリストに移動し、最初のタスクにフォーカスできます。",
       "KB_MORE_TITLE": "その他のタスクショートカット",
@@ -2670,11 +2670,11 @@
     "IMPORT_FROM_MS_TODO": "Microsoft To Doからインポート",
     "IMPORT_FROM_TODOIST": "Todoist からインポート",
     "IMPORT_FROM_URL": "URLからインポート",
-    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "インポートしたいSuper ProductivityのバックアップJSONファイルの完全なURLを入力してください。",
+    "IMPORT_FROM_URL_DIALOG_DESCRIPTION": "インポートしたいWork ManagerのバックアップJSONファイルの完全なURLを入力してください。",
     "IMPORT_FROM_URL_DIALOG_TITLE": "URLからインポート",
     "OPEN_IMPORT_FROM_URL_DIALOG": "URLからインポート",
     "PRIVACY_EXPORT": "データをエクスポート（匿名化）",
-    "PRIVACY_EXPORT_DESCRIPTION": "匿名化されたデータをエクスポートする（デバッグ用に contact@super-productivity.com に送信する）。",
+    "PRIVACY_EXPORT_DESCRIPTION": "匿名化されたデータをエクスポートする（デバッグ用）。",
     "S_BACKUP_DOWNLOADED": "バックアップをエクスポートしました",
     "S_BACKUP_SAVED_TO": "バックアップを{{path}}に保存しました",
     "S_ERR_IMPORT_FAILED": "データのインポートに失敗しました",
@@ -2754,7 +2754,7 @@
       "BOARDS": "ビュー",
       "BOARDS_HINT": "サイドメニューに保存されたビューです。各ビューは、すべてのプロジェクトのタスクをタグ、プロジェクト、期日、完了状態で、カンバンボードやアイゼンハワーマトリックスのように 1 つ以上の列に表示します。",
       "DONATE_PAGE": "寄付ページ",
-      "DONATE_PAGE_HINT": "アプリの開発を支援する方法を案内するメニュー項目を表示します。",
+      "DONATE_PAGE_HINT": "Super Productivity の原作者を支援するためのメニュー項目を表示します。",
       "EXTEND_WITH_PLUGINS": "プラグインでさらに機能を探す",
       "FINISH_DAY": "一日を終了",
       "FINISH_DAY_HINT": "今日のタスクの下にあるボタンで、1 日のサマリーを開き、完了したタスクをアーカイブに移動します。",
@@ -2815,7 +2815,7 @@
     },
     "CALENDARS": {
       "AUTO_IMPORT_FOR_CURRENT_DAY": "今日のイベントをタスクとして自動インポート",
-      "BROWSER_WARNING": "クロスオリジンと WebView の制限により、<b>この機能は Super Productivity のウェブブラウザー版と Android アプリ版では動作しない可能性が高いです。<br /> この機能を使うには<a href=\"https://super-productivity.com/download/\">デスクトップ版をダウンロード</a>してください！</b>",
+      "BROWSER_WARNING": "クロスオリジンと WebView の制限により、<b>この機能は Work Manager のウェブブラウザー版と Android アプリ版では動作しない可能性が高いです。<br /> この機能を使うには<a href=\"https://github.com/2TKs2/work-manager/releases\">デスクトップ版をダウンロード</a>してください！</b>",
       "CAL_COLOR": "カレンダーの色",
       "CAL_PATH": "ICalソースのURL",
       "CAL_NAME": "表示名（任意）",
@@ -2826,7 +2826,7 @@
       "FILTER_INCLUDE_REGEX": "正規表現に一致するイベントを含める（任意）",
       "FILTER_INCLUDE_REGEX_DESCRIPTION": "タイトルがこの正規表現に一致するイベントのみが表示されます。すべてのイベントを含める場合は空欄にしてください。例: meeting|standup",
       "INVALID_REGEX": "無効な正規表現",
-      "HELP": "カレンダーを統合してリマインドしたり、Super Productivity内でタスクとして追加することができます。統合はiCal形式を使用して動作します。この機能を使用するには、カレンダーにインターネット経由またはファイルシステム経由でアクセスできる必要があります。",
+      "HELP": "カレンダーを統合してリマインドしたり、Work Manager内でタスクとして追加することができます。統合はiCal形式を使用して動作します。この機能を使用するには、カレンダーにインターネット経由またはファイルシステム経由でアクセスできる必要があります。",
       "REFERENCE_CALENDAR": "参照カレンダー（表示のみ、タスク作成なし）",
       "SHOW_BANNER_THRESHOLD": "イベント前に通知Xを表示（無効は空白）"
     },
@@ -2915,7 +2915,7 @@
       "EXPAND_SUB_TASKS": "サブタスクを展開",
       "GLOBAL_ADD_NOTE": "新しいメモを追加",
       "GLOBAL_ADD_TASK": "新しいタスクを追加する",
-      "GLOBAL_SHOW_HIDE": "Super Productivityの表示/非表示",
+      "GLOBAL_SHOW_HIDE": "Work Managerの表示/非表示",
       "GLOBAL_TOGGLE_TASK_START": "最後のアクティブタスクのタイムトラッキングを切り替えます",
       "GLOBAL_TOGGLE_TASK_WIDGET": "タスクウィジェットを表示／非表示",
       "GO_TO_DAILY_AGENDA": "アジェンダに移動",
@@ -3054,7 +3054,7 @@
       "IS_LOCAL_REST_API_ENABLED_HINT": "ローカルのスクリプトが http://127.0.0.1:3876 を通じて実行中のアプリを操作できるようにします。リクエストには下に表示されるアクセストークンが必要です。トークンは公開せず、漏れた可能性がある場合は再生成してください。このコンピューターであなたのユーザーとして動作するアプリは、トークンを読み取ってタスクを変更できます。この設定はこのコンピューターだけに適用され、同期されません。",
       "LOCAL_REST_API_TOKEN": "アクセストークン",
       "LOCAL_REST_API_TOKEN_REGENERATE": "アクセストークンを再生成",
-      "LOCAL_REST_API_TOKEN_ERROR": "アクセストークンを保存できなかったため、API は動作していません。Super Productivity がデータフォルダーに書き込めるか確認してから、「再生成」でやり直してください。",
+      "LOCAL_REST_API_TOKEN_ERROR": "アクセストークンを保存できなかったため、API は動作していません。Work Manager がデータフォルダーに書き込めるか確認してから、「再生成」でやり直してください。",
       "LOCAL_REST_API_TOKEN_REGENERATE_ERROR": "新しいアクセストークンを保存できませんでした。以前のトークンは引き続き有効です。",
       "LOCAL_REST_API_TOGGLE_ERROR": "ローカル REST API の設定を保存できませんでした。",
       "LOCAL_REST_API_STATUS_LISTENING": "{{url}} で実行中",
@@ -3114,7 +3114,7 @@
       "DEFAULT_TASK_REMIND_OPTION": "タスク作成時にデフォルトリマインドオプションを選択してください",
       "DISABLE_REMINDERS": "すべてのリマインダーを無効にする",
       "DUE_DATE_NOTIFICATION_HOUR": "予定タスクを通知する時刻（0〜23時）",
-      "HELP": "<p><strong>重要:</strong> リマインダーはプッシュ通知ではなく<strong>ローカル通知</strong>を使用します。リマインダーがスケジュールされるためには、デバイスでアプリを少なくとも1回開く必要があります。他のデバイスで設定されたリマインダーは、対象デバイスでアプリが同期された後にのみ表示されます。</p><p><strong>iOS</strong>では、デバイス設定の「設定」>「通知」でSuper Productivityの通知が有効になっていることを確認してください。</p>",
+      "HELP": "<p><strong>重要:</strong> リマインダーはプッシュ通知ではなく<strong>ローカル通知</strong>を使用します。リマインダーがスケジュールされるためには、デバイスでアプリを少なくとも1回開く必要があります。他のデバイスで設定されたリマインダーは、対象デバイスでアプリが同期された後にのみ表示されます。</p><p><strong>iOS</strong>では、デバイス設定の「設定」>「通知」でWork Managerの通知が有効になっていることを確認してください。</p>",
       "IS_COUNTDOWN_BANNER_ENABLED": "リマインダーの期限前にカウントダウンバナーを表示する",
       "IS_FOCUS_WINDOW": "リマインダー発動時にアプリウィンドウをフォーカス",
       "NOTIFY_ON_DUE_DATE": "今日の予定のタスクを通知する",
@@ -3457,7 +3457,7 @@
     "ADD_UNASSIGNED_TASK": "未割り当てのタスクを追加",
     "CLAIM": "引き受ける",
     "CLAIM_ALREADY_TAKEN": "このタスクはすでに他の人が引き受けています。",
-    "CLAIM_IMPORT_FAILED": "タスクはPlainspaceで引き受けられましたが、Super Productivityがあなたのリストに追加できませんでした。",
+    "CLAIM_IMPORT_FAILED": "タスクはPlainspaceで引き受けられましたが、Work Managerがあなたのリストに追加できませんでした。",
     "CLAIM_POOL_TITLE": "引き受け可能なタスク",
     "CLAIM_REQUEST_FAILED": "このタスクを引き受けられませんでした。接続を確認してもう一度お試しください。",
     "CLAIM_SUCCESS": "タスクを引き受け、リストに追加しました。",
@@ -3492,7 +3492,7 @@
       "OTHER_ACCOUNT": "そのアカウントはこのプロジェクトのスペースのメンバーではありません。共有に使用したアカウントで接続してください。",
       "RATE_LIMITED": "試行回数が多すぎます。{{minutes}} 分待ってから、もう一度お試しください。",
       "REPLACE": "キーを置き換える",
-      "REPLACE_WARNING": "置き換えると古いキーは切断されます。他のデバイスの Super Productivity は同期時に新しいキーを受け取ります（同期していない場合は再接続を求められます）。古いキーを使用している他のアプリには新しいキーが必要です。",
+      "REPLACE_WARNING": "置き換えると古いキーは切断されます。他のデバイスの Work Manager は同期時に新しいキーを受け取ります（同期していない場合は再接続を求められます）。古いキーを使用している他のアプリには新しいキーが必要です。",
       "RESEND": "コードを再送信",
       "RESEND_IN": "{{seconds}} 秒後に再送信",
       "RETRY": "再試行",
@@ -3550,7 +3550,7 @@
     "SHARE_SUCCESS": "プロジェクトを Plainspace で共有しました。自分に割り当てられたタスクは自動的にインポートされます。",
     "SPACE_PICKER": {
       "CREATE_NEW": "新しいスペースを作成",
-      "DATA_NOTICE": "共有タスクのタイトル、完了状態、予定時刻は {{host}} に保存されます。メモ、サブタスク、記録した時間は Super Productivity に残ります。",
+      "DATA_NOTICE": "共有タスクのタイトル、完了状態、予定時刻は {{host}} に保存されます。メモ、サブタスク、記録した時間は Work Manager に残ります。",
       "DISCONNECT": "アカウントの接続を解除",
       "DISCONNECT_HINT": "接続を解除すると、保存されたアカウントがこのデバイスから削除されます。既存のプロジェクト連携は同期を続けます。停止するには、課題プロバイダーパネルで該当する Plainspace 連携をそれぞれ開き、歯車アイコン →「削除」を選んでください。",
       "ERROR": "Plainspace に接続できませんでした。接続とトークンが引き続き有効であることを確認して、もう一度お試しください。",
@@ -3689,7 +3689,7 @@
       "COPY_PROMPT": "AI 用のプロンプトをコピー",
       "COPY_FAILED": "クリップボードへのコピーに失敗しました。",
       "COPY_PROMPT_HINT": "コピーしたプロンプトを ChatGPT、Claude、Gemini などの AI チャットに貼り付けてください。その後、回答をここに貼り付けてください。",
-      "SAFETY_HINT": "プラグインはデータを読み取り、変更できます。新しいプラグインは、まずテストデータで試してください（例: test-app.super-productivity.com）。",
+      "SAFETY_HINT": "プラグインはデータを読み取り、変更できます。新しいプラグインは、まずテストデータで試してください。",
       "NEXT": "次へ: 回答を貼り付ける",
       "STEP_PASTE": "2. AI の回答を貼り付ける",
       "ANSWER_LABEL": "AI の回答全体",
@@ -3717,7 +3717,7 @@
     "NODE_EXECUTION_BRIDGE_UNAVAILABLE": "Node.js 実行ブリッジに接続できませんでした。プラグインを無効にしてから、もう一度有効にしてください。",
     "PLUGIN_LOAD_FAILED": "プラグイン「{{pluginName}}」を読み込めませんでした: {{error}}",
     "COMMUNITY_PLUGINS": "コミュニティプラグイン",
-    "COMMUNITY_WARNING": "コミュニティプラグインは Super Productivity チームによるレビューを受けていません。自己責任でインストールしてください。",
+    "COMMUNITY_WARNING": "コミュニティプラグインはレビューを受けていません。自己責任でインストールしてください。",
     "COMMUNITY_GET_LISTED": "あなたのプラグインをここに掲載する",
     "COMMUNITY_INSTALL": "v{{version}} をインストール",
     "COMMUNITY_UPDATE": "v{{version}} に更新",
@@ -3741,7 +3741,7 @@
       "TITLE_CHANGED": "このプラグインがデバイス外に送信するデータ（このバージョンで変更）",
       "NONE": "デバイス外にデータを送信しません。",
       "NOT_DECLARED": "このプラグインは送信するデータを明示していません。",
-      "DECLARED_BY_AUTHOR": "プラグインの作者による申告です。Super Productivity では確認できません。",
+      "DECLARED_BY_AUTHOR": "プラグインの作者による申告です。Work Manager では確認できません。",
       "USER_SERVER": "{{recipient}}（入力したサーバー。その運営者の規約に従います）",
       "ONLY_IF_TURNED_ON": "オンにした場合のみ: {{data}}",
       "PRIVACY_POLICY": "プライバシーポリシー",

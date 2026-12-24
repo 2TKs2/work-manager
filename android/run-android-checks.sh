@@ -19,7 +19,7 @@
 # exercises the real launcher, WebView and JS bridge instead.
 set -uo pipefail
 
-PACKAGE=com.superproductivity.superproductivity
+PACKAGE=com.twotk.workmanager
 DIAG=build/instrumentation-diagnostics
 mkdir -p "$DIAG"
 

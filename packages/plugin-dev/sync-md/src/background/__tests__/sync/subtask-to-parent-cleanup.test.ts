@@ -1,6 +1,6 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
-import { Task, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskUpdate } from '@work-manager/plugin-api';
 
 describe('Subtask to Parent Cleanup', () => {
   // Helper to create mock task
@@ -29,7 +29,7 @@ describe('Subtask to Parent Cleanup', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // This represents the current SP state where Task B is still a subtask of Task A
+    // This represents the current WM state where Task B is still a subtask of Task A
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'taskA',
@@ -101,7 +101,7 @@ describe('Subtask to Parent Cleanup', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // Current SP state: former-sub1 and former-sub2 are subtasks of root1
+    // Current WM state: former-sub1 and former-sub2 are subtasks of root1
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'root1',

@@ -1,8 +1,5 @@
 import { describe, it, expect, beforeAll, vi } from 'vitest';
-import type {
-  IssueProviderPluginDefinition,
-  PluginHttp,
-} from '@super-productivity/plugin-api';
+import type { IssueProviderPluginDefinition, PluginHttp } from '@work-manager/plugin-api';
 
 let definition: IssueProviderPluginDefinition;
 
@@ -97,7 +94,7 @@ describe('GitLab Plugin - manifest-facing config', () => {
     });
 
     it.each([
-      'super-productivity/super-productivity',
+      '2TKs2/work-manager',
       'group/subgroup/project',
       'my_group/my.project',
       'a.b-c/d_e',
@@ -396,9 +393,7 @@ describe('GitLab Plugin - timeTracking', () => {
     );
     expect(http.post.mock.calls[0][1].duration).toBe('2h');
     expect(http.post.mock.calls[1][1].duration).toBe('5m');
-    expect(http.post.mock.calls[0][1].summary).toMatch(
-      /^Submitted via Super Productivity on /,
-    );
+    expect(http.post.mock.calls[0][1].summary).toMatch(/^Submitted via Work Manager on /);
   });
 
   it('sends nothing for less than a minute', async () => {

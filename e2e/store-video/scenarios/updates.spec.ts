@@ -101,8 +101,8 @@ test.describe('@video updates reel', () => {
 
     const intro = await showEndCard(page, {
       title: 'A lot has changed.',
-      subtitle: 'Super Productivity · v18 → v19.1',
-      logo: { src: '/assets/icons/sp.svg', monochrome: true },
+      subtitle: 'Work Manager',
+      logo: { src: '/assets/icons/wm.svg', monochrome: true },
     });
     // Start on black so the loop seam is black-to-black.
     await loopBoundary(page, 'out', 0);
@@ -288,9 +288,9 @@ test.describe('@video updates reel', () => {
     markScene(page, 'Less busywork. More deep work.');
     await showEndCard(page, {
       title: 'Less busywork. More deep work.',
-      subtitle: 'Try Super Productivity 19.1',
-      stats: ['super-productivity.com'],
-      logo: { src: '/assets/icons/sp.svg', monochrome: true },
+      subtitle: 'Try Work Manager',
+      stats: ['github.com/2TKs2/work-manager'],
+      logo: { src: '/assets/icons/wm.svg', monochrome: true },
     });
     void themeCaption!.hide();
     await hold(3000);

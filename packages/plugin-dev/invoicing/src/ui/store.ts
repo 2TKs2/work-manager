@@ -1,4 +1,4 @@
-import type { PluginAPI, Project } from '@super-productivity/plugin-api';
+import type { PluginAPI, Project } from '@work-manager/plugin-api';
 import { TaskLike } from '../core/lines';
 import { parseSettings } from '../core/settings';
 import { Invoice, Settings } from '../core/types';

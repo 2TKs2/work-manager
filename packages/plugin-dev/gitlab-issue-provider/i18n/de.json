@@ -1,7 +1,7 @@
 {
   "CFG": {
     "PROJECT": "Vollständiger Pfad oder Benutzername / Projekt",
-    "PROJECT_HINT": "z.B. super-productivity/super-productivity",
+    "PROJECT_HINT": "z.B. my-group/my-project",
     "TOKEN": "Zugangstoken",
     "HOW_TO_GET_TOKEN": "Wie bekomme ich einen Token?",
     "SCOPE": "Bereich",
@@ -23,5 +23,5 @@
     "LABELS": "Labels",
     "DESCRIPTION": "Beschreibung"
   },
-  "FORM_HELP": "<p> Hier kannst du SuperProductivity so konfigurieren, dass offene GitLab-Issues (entweder die Online-Version oder eine selbst gehostete Instanz) für ein bestimmtes Projekt im Bereich zur Aufgabenerstellung in der täglichen Planungsansicht aufgelistet werden. Sie werden als Vorschläge angezeigt und enthalten einen Link zum Issue sowie weitere Informationen dazu. </p> <p> Außerdem kannst du alle offenen Issues automatisch zu deinem Aufgaben-Backlog hinzufügen und synchronisieren. </p>"
+  "FORM_HELP": "<p> Hier kannst du Work Manager so konfigurieren, dass offene GitLab-Issues (entweder die Online-Version oder eine selbst gehostete Instanz) für ein bestimmtes Projekt im Bereich zur Aufgabenerstellung in der täglichen Planungsansicht aufgelistet werden. Sie werden als Vorschläge angezeigt und enthalten einen Link zum Issue sowie weitere Informationen dazu. </p> <p> Außerdem kannst du alle offenen Issues automatisch zu deinem Aufgaben-Backlog hinzufügen und synchronisieren. </p>"
 }

@@ -28,11 +28,11 @@ describe('buildPluginPrompt', () => {
     expect(prompt).toContain('registerHook works without listing hooks there');
   });
 
-  it('links the API types of the app version when they could not be loaded', () => {
+  it('links the API types when they could not be loaded', () => {
     const prompt = buildPluginPrompt('Beep', '19.3.1', null);
 
     expect(prompt).toContain(
-      'https://raw.githubusercontent.com/super-productivity/super-productivity/v19.3.1/packages/plugin-api/src/types.ts',
+      'https://raw.githubusercontent.com/2TKs2/work-manager/master/packages/plugin-api/src/types.ts',
     );
     expect(prompt).toContain('ask me to paste the file instead of guessing');
     expect(prompt).not.toContain('```ts');
@@ -317,30 +317,29 @@ describe('buildPluginErrorReport', () => {
   it('names the closest real methods for an invented PluginAPI method', () => {
     const report = buildPluginErrorReport(
       'PluginAPI.showSnackbar is not a function',
-      '19.3.1',
       'focus-beep',
     );
 
     expect(report).toContain('PluginAPI.showSnackbar is not a function\n');
     expect(report).toContain('PluginAPI.showSnackbar does not exist. Did you mean:');
     expect(report).toContain('showSnack');
-    expect(report).toContain('/v19.3.1/packages/plugin-api/src/types.ts');
+    expect(report).toContain('/master/packages/plugin-api/src/types.ts');
   });
 
   it('passes other errors through without a hint', () => {
-    const report = buildPluginErrorReport("Unexpected token '}'", '19.3.1', 'x');
+    const report = buildPluginErrorReport("Unexpected token '}'", 'x');
 
     expect(report).toContain("with this error:\n\nUnexpected token '}'\n\nPlease fix it");
     expect(report).not.toContain('does not exist');
   });
 
   it('asks to keep the plugin id, so the fix replaces the installed plugin', () => {
-    const report = buildPluginErrorReport('boom', '19.3.1', 'focus-beep');
+    const report = buildPluginErrorReport('boom', 'focus-beep');
 
     expect(report).toContain('Keep "id": "focus-beep" in manifest.json');
   });
 
   it('asks for no id when nothing was installed yet', () => {
-    expect(buildPluginErrorReport('boom', '19.3.1', null)).not.toContain('Keep "id"');
+    expect(buildPluginErrorReport('boom', null)).not.toContain('Keep "id"');
   });
 });

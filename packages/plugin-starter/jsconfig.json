@@ -7,5 +7,5 @@
     "noEmit": true,
     "strict": true
   },
-  "include": ["*.js", "node_modules/@super-productivity/plugin-api/global.d.ts"]
+  "include": ["*.js", "node_modules/@work-manager/plugin-api/global.d.ts"]
 }

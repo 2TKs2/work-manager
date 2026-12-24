@@ -94,13 +94,13 @@ and do not un-pin the version.
 
 1. **"Smaller data model" is partial.** The pattern sub-model collapses (~14
    fields → 1 typed `recurrence` field), but `TaskRepeatCfg` stays ~18 fields
-   (task-template + SP-extension + tracking are irreducible). The real win is
+   (task-template + WM-extension + tracking are irreducible). The real win is
    **invariant-elimination** — a discriminated union makes "the fields disagree"
    _unrepresentable_, deleting the implicit-precedence bug class (e.g. "Nth-weekday
    anchor wins over `monthlyLastDay`") and shrinking `data-repair.ts`. Sell that,
    not byte-count.
 2. **"Covers everything" is true minus one carve-out.** RFC 5545 cannot express
-   "N days **after completion**", so `repeatFromCompletionDate` (SP's
+   "N days **after completion**", so `repeatFromCompletionDate` (WM's
    differentiator) stays a separate non-RRULE representation. The model is
    "RRULE-isomorphic + one carve-out", and the engine keeps two modes.
 
@@ -137,7 +137,7 @@ interface RecurrenceConfigPart {
   recurrence: RecurrencePattern;
   end: RecurrenceEnd;
   deletedInstanceDates: string[]; // wire name kept verbatim — `exDates` would be exactly the forbidden rename
-  // SP carve-out — not expressible in RFC 5545:
+  // WM carve-out — not expressible in RFC 5545:
   repeatFromCompletionDate?: boolean;
 }
 ```
@@ -164,7 +164,7 @@ Verified in `src/app/features/task-repeat-cfg/`:
 | **Last day of month**                                      | ✅ #7726       | `monthlyLastDay`; month-end clamp in `get-next-repeat-occurrence.util.ts:125-140` |
 | First day of month                                         | ✅             | quick-setting `MONTHLY_FIRST_DAY`                                                 |
 | Skip occurrence (EXDATE)                                   | ✅             | `deletedInstanceDates: string[]`                                                  |
-| After-completion recurrence                                | ✅ (SP-unique) | `repeatFromCompletionDate` + `getEffectiveRepeatStartDate`                        |
+| After-completion recurrence                                | ✅ (WM-unique) | `repeatFromCompletionDate` + `getEffectiveRepeatStartDate`                        |
 | Wait-for-completion (no pile-up)                           | ✅             | `waitForCompletion`                                                               |
 | Skip overdue instances                                     | ✅             | `skipOverdue`                                                                     |
 | Pause / resume                                             | ✅             | `isPaused`                                                                        |
@@ -213,7 +213,7 @@ Consequences:
 ## Phase 1 — Typed model + RRULE serializer + parity harness
 
 Independently shippable; the serializer unblocks the calendar two-way-sync
-roadmap's "SP doesn't generate RRULE" critical-path item.
+roadmap's "WM doesn't generate RRULE" critical-path item.
 
 ### 1.1 Add the typed `recurrence`/`end` fields (additive, not yet canonical)
 
@@ -233,20 +233,20 @@ import) uses ical.js parsing. Field mapping — must cover everything:
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `{freq, interval}`                                                                  | `FREQ=...;INTERVAL=...`                                                                                                               |
 | WEEKLY `byDay`                                                                      | `BYDAY=MO,WE,...` (WKST: see 1.3)                                                                                                     |
-| MONTHLY `on.monthDay`                                                               | `BYMONTHDAY=<n>` (n ≤ 28); 29–31 → clamp idiom `BYMONTHDAY=<n>,-1;BYSETPOS=1` (SP clamps to month-end, plain `BYMONTHDAY` skips)      |
+| MONTHLY `on.monthDay`                                                               | `BYMONTHDAY=<n>` (n ≤ 28); 29–31 → clamp idiom `BYMONTHDAY=<n>,-1;BYSETPOS=1` (WM clamps to month-end, plain `BYMONTHDAY` skips)      |
 | MONTHLY `on.lastDay`                                                                | `BYMONTHDAY=-1`                                                                                                                       |
 | MONTHLY `on.{week,day}`                                                             | `BYDAY=<week><DD>` (`-1`=last)                                                                                                        |
 | YEARLY `{month, day}`                                                               | `BYMONTH=<m>;BYMONTHDAY=<d>`; Feb-29 → same clamp idiom (`BYMONTH=2;BYMONTHDAY=29,-1;BYSETPOS=1`, clamps to Feb-28 in non-leap years) |
 | `end.count` / `end.until`                                                           | `COUNT=` / `UNTIL=` (end-of-day UTC)                                                                                                  |
 | `deletedInstanceDates`                                                              | `EXDATE` (export only; the wire field name stays verbatim)                                                                            |
 | `repeatFromCompletionDate`                                                          | **Not expressible** — serializer refuses/flags; such configs are export-incompatible by nature                                        |
-| `startTime`, `remindAt`, `waitForCompletion`, `skipOverdue`, subtask flags, `order` | SP extensions, out of band of RRULE — preserve                                                                                        |
+| `startTime`, `remindAt`, `waitForCompletion`, `skipOverdue`, subtask flags, `order` | WM extensions, out of band of RRULE — preserve                                                                                        |
 | `isPaused`                                                                          | No RRULE equivalent — serializer skips or flags a paused cfg (see below)                                                              |
 | `lastTaskCreationDay` / `lastTaskCreation`                                          | Internal creation cursor, out of band of RRULE — never exported, never derived from an imported rule                                  |
 
 `isPaused` short-circuits all occurrence generation
 (`store/task-repeat-cfg.selectors.ts:102,142`), so exporting a paused cfg as a
-live RRULE would promise occurrences SP never creates.
+live RRULE would promise occurrences WM never creates.
 
 The three MONTHLY rows are **not independent** — the engine resolves one anchor
 with fixed precedence: nth-weekday (`monthlyWeekOfMonth` + `monthlyWeekday`,
@@ -276,7 +276,7 @@ exactly this).
   (`getDiffInWeeks(startDate, d) % repeatEvery`,
   `get-next-repeat-occurrence.util.ts:88,95-96`), so a calendar-week `WKST`
   shifts bi-weekly (`INTERVAL=2`) occurrences. Counterexample: startDate Wed
-  2026-01-07, `INTERVAL=2`, `BYDAY=MO,FR` — SP fires Mon 01-12; `WKST=MO` fires
+  2026-01-07, `INTERVAL=2`, `BYDAY=MO,FR` — WM fires Mon 01-12; `WKST=MO` fires
   Mon 01-19.
 
 ### 1.4 Occurrence-parity golden master (the gate)
@@ -371,7 +371,7 @@ bounded-engine extensions:
 
 - No occurrences past `COUNT`/`UNTIL`, each freq, both CI timezones.
 - **Decide & test `COUNT` vs `exDates`:** does a skipped instance consume a count?
-  (ical.js counts pre-EXDATE; SP filters post-generation — pick "10 actual tasks"
+  (ical.js counts pre-EXDATE; WM filters post-generation — pick "10 actual tasks"
   vs "10 scheduled" deliberately and test it.)
 - `UNTIL` boundary: end day included, next day excluded.
 
@@ -450,23 +450,23 @@ So the real risk is feeding a **wrong DTSTART/anchor**, not "wrong engine":
 
 ## Appendix A — Competitor comparison
 
-Reference for "what users expect" (verified SP column as of 2026-06; the
+Reference for "what users expect" (verified WM column as of 2026-06; the
 remaining ❌ are the genuine targets — end conditions). Consolidated from the
 former `recurring-events-gap-analysis.md` / `recurring-events-industry-standards.md`.
 
-| Feature              | Google Calendar | Todoist | Things 3 | TickTick | Super Productivity |
-| -------------------- | --------------- | ------- | -------- | -------- | ------------------ |
-| Basic (D/W/M/Y)      | ✅              | ✅      | ✅       | ✅       | ✅                 |
-| Every N interval     | ✅              | ✅      | ✅       | ✅       | ✅                 |
-| Weekday selection    | ✅              | ✅      | ✅       | ✅       | ✅                 |
-| Nth weekday of month | ✅              | ✅      | ✅       | ✅       | ✅ (#6040)         |
-| Last day of month    | ✅              | ✅      | ✅       | ✅       | ✅ (#7726)         |
-| End after N times    | ✅              | ❌      | ❌       | ✅       | ❌ (Phase 3)       |
-| End on date          | ✅              | ❌      | ❌       | ✅       | ❌ (Phase 3)       |
-| After completion     | ❌              | ✅      | ✅       | ✅       | ✅ (carve-out)     |
-| Skip occurrence      | ✅              | ✅      | ✅       | ✅       | ✅                 |
-| Natural language     | ✅              | ✅      | ❌       | ❌       | ✅ (info text)     |
-| iCal export          | ✅              | ✅      | ❌       | ✅       | ❌ (Phase 1)       |
+| Feature              | Google Calendar | Todoist | Things 3 | TickTick | Work Manager   |
+| -------------------- | --------------- | ------- | -------- | -------- | -------------- |
+| Basic (D/W/M/Y)      | ✅              | ✅      | ✅       | ✅       | ✅             |
+| Every N interval     | ✅              | ✅      | ✅       | ✅       | ✅             |
+| Weekday selection    | ✅              | ✅      | ✅       | ✅       | ✅             |
+| Nth weekday of month | ✅              | ✅      | ✅       | ✅       | ✅ (#6040)     |
+| Last day of month    | ✅              | ✅      | ✅       | ✅       | ✅ (#7726)     |
+| End after N times    | ✅              | ❌      | ❌       | ✅       | ❌ (Phase 3)   |
+| End on date          | ✅              | ❌      | ❌       | ✅       | ❌ (Phase 3)   |
+| After completion     | ❌              | ✅      | ✅       | ✅       | ✅ (carve-out) |
+| Skip occurrence      | ✅              | ✅      | ✅       | ✅       | ✅             |
+| Natural language     | ✅              | ✅      | ❌       | ❌       | ✅ (info text) |
+| iCal export          | ✅              | ✅      | ❌       | ✅       | ❌ (Phase 1)   |
 
 ---
 
@@ -511,5 +511,5 @@ FREQ=MONTHLY;BYDAY=2TU                       # 2nd Tuesday
 FREQ=MONTHLY;BYDAY=-1FR                      # last Friday
 ```
 
-**Exceptions:** `EXDATE` excludes occurrences (= SP `deletedInstanceDates`);
+**Exceptions:** `EXDATE` excludes occurrences (= WM `deletedInstanceDates`);
 `RDATE` adds them (deferred — see "Genuinely missing").

@@ -1,6 +1,6 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
-import { Task, BatchTaskUpdate } from '@super-productivity/plugin-api';
+import { Task, BatchTaskUpdate } from '@work-manager/plugin-api';
 
 describe('Production Bug Reproduction', () => {
   // Helper to create mock task
@@ -34,7 +34,7 @@ describe('Production Bug Reproduction', () => {
       );
     });
 
-    // This represents the current SP state based on the logs
+    // This represents the current WM state based on the logs
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'xXKqQdbDd5dwtvHafeNCP',
@@ -66,7 +66,7 @@ describe('Production Bug Reproduction', () => {
       }),
     ];
 
-    console.log('=== EXISTING SP TASKS ===');
+    console.log('=== EXISTING WM TASKS ===');
     existingSpTasks.forEach((task) => {
       console.log(
         `${task.title} (${task.id}): parentId=${task.parentId}, subTaskIds=${JSON.stringify(task.subTaskIds)}`,
@@ -116,7 +116,7 @@ describe('Production Bug Reproduction', () => {
 
     const parsedTasks = parseMarkdown(markdown);
 
-    // SP state where c has been moved to root but still in a's subTaskIds
+    // WM state where c has been moved to root but still in a's subTaskIds
     const existingSpTasks: Task[] = [
       createMockTask({
         id: 'xXKqQdbDd5dwtvHafeNCP',

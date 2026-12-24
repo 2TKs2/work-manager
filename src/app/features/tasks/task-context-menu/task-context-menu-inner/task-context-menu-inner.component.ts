@@ -111,7 +111,7 @@ import {
   PluginTaskContextMenuEntryView,
   PluginTaskContextMenuRegistryService,
 } from '../../../../plugins/plugin-task-context-menu-registry.service';
-import { PluginTaskContextMenuTarget } from '@super-productivity/plugin-api';
+import { PluginTaskContextMenuTarget } from '@work-manager/plugin-api';
 import { getWontDoChanges } from '../../util/is-wont-do-task';
 import { Tag } from '../../../tag/tag.model';
 import { isSingleEmoji } from '../../../../util/extract-first-emoji';
@@ -210,7 +210,7 @@ export class TaskContextMenuInnerComponent implements OnInit, AfterViewInit, OnD
 
   protected readonly isTouchActive = isTouchActive;
   protected readonly T = T;
-  /** Only desktop registers the `superproductivity://` scheme a link opens with. */
+  /** Only desktop registers the `workmanager://` scheme a link opens with. */
   protected readonly isElectron = IS_ELECTRON;
   protected readonly PRIORITY_LEVELS = TASK_PRIORITY_LEVELS;
   protected readonly PRIORITY_LABEL_KEY = TASK_PRIORITY_LABEL_KEY;
@@ -752,7 +752,7 @@ export class TaskContextMenuInnerComponent implements OnInit, AfterViewInit, OnD
   }
 
   /**
-   * Copies a `superproductivity://open-task?id=` link (wiki 3.01 §4) so the
+   * Copies a `workmanager://open-task?id=` link (wiki 3.01 §4) so the
    * task can be referenced from notes or other tools.
    */
   async copyTaskLink(): Promise<void> {

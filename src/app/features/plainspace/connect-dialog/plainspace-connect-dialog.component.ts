@@ -22,7 +22,6 @@ import { DatePipe } from '@angular/common';
 import { TranslatePipe } from '@ngx-translate/core';
 import { firstValueFrom } from 'rxjs';
 import { T } from '../../../t.const';
-import { IS_ELECTRON } from '../../../app.constants';
 import {
   PlainspaceAccountService,
   PlainspaceConnectResult,
@@ -128,20 +127,12 @@ export class PlainspaceConnectDialogComponent {
   readonly host = this._data?.host || 'https://plainspace.org';
   // Trailing slash stripped so we never produce a double slash.
   private readonly _origin = this.host.replace(/\/+$/, '');
-  // Deep link to the dedicated "from Super Productivity" onboarding flow, which
-  // guides token creation — instead of dropping the user on the bare marketing
-  // host.
-  //
-  // On desktop we also pass a `?return=` deep link so the connect page can bounce
-  // the user back to the app. Only Electron registers the `superproductivity://`
-  // scheme (mobile uses a different one, web none), so gate it on IS_ELECTRON —
-  // otherwise the page would render dead "Open Super Productivity" buttons.
-  readonly connectUrl =
-    `${this._origin}/connect/super-productivity` +
-    (IS_ELECTRON
-      ? `?return=${encodeURIComponent('superproductivity://plainspace-connect')}`
-      : '');
-  // The host's own terms apply (self-hosters' included); SP copies no legal text.
+  // Deep link to Plainspace's onboarding flow for Super Productivity, which guides
+  // token creation — instead of dropping the user on the bare marketing host. No
+  // `?return=` link back to the app: the page accepts only the `superproductivity:`
+  // scheme of the original app and ignores any other.
+  readonly connectUrl = `${this._origin}/connect/super-productivity`;
+  // The host's own terms apply (self-hosters' included); WM copies no legal text.
   readonly legalParams = {
     termsUrl: `${this._origin}/terms`,
     privacyUrl: `${this._origin}/privacy`,

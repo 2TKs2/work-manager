@@ -239,12 +239,7 @@ test('macOS icon comparison rejects artwork drift beyond rounding noise', (t) =>
 for (const electronPlatformName of ['darwin', 'mas']) {
   test(`afterPack verifies the icon copied into a ${electronPlatformName} app`, async (t) => {
     const appOutDir = mkdtempSync(join(tmpdir(), 'sp-mac-icon-test-'));
-    const resourcesDir = join(
-      appOutDir,
-      'Super Productivity.app',
-      'Contents',
-      'Resources',
-    );
+    const resourcesDir = join(appOutDir, 'Work Manager.app', 'Contents', 'Resources');
     mkdirSync(resourcesDir, { recursive: true });
     copyFileSync(ICON_PATH, join(resourcesDir, 'icon.icns'));
     t.after(() => rmSync(appOutDir, { recursive: true, force: true }));
@@ -253,7 +248,7 @@ for (const electronPlatformName of ['darwin', 'mas']) {
       afterPack({
         electronPlatformName,
         appOutDir,
-        packager: { appInfo: { productFilename: 'Super Productivity' } },
+        packager: { appInfo: { productFilename: 'Work Manager' } },
       }),
     );
   });
@@ -268,7 +263,7 @@ test('afterPack rejects a packaged macOS icon that differs from the source', asy
   packagedIcon.writeUInt32BE(9, sourceIcon.length + 4);
 
   const appOutDir = mkdtempSync(join(tmpdir(), 'sp-mac-icon-test-'));
-  const resourcesDir = join(appOutDir, 'Super Productivity.app', 'Contents', 'Resources');
+  const resourcesDir = join(appOutDir, 'Work Manager.app', 'Contents', 'Resources');
   mkdirSync(resourcesDir, { recursive: true });
   writeFileSync(join(resourcesDir, 'icon.icns'), packagedIcon);
   t.after(() => rmSync(appOutDir, { recursive: true, force: true }));
@@ -278,7 +273,7 @@ test('afterPack rejects a packaged macOS icon that differs from the source', asy
       afterPack({
         electronPlatformName: 'darwin',
         appOutDir,
-        packager: { appInfo: { productFilename: 'Super Productivity' } },
+        packager: { appInfo: { productFilename: 'Work Manager' } },
       }),
     /does not match/,
   );

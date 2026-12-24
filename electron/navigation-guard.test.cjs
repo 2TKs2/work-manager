@@ -10,7 +10,7 @@ require('ts-node/register/transpile-only');
 const { isAppOriginUrl } = require(path.resolve(__dirname, 'navigation-guard.ts'));
 
 const DEV_APP_URL = 'http://localhost:4200';
-const PROD_APP_URL = 'file:///Applications/SP.app/Contents/Resources/index.html';
+const PROD_APP_URL = 'file:///Applications/WorkManager.app/Contents/Resources/index.html';
 
 test('dev: exact origin matches', () => {
   assert.equal(isAppOriginUrl('http://localhost:4200/', DEV_APP_URL), true);
@@ -81,7 +81,7 @@ test('prod: rejects different file:// targets', () => {
   );
   assert.equal(
     isAppOriginUrl(
-      'file:///Applications/SP.app/Contents/Resources/other.html',
+      'file:///Applications/WorkManager.app/Contents/Resources/other.html',
       PROD_APP_URL,
     ),
     false,
@@ -91,13 +91,13 @@ test('prod: rejects different file:// targets', () => {
 
 test('prod: rejects UNC / remote-host file:// even when pathname matches', () => {
   // Regression: `file://` URLs carry a host. A pathname-only check matched
-  // `file://192.168.1.100/Applications/SP.app/Contents/Resources/index.html`
+  // `file://192.168.1.100/Applications/WorkManager.app/Contents/Resources/index.html`
   // against the local `file:///…/index.html` because both pathnames are
-  // `/Applications/SP.app/Contents/Resources/index.html` — letting an
+  // `/Applications/WorkManager.app/Contents/Resources/index.html` — letting an
   // attacker-controlled UNC host load in the privileged window.
   assert.equal(
     isAppOriginUrl(
-      'file://192.168.1.100/Applications/SP.app/Contents/Resources/index.html',
+      'file://192.168.1.100/Applications/WorkManager.app/Contents/Resources/index.html',
       PROD_APP_URL,
     ),
     false,
@@ -105,7 +105,7 @@ test('prod: rejects UNC / remote-host file:// even when pathname matches', () =>
   );
   assert.equal(
     isAppOriginUrl(
-      'file://attacker.example.com/Applications/SP.app/Contents/Resources/index.html',
+      'file://attacker.example.com/Applications/WorkManager.app/Contents/Resources/index.html',
       PROD_APP_URL,
     ),
     false,

@@ -42,7 +42,7 @@ on pause, shipped in v20.0.0). It adds one piece neither note designs:
 [17. Review](#17-review)
 
 Path prefix for Kotlin files:
-`android/app/src/main/java/com/superproductivity/superproductivity/`.
+`android/app/src/main/java/com/twotk/workmanager/`.
 
 ## 1. Short answer
 

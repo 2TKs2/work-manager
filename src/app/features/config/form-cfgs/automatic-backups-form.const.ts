@@ -22,7 +22,7 @@ export const getAutomaticBackUpFormCfg = (
   title: T.GCF.AUTO_BACKUPS.TITLE,
   key: 'localBackup',
   help: T.GCF.AUTO_BACKUPS.HELP,
-  docsUrl: `${DOCS_URL}how-to/restore-data-from-backup/`,
+  docsUrl: `${DOCS_URL}2.02-Restore-Data-From-Backup.md`,
   actions,
   items: [
     ...(lastBackupInfo

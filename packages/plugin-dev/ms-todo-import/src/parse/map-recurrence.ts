@@ -1,4 +1,4 @@
-import { PluginTaskRepeatCfgSchedule } from '@super-productivity/plugin-api';
+import { PluginTaskRepeatCfgSchedule } from '@work-manager/plugin-api';
 
 type Schedule = PluginTaskRepeatCfgSchedule;
 
@@ -46,8 +46,8 @@ const sameSet = (a: string[], b: string[]): boolean =>
   a.length === b.length && b.every((d) => a.includes(d));
 
 /**
- * To Do counts "every N weeks" in weeks that begin on `firstDayOfWeek`; Super
- * Productivity counts 7-day blocks from the start date. They agree only when
+ * To Do counts "every N weeks" in weeks that begin on `firstDayOfWeek`; Work
+ * Manager counts 7-day blocks from the start date. They agree only when
  * no repeat day falls before the start's weekday within To Do's week.
  */
 const keepsWeekBoundaries = (days: string[], start: Date, firstDay: string): boolean => {

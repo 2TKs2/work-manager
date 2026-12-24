@@ -1,6 +1,6 @@
 // The iframe's links to the host: PluginAPI calls and messages to plugin.js.
 
-import type { PluginAPI } from '@super-productivity/plugin-api';
+import type { PluginAPI } from '@work-manager/plugin-api';
 import type { WriteApi } from '../core/apply';
 import type { RequestFn } from '../core/claude';
 import type { Settings } from '../core/settings';
@@ -57,7 +57,7 @@ export const readSnapshot = async (
   currentTaskId: string | null,
 ): Promise<Snapshot> => {
   if (!PluginAPI.getDayContext)
-    throw new Error('Update Super Productivity to use this plugin.');
+    throw new Error('Update Work Manager to use this plugin.');
   const [tasks, projects, tags, day] = await Promise.all([
     PluginAPI.getTasks(),
     PluginAPI.getAllProjects(),

@@ -8,7 +8,7 @@ import { PlainspaceIssue } from './plainspace-issue.model';
 
 export const PLAINSPACE_ISSUE_CONTENT_CONFIG: IssueContentConfig<PlainspaceIssue> = {
   issueType: 'PLAINSPACE' as IssueProviderKey,
-  // Title, done state and schedule are mirrored onto the SP task itself, so the
+  // Title, done state and schedule are mirrored onto the WM task itself, so the
   // panel would only echo them. Surface just what the task doesn't already show:
   // whether it recurs in Plainspace, and a link back to open it there.
   fields: [

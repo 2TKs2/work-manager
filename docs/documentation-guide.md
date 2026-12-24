@@ -1,6 +1,6 @@
 # Documentation Guide
 
-Rules and conventions for Super Productivity's documentation.
+Rules and conventions for Work Manager's documentation.
 The [Diátaxis skill](../.agents/skills/diataxis/SKILL.md) owns how a public page is planned, written, and verified.
 
 ## The three documentation sets
@@ -8,7 +8,7 @@ The [Diátaxis skill](../.agents/skills/diataxis/SKILL.md) owns how a public pag
 | Set             | Location                  | Role                                                           |
 | --------------- | ------------------------- | -------------------------------------------------------------- |
 | Public docs     | [`docs/public/`](public/) | User, contributor, and integrator docs, organized by Diátaxis. |
-| Legacy wiki     | [`docs/wiki/`](wiki/)     | Website docs source; migration to public docs is in progress.  |
+| Legacy wiki     | [`docs/wiki/`](wiki/)     | Help pages the app links; migration to public docs is ongoing. |
 | Maintainer docs | [`docs/`](README.md)      | Internal guides, decisions, runbooks, plans, and research.     |
 
 Canonical prose lives in `docs/public/` once a page exists; until then, the legacy wiki owns the user-facing description.
@@ -35,15 +35,14 @@ Public pages follow these rules:
 
 During the migration, do not duplicate a fact in both `docs/public/` and `docs/wiki/`.
 Convert a wiki note by creating the quadrant-pure public page first and then redirect the reader to the updated page.
-Never move or restructure `docs/wiki/` without warning: super-productivity.com/docs publishes it under URLs that the app and README link (see [the wiki style guide](wiki/0.01-Style-Guide.md#published-website-docs)), and [`wiki-sync.yml`](../.github/workflows/wiki-sync.yml) replaces each GitHub Wiki page with a stub linking to that URL ([`tools/wiki-stubs.js`](../tools/wiki-stubs.js), which follows the website's URL rules).
+Never move or rename a file in `docs/wiki/` or `docs/public/` without warning: the app and the README link them on GitHub (see [the wiki style guide](wiki/0.01-Style-Guide.md#links-from-the-app)).
 
 Updating links in the same PR does not reach app versions already released, which keep their URLs.
-For a page the app links, keep its website route and linked headings, or add a redirect in `nginx/plesk-additional-directives.conf` in the landing-page repository.
-Keep a replaced wiki note as a stub that points to the new page, because older translations still link the GitHub Wiki.
+Keep a replaced wiki note as a stub that points to the new page.
 
 ### Features not in a release yet
 
-super-productivity.com/docs publishes `master` every day, but users run the latest stable release.
+The app links the docs on `master`, but users run the latest stable release.
 When a page documents behavior that no release contains yet, add this note after the page's opening summary or first paragraph, or under the heading of the section that covers the new behavior:
 
 ```markdown
@@ -52,7 +51,7 @@ When a page documents behavior that no release contains yet, add this note after
 ```
 
 Use the exact words `Not released yet` so the release step can find every note.
-Keep the note apart from other blockquotes by a paragraph; two adjacent blockquotes fail markdownlint (MD028), and a note before a public page's summary line hides the summary from the website's meta description.
+Keep the note apart from other blockquotes by a paragraph; two adjacent blockquotes fail markdownlint (MD028).
 Write the rest of the page for the released state; do not hedge every sentence.
 The release step removes the notes: see [the release runbook](release-and-publishing.md#prepare-a-version).
 
@@ -60,7 +59,7 @@ The release step removes the notes: see [the release runbook](release-and-publis
 
 Until a note is migrated, the old wiki rules still apply.
 Read [`0.00-Wiki-Structure-and-Organization.md`](wiki/0.00-Wiki-Structure-and-Organization.md) before editing.
-The wiki's flat structure, wiki-style links, and numbering exist for the GitHub Wiki mirror.
+The wiki's flat structure and numbering come from the GitHub Wiki it was written for.
 
 ### Common change targets
 
@@ -88,7 +87,7 @@ If you are unsure which note to edit, ask before writing.
 
 ### Wiki checks
 
-Wiki notes are linted in CI before the GitHub Wiki stubs are updated.
+Wiki notes are linted in CI.
 Run the local checks before submitting:
 
 ```bash

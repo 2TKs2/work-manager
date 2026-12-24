@@ -36,8 +36,8 @@ describe('pathToFileUrl', () => {
 });
 
 describe('isCustomClipboardImageUrl', () => {
-  const folder = 'C:\\Users\\Acer\\AppData\\Roaming\\superProductivity\\Tes Gambar';
-  const prefix = 'file:///C:/Users/Acer/AppData/Roaming/superProductivity/Tes%20Gambar';
+  const folder = 'C:\\Users\\Acer\\AppData\\Roaming\\workManager\\Tes Gambar';
+  const prefix = 'file:///C:/Users/Acer/AppData/Roaming/workManager/Tes%20Gambar';
 
   it('recognizes a saved image in the configured folder', () => {
     expect(isCustomClipboardImageUrl(`${prefix}/clip-123-abc.png`, folder)).toBeTrue();

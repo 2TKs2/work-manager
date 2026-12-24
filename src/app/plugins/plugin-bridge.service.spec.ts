@@ -8,7 +8,7 @@ import {
 } from '../features/tasks/store/task.selectors';
 import { of } from 'rxjs';
 import { PluginBridgeService } from './plugin-bridge.service';
-import { PluginShortcutCfg } from '@super-productivity/plugin-api';
+import { PluginShortcutCfg } from '@work-manager/plugin-api';
 import { selectAllSimpleCounters } from '../features/simple-counter/store/simple-counter.reducer';
 import {
   updateSimpleCounter,
@@ -52,7 +52,7 @@ import { T } from '../t.const';
 import { INBOX_PROJECT } from '../features/project/project.const';
 import { Project } from '../features/project/project.model';
 import { PluginTaskContextMenuRegistryService } from './plugin-task-context-menu-registry.service';
-import { PluginManifest } from '@super-productivity/plugin-api';
+import { PluginManifest } from '@work-manager/plugin-api';
 import { TaskMoveToProjectService } from '../features/tasks/task-move-to-project.service';
 import { TaskRepeatCfgService } from '../features/task-repeat-cfg/task-repeat-cfg.service';
 import { TaskRepeatCfg } from '../features/task-repeat-cfg/task-repeat-cfg.model';

@@ -116,7 +116,7 @@ describe('PluginManagementComponent', () => {
       minSupVersion: '1.0.0',
       hooks: [],
       permissions: [],
-      author: '  Super Productivity  ',
+      author: '  Work Manager  ',
     };
 
     expect(
@@ -125,7 +125,7 @@ describe('PluginManagementComponent', () => {
         loaded: false,
         isEnabled: false,
       }),
-    ).toBe('Super Productivity');
+    ).toBe('Work Manager');
   });
 
   it('hides missing or blank plugin authors', () => {

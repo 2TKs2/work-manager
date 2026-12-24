@@ -421,7 +421,7 @@ test('rejects unsafe ids and sanitizes self-declared display strings', async () 
   }
 
   // A crafted name cannot inject an extra dialog line and is length-capped.
-  const craftedName = `${'A'.repeat(500)}\nVerified by Super Productivity`;
+  const craftedName = `${'A'.repeat(500)}\nVerified by Work Manager`;
   const grant = await callIpc(
     'PLUGIN_REQUEST_NODE_EXECUTION_GRANT',
     webContents,
@@ -430,7 +430,7 @@ test('rejects unsafe ids and sanitizes self-declared display strings', async () 
   );
   assert.equal(typeof grant.token, 'string');
   const detail = dialogCalls[dialogCalls.length - 1][1].detail;
-  assert.equal(detail.includes('Verified by Super Productivity'), false);
+  assert.equal(detail.includes('Verified by Work Manager'), false);
   assert.ok(detail.includes('…'));
 });
 
@@ -699,8 +699,8 @@ test('mints the grant before persisting consent (persist is best-effort, never g
 
 test('spawn path runs the script with process.execPath, never a bare node lookup', async () => {
   // REGRESSION: the spawn path used `execPath.includes('electron') ? execPath : 'node'`.
-  // In a packaged app the executable name contains no "electron" (e.g. "Super
-  // Productivity"), and the child env below has no PATH, so spawn('node') could only
+  // In a packaged app the executable name contains no "electron" (e.g. "Work
+  // Manager"), and the child env below has no PATH, so spawn('node') could only
   // resolve through the execvp fallback (/usr/bin:/bin) — ENOENT on most machines.
   // The executor must always use its own binary in node mode.
   loadModule();

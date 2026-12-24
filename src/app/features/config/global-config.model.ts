@@ -480,7 +480,7 @@ export interface ConfigFormSection<FormModel> {
   title: string;
   key: GlobalConfigFormSectionKey | ProjectCfgFormKey;
   help?: string;
-  /** super-productivity.com/docs page linked under `help`; keep its route stable, released apps link it. */
+  /** Page in docs/wiki linked under `help`; keep its file name stable, released apps link it. */
   docsUrl?: string;
   customSection?: CustomCfgSection;
   items?: LimitedFormlyFieldConfig<FormModel>[];

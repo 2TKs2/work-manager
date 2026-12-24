@@ -1,12 +1,12 @@
 ---
 title: Separate work and private tasks
 type: how-to
-domain: super-productivity
+domain: work-manager
 ---
 
 # Separate work and private tasks
 
-> **How-to guide**: Shows how to keep work and private tasks apart in Super Productivity and still plan both in one Today.
+> **How-to guide**: Shows how to keep work and private tasks apart in Work Manager and still plan both in one Today.
 > Use it when one list mixes your job with the rest of your life.
 
 The app has no separate "area" above projects.
@@ -70,7 +70,7 @@ Today lists the tasks of both, grouped or filtered the way you chose.
 
 ## Related
 
-- [Your first week with Super Productivity](../explanation/your-first-week.md) — projects, tags, and Today explained
-- [Projects vs tags](https://super-productivity.com/docs/explanation/project-view/#projects-vs-tags) — when to use which
-- [Short syntax](https://super-productivity.com/docs/reference/short-syntax/) — `+project`, `#tag`, and more in the title
+- [Your first week with Work Manager](../explanation/your-first-week.md) — projects, tags, and Today explained
+- [Projects vs tags](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/4.06-Project-View.md#projects-vs-tags) — when to use which
+- [Short syntax](https://github.com/2TKs2/work-manager/blob/master/docs/wiki/3.04-Short-Syntax.md) — `+project`, `#tag`, and more in the title
 - [Time-block your day](time-block-your-day.md) — fit both sides into the hours of a day

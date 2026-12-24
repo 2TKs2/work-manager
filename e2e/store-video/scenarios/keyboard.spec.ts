@@ -1,10 +1,10 @@
 /**
- * Keyboard reel — five-beat choreography demonstrating Super Productivity's
+ * Keyboard reel — five-beat choreography demonstrating Work Manager's
  * keyboard-first design. Each beat anchors a visible keycap chip to a real
  * `page.keyboard.press()` so the cause-and-effect reads honestly: the chip
  * appears, the shortcut fires, the app reacts.
  *
- *   Lead-in       Black fades to SP task list.
+ *   Lead-in       Black fades to WM task list.
  *   1  "Keyboard-first." tagline overlay.
  *   2  Shift+A → global add-task-bar opens, types "Read book 30m", Enter.
  *   3  J / K   → moves task focus down then back up, with both chips.
@@ -40,9 +40,9 @@ const parkCursor = async (page: import('@playwright/test').Page): Promise<void> 
 };
 
 /**
- * Aggressively clear CDK overlay blockers that swallow SP's keyboard shortcuts.
+ * Aggressively clear CDK overlay blockers that swallow WM's keyboard shortcuts.
  *
- * SP's `ShortcutService.handleKeyDown` bails when `_hasOpenCdkOverlay` finds
+ * WM's `ShortcutService.handleKeyDown` bails when `_hasOpenCdkOverlay` finds
  * ANY `.cdk-overlay-pane` in the overlay container with `childElementCount > 0`
  * (excluding tooltip panes). The check is purely DOM-structural — `display:
  * none` does NOT exempt a pane. The fixture hides snack-bar / dialog /
@@ -82,7 +82,7 @@ test.describe('@video keyboard reel', () => {
   test('keyboard reel', async ({ seededPage, markBeatsStart }) => {
     const page = seededPage;
 
-    // Forward in-page diagnostics + SP's own Log.warn output so we can see
+    // Forward in-page diagnostics + WM's own Log.warn output so we can see
     // whether the shortcut handler bailed at `lastFocusedTaskComponent ===
     // null` or the id-mismatch guard.
     page.on('console', (msg) => {
@@ -142,7 +142,7 @@ test.describe('@video keyboard reel', () => {
     });
     await chipAdd.hide();
 
-    // Focus the first task before pressing J/K. SP's focusin handler only
+    // Focus the first task before pressing J/K. WM's focusin handler only
     // routes `setSelectedId` (which opens the detail panel) when
     // `selectedTaskId` is already set; if we start with no selection,
     // focusin just registers the task with TaskFocusService and the
@@ -202,12 +202,12 @@ test.describe('@video keyboard reel', () => {
       page,
       {
         logo: {
-          src: '/assets/icons/sp.svg',
-          alt: 'Super Productivity',
+          src: '/assets/icons/wm.svg',
+          alt: 'Work Manager',
           monochrome: true,
         },
         title: 'Made for keyboards.',
-        subtitle: 'super-productivity.com',
+        subtitle: 'github.com/2TKs2/work-manager',
         stats: [
           { template: '{n}+ shortcuts', to: 40 },
           'Web · iOS · Android · macOS · Linux · Windows',

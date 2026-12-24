@@ -585,7 +585,7 @@ export class RemoteStateRebuildService {
             msg: T.F.SYNC.S.VERSION_TOO_OLD,
             actionStr: T.PS.UPDATE_APP,
             actionFn: () =>
-              window.open('https://super-productivity.com/download', '_blank'),
+              window.open('https://github.com/2TKs2/work-manager/releases', '_blank'),
           });
         }
         throw new Error(

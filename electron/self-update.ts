@@ -13,7 +13,7 @@ import { closeWinAndQuit, getWin } from './main-window';
 import { getDistChannel } from './shared-with-frontend/get-dist-channel';
 import { IPC } from './shared-with-frontend/ipc-events.const';
 import { isNewerVersion } from './shared-with-frontend/is-newer-version';
-import { quitApp } from './various-shared';
+import { IS_SETUP_SIGNED, quitApp } from './various-shared';
 
 /**
  * Self-update of the Windows installer build (#11932), installed for one user.
@@ -25,21 +25,19 @@ import { quitApp } from './various-shared';
  *
  * Privacy: two bare requests to GitHub, without cookies or an installation id.
  */
-const RELEASE_API_URL =
-  'https://api.github.com/repos/super-productivity/super-productivity/releases/latest';
-const RELEASE_DOWNLOAD_URL =
-  'https://github.com/super-productivity/super-productivity/releases/download';
-const SETUP_NAME = 'Super-Productivity-Setup.exe';
+const RELEASE_API_URL = 'https://api.github.com/repos/2TKs2/work-manager/releases/latest';
+const RELEASE_DOWNLOAD_URL = 'https://github.com/2TKs2/work-manager/releases/download';
+const SETUP_NAME = 'Work-Manager-Setup.exe';
 const RELEASE_TAG_REGEX = /^v(\d+\.\d+\.\d+)$/;
 
 // SignPath signs many open source projects with this same name, so the product
 // name inside the signed file has to match as well.
 const SIGNER_REGEX = /^CN=SignPath Foundation(,|$)/;
-const PRODUCT_NAME = 'Super Productivity';
+const PRODUCT_NAME = 'Work Manager';
 
 // Where the installer registers itself: UUID.v5(appId) in electron-builder's
 // NsisTarget. Pinned by self-update.test.cjs.
-export const NSIS_INSTALL_KEY = 'Software\\50dcac04-ae56-5b20-97aa-2c97dcd03d4b';
+export const NSIS_INSTALL_KEY = 'Software\\5db5e51d-412a-5da0-9a0f-520630a40ce1';
 
 const STALL_TIMEOUT_MS = 60_000;
 // The quit can wait for the finish-day question and the last sync. When it is
@@ -57,8 +55,7 @@ let restartRequestedAt = -Infinity;
 let runningDownload: Promise<string | null> | undefined;
 let cleanup: Promise<void> = Promise.resolve();
 
-const getUpdateDir = (): string =>
-  path.join(app.getPath('temp'), 'super-productivity-update');
+const getUpdateDir = (): string => path.join(app.getPath('temp'), 'work-manager-update');
 
 const isWindowsInstallerBuild = (): boolean =>
   app.isPackaged && getDistChannel() === 'win-nsis';
@@ -88,7 +85,7 @@ const runPowerShell = async (
  * installation for all users needs admin rights to change, so it stays manual.
  */
 const isSelfUpdateSupported = async (): Promise<boolean> => {
-  if (!isWindowsInstallerBuild()) {
+  if (!IS_SETUP_SIGNED || !isWindowsInstallerBuild()) {
     return false;
   }
   const installDir = path.dirname(app.getPath('exe'));

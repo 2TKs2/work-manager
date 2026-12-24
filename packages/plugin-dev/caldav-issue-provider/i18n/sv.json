@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Importera även deluppgifter när en uppgift läggs till",
     "POLL_INTERVAL_MINUTES": "Hämtningsintervall (minuter)",
     "DELETE_ON_SERVER": "Radera CalDAV-uppgiften när den länkade uppgiften raderas",
-    "DELETE_ON_SERVER_DESC": "Bara uppgifter som raderats i Super Productivity. En enskild uppgift raderas på servern när ångra-perioden har gått ut; flera markerade uppgifter direkt när du bekräftar."
+    "DELETE_ON_SERVER_DESC": "Bara uppgifter som raderats i Work Manager. En enskild uppgift raderas på servern när ångra-perioden har gått ut; flera markerade uppgifter direkt när du bekräftar."
   },
   "DISPLAY": {
     "SUMMARY": "Sammanfattning",

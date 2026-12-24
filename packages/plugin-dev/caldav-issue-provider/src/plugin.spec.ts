@@ -4,7 +4,7 @@ import type {
   PluginHttp,
   PluginIssue,
   PluginSearchResult,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 let definition: IssueProviderPluginDefinition;
 let mod: typeof import('./plugin');
@@ -294,7 +294,7 @@ describe('registration', () => {
   it('sends basic auth and the X-Requested-With header', () => {
     expect(definition.getHeaders(cfg())).toEqual({
       Authorization: `Basic ${btoa('me:pw')}`,
-      'X-Requested-With': 'SuperProductivity',
+      'X-Requested-With': 'WorkManager',
     });
     expect(definition.getHeaders(cfg({ password: '' }))).toEqual({});
   });

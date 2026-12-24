@@ -1,6 +1,6 @@
-# E2E Testing Guide for Super Productivity
+# E2E Testing Guide for Work Manager
 
-This guide provides comprehensive information for writing and maintaining end-to-end tests for Super Productivity using Playwright.
+This guide provides comprehensive information for writing and maintaining end-to-end tests for Work Manager using Playwright.
 
 For current command selection, provider prerequisites, and agent instructions,
 start with [AGENTS.md](AGENTS.md).

@@ -8,14 +8,14 @@ require('ts-node/register/transpile-only');
 const { resolveSnapUserDataDir, applySnapUserDataDir } = require('./user-data-dir.ts');
 
 const SNAP_ENV = {
-  SNAP: '/snap/superproductivity/4925',
-  SNAP_USER_COMMON: '/home/u/snap/superproductivity/common',
-  SNAP_USER_DATA: '/home/u/snap/superproductivity/4925',
+  SNAP: '/snap/workmanager/4925',
+  SNAP_USER_COMMON: '/home/u/snap/workmanager/common',
+  SNAP_USER_DATA: '/home/u/snap/workmanager/4925',
 };
 const SNAP_COMMON_USER_DATA = path.join(
   SNAP_ENV.SNAP_USER_COMMON,
   '.config',
-  'superProductivity',
+  'workManager',
 );
 
 const resolve = (overrides) =>
@@ -23,7 +23,7 @@ const resolve = (overrides) =>
     argv: ['electron', '.'],
     env: {},
     platform: 'linux',
-    appName: 'superProductivity',
+    appName: 'workManager',
     ...overrides,
   });
 
@@ -47,7 +47,7 @@ test('keeps the default outside snap and on other platforms', () => {
 test('applySnapUserDataDir sets userData and the logs path on snap', () => {
   const calls = [];
   const app = {
-    getName: () => 'superProductivity',
+    getName: () => 'workManager',
     setPath: (name, dir) => calls.push(['setPath', name, dir]),
     setAppLogsPath: () => calls.push(['setAppLogsPath']),
   };

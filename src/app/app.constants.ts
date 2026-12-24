@@ -68,9 +68,9 @@ export const TRACKING_INTERVAL = 1000;
 
 export const DRAG_DELAY_FOR_TOUCH = 500;
 
-// User docs on the website (built from docs/wiki/ and docs/public/). Never add
-// query params (utm, version, locale): they would turn a help link into telemetry.
-export const DOCS_URL = 'https://super-productivity.com/docs/';
+// User docs in docs/wiki/ of the repository. Never add query params (utm, version,
+// locale): they would turn a help link into telemetry.
+export const DOCS_URL = 'https://github.com/2TKs2/work-manager/blob/master/docs/wiki/';
 
 // Maximum wall-clock gap credited on iOS resume when the WebView was suspended
 // in the background. Larger gaps are capped to this value so an overnight

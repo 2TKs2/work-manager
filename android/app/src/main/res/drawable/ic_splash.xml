@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   Android 12+ system splash icon (windowSplashScreenAnimatedIcon in
-  values/styles.xml). Just the checkmark, in the same color and size as the
+  values/styles.xml). Just the logo mark, in the same color and size as the
   web boot splash logo (src/index.html, .app-loading .logo: 72px, sp-fg
   color), so the hand-off from the system splash to the web splash is
   seamless. (No double hyphens in these comments: invalid XML, aapt2 fails.)
@@ -28,6 +28,6 @@
       android:translateY="108">
     <path
         android:fillColor="@color/splash_icon"
-        android:pathData="M0.6554,34.5828 L32.4523,63.8553 63.7915,0.9436 30.2226,47.722Z" />
+        android:pathData="M9.29 18.37L17.41 38.69L24.85 23.56A4.4 4.4 0 0 1 32.81 23.69L39.85 39.32L54.68 10.2A4.4 4.4 0 0 1 62.52 14.2L43.52 51.5A4.4 4.4 0 0 1 35.59 51.31L28.62 35.83L20.95 51.44A4.4 4.4 0 0 1 12.91 51.13L1.11 21.63A4.4 4.4 0 0 1 9.29 18.37Z" />
   </group>
 </vector>

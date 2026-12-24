@@ -61,7 +61,7 @@ Minimal manifest:
   "version": "1.0.0",
   "manifestVersion": 1,
   "minSupVersion": "18.0.0",
-  "description": "Connects Example issues to Super Productivity",
+  "description": "Connects Example issues to Work Manager",
   "type": "issueProvider",
   "icon": "icon.svg",
   "iFrame": false,
@@ -76,7 +76,7 @@ Minimal manifest:
   "hooks": [],
   "issueProvider": {
     "pollIntervalMs": 600000,
-    "icon": "sp",
+    "icon": "wm",
     "humanReadableName": "Example",
     "issueStrings": {
       "singular": "Issue",
@@ -112,7 +112,7 @@ import type {
   PluginHttp,
   PluginIssue,
   PluginSearchResult,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 
 declare const PluginAPI: {
   registerIssueProvider(definition: IssueProviderPluginDefinition): void;
@@ -226,7 +226,7 @@ confidential. Include one only when the provider explicitly treats that client a
 public; never commit a confidential OAuth secret.
 
 If you leave out `mobileClientId` or `iosClientId`, the Android or iOS app uses
-`clientId` with the redirect URI `com.super-productivity.app://plugin-oauth-callback`.
+`clientId` with the redirect URI `com.twotk.workmanager://plugin-oauth-callback`.
 Register that URI with the provider. The Microsoft To Do importer works this way.
 
 ### API tokens and passwords
@@ -241,7 +241,7 @@ const token = await PluginAPI.getSecret('api-token');
 await PluginAPI.deleteSecret('api-token');
 ```
 
-These values are per-device and excluded from Super Productivity sync, exports,
+These values are per-device and excluded from Work Manager sync, exports,
 and backups. They are currently unencrypted at rest, so this is an isolation
 boundary, not hardware-backed secure storage. Users must enter the secret again
 on each device.

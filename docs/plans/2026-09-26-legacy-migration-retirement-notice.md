@@ -19,7 +19,7 @@ Supported older JSON backup files will still be importable through **Import from
 
 ## Publication Handoff
 
-1. Review the advance announcement and wiki note together. Publish through the normal release process; this task creates only a local draft and commit. The wiki is published by CI after integration, so coordinate its timing with the announcement.
+1. Review the advance announcement and wiki note together. Publish through the normal release process; this task creates only a local draft and commit. The wiki page is public as soon as it is on `master`, so coordinate its timing with the announcement.
 2. At publication, confirm whether the bridge release is known. If it is not, retain the explicit promise to supply details later; do not invent a version or label today's release as the final bridge.
 3. Before the retirement release, identify and verify the last release supporting in-place migration and the first release after 2027-01-23. Supply their exact versions, bridge download/install instructions for supported platforms, and a verified browser-data migration route. Verify the bridge against actual legacy profiles; package/profile differences must not send users to an empty profile.
 4. For the retirement release notes, change the draft's future tense to describe the shipped behavior, include the verified bridge details, and update the wiki's retirement note and Disaster Recovery text together. Keep the JSON-import distinction and link to the [restore guide](../wiki/2.02-Restore-Data-From-Backup.md).

@@ -54,7 +54,7 @@ export class WebDavHttpAdapter {
    * the marker is inert there and `WebdavApi`'s verification retry budget is
    * what covers h2 servers.
    */
-  private static readonly ELECTRON_UPLOAD_HEADER = 'X-SuperProductivity-WebDAV-Upload';
+  private static readonly ELECTRON_UPLOAD_HEADER = 'X-WorkManager-WebDAV-Upload';
 
   /**
    * Sync correctness (#7144): force revalidation on the NATIVE HTTP path. iOS

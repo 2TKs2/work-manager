@@ -1,7 +1,7 @@
 # CODEOWNERS - Define code ownership for security-critical files
 # https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 #
-# Changes to files listed below require approval from @johannesjo
+# Changes to files listed below require approval from @2TKs2
 # This protects against unauthorized workflow modifications and supply chain attacks
 
 # ==========================================
@@ -11,72 +11,72 @@
 # - Secret exfiltration via workflow modification
 # - Malicious deployment to production
 # - Supply chain attacks on users
-/.github/workflows/*.yml @johannesjo
-/.github/workflows/*.yaml @johannesjo
+/.github/workflows/*.yml @2TKs2
+/.github/workflows/*.yaml @2TKs2
 
 # CODEOWNERS file itself (prevent removal of protections)
-/.github/CODEOWNERS @johannesjo
+/.github/CODEOWNERS @2TKs2
 
 # Agent instructions and reusable agent workflows
-AGENTS.md @johannesjo
-CLAUDE.md @johannesjo
+AGENTS.md @2TKs2
+CLAUDE.md @2TKs2
 
 # ==========================================
 # Build & Deployment Configuration (HIGH)
 # ==========================================
 # Electron application entry point and build config
-/electron/ @johannesjo
+/electron/ @2TKs2
 
 # Docker deployment configuration
-/Dockerfile @johannesjo
-/docker-entrypoint.sh @johannesjo
-/docker-compose*.yml @johannesjo
-/docker-compose*.yaml @johannesjo
+/Dockerfile @2TKs2
+/docker-entrypoint.sh @2TKs2
+/docker-compose*.yml @2TKs2
+/docker-compose*.yaml @2TKs2
 
 # Mobile app build configuration
-/android/ @johannesjo
-/ios/ @johannesjo
-/capacitor.config.ts @johannesjo
+/android/ @2TKs2
+/ios/ @2TKs2
+/capacitor.config.ts @2TKs2
 
 # Electron Builder configuration (code signing, auto-update)
-/build/ @johannesjo
-/electron-builder*.yml @johannesjo
-/electron-builder*.yaml @johannesjo
+/build/ @2TKs2
+/electron-builder*.yml @2TKs2
+/electron-builder*.yaml @2TKs2
 
 # ==========================================
 # Package Management (HIGH)
 # ==========================================
 # Dependencies and lock files (supply chain risk)
-/package.json @johannesjo
-/package-lock.json @johannesjo
+/package.json @2TKs2
+/package-lock.json @2TKs2
 
 # ==========================================
 # Security & Environment (HIGH)
 # ==========================================
 # Security documentation
-/SECURITY.md @johannesjo
+/SECURITY.md @2TKs2
 
 # Environment configuration
-/.env.example @johannesjo
-/tools/load-env.js @johannesjo
+/.env.example @2TKs2
+/tools/load-env.js @2TKs2
 
 # ==========================================
 # Web Server Configuration (MEDIUM)
 # ==========================================
 # Nginx reverse proxy and web server config
-/nginx/ @johannesjo
+/nginx/ @2TKs2
 
 # ==========================================
 # Git Configuration (MEDIUM)
 # ==========================================
 # Git hooks and configuration
-/.husky/ @johannesjo
-/.gitignore @johannesjo
+/.husky/ @2TKs2
+/.gitignore @2TKs2
 
 # ==========================================
 # Documentation Changes (LOW - Optional)
 # ==========================================
 # Uncomment if you want to review all README changes
-# /README.md @johannesjo
-# /CLAUDE.md @johannesjo
-# /docs/ @johannesjo
+# /README.md @2TKs2
+# /CLAUDE.md @2TKs2
+# /docs/ @2TKs2

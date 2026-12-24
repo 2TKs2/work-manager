@@ -1,9 +1,9 @@
 /**
  * Contract for the `widget_data` blob consumed by the native home screen
  * widgets. The native readers are
- * `android/app/src/main/java/com/superproductivity/superproductivity/widget/WidgetData.kt`
+ * `android/app/src/main/java/com/twotk/workmanager/widget/WidgetData.kt`
  * (blob stored in the Android KeyValStore) and
- * `ios/App/SupWidget/WidgetData.swift` (blob stored in the App Group
+ * `ios/App/WorkManagerWidget/WidgetData.swift` (blob stored in the App Group
  * UserDefaults) — keep all ends in sync. Bump `v` on breaking changes; the
  * native sides render unknown versions as an empty widget instead of
  * mis-parsing them.

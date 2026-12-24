@@ -1,5 +1,5 @@
 // Generic, framework-agnostic primitives come from @sp/sync-core.
-// Super Productivity-specific types (entity-type union, app action-type enum,
+// Work Manager-specific types (entity-type union, app action-type enum,
 // sync-import reasons, repair payloads, full-state wrapper) live alongside this
 // file in the app.
 
@@ -52,7 +52,7 @@ export const isGenesisEntityType = (entityType: string): boolean =>
   GENESIS_ENTITY_TYPES.has(entityType as EntityType);
 
 /**
- * Entity type — Super Productivity's domain set, sourced from `@sp/shared-schema`
+ * Entity type — Work Manager's domain set, sourced from `@sp/shared-schema`
  * so client and server agree on the union.
  */
 export type EntityType = SharedEntityType;
@@ -70,7 +70,7 @@ export type SyncImportReason =
   | 'REPAIR';
 
 /**
- * Super Productivity's narrowed Operation type: tightens `actionType` and
+ * Work Manager's narrowed Operation type: tightens `actionType` and
  * `entityType` to the app's enums and adds the optional `syncImportReason`
  * field carried on full-state ops.
  */
@@ -121,8 +121,8 @@ export interface LwwUpdatePayload extends Omit<LibLwwUpdatePayload, 'entityChang
 }
 
 /**
- * SP-narrowed type guard that mirrors `@sp/sync-core`'s `isMultiEntityPayload`
- * but narrows to the app's `MultiEntityPayload` (with the SP entity-type union).
+ * WM-narrowed type guard that mirrors `@sp/sync-core`'s `isMultiEntityPayload`
+ * but narrows to the app's `MultiEntityPayload` (with the WM entity-type union).
  * The runtime check is identical; only the inferred type changes.
  */
 export const isMultiEntityPayload = (payload: unknown): payload is MultiEntityPayload =>

@@ -453,7 +453,7 @@ export class ActivityHeatmapComponent {
 
     const normalizedTitle = contextTitle?.trim().length
       ? contextTitle.trim()
-      : 'Super Productivity';
+      : 'Work Manager';
     const shareLabel = this._translateService.instant(
       T.F.METRIC.CMP.HEATMAP_SHARE_TAGLINE,
       { title: normalizedTitle },

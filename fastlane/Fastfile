@@ -39,7 +39,7 @@
 #   METADATA_PATH      release-notes dir (default: fastlane/appstore_metadata)
 #   SUBMIT_FOR_REVIEW  "false" to only upload the build without submitting
 
-APP_IDENTIFIER = 'com.super-productivity.app'
+APP_IDENTIFIER = 'com.twotk.workmanager'
 
 def asc_api_key
   app_store_connect_api_key(

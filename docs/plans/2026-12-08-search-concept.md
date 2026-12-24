@@ -95,7 +95,7 @@ article.
 - **Narrow to where you are** as an option (Linear's in-view search), not as a
   second search field in every list.
 - **The tokens users already know.** Todoist reuses its add-task syntax for
-  filters. Super Productivity's add-task bar already has `+project` and `#tag`.
+  filters. Work Manager's add-task bar already has `+project` and `#tag`.
 
 **Deliberately don't:**
 

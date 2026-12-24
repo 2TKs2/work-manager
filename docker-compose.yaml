@@ -106,9 +106,10 @@ services:
       retries: 3
       start_period: 10s
 
-  # Super Productivity app
+  # Work Manager app
   app:
-    image: johannesjo/super-productivity:latest
+    build: .
+    image: work-manager:latest
     ports:
       - '8080:80'
     environment:

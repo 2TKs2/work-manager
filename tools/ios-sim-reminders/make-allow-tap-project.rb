@@ -14,7 +14,7 @@ target = project.new_target(:ui_test_bundle, 'AllowTap', :ios, '16.0')
 target.add_file_references([project.new_group('AllowTap').new_file(File.expand_path(swift_file))])
 target.build_configurations.each do |config|
   config.build_settings.merge!(
-    'PRODUCT_BUNDLE_IDENTIFIER' => 'com.super-productivity.simharness.allowtap',
+    'PRODUCT_BUNDLE_IDENTIFIER' => 'com.twotk.workmanager.simharness.allowtap',
     'GENERATE_INFOPLIST_FILE' => 'YES',
     'SWIFT_VERSION' => '5.0',
     'TARGETED_DEVICE_FAMILY' => '1,2'

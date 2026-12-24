@@ -1,5 +1,8 @@
 # User survey: learn from users without telemetry
 
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
+
 ## Objective
 
 Answer four open product questions with data from users, without adding

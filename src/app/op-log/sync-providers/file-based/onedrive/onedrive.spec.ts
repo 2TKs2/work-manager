@@ -56,7 +56,7 @@ describe('OneDrive', () => {
     baseCfg = {
       clientId: 'client-id',
       tenantId: 'common',
-      syncFolderPath: 'Super Productivity',
+      syncFolderPath: 'Work Manager',
       accessToken: 'access-token',
       refreshToken: 'refresh-token',
       tokenExpiresAt: Date.now() + tokenExpiryMs,

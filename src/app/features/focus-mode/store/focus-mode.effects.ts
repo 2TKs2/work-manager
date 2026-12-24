@@ -1036,7 +1036,7 @@ export class FocusModeEffects {
    * that follows a session end, and not on user-dispatched completions, where
    * the window is already in front and the delayed blur would kick the user
    * out of the field they just started typing in. The delay keeps keystrokes
-   * typed in another app out of SP (#5762); isReminder gets past Windows'
+   * typed in another app out of WM (#5762); isReminder gets past Windows'
    * focus-stealing prevention (#10410).
    */
   private _raiseWindowIfEnabled(): void {

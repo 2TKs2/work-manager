@@ -95,21 +95,20 @@ The share extension in [PR #10033](https://github.com/super-productivity/super-p
 has its own bundle ID and profile. In
 [Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources/):
 
-1. Register the App Group `group.com.super-productivity.app`.
-2. Edit the existing App ID `com.super-productivity.app`, enable **App Groups**,
+1. Register the App Group `group.com.twotk.workmanager`.
+2. Register the explicit App ID `com.twotk.workmanager`, enable **App Groups**,
    and assign that group.
-3. Register the explicit App ID `com.super-productivity.app.ShareExtension`,
+3. Register the explicit App ID `com.twotk.workmanager.ShareExtension`,
    enable **App Groups**, and assign the same group.
-4. Regenerate the main app's App Store distribution provisioning profile using
-   the existing Apple Distribution certificate. The regenerated profile must
-   contain the App Group entitlement.
+4. Create the main app's App Store distribution provisioning profile with your
+   Apple Distribution certificate. The profile must contain the App Group
+   entitlement.
 5. Create an App Store distribution provisioning profile for
-   `com.super-productivity.app.ShareExtension` using the same certificate.
+   `com.twotk.workmanager.ShareExtension` using the same certificate.
 
-Step 4 replaces the profile the App Store release path also uses. The
-regenerated profile is a superset, so releases keep working; keep the old file
-until a release build has succeeded. Verify a downloaded profile carries the
-group with `security cms -D -i X.mobileprovision | grep -A2 application-groups`.
+The App Store release path uses the profile from step 4 too. Verify a downloaded
+profile carries the group with
+`security cms -D -i X.mobileprovision | grep -A2 application-groups`.
 
 Encode each downloaded profile as a single base64 line before adding it to
 GitHub:
@@ -126,7 +125,7 @@ is available, then map both bundle IDs into `ExportOptions.plist`.
 
 ### One-time App Store Connect setup
 
-In **App Store Connect → Apps → Super Productivity → TestFlight**:
+In **App Store Connect → Apps → Work Manager → TestFlight**:
 
 1. Complete the beta test information (description, feedback email, contact
    information, review notes, and demo credentials if sign-in is required).

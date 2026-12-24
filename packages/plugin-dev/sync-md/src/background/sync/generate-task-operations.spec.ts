@@ -1,6 +1,6 @@
 import { generateTaskOperations } from './generate-task-operations';
 import { ParsedTask, parseMarkdown, parseMarkdownWithErrors } from './markdown-parser';
-import { BatchOperation, Task } from '@super-productivity/plugin-api';
+import { BatchOperation, Task } from '@work-manager/plugin-api';
 
 describe('generateTaskOperations', () => {
   describe('when parent task gains new subtasks', () => {
@@ -103,7 +103,7 @@ describe('generateTaskOperations', () => {
 
   describe('when matching tasks by title', () => {
     it('should match existing task by title when markdown task has no ID', () => {
-      // Existing SP task with ID but no markdown ID reference
+      // Existing WM task with ID but no markdown ID reference
       const spTasks: Task[] = [
         {
           id: 'existing-task-id',
@@ -151,7 +151,7 @@ describe('generateTaskOperations', () => {
     });
 
     it('should not match same task twice by title', () => {
-      // Existing SP tasks
+      // Existing WM tasks
       const spTasks: Task[] = [
         {
           id: 'task-1',
@@ -279,7 +279,7 @@ describe('generateTaskOperations', () => {
 
   describe('when cleaning up deleted task references', () => {
     it('should remove deleted tasks from parent subTaskIds', () => {
-      // Existing SP tasks with parent-child relationship
+      // Existing WM tasks with parent-child relationship
       const spTasks: Task[] = [
         {
           id: 'parent-task',

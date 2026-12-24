@@ -3,7 +3,7 @@ import {
   PluginTaskContextMenuContext,
   PluginTaskContextMenuEntryCfg,
   PluginTaskContextMenuTarget,
-} from '@super-productivity/plugin-api';
+} from '@work-manager/plugin-api';
 import { TranslateService } from '@ngx-translate/core';
 import { PluginLog } from '../core/log';
 import { T } from '../t.const';

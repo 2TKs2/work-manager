@@ -41,7 +41,7 @@ export const waitForPluginAssets = async (
       } else {
         // Debug: Check if basic assets work
         if (response.status() === 404 && i === 3) {
-          const iconUrl = `${baseUrl}assets/icons/sp.svg`;
+          const iconUrl = `${baseUrl}assets/icons/wm.svg`;
           try {
             await page.request.get(iconUrl);
           } catch (e) {

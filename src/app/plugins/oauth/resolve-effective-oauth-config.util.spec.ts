@@ -1,4 +1,4 @@
-import type { OAuthFlowConfig } from '@super-productivity/plugin-api';
+import type { OAuthFlowConfig } from '@work-manager/plugin-api';
 import {
   resolveEffectiveOAuthConfig,
   OAuthPlatform,

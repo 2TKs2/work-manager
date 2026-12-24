@@ -8,7 +8,7 @@
     "IS_ADD_SUB_TASKS": "Importa anche le sottoattività quando viene aggiunta un'attività",
     "POLL_INTERVAL_MINUTES": "Intervallo di polling (minuti)",
     "DELETE_ON_SERVER": "Elimina l'attività CalDAV quando l'attività collegata viene eliminata",
-    "DELETE_ON_SERVER_DESC": "Solo le attività eliminate in Super Productivity. Una singola attività viene eliminata sul server allo scadere del periodo di annullamento; più attività selezionate subito dopo la conferma."
+    "DELETE_ON_SERVER_DESC": "Solo le attività eliminate in Work Manager. Una singola attività viene eliminata sul server allo scadere del periodo di annullamento; più attività selezionate subito dopo la conferma."
   },
   "DISPLAY": {
     "SUMMARY": "Riepilogo",

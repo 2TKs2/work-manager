@@ -34,15 +34,15 @@ const getBackupDir = (): string => path.join(app.getPath('userData'), `backups`)
  *
  * shortcut: the package family name is hardcoded and nothing in CI ties it to
  * `appx.identityName` in build/electron-builder.appx.yaml; drift just fails the
- * probe and we show getBackupDir(). Verified against
- * the shipped v18.15.1 appx on 2026-07-21 — it is `<Identity Name>_<PublisherId>`,
+ * probe and we show getBackupDir(). It is
+ * `<Identity Name>_<PublisherId>`,
  * PublisherId being base32(SHA-256(UTF-16LE Publisher)[0..8]), so any release
  * artifact re-checks it without a Windows machine.
  */
 const getBackupDirWinStore = (): string =>
   getBackupDir().replace(
     'Roaming',
-    `Local\\Packages\\53707johannesjo.SuperProductivity_ch45amy23cdv6\\LocalCache\\Roaming`,
+    `Local\\Packages\\2TKs2.WorkManager_gawfmgfryef7w\\LocalCache\\Roaming`,
   );
 
 /**

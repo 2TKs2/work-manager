@@ -29,6 +29,8 @@ concurrency:
 jobs:
   update:
     name: Update an installed app
+    # Needs a published release with a signed installer, see IS_SETUP_SIGNED in electron/various-shared.ts.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: windows-latest
     timeout-minutes: 60
     steps:
@@ -73,8 +75,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $dir = New-Item -ItemType Directory -Force .tmp/self-update
-          $tag = gh release view --repo super-productivity/super-productivity --json tagName --jq .tagName
-          gh release download $tag --repo super-productivity/super-productivity --pattern Super-Productivity-Setup.exe --dir $dir
+          $tag = gh release view --repo 2TKs2/work-manager --json tagName --jq .tagName
+          gh release download $tag --repo 2TKs2/work-manager --pattern Work-Manager-Setup.exe --dir $dir
           if ($LASTEXITCODE -ne 0) { exit 1 }
 
           # Trusted by this machine, but not the signer that the app expects.
@@ -89,13 +91,13 @@ jobs:
           $password = ConvertTo-SecureString test -AsPlainText -Force
           Export-PfxCertificate -Cert $tls -FilePath "$dir/tls.pfx" -Password $password -CryptoAlgorithmOption AES256_SHA256 | Out-Null
 
-          Copy-Item .tmp/app-builds/Super-Productivity-Setup.exe "$dir/other-signer.exe"
+          Copy-Item .tmp/app-builds/Work-Manager-Setup.exe "$dir/other-signer.exe"
           $signed = Set-AuthenticodeSignature "$dir/other-signer.exe" -Certificate $other -HashAlgorithm SHA256
           if ($signed.Status -ne 'Valid') { Write-Error "Could not sign: $($signed.StatusMessage)"; exit 1 }
 
           @(
             "RELEASE_VERSION=$($tag.TrimStart('v'))"
-            "RELEASE_SETUP=$dir\Super-Productivity-Setup.exe"
+            "RELEASE_SETUP=$dir\Work-Manager-Setup.exe"
             "OTHER_SIGNER_SETUP=$dir\other-signer.exe"
             "TLS_PFX=$dir\tls.pfx"
           ) >> $env:GITHUB_ENV
@@ -103,7 +105,7 @@ jobs:
       - name: Install the old version
         shell: pwsh
         run: |
-          $setup = Start-Process .tmp/app-builds/Super-Productivity-Setup.exe -ArgumentList '/S', '/currentuser' -Wait -PassThru
+          $setup = Start-Process .tmp/app-builds/Work-Manager-Setup.exe -ArgumentList '/S', '/currentuser' -Wait -PassThru
           if ($setup.ExitCode -ne 0) { exit $setup.ExitCode }
 
       - name: Bad downloads leave the old version working

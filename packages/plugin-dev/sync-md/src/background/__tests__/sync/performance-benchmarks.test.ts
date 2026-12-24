@@ -1,7 +1,7 @@
 import { parseMarkdown } from '../../sync/markdown-parser';
 import { generateTaskOperations } from '../../sync/generate-task-operations';
 import { convertTasksToMarkdown } from '../../sync/sp-to-md';
-import { Task } from '@super-productivity/plugin-api';
+import { Task } from '@work-manager/plugin-api';
 import { ParsedTask } from '../../sync/types';
 
 describe('Performance Benchmarks', () => {
@@ -170,7 +170,7 @@ describe('Performance Benchmarks', () => {
     });
   });
 
-  describe('SP to Markdown Conversion Performance', () => {
+  describe('WM to Markdown Conversion Performance', () => {
     it('should convert 1000 tasks to markdown efficiently', async () => {
       const tasks = Array.from({ length: 1000 }, (_, i) => ({
         ...createMockTask(`task${i}`),
@@ -278,10 +278,10 @@ describe('Performance Benchmarks', () => {
       // Simulate 10 rapid sync cycles
       const totalTime = await measureTime(async () => {
         for (let cycle = 0; cycle < 10; cycle++) {
-          // MD to SP
+          // MD to WM
           generateTaskOperations(tasks, spTasks, 'test-project');
 
-          // Update SP tasks based on operations
+          // Update WM tasks based on operations
           spTasks = tasks.map(
             (task) =>
               ({
@@ -294,7 +294,7 @@ describe('Performance Benchmarks', () => {
               }) as Partial<Task> as Task,
           );
 
-          // SP to MD
+          // WM to MD
           convertTasksToMarkdown(spTasks);
         }
       });

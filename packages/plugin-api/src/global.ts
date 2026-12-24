@@ -1,6 +1,6 @@
 // Opt-in global declaration of `PluginAPI`, for plugin code that uses the
 // global the app injects instead of importing it. Reference it with
-//   /// <reference types="@super-productivity/plugin-api/global" />
+//   /// <reference types="@work-manager/plugin-api/global" />
 // Kept out of index.ts so importing the package never adds globals.
 import type { PluginAPI as PluginAPIType } from './types';
 

@@ -182,7 +182,7 @@ export const createErrorAlert = (
     btnExport.addEventListener('click', async () => {
       try {
         await download(
-          'super-productivity-crash-user-data-export.json',
+          'work-manager-crash-user-data-export.json',
           JSON.stringify(userData),
         );
       } catch (e) {
@@ -194,12 +194,12 @@ export const createErrorAlert = (
     const btnPrivacyExport = document.createElement('BUTTON');
     btnPrivacyExport.innerText = 'PE';
     btnPrivacyExport.title =
-      'Export anonymized data (to send to contact@super-productivity.com for debugging)';
+      'Export anonymized data (to attach to a report at https://github.com/2TKs2/work-manager/issues)';
     btnPrivacyExport.addEventListener('click', async () => {
       // Type assertion needed for privacy export function
       try {
         await download(
-          'ANONYMIZED-super-productivity-crash-user-data-export.json',
+          'ANONYMIZED-work-manager-crash-user-data-export.json',
           privacyExport(userData as Parameters<typeof privacyExport>[0]),
         );
       } catch (e) {
@@ -244,7 +244,7 @@ export const createErrorAlert = (
 
 export const getSimpleMeta = (): string => {
   const n = window.navigator;
-  return `META: SP${getAppVersionStr()} __ ${IS_ELECTRON ? 'Electron' : 'Browser'} – ${
+  return `META: WM${getAppVersionStr()} __ ${IS_ELECTRON ? 'Electron' : 'Browser'} – ${
     n.language
   } – ${n.platform} – ${n.language} – UA:${n.userAgent}`;
 };
@@ -265,11 +265,10 @@ export const isHandledError = (err: unknown): boolean => {
   );
 };
 
-const GITHUB_NEW_ISSUE_URL =
-  'https://github.com/super-productivity/super-productivity/issues/new';
+const GITHUB_NEW_ISSUE_URL = 'https://github.com/2TKs2/work-manager/issues/new';
 
 const getGithubEnvironmentVersion = (): string =>
-  `SP${getAppVersionStr()} (${IS_ELECTRON ? 'Electron' : 'Browser'})`;
+  `WM${getAppVersionStr()} (${IS_ELECTRON ? 'Electron' : 'Browser'})`;
 
 export const getGithubBugReportUrl = (): string => {
   const params = new URLSearchParams({ template: 'bug_report.yml' });

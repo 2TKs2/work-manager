@@ -1,4 +1,7 @@
-# How to Rate ***Super Productivity***
+# How to Rate **_Super Productivity_**
+
+> [!NOTE]
+> Record of the original Super Productivity project about its own users and market, kept unchanged.
 
 ## How ratings affect app discoverability
 

@@ -120,9 +120,9 @@ export interface SuperSyncDeps {
   /**
    * Host-supplied fallback used whenever `SuperSyncPrivateCfg.baseUrl`
    * is empty/undefined. The package deliberately has no implicit
-   * default — keeping the SP-specific URL out of the package keeps it
-   * framework-agnostic. Hosts pointing at the SP-hosted server can pass
-   * `SUPER_SYNC_DEFAULT_BASE_URL`; others pass their own URL.
+   * default — keeping an app-specific URL out of the package keeps it
+   * framework-agnostic. Hosts pointing at the original Super Productivity project's
+   * server can pass `SUPER_SYNC_DEFAULT_BASE_URL`; others pass their own URL.
    */
   defaultBaseUrl: string;
   /**
