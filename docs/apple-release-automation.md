@@ -57,11 +57,12 @@ commit lands before tagging.
 ## IPA without a developer account (manual)
 
 `.github/workflows/build-ios-ipa.yml` needs no secrets. Started by hand, it
-packs an ad-hoc signed `.ipa` for a sideloading tool, starts the same commit in
-the Simulator of an iPhone model you choose and uploads the `.ipa` with a
-screenshot as a workflow artifact. [Downloads and
+packs an ad-hoc signed `.ipa` for a sideloading tool (artifact
+`work-manager-ios`). A second job starts the same commit in the Simulator of an
+iPhone model you choose, runs the Swift tests and keeps the screenshots (artifact
+`work-manager-simulator`). [Downloads and
 Install](wiki/2.01-Downloads%20and%20Install.md#iphone-and-ipad) describes how to
-install it.
+install the file.
 
 ## Public TestFlight builds (label-triggered)
 
