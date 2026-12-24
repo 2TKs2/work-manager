@@ -17,16 +17,17 @@ on:
         description: 'iPhone model for the check in the Simulator'
         default: 'iPhone 16 Pro'
       runner:
-        description: 'Machine for the IPA (macos-26 if GitHub has no free xcode-27)'
+        description: 'Machine for the IPA (take another one if GitHub has no free xcode-27)'
         type: choice
-        options: [xcode-27, macos-26]
+        options: [xcode-27, macos-26, macos-26-intel]
         default: xcode-27
 
 permissions:
   contents: read
 
+# One group per machine, so that runs can wait for different ones side by side.
 concurrency:
-  group: build-ios-ipa-${{ github.ref }}
+  group: build-ios-ipa-${{ github.ref }}-${{ inputs.runner }}
   cancel-in-progress: true
 
 jobs:
