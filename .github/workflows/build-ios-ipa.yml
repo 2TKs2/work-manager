@@ -5,22 +5,28 @@ name: iOS IPA for Sideloading
 # a sideloading tool such as Sideloadly signs it again with an Apple ID.
 # App Store and TestFlight builds: build-ios.yml and build-ios-testflight.yml.
 #
-# The second job starts the same commit in the Simulator of the chosen iPhone
-# model and runs the Swift tests there.
+# The second job is optional: it starts the same commit in the Simulator of the
+# chosen iPhone model and runs the Swift tests there. It needs a free Mac of its
+# own and GitHub marks the whole run as failed when there is none, also if the
+# IPA is ready.
 #
 # Download the results: gh run download <run-id> -n work-manager-ios
 #                       gh run download <run-id> -n work-manager-simulator
 on:
   workflow_dispatch:
     inputs:
+      runner:
+        description: 'Machine for the IPA (take another one if this one is never free)'
+        type: choice
+        options: [macos-26, macos-26-intel, xcode-27]
+        default: macos-26
+      simulator:
+        description: 'Also check the app in the Simulator (needs a second free Mac)'
+        type: boolean
+        default: false
       device:
         description: 'iPhone model for the check in the Simulator'
         default: 'iPhone 16 Pro'
-      runner:
-        description: 'Machine for the IPA (take another one if GitHub has no free xcode-27)'
-        type: choice
-        options: [xcode-27, macos-26, macos-26-intel]
-        default: xcode-27
 
 permissions:
   contents: read
@@ -133,6 +139,7 @@ jobs:
   # xcode-27 runners until they are lost, and the finished file with them
   # (https://github.com/actions/runner-images/issues/15553).
   simulator:
+    if: ${{ inputs.simulator }}
     runs-on: macos-26
     timeout-minutes: 45
     env:

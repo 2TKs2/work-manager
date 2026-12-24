@@ -58,9 +58,9 @@ commit lands before tagging.
 
 `.github/workflows/build-ios-ipa.yml` needs no secrets. Started by hand, it
 packs an ad-hoc signed `.ipa` for a sideloading tool (artifact
-`work-manager-ios`). A second job starts the same commit in the Simulator of an
-iPhone model you choose, runs the Swift tests and keeps the screenshots (artifact
-`work-manager-simulator`). [Downloads and
+`work-manager-ios`). With the input `simulator`, a second job starts the same
+commit in the Simulator of an iPhone model you choose, runs the Swift tests and
+keeps the screenshots (artifact `work-manager-simulator`). [Downloads and
 Install](wiki/2.01-Downloads%20and%20Install.md#iphone-and-ipad) describes how to
 install the file.
 
