@@ -10,11 +10,9 @@ struct SharedCapture: Codable {
 /// never overwrite each other, including when either process is suspended.
 /// https://developer.apple.com/library/archive/technotes/tn2408/_index.html
 enum ShareInbox {
-    static let group = "group.com.twotk.workmanager"
-
     static func directory() throws -> URL {
         guard let container = FileManager.default.containerURL(
-            forSecurityApplicationGroupIdentifier: group
+            forSecurityApplicationGroupIdentifier: AppGroup.id
         ) else {
             throw CocoaError(.fileNoSuchFile)
         }
@@ -30,7 +28,14 @@ enum ShareInbox {
     }
 
     static func pending() throws -> [SharedCapture] {
-        try FileManager.default.contentsOfDirectory(at: directory(), includingPropertiesForKeys: nil)
+        // Without the App Group (a sideloaded app may lack it) the extension
+        // cannot save anything, so there is nothing to import and no error.
+        guard FileManager.default.containerURL(
+            forSecurityApplicationGroupIdentifier: AppGroup.id
+        ) != nil else {
+            return []
+        }
+        return try FileManager.default.contentsOfDirectory(at: directory(), includingPropertiesForKeys: nil)
             .filter { $0.pathExtension == "json" }
             .sorted { $0.lastPathComponent < $1.lastPathComponent }
             // Skip (but keep) an unreadable file so it cannot block later captures.
@@ -59,7 +64,7 @@ enum ShareInbox {
 
     private static func stringsFile() throws -> URL {
         guard let container = FileManager.default.containerURL(
-            forSecurityApplicationGroupIdentifier: group
+            forSecurityApplicationGroupIdentifier: AppGroup.id
         ) else {
             throw CocoaError(.fileNoSuchFile)
         }

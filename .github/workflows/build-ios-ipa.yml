@@ -1,0 +1,160 @@
+name: iOS IPA for Sideloading
+
+# Builds an .ipa for the owner's own iPhone without a paid Apple developer
+# account. It carries only an ad-hoc signature, so iOS refuses it as it is:
+# a sideloading tool such as Sideloadly signs it again with an Apple ID.
+# App Store and TestFlight builds: build-ios.yml and build-ios-testflight.yml.
+#
+# The Simulator run proves that this commit starts on the chosen iPhone model.
+# Download the result: gh run download <run-id> -n work-manager-ios
+on:
+  workflow_dispatch:
+    inputs:
+      device:
+        description: 'iPhone model for the check in the Simulator'
+        default: 'iPhone 16 Pro'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-ios-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ipa:
+    runs-on: xcode-27
+    timeout-minutes: 60
+    env:
+      SIM_DEVICE: ${{ inputs.device }}
+
+    steps:
+      - name: Check out Git repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+
+      - name: Select Xcode 27.1
+        run: |
+          sudo xcode-select -s /Applications/Xcode_27.1.app
+          echo "SDKROOT=$(xcode-select -p)/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v6
+        with:
+          node-version-file: .nvmrc
+
+      # work around for npm installs from git+https://github.com/johannesjo/J2M.git
+      - name: Reconfigure git to use HTTP authentication
+        run: >
+          git config --global url."https://github.com/".insteadOf
+          ssh://git@github.com/
+
+      - name: Install npm packages
+        run: npm i
+
+      - name: Generate environment
+        run: npm run env
+
+      - name: Set iOS version from package.json
+        run: |
+          VERSION=$(node -p "require('./package.json').version.replace(/-.*/, '')")
+          echo "IOS_MARKETING_VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "IOS_BUILD_NUMBER=$(date +%Y%m%d%H%M)" >> "$GITHUB_ENV"
+
+      - name: Build Angular frontend
+        run: npm run buildFrontend:prodWeb
+
+      - name: Sync Capacitor iOS
+        run: npm run sync:ios
+
+      - name: Install CocoaPods
+        working-directory: ios/App
+        run: pod install
+
+      - name: Archive iOS app without signing
+        working-directory: ios/App
+        run: |
+          xcodebuild archive \
+            -quiet \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            -destination 'generic/platform=iOS' \
+            MARKETING_VERSION="$IOS_MARKETING_VERSION" \
+            CURRENT_PROJECT_VERSION="$IOS_BUILD_NUMBER" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+
+      # The sideloading tool reads from them which App Group to register.
+      - name: Carry entitlements into the archive
+        run: tools/sign-ios-archive-adhoc.sh "$RUNNER_TEMP/App.xcarchive"
+
+      - name: Pack the IPA
+        run: |
+          mkdir -p "$RUNNER_TEMP/ipa/Payload" "$RUNNER_TEMP/out"
+          cp -R "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa"
+          zip -qry "$RUNNER_TEMP/out/Work-Manager-$IOS_MARKETING_VERSION.ipa" Payload
+          ls -la "$RUNNER_TEMP/out"
+
+      - name: Verify the IPA
+        run: |
+          mkdir "$RUNNER_TEMP/verify"
+          unzip -q "$RUNNER_TEMP/out/"*.ipa -d "$RUNNER_TEMP/verify"
+          APP="$RUNNER_TEMP/verify/Payload/App.app"
+          for key in CFBundleDisplayName CFBundleIdentifier CFBundleShortVersionString MinimumOSVersion; do
+            echo "$key: $(plutil -extract "$key" raw "$APP/Info.plist")"
+          done
+          codesign --verify --deep --strict "$APP"
+          lipo "$APP/App" -verify_arch arm64
+          test -f "$APP/public/index.html"
+          for bundle in "$APP" "$APP"/PlugIns/*.appex; do
+            codesign -d --entitlements - --xml "$bundle" 2>/dev/null | grep -q 'group.com.twotk.workmanager'
+          done
+
+      - name: Start the app in the Simulator
+        working-directory: ios/App
+        run: |
+          RUNTIME=$(xcrun simctl list runtimes available -j | jq -r \
+            '[.runtimes[] | select(.platform == "iOS")] | sort_by(.version | split(".") | map(tonumber)) | last.identifier')
+          UDID=$(xcrun simctl create "$SIM_DEVICE" "$SIM_DEVICE" "$RUNTIME")
+          echo "$SIM_DEVICE on $RUNTIME"
+          echo "SIM_UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl bootstatus "$UDID" -b > /dev/null
+          xcodebuild build \
+            -quiet \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -destination "id=$UDID" \
+            -derivedDataPath "$RUNNER_TEMP/sim" \
+            MARKETING_VERSION="$IOS_MARKETING_VERSION" \
+            CURRENT_PROJECT_VERSION="$IOS_BUILD_NUMBER"
+          xcrun simctl install "$UDID" "$RUNNER_TEMP/sim/Build/Products/Release-iphonesimulator/App.app"
+          PID=$(xcrun simctl launch "$UDID" com.twotk.workmanager -AppleLanguages '(vi)' -AppleLocale vi_VN | awk '{print $2}')
+          sleep 45
+          xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/out/simulator.png"
+          # Simulator apps run as processes of the Mac, so a crash ends the PID.
+          kill -0 "$PID"
+
+      # Also covers how the app finds the App Group that a sideloading tool registered.
+      - name: Run the Swift tests in the Simulator
+        working-directory: ios/App
+        run: >-
+          xcodebuild test
+          -quiet
+          -workspace App.xcworkspace
+          -scheme WorkManagerWidgetTests
+          -configuration Debug
+          -destination "id=$SIM_UDID"
+          CODE_SIGNING_REQUIRED=NO
+          CODE_SIGNING_ALLOWED=NO
+
+      - name: Upload IPA and screenshot
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: work-manager-ios
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error

@@ -153,6 +153,35 @@ final class WidgetDataTests: XCTestCase {
     }
 }
 
+final class AppGroupTests: XCTestCase {
+    private func profile(groups: [String]) throws -> Data {
+        let plist = try PropertyListSerialization.data(
+            fromPropertyList: [
+                "Entitlements": ["com.apple.security.application-groups": groups]
+            ],
+            format: .xml,
+            options: 0
+        )
+        // Real profiles wrap the property list in a binary signature.
+        return Data([0x30, 0x82, 0x00, 0xFF]) + plist + Data([0x00, 0xA0, 0x82])
+    }
+
+    func testUsesTheGroupThatASideloadingToolRegistered() throws {
+        let renamed = AppGroup.declaredId + ".ABCDE12345"
+        XCTAssertEqual(AppGroup.id(inProfile: try profile(groups: ["group.other", renamed])), renamed)
+        XCTAssertEqual(AppGroup.id(inProfile: try profile(groups: ["group.other"])), "group.other")
+    }
+
+    func testKeepsTheDeclaredGroupWhenItIsGrantedOrNothingElseIs() throws {
+        XCTAssertEqual(
+            AppGroup.id(inProfile: try profile(groups: ["group.other", AppGroup.declaredId])),
+            AppGroup.declaredId
+        )
+        XCTAssertEqual(AppGroup.id(inProfile: try profile(groups: [])), AppGroup.declaredId)
+        XCTAssertEqual(AppGroup.id(inProfile: Data("no profile".utf8)), AppGroup.declaredId)
+    }
+}
+
 final class DoneQueueStoreTests: XCTestCase {
     private var containerURL: URL!
     private var store: DoneQueueStore!

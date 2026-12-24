@@ -4,9 +4,8 @@ import Foundation
 /// `WorkManagerWidget` extension — this file is a member of BOTH targets, so both
 /// processes agree on where the widget data lives.
 enum WidgetShared {
-    /// App Group container shared by app and widget extension. Hard to change
-    /// after ship: data already written would be stranded in the old container.
-    static let appGroupId = "group.com.twotk.workmanager"
+    /// App Group container shared by app and widget extension.
+    static let appGroupId = AppGroup.id
 
     /// WidgetKind passed to `WidgetCenter.reloadTimelines(ofKind:)`.
     static let widgetKind = "WorkManagerTaskListWidget"

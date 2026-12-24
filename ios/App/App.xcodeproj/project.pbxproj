@@ -9,6 +9,10 @@
 /* Begin PBXBuildFile section */
 		994800000000000000000001 /* ShareInbox.swift in App */ = {isa = PBXBuildFile; fileRef = 994800000000000000000010; };
 		994800000000000000000002 /* ShareInbox.swift in Extension */ = {isa = PBXBuildFile; fileRef = 994800000000000000000010; };
+		9948000000000000000000A1 /* AppGroup.swift in App */ = {isa = PBXBuildFile; fileRef = 9948000000000000000000A0 /* AppGroup.swift */; };
+		9948000000000000000000A2 /* AppGroup.swift in Extension */ = {isa = PBXBuildFile; fileRef = 9948000000000000000000A0 /* AppGroup.swift */; };
+		9948000000000000000000A3 /* AppGroup.swift in Widget */ = {isa = PBXBuildFile; fileRef = 9948000000000000000000A0 /* AppGroup.swift */; };
+		9948000000000000000000A4 /* AppGroup.swift in Widget Tests */ = {isa = PBXBuildFile; fileRef = 9948000000000000000000A0 /* AppGroup.swift */; };
 		994800000000000000000003 /* ShareInboxPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 994800000000000000000011; };
 		994800000000000000000004 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 994800000000000000000012; };
 		994800000000000000000005 /* en.json in Resources */ = {isa = PBXBuildFile; fileRef = 994800000000000000000013; };
@@ -78,6 +82,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		9948000000000000000000A0 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/AppGroup.swift; sourceTree = SOURCE_ROOT; };
 		994800000000000000000010 /* ShareInbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/ShareInbox.swift; sourceTree = SOURCE_ROOT; };
 		994800000000000000000011 /* ShareInboxPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/ShareInboxPlugin.swift; sourceTree = SOURCE_ROOT; };
 		994800000000000000000012 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareExtension/ShareViewController.swift; sourceTree = SOURCE_ROOT; };
@@ -162,6 +167,7 @@
 		504EC2FB1FED79650016851F = {
 			isa = PBXGroup;
 			children = (
+				9948000000000000000000A0 /* AppGroup.swift */,
 				994800000000000000000010 /* ShareInbox.swift */,
 				994800000000000000000011 /* ShareInboxPlugin.swift */,
 				994800000000000000000012 /* ShareViewController.swift */,
@@ -467,13 +473,14 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		994800000000000000000031 /* Extension Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (994800000000000000000002, 994800000000000000000004, ); runOnlyForDeploymentPostprocessing = 0; };
+		994800000000000000000031 /* Extension Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (994800000000000000000002, 994800000000000000000004, 9948000000000000000000A2, ); runOnlyForDeploymentPostprocessing = 0; };
 		504EC3001FED79650016851F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
 				994800000000000000000001 /* ShareInbox.swift in App */,
+				9948000000000000000000A1 /* AppGroup.swift in App */,
 				994800000000000000000003 /* ShareInboxPlugin.swift in Sources */,
 				DD5CE00000000000000000B1 /* SceneDelegate.swift in Sources */,
 				B63E17A52C5F3D8A00A1B2C3 /* CustomViewController.swift in Sources */,
@@ -493,6 +500,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9948000000000000000000A3 /* AppGroup.swift in Widget */,
 				DDCAFE0000000000000000B5 /* WidgetShared.swift in Sources */,
 				DDCAFE0000000000000000B6 /* DoneQueue.swift in Sources */,
 				DDCAFE0000000000000000B7 /* WidgetData.swift in Sources */,
@@ -510,6 +518,7 @@
 				DDBEEF0000000000000000B2 /* WidgetData.swift in Sources */,
 				DDBEEF0000000000000000B3 /* DoneQueue.swift in Sources */,
 				DDBEEF0000000000000000B4 /* WidgetShared.swift in Sources */,
+				9948000000000000000000A4 /* AppGroup.swift in Widget Tests */,
 				DD10CA0000000000000000B4 /* WidgetPresentation.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

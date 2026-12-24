@@ -54,6 +54,15 @@ commit lands before tagging.
 > RC tags are predominantly **lowercase** `-rc.N`. Every pre-release tag in the
 > repo's history contains `-`; no final tag does.
 
+## IPA without a developer account (manual)
+
+`.github/workflows/build-ios-ipa.yml` needs no secrets. Started by hand, it
+packs an ad-hoc signed `.ipa` for a sideloading tool, starts the same commit in
+the Simulator of an iPhone model you choose and uploads the `.ipa` with a
+screenshot as a workflow artifact. [Downloads and
+Install](wiki/2.01-Downloads%20and%20Install.md#iphone-and-ipad) describes how to
+install it.
+
 ## Public TestFlight builds (label-triggered)
 
 A maintainer who wants outside testers to try a feature branch — e.g. one that
